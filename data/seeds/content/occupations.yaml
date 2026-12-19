@@ -1,0 +1,530 @@
+table: occupations
+# SOC codes follow the 2018 Standard Occupational Classification (bls-soc). Occupations are not unique to the
+# sector: employment figures from OEWS cover all industries unless filtered by NAICS.
+items:
+  - slug: facilities-managers
+    name: Facilities Managers
+    soc_code: "11-3013"
+    category: Management
+    summary: Plan, direct and coordinate the operation, maintenance and improvement of buildings and grounds so that occupants have safe, functional and efficient spaces.
+    details:
+      plain_language: Facilities managers are responsible for keeping a building working. They organise maintenance, cleaning, repairs, energy use, safety inspections and contractors so the people inside can do their work or enjoy their visit.
+      typical_tasks:
+        - Plan preventive maintenance and respond to work orders through a maintenance management system
+        - Manage service contracts for cleaning, security, landscaping, elevators and building equipment
+        - Prepare operating and capital budgets and long-range capital plans
+        - Oversee inspection, testing and maintenance of fire and life-safety systems with qualified contractors
+        - Track energy and water use and lead efficiency and sustainability projects
+        - Coordinate space planning, moves and renovations
+        - Maintain emergency plans and support drills and business continuity planning
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, entertainment-and-media, gaming]
+      related_systems: [building-management-system, hvac, electrical-distribution, fire-detection-alarm, cmms, cafm-software, iwms]
+      skills:
+        - Building systems knowledge
+        - Budgeting and contract management
+        - Regulatory and code awareness
+        - Vendor and team leadership
+        - Data-driven decision making with maintenance and energy data
+    sources: [bls-soc, bls-oews, ifma]
+    related: ["category:facilities-support-services", "process:preventive-maintenance", "process:work-order-management", "course:introduction-to-facility-management"]
+    last_verified: 2026-12-19
+  - slug: property-managers
+    name: Property, Real Estate, and Community Association Managers
+    soc_code: "11-9141"
+    category: Management
+    summary: Manage the operations, leasing and finances of income-producing commercial, residential or community association properties on behalf of owners.
+    details:
+      plain_language: A property manager looks after a building for its owner. They find and keep tenants, collect rent, manage the budget, arrange repairs and make sure the property follows the lease and the law.
+      typical_tasks:
+        - Market vacant space and negotiate or administer leases
+        - Collect rent and reconcile common area maintenance (CAM) charges
+        - Prepare budgets and financial reports for owners
+        - Coordinate maintenance, capital projects and vendor contracts
+        - Respond to tenant requests and manage tenant relations
+        - Ensure insurance, permits and inspections are current
+      relevant_subsectors: [real-estate, retail, lodging]
+      related_systems: [property-management-system, tenant-experience-platforms, cmms, erp]
+      skills:
+        - Lease interpretation
+        - Financial reporting
+        - Negotiation and customer service
+        - Knowledge of landlord-tenant and fair housing law where applicable
+    sources: [bls-soc, bls-oews, boma]
+    related: ["process:leasing", "process:rent-collection", "process:cam-reconciliation", "process:lease-administration", "course:commercial-property-management"]
+    last_verified: 2026-12-19
+  - slug: lodging-managers
+    name: Lodging Managers
+    soc_code: "11-9081"
+    category: Management
+    summary: Plan, direct and coordinate the activities of hotels, motels and other lodging establishments, including guest services, staffing and financial performance.
+    details:
+      plain_language: Lodging managers run hotels and motels. They make sure rooms are clean and ready, guests are looked after, staff are scheduled and trained, and the property makes enough money.
+      typical_tasks:
+        - Oversee front desk, housekeeping, maintenance and food and beverage departments
+        - Set or apply room rates using revenue management tools
+        - Hire, train and schedule staff
+        - Handle guest concerns and service recovery
+        - Ensure brand standards, health and safety rules and licensing requirements are met
+        - Coordinate emergency procedures and guest communications
+      relevant_subsectors: [lodging, gaming]
+      related_systems: [property-management-system, reservation-systems, point-of-sale, guest-wifi, workforce-management-systems]
+      skills:
+        - Hospitality operations
+        - Revenue and cost management
+        - Staff leadership
+        - Customer service and conflict resolution
+    sources: [bls-soc, bls-oews, ahla]
+    related: ["process:hotel-reservations", "process:revenue-management", "process:guest-check-in-out", "course:hospitality-operations"]
+    last_verified: 2026-12-19
+  - slug: hvac-mechanics
+    name: Heating, Air Conditioning, and Refrigeration Mechanics and Installers
+    soc_code: "49-9021"
+    category: Installation, maintenance, and repair
+    summary: Install, maintain and repair heating, ventilation, air-conditioning and refrigeration equipment that keeps commercial buildings comfortable and food and goods at safe temperatures.
+    details:
+      plain_language: HVAC technicians fix and look after the equipment that heats, cools and ventilates buildings, and the refrigerated cases and walk-in coolers used by supermarkets, restaurants and hotels.
+      typical_tasks:
+        - Perform scheduled maintenance on rooftop units, air handlers, chillers and boilers
+        - Diagnose faults using controls data and test instruments
+        - Service commercial refrigeration systems
+        - Recover and handle refrigerants under EPA Section 608 certification requirements
+        - Replace filters and check ventilation performance
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, sports-leagues, entertainment-and-media, gaming]
+      related_systems: [hvac, air-handling-units, cooling-plant, heating-plant, commercial-refrigeration, building-automation-controllers]
+      skills:
+        - Mechanical and electrical troubleshooting
+        - Refrigerant handling certification
+        - Reading controls sequences and schematics
+        - Safe work practices
+    sources: [bls-soc, bls-oews, epa-section-608]
+    related: ["GOVERNED_BY regulation:epa-section-608", "process:preventive-maintenance", "system:hvac"]
+    last_verified: 2026-12-19
+  - slug: maintenance-workers
+    name: Maintenance and Repair Workers, General
+    soc_code: "49-9071"
+    category: Installation, maintenance, and repair
+    summary: Perform a broad range of routine maintenance and repair work on building fixtures, equipment and grounds.
+    details:
+      plain_language: General maintenance workers handle everyday fixes in a building, such as leaking taps, broken doors, lights, paint and minor equipment repairs, and call in specialists when needed.
+      typical_tasks:
+        - Complete work orders for plumbing, carpentry, painting and minor electrical tasks
+        - Inspect equipment and report conditions
+        - Support preventive maintenance routines
+        - Assist contractors and keep maintenance records
+      relevant_subsectors: [lodging, retail, real-estate, public-assembly, sports-leagues, entertainment-and-media, gaming, outdoor-events]
+      related_systems: [plumbing-and-drainage, lighting-and-controls, building-envelope, cmms]
+      skills:
+        - Multi-trade practical skills
+        - Safe use of tools
+        - Basic diagnostics
+        - Recordkeeping in work order systems
+    sources: [bls-soc, bls-oews]
+    related: ["process:work-order-management", "safety:occupational-safety-program"]
+    last_verified: 2026-12-19
+  - slug: electricians
+    name: Electricians
+    soc_code: "47-2111"
+    category: Construction and extraction
+    summary: Install, maintain and repair electrical power, lighting, communications and control wiring and equipment in buildings.
+    details:
+      plain_language: Electricians work on the wiring, panels, lights and electrical equipment that power a building. In commercial facilities they keep power safe and reliable, including backup generators and electric-vehicle chargers.
+      typical_tasks:
+        - Install and maintain distribution panels, lighting and controls
+        - Test and maintain emergency and standby power systems
+        - Troubleshoot electrical faults
+        - Install EV charging and on-site solar connections
+        - Follow electrical safety and lockout procedures
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, entertainment-and-media, outdoor-events, gaming]
+      related_systems: [electrical-distribution, lighting-and-controls, backup-power, ev-charging, onsite-solar-pv, power-quality-management]
+      skills:
+        - Knowledge of the National Electrical Code as adopted locally
+        - Electrical safety practices
+        - Reading drawings
+        - Troubleshooting
+    sources: [bls-soc, bls-oews, nfpa]
+    related: ["GOVERNED_BY regulation:nfpa-70", "safety:electrical-safety"]
+    last_verified: 2026-12-19
+  - slug: stationary-engineers
+    name: Stationary Engineers and Boiler Operators
+    soc_code: "51-8021"
+    category: Production
+    summary: Operate and maintain stationary engines, boilers and central plant equipment that supply heating, cooling and power to large buildings and campuses.
+    details:
+      plain_language: Stationary engineers run the big heating and cooling equipment in large buildings, such as boilers and chillers in an office tower, convention center or hotel, and keep it running safely.
+      typical_tasks:
+        - Operate boilers, chillers, cooling towers and pumps
+        - Monitor plant performance through controls and logs
+        - Carry out routine maintenance and water treatment checks
+        - Respond to alarms and equipment failures
+      relevant_subsectors: [real-estate, lodging, public-assembly, sports-leagues, gaming]
+      related_systems: [heating-plant, cooling-plant, building-management-system, energy-management-system]
+      skills:
+        - Plant operation and licensing where required by state or city
+        - Mechanical systems knowledge
+        - Safety and water treatment practices
+    sources: [bls-soc, bls-oews]
+    related: ["system:heating-plant", "system:cooling-plant"]
+    last_verified: 2026-12-19
+  - slug: janitors-and-cleaners
+    name: Janitors and Cleaners, Except Maids and Housekeeping Cleaners
+    soc_code: "37-2011"
+    category: Building and grounds cleaning and maintenance
+    summary: Keep commercial buildings clean, sanitary and orderly, often as in-house staff or through contracted janitorial service providers.
+    details:
+      plain_language: Janitors clean offices, stores, venues and public areas. Their work keeps buildings healthy and welcoming and helps spot problems like leaks or damage early.
+      typical_tasks:
+        - Clean floors, restrooms and common areas
+        - Empty trash and recycling
+        - Restock supplies
+        - Report maintenance and safety issues
+        - Handle cleaning chemicals safely
+      relevant_subsectors: [real-estate, retail, public-assembly, sports-leagues, entertainment-and-media, gaming, lodging, outdoor-events]
+      related_systems: [plumbing-and-drainage, cafm-software]
+      skills:
+        - Safe chemical handling
+        - Attention to detail
+        - Time management
+    sources: [bls-soc, bls-oews]
+    related: ["process:janitorial-services", "category:janitorial-and-building-services"]
+    last_verified: 2026-12-19
+  - slug: security-officers
+    name: Security Guards
+    soc_code: "33-9032"
+    category: Protective service
+    summary: Guard, patrol or monitor premises to help protect people and property, enforce site rules and support emergency response.
+    details:
+      plain_language: Security officers help keep people and property safe. They welcome and assist visitors, patrol, watch for problems, follow site procedures and call emergency services when needed.
+      typical_tasks:
+        - Staff entrances and assist visitors according to site policy
+        - Patrol and report hazards or incidents
+        - Assist with evacuations and emergency procedures
+        - Coordinate with law enforcement and emergency services
+        - Write incident reports
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, sports-leagues, entertainment-and-media, gaming, outdoor-events]
+      related_systems: [access-control-systems, video-surveillance-systems, emergency-communication-systems]
+      skills:
+        - Observation and communication
+        - De-escalation
+        - First aid and emergency response
+        - Licensing and training as required by state law
+    sources: [bls-soc, bls-oews, asis]
+    related: ["category:security-services", "safety:crowd-management-principles", "guidance:security-awareness"]
+    last_verified: 2026-12-19
+  - slug: retail-salespersons
+    name: Retail Salespersons
+    soc_code: "41-2031"
+    category: Sales and related
+    summary: Help customers select and buy merchandise in stores and showrooms.
+    details:
+      plain_language: Retail salespeople help shoppers find what they need, answer questions, and keep shelves and displays in order.
+      typical_tasks:
+        - Greet and assist customers
+        - Explain product features
+        - Restock and arrange displays
+        - Process sales and returns
+      relevant_subsectors: [retail]
+      related_systems: [point-of-sale, inventory-management-systems, loyalty-platforms]
+      skills:
+        - Customer service
+        - Product knowledge
+        - Communication
+    sources: [bls-soc, bls-oews, nrf]
+    related: ["process:store-operations"]
+    last_verified: 2026-12-19
+  - slug: cashiers
+    name: Cashiers
+    soc_code: "41-2011"
+    category: Sales and related
+    summary: Receive and disburse money and process customer payments in retail, food service, entertainment and other establishments.
+    details:
+      plain_language: Cashiers check out customers, take payments by card, phone or cash, and give change and receipts.
+      typical_tasks:
+        - Scan items and process payments
+        - Handle cash drawers and reconcile at shift end
+        - Process returns and exchanges
+        - Follow payment-card handling procedures
+      relevant_subsectors: [retail, entertainment-and-media, sports-leagues, public-assembly, lodging]
+      related_systems: [point-of-sale, payment-processing]
+      skills:
+        - Accuracy with money
+        - Customer service
+        - Awareness of payment fraud and card-handling rules
+    sources: [bls-soc, bls-oews]
+    related: ["process:payment-acceptance", "regulation:pci-dss"]
+    last_verified: 2026-12-19
+  - slug: retail-supervisors
+    name: First-Line Supervisors of Retail Sales Workers
+    soc_code: "41-1011"
+    category: Sales and related
+    summary: Directly supervise and coordinate the activities of retail sales workers and store operations.
+    details:
+      plain_language: Retail supervisors lead store teams. They schedule staff, open and close the store, solve customer problems and make sure procedures are followed.
+      typical_tasks:
+        - Schedule and train staff
+        - Oversee opening, closing and cash procedures
+        - Monitor inventory and merchandising standards
+        - Lead store emergency procedures
+      relevant_subsectors: [retail]
+      related_systems: [workforce-management-systems, point-of-sale, inventory-management-systems]
+      skills:
+        - Team leadership
+        - Operations planning
+        - Problem solving
+    sources: [bls-soc, bls-oews, nrf]
+    related: ["process:store-operations", "process:loss-prevention-governance"]
+    last_verified: 2026-12-19
+  - slug: hotel-desk-clerks
+    name: Hotel, Motel, and Resort Desk Clerks
+    soc_code: "43-4081"
+    category: Office and administrative support
+    summary: Check guests in and out, assign rooms, handle reservations and payments and answer guest questions.
+    details:
+      plain_language: Front desk clerks are often the first people guests meet at a hotel. They check people in and out, take payments, issue room keys and help with requests.
+      typical_tasks:
+        - Register guests and issue room keys
+        - Process payments and adjust folios
+        - Manage reservations and room assignments
+        - Relay requests to housekeeping and maintenance
+        - Protect guest information according to policy
+      relevant_subsectors: [lodging, gaming]
+      related_systems: [property-management-system, reservation-systems, payment-processing]
+      skills:
+        - Customer service
+        - Accuracy and multitasking
+        - Privacy awareness
+    sources: [bls-soc, bls-oews, ahla]
+    related: ["process:guest-check-in-out", "guidance:guest-and-customer-privacy"]
+    last_verified: 2026-12-19
+  - slug: housekeeping-cleaners
+    name: Maids and Housekeeping Cleaners
+    soc_code: "37-2012"
+    category: Building and grounds cleaning and maintenance
+    summary: Clean guest rooms and public areas in hotels, resorts and similar establishments.
+    details:
+      plain_language: Housekeepers prepare hotel rooms for guests by cleaning, changing linens and restocking supplies.
+      typical_tasks:
+        - Clean and prepare guest rooms
+        - Replace linens and amenities
+        - Report maintenance issues and lost items
+        - Follow safety procedures for chemicals and lifting
+      relevant_subsectors: [lodging, gaming]
+      related_systems: [property-management-system]
+      skills:
+        - Thoroughness
+        - Physical stamina
+        - Safe work practices
+    sources: [bls-soc, bls-oews]
+    related: ["process:housekeeping-operations", "safety:occupational-safety-program"]
+    last_verified: 2026-12-19
+  - slug: gaming-dealers
+    name: Gambling Dealers
+    soc_code: "39-3011"
+    category: Personal care and service
+    summary: Operate table games such as blackjack, craps and roulette, following game rules and regulatory procedures.
+    details:
+      plain_language: Dealers run casino table games. They deal cards or operate equipment, pay winning bets and follow strict procedures that regulators require.
+      typical_tasks:
+        - Run table games according to approved rules
+        - Exchange and pay chips accurately
+        - Follow cash and chip handling procedures under internal controls
+        - Obtain licenses required by the gaming regulator
+      relevant_subsectors: [gaming]
+      related_systems: [casino-management-systems, video-surveillance-systems]
+      skills:
+        - Mathematical accuracy
+        - Customer interaction
+        - Procedural discipline
+    sources: [bls-soc, bls-oews, aga-gaming]
+    related: ["process:gaming-floor-operations", "regulation:nigc-mics"]
+    last_verified: 2026-12-19
+  - slug: ushers-and-ticket-takers
+    name: Ushers, Lobby Attendants, and Ticket Takers
+    soc_code: "39-3031"
+    category: Personal care and service
+    summary: Admit guests, scan tickets, direct people to seats and help with crowd movement at venues and attractions.
+    details:
+      plain_language: Ushers and ticket takers welcome visitors at theaters, arenas and stadiums, check tickets, show people to their seats and help them leave safely.
+      typical_tasks:
+        - Scan or collect tickets
+        - Direct guests to seating and facilities
+        - Assist guests with disabilities
+        - Support evacuations and emergency procedures
+      relevant_subsectors: [sports-leagues, public-assembly, entertainment-and-media, outdoor-events]
+      related_systems: [ticketing-platforms, emergency-communication-systems]
+      skills:
+        - Customer service
+        - Crowd awareness
+        - Knowledge of emergency procedures
+    sources: [bls-soc, bls-oews, iavm]
+    related: ["safety:crowd-management-principles", "process:ticket-sales-and-distribution"]
+    last_verified: 2026-12-19
+  - slug: amusement-attendants
+    name: Amusement and Recreation Attendants
+    soc_code: "39-3091"
+    category: Personal care and service
+    summary: Operate rides and attractions, collect fees and help visitors at amusement parks, family entertainment centers and recreation facilities.
+    details:
+      plain_language: Attendants run rides and games at parks and entertainment centers, check that guests follow safety rules and help them enjoy their visit.
+      typical_tasks:
+        - Operate rides following operating procedures
+        - Check restraints and rider requirements
+        - Collect tickets or fees
+        - Report equipment or safety concerns
+      relevant_subsectors: [entertainment-and-media, outdoor-events]
+      related_systems: [ticketing-platforms, point-of-sale]
+      skills:
+        - Attention to safety procedures
+        - Guest communication
+    sources: [bls-soc, bls-oews, iaapa]
+    related: ["safety:aquatic-safety", "archetype:amusement-park"]
+    last_verified: 2026-12-19
+  - slug: event-planners
+    name: Meeting, Convention, and Event Planners
+    soc_code: "13-1121"
+    category: Business and financial operations
+    summary: Coordinate the logistics of meetings, conventions, exhibitions and special events, from venue selection to on-site operations.
+    details:
+      plain_language: Event planners organise conferences, trade shows and events. They book venues, arrange services and plan for safety and accessibility.
+      typical_tasks:
+        - Select and contract venues and suppliers
+        - Plan schedules, budgets and floor layouts
+        - Coordinate with venue operations, security and emergency services
+        - Plan accessibility and attendee communications
+      relevant_subsectors: [public-assembly, lodging, outdoor-events, entertainment-and-media]
+      related_systems: [ticketing-platforms, crm, reservation-systems]
+      skills:
+        - Project management
+        - Negotiation
+        - Risk and contingency planning
+    sources: [bls-soc, bls-oews, iavm]
+    related: ["process:event-planning", "safety:event-safety-planning", "category:convention-and-trade-show-organizers"]
+    last_verified: 2026-12-19
+  - slug: information-security-analysts
+    name: Information Security Analysts
+    soc_code: "15-1212"
+    category: Computer and mathematical
+    summary: Plan and carry out measures to protect an organisation's computer networks, systems and data, including guest, customer and payment information.
+    details:
+      plain_language: Information security analysts protect computer systems and data. In commercial facilities they help secure booking, payment, ticketing and building technology systems.
+      typical_tasks:
+        - Monitor systems for security events
+        - Manage vulnerability and patch processes
+        - Support incident response and recovery
+        - Assess vendor and third-party security
+        - Support compliance with frameworks and payment card requirements
+      relevant_subsectors: [retail, lodging, gaming, entertainment-and-media, real-estate, sports-leagues, public-assembly]
+      related_systems: [identity-platforms, network-infrastructure, payment-processing, operational-technology, cloud-infrastructure]
+      skills:
+        - Security frameworks such as NIST CSF 2.0
+        - Risk assessment
+        - Incident handling
+        - Communication with business leaders
+    sources: [bls-soc, bls-oews, nist-csf-2]
+    related: ["control:security-monitoring", "control:vulnerability-management", "course:commercial-facilities-cybersecurity"]
+    last_verified: 2026-12-19
+  - slug: network-administrators
+    name: Network and Computer Systems Administrators
+    soc_code: "15-1244"
+    category: Computer and mathematical
+    summary: Install, configure and support an organisation's networks and computer systems, including guest Wi-Fi and the networks that carry building system traffic.
+    details:
+      plain_language: Network administrators keep computers and networks running. In hotels, stores and venues this includes guest Wi-Fi, point-of-sale networks and connections to building systems.
+      typical_tasks:
+        - Configure and maintain network equipment
+        - Manage user accounts and access
+        - Maintain separation between guest, business and building networks
+        - Apply updates and monitor performance
+        - Maintain backups and recovery procedures
+      relevant_subsectors: [lodging, retail, gaming, public-assembly, sports-leagues, real-estate, entertainment-and-media]
+      related_systems: [network-infrastructure, guest-wifi, enterprise-it, building-management-system]
+      skills:
+        - Networking
+        - System administration
+        - Secure configuration
+    sources: [bls-soc, bls-oews]
+    related: ["control:network-segmentation", "control:guest-network-isolation", "control:building-network-separation"]
+    last_verified: 2026-12-19
+  - slug: real-estate-agents
+    name: Real Estate Sales Agents
+    soc_code: "41-9022"
+    category: Sales and related
+    summary: Rent, buy or sell property for clients, including commercial office, retail and industrial space, under the supervision of a licensed broker.
+    details:
+      plain_language: Real estate agents help clients find, lease or sell property. Commercial agents work on deals for offices, shops and other business space.
+      typical_tasks:
+        - Market properties and show space
+        - Research comparable rents and sales
+        - Negotiate lease or sale terms
+        - Coordinate due diligence and closing
+      relevant_subsectors: [real-estate, retail]
+      related_systems: [crm]
+      skills:
+        - State real estate licensing
+        - Market analysis
+        - Negotiation
+    sources: [bls-soc, bls-oews]
+    related: ["category:real-estate-brokerage", "process:leasing", "process:property-valuation"]
+    last_verified: 2026-12-19
+  - slug: producers-and-directors
+    name: Producers and Directors
+    soc_code: "27-2012"
+    category: Arts, design, entertainment, sports, and media
+    summary: Produce or direct stage, film, television, radio and live event productions.
+    details:
+      plain_language: Producers and directors plan and lead productions, from films and TV shows to live concerts and broadcasts of sporting events.
+      typical_tasks:
+        - Plan productions, budgets and schedules
+        - Direct creative and technical teams
+        - Coordinate with venues and studios
+        - Oversee safety on productions with production staff
+      relevant_subsectors: [entertainment-and-media, sports-leagues, public-assembly]
+      related_systems: [broadcast-production-systems, media-asset-management]
+      skills:
+        - Creative leadership
+        - Project management
+        - Budget control
+    sources: [bls-soc, bls-oews]
+    related: ["process:content-production-workflow", "archetype:film-production-studio"]
+    last_verified: 2026-12-19
+  - slug: audio-video-technicians
+    name: Audio and Video Technicians
+    soc_code: "27-4011"
+    category: Arts, design, entertainment, sports, and media
+    summary: Set up, operate and maintain audio, video and related equipment for live events, broadcasts, conferences and productions.
+    details:
+      plain_language: AV technicians run the sound, screens and video equipment at concerts, games, conferences and studios.
+      typical_tasks:
+        - Set up and operate sound, lighting and video systems
+        - Maintain equipment and networks used for AV
+        - Support broadcasts and streaming
+        - Support emergency announcements through venue systems
+      relevant_subsectors: [entertainment-and-media, public-assembly, sports-leagues, outdoor-events, lodging]
+      related_systems: [broadcast-production-systems, digital-signage, emergency-communication-systems, network-infrastructure]
+      skills:
+        - Technical troubleshooting
+        - Signal flow and networking
+        - Safe rigging awareness
+    sources: [bls-soc, bls-oews]
+    related: ["technology:broadcast-production-systems", "process:venue-changeover"]
+    last_verified: 2026-12-19
+  - slug: coaches-and-scouts
+    name: Coaches and Scouts
+    soc_code: "27-2022"
+    category: Arts, design, entertainment, sports, and media
+    summary: Instruct or coach groups or individuals in sports and evaluate prospective athletes.
+    details:
+      plain_language: Coaches train athletes and plan how teams play; scouts look for talented players. In professional and college sports they are part of the team operations that venues support.
+      typical_tasks:
+        - Plan and run training sessions
+        - Develop game strategies
+        - Evaluate player performance and prospects
+        - Follow league and athlete-safety rules
+      relevant_subsectors: [sports-leagues]
+      related_systems: [machine-learning-analytics, computer-vision-analytics]
+      skills:
+        - Sport expertise
+        - Leadership
+        - Performance analysis
+    sources: [bls-soc, bls-oews]
+    related: ["archetype:team-training-facility", "subsector:sports-leagues"]
+    last_verified: 2026-12-19

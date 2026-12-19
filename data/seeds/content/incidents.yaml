@@ -1,0 +1,1786 @@
+# Incidents: publicly documented historical incidents affecting U.S. commercial facilities.
+# Every fact is attributed to the official source listed for the item (fetched and checked 2026-12-19).
+# No attack procedures, site security details or names of private individuals are included.
+table: incidents
+sources:
+- slug: inc-senate-target-kill-chain-2014
+  name: A "Kill Chain" Analysis of the 2013 Target Data Breach (Majority Staff Report for Chairman Rockefeller, March 26,
+    2014)
+  publisher: U.S. Senate Committee on Commerce, Science, and Transportation
+  url: https://www.commerce.senate.gov/services/files/24d3c229-4f2f-405d-b8db-a3a67f183883
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nyag-home-depot-2020
+  name: Attorney General James Helps Secure $17.5 Million After Data Breach at The Home Depot (November 24, 2020)
+  publisher: Office of the New York State Attorney General
+  url: https://ag.ny.gov/press-release/2020/attorney-general-james-helps-secure-175-million-after-data-breach-home-depot
+  license: Government press release (public record)
+  access_method: manual
+- slug: inc-ftc-marriott-2024-proposed
+  name: FTC Takes Action Against Marriott and Starwood Over Multiple Data Breaches (October 9, 2024)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-ftc-marriott-2024-final
+  name: FTC Finalizes Order with Marriott and Starwood (December 20, 2024)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-sec-mgm-8k-2023-09
+  name: 'MGM Resorts International Form 8-K, Exhibit 99.1: Statement on Cybersecurity Issue (September 12, 2023)'
+  publisher: U.S. Securities and Exchange Commission (EDGAR filing by MGM Resorts International)
+  url: https://www.sec.gov/Archives/edgar/data/789570/000119312523233855/d502352dex991.htm
+  license: Public regulatory filing
+  access_method: manual
+- slug: inc-sec-mgm-8k-2023-10
+  name: MGM Resorts International Form 8-K (October 5, 2023)
+  publisher: U.S. Securities and Exchange Commission (EDGAR filing by MGM Resorts International)
+  url: https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm
+  license: Public regulatory filing
+  access_method: manual
+- slug: inc-sec-caesars-8k-2023
+  name: Caesars Entertainment, Inc. Form 8-K, Item 8.01 (date of report September 7, 2023)
+  publisher: U.S. Securities and Exchange Commission (EDGAR filing by Caesars Entertainment, Inc.)
+  url: https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm
+  license: Public regulatory filing
+  access_method: manual
+- slug: inc-nyag-hilton-2017
+  name: A.G. Schneiderman Announces $700,000 Joint Settlement With Hilton After Data Breach Exposed Hundreds Of Thousands
+    Of Credit Card Numbers (October 31, 2017)
+  publisher: Office of the New York State Attorney General
+  url: https://ag.ny.gov/press-release/2017/ag-schneiderman-announces-700000-joint-settlement-hilton-after-data-breach
+  license: Government press release (public record)
+  access_method: manual
+- slug: inc-ftc-wyndham-2012
+  name: FTC Files Complaint Against Wyndham Hotels For Failure to Protect Consumers' Personal Information (June 26, 2012)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2012/06/ftc-files-complaint-against-wyndham-hotels-failure-protect-consumers-personal-information
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-ftc-wyndham-2015
+  name: Wyndham Settles FTC Charges It Unfairly Placed Consumers' Payment Card Information At Risk (December 9, 2015)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2015/12/wyndham-settles-ftc-charges-it-unfairly-placed-consumers-payment-card-information-risk
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nyag-neiman-marcus-2019
+  name: Attorney General James Announces $1.5M Settlement With Retailer Neiman Marcus Over Data Breach (January 8, 2019)
+  publisher: Office of the New York State Attorney General
+  url: https://ag.ny.gov/press-release/2019/attorney-general-james-announces-15m-settlement-retailer-neiman-marcus-over-data
+  license: Government press release (public record)
+  access_method: manual
+- slug: inc-senate-judiciary-ticketing-2023
+  name: 'S. Hrg. 118-31, That''s the Ticket: Promoting Competition and Protecting Consumers in Live Entertainment (hearing
+    of January 24, 2023)'
+  publisher: U.S. Senate Committee on the Judiciary (via GovInfo)
+  url: https://www.govinfo.gov/content/pkg/CHRG-118shrg52250/html/CHRG-118shrg52250.htm
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-sec-live-nation-8k-2024
+  name: Live Nation Entertainment, Inc. Form 8-K, Item 8.01 (event of May 20, 2024)
+  publisher: U.S. Securities and Exchange Commission (EDGAR filing by Live Nation Entertainment, Inc.)
+  url: https://www.sec.gov/Archives/edgar/data/1335258/000133525824000081/lyv-20240520.htm
+  license: Public regulatory filing
+  access_method: manual
+- slug: inc-cisa-crowdstrike-2024
+  name: Widespread IT Outage Due to CrowdStrike Update (alert, July 19, 2024; last revised August 6, 2024)
+  publisher: Cybersecurity and Infrastructure Security Agency
+  url: https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-station-nightclub
+  name: The Station Nightclub Fire 2003 (NIST NCSTAR 2 investigation summary and recommendations)
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-hyatt-walkway
+  name: Hyatt Regency Hotel Walkway Collapse, Missouri, 1981
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nbs-bss-143
+  name: Investigation of the Kansas City Hyatt Regency Walkways Collapse (NBS Building Science Series 143, May 1982)
+  publisher: National Bureau of Standards (now NIST)
+  url: https://nvlpubs.nist.gov/nistpubs/Legacy/BSS/nbsbuildingscience143.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-texas-concert-safety-2022
+  name: Governor Abbott's Texas Task Force On Concert Safety Releases Final Report (April 19, 2022)
+  publisher: Office of the Texas Governor
+  url: https://gov.texas.gov/news/post/governor-abbotts-texas-task-force-on-concert-safety-releases-final-report
+  license: State government press release (public record)
+  access_method: manual
+- slug: inc-texas-concert-safety-2021
+  name: Governor Abbott Forms Texas Task Force On Concert Safety Following Astroworld Festival Tragedy (November 10, 2021)
+  publisher: Office of the Texas Governor
+  url: https://gov.texas.gov/news/post/governor-abbott-forms-texas-task-force-on-concert-safety-following-astroworld-festival-tragedy
+  license: State government press release (public record)
+  access_method: manual
+- slug: inc-house-katrina-2006
+  name: 'A Failure of Initiative: Final Report of the Select Bipartisan Committee to Investigate the Preparation for and Response
+    to Hurricane Katrina (H. Rept. 109-377)'
+  publisher: U.S. House of Representatives (via GovInfo)
+  url: https://www.govinfo.gov/content/pkg/CRPT-109hrpt377/pdf/CRPT-109hrpt377.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-fema-sandy-code-changes-2014
+  name: Building Science Support and Code Changes Aiding Sandy Recovery (Hurricane Sandy Recovery Fact Sheet No. 3, November
+    2014)
+  publisher: Federal Emergency Management Agency
+  url: https://www.fema.gov/sites/default/files/documents/fema_building-science-support-code-changes-sandy.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-ferc-nerc-feb-2021
+  name: The February 2021 Cold Weather Outages in Texas and the South Central United States (FERC-NERC-Regional Entity Staff
+    Report, November 2021)
+  publisher: Federal Energy Regulatory Commission and North American Electric Reliability Corporation
+  url: https://nerc.com/pa/rrm/ea/Documents/February_2021_Cold_Weather_Report.pdf
+  license: Public report (FERC/NERC staff)
+  access_method: manual
+- slug: inc-bls-empsit-2020-04
+  name: The Employment Situation - April 2020 (news release, May 8, 2020)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/news.release/archives/empsit_05082020.htm
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-bls-ted-leisure-2023
+  name: Leisure and hospitality employment down 2.1 percent from February 2020 level (The Economics Daily, 2023)
+  publisher: U.S. Bureau of Labor Statistics
+  url: https://www.bls.gov/opub/ted/2023/leisure-and-hospitality-employment-down-2-1-percent-from-february-2020-level.htm
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-blackout-2003-final-report
+  name: 'Final Report on the August 14, 2003 Blackout in the United States and Canada: Causes and Recommendations (April 2004)'
+  publisher: U.S.-Canada Power System Outage Task Force (hosted by U.S. Department of Energy)
+  url: https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-sec-heartland-10k-2008
+  name: Heartland Payment Systems, Inc. Form 10-K for fiscal year 2008 (filed March 2009)
+  publisher: U.S. Securities and Exchange Commission (EDGAR filing by Heartland Payment Systems, Inc.)
+  url: https://www.sec.gov/Archives/edgar/data/0001144354/000119312509055621/d10k.htm
+  license: Public regulatory filing
+  access_method: manual
+- slug: inc-treasury-dprk-sanctions-2015
+  name: Treasury Imposes Sanctions Against the Government of The Democratic People's Republic Of Korea (January 2, 2015)
+  publisher: U.S. Department of the Treasury
+  url: https://home.treasury.gov/news/press-releases/jl9733
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-joplin-ncstar3
+  name: Final Report, NIST Technical Investigation of the May 22, 2011, Tornado in Joplin, Missouri (NIST NCSTAR 3, March
+    2014)
+  publisher: National Institute of Standards and Technology
+  url: https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-ir-7661
+  name: Final Report on the Collapse of the Dallas Cowboys Indoor Practice Facility, May 2, 2009 (NISTIR 7661)
+  publisher: National Institute of Standards and Technology (via GovInfo)
+  url: https://www.govinfo.gov/content/pkg/GOVPUB-C13-ac0b8e712dce9ffa976d0e2ff49ec8e8/pdf/GOVPUB-C13-ac0b8e712dce9ffa976d0e2ff49ec8e8.pdf
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-cowboys-recommendations
+  name: Recommendations from the NIST Study of the Collapse of the Dallas Cowboys Indoor Practice Facility
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/document/recommendations-nist-study-collapse-dallas-cowboys-indoor-practice-facility
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-osha-hard-rock-2020
+  name: U.S. Department of Labor Cites Engineering Firm, General Contractor, Steel Erector, Other Subcontractors After New
+    Orleans Construction Collapse (April 3, 2020)
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/news/newsreleases/dallas/20200403
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nola-hard-rock-2019
+  name: City of New Orleans Public Safety Agencies Respond to Collapse of Downtown Hotel Under Construction (October 12, 2019)
+  publisher: City of New Orleans, Office of the Mayor
+  url: https://nola.gov/next/mayors-office/news/articles/october-2019/city-of-new-orleans-public-safety-agencies-respond-to-collapse-of-downtown-hotel-under-construction/
+  license: Municipal press release (public record)
+  access_method: manual
+- slug: inc-nist-champlain-2026
+  name: NIST Releases Technical Findings on What Caused the 2021 Partial Collapse of Champlain Towers South (June 22, 2026)
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/news-events/news/2026/06/nist-releases-technical-findings-what-caused-2021-partial-collapse
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-nist-champlain-investigation
+  name: Champlain Towers South Collapse NCST Investigation
+  publisher: National Institute of Standards and Technology
+  url: https://www.nist.gov/disaster-failure-studies/champlain-towers-south-collapse-ncst-investigation
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-ftc-tjx-2008
+  name: Agency Announces Settlement of Separate Actions Against Retailer TJX, and Data Brokers Reed Elsevier and Seisint (March
+    27, 2008)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2008/03/agency-announces-settlement-separate-actions-against-retailer-tjx-data-brokers-reed-elsevier-seisint
+  license: U.S. Government work (public domain)
+  access_method: manual
+- slug: inc-ftc-rite-aid-2023
+  name: Rite Aid Banned from Using AI Facial Recognition After FTC Says Retailer Deployed Technology without Reasonable Safeguards
+    (December 19, 2023)
+  publisher: Federal Trade Commission
+  url: https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without
+  license: U.S. Government work (public domain)
+  access_method: manual
+items:
+- slug: target-payment-card-breach-2013
+  name: Target payment card data breach (2013)
+  category: Data breach
+  summary: Criminals stole payment card data from point-of-sale systems in U.S. Target stores during the 2013 holiday season.
+    A U.S. Senate committee staff report later analysed the missed chances to stop the attack.
+  date: '2013-12-19'
+  incident_category: Data breach
+  investigation_status: Closed - congressional staff analysis published; later state settlements
+  official_url: https://www.commerce.senate.gov/services/files/24d3c229-4f2f-405d-b8db-a3a67f183883
+  lessons:
+  - lesson: Network access granted to third-party vendors must be limited and monitored; the staff report found a vendor's
+      weak security gave attackers a foothold.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Sensitive payment environments should be isolated from less sensitive parts of the corporate network.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Automated security alerts are only useful if someone is accountable for triaging and acting on them.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Multifactor authentication for remote and vendor access reduces the value of stolen credentials.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - The Senate staff report states that the financial and personal information of as many as 110 million Target customers
+      was stolen.
+    - Target publicly confirmed on December 19, 2013 that some 40 million credit and debit card accounts were exposed.
+    - The breach affected cards used in U.S. Target stores between November 27 and December 18, 2013.
+    - On January 10, 2014 Target disclosed that non-financial personal information for up to 70 million customers was also
+      stolen.
+    - The report characterises the attack as malware installed on point-of-sale terminals that collected card data in memory.
+    timeline:
+    - '2013-11-27: Period of affected in-store card use begins (per report).'
+    - '2013-12-18: Period of affected card use ends; breach first reported in the media.'
+    - '2013-12-19: Target publicly confirms unauthorized access to payment card data.'
+    - '2014-01-10: Target discloses theft of non-financial personal information.'
+    - '2014-03-26: Senate Commerce Committee majority staff report published.'
+    business_impact: Customer notification, investigation and response costs; the report notes stolen card data was sold on
+      criminal online card shops.
+    public_impact: Customers faced risk of fraudulent card use and exposure of contact information.
+    recovery: At the time of the report Target's forensic examination was still under way; later remediation and settlements
+      are outside the cited source.
+    findings:
+    - 'Per the Senate staff report: Target gave network access to a third-party vendor (a small HVAC company) that did not
+      appear to follow broadly accepted information security practices.'
+    - 'Per the Senate staff report: Target appears to have failed to respond to multiple automated warnings from its anti-intrusion
+      software.'
+    - 'Per the Senate staff report: attackers appear to have moved from less sensitive areas of the network to areas storing
+      consumer data, suggesting sensitive assets were not properly isolated.'
+    unknowns:
+    - The staff report relied on media reports and expert analyses, not on Target's own forensic findings, and states the
+      complete story may not be known.
+    - Final total fraud losses across card issuers are not stated in the cited source.
+    applicable_controls:
+    - cyber-supply-chain-risk-management
+    - vendor-assurance
+    - network-segmentation
+    - multifactor-authentication
+    - security-monitoring
+    - payment-data-protection
+    confidence: high
+  sources:
+  - inc-senate-target-kill-chain-2014
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - ASSOCIATED_WITH threat:third-party-compromise
+  - MITIGATED_BY control:network-segmentation
+  - MITIGATED_BY control:vendor-assurance
+  last_verified: '2026-12-19'
+- slug: home-depot-payment-card-breach-2014
+  name: Home Depot self-checkout payment card breach (2014)
+  category: Data breach
+  summary: Attackers placed malware on self-checkout point-of-sale systems at Home Depot stores in 2014. A 2020 multistate
+    attorney general agreement required a $17.5 million payment and security improvements.
+  date: '2014'
+  incident_category: Data breach
+  investigation_status: Closed - multistate settlement (2020)
+  official_url: https://ag.ny.gov/press-release/2020/attorney-general-james-helps-secure-175-million-after-data-breach-home-depot
+  lessons:
+  - lesson: Board-level reporting by a qualified security leader was a required remedy, showing regulators expect governance,
+      not only technology.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Logging and monitoring, access controls, two-factor authentication, file integrity monitoring and vendor account
+      management were all named safeguards in the settlement.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Self-service and unattended payment devices need the same protection as staffed registers.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: retail
+    documented_facts:
+    - The New York Attorney General states the breach compromised payment card information of approximately 40 million consumers
+      nationwide.
+    - Affected customers used self-checkout lanes at U.S. stores between April 10, 2014 and September 13, 2014.
+    - Home Depot agreed to pay 46 states and the District of Columbia a total of $17.5 million.
+    - The settlement required a post-settlement information security assessment.
+    timeline:
+    - '2014-04-10: Start of period in which self-checkout card data was exposed (per NY AG).'
+    - '2014-09-13: End of exposure period (per NY AG).'
+    - '2020-11-24: Multistate agreement announced.'
+    business_impact: Settlement payment, mandated security program changes, and assessment costs.
+    public_impact: Consumers' payment card data was exposed to criminals.
+    recovery: The company agreed to employ a qualified CISO reporting to senior executives and the board, provide security
+      resources and training, and undergo assessment.
+    findings:
+    - 'Per the New York Attorney General: hackers gained access to the company''s network and deployed malware on the self-checkout
+      point-of-sale system.'
+    unknowns:
+    - Total fraud losses and the exact intrusion pathway are not described in the cited release.
+    applicable_controls:
+    - payment-data-protection
+    - centralized-logging
+    - multifactor-authentication
+    - board-reporting
+    - independent-assurance
+    - security-awareness-training
+    confidence: high
+  sources:
+  - inc-nyag-home-depot-2020
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:payment-data-protection
+  - MITIGATED_BY control:board-reporting
+  - GOVERNED_BY regulation:state-breach-notification-laws
+  last_verified: '2026-12-19'
+- slug: marriott-starwood-guest-data-breaches-2018
+  name: Marriott and Starwood guest data breaches (disclosed 2018; FTC order 2024)
+  category: Data breach
+  summary: Three breaches between 2014 and 2020 exposed guest records held by Starwood and Marriott, including passport and
+    payment card data. The FTC finalized a 20-year data security order in December 2024.
+  date: 2018-09
+  incident_category: Data breach
+  investigation_status: Closed - FTC order finalized December 2024; parallel state settlement
+  official_url: https://www.ftc.gov/news-events/news/press-releases/2024/12/ftc-finalizes-order-marriott-starwood-requiring-them-implement-robust-data-security-program-address
+  lessons:
+  - lesson: Security due diligence and integration of an acquired company's systems is a core merger risk.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: The FTC alleged failures in password and access controls, firewall controls, network segmentation, patching, logging
+      and monitoring, and multifactor authentication.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Retaining personal data only as long as necessary limits exposure; data minimization was a required order term.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Long dwell times (undetected for years) show the value of continuous monitoring of guest data systems.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: lodging
+    documented_facts:
+    - The FTC states the three breaches affected more than 344 million customers worldwide.
+    - Per the FTC, the second breach began around July 2014, went undetected until September 2018, and accessed 339 million
+      Starwood guest account records, including 5.25 million unencrypted passport numbers.
+    - Per the FTC, the third breach went undetected from September 2018 until February 2020 and accessed 5.2 million guest
+      records, including data from 1.8 million Americans.
+    - Marriott agreed to pay a $52 million penalty to 49 states and the District of Columbia under a separate settlement announced
+      the same day as the FTC proposal.
+    - The FTC order was finalized on December 20, 2024.
+    timeline:
+    - '2014-06: First breach (Starwood payment card data) begins, per FTC complaint.'
+    - '2016: Marriott acquires Starwood.'
+    - '2018-09: Second (Starwood guest reservation database) breach detected.'
+    - '2020-02: Third breach, on Marriott''s own network, detected.'
+    - '2024-10-09: FTC proposed order and state settlement announced; finalized 2024-12-20.'
+    business_impact: Regulatory penalties, a 20-year compliance program with independent assessments, and customer remediation
+      obligations.
+    public_impact: Guests' passport numbers, payment card numbers, loyalty numbers, dates of birth and contact details were
+      exposed.
+    recovery: The order requires a comprehensive information security program, data minimization, deletion requests for U.S.
+      customers, and restoration of stolen loyalty points on request.
+    findings:
+    - 'Per the FTC complaint: Marriott and Starwood deceived consumers by claiming reasonable data security while failing
+      to deploy reasonable or appropriate security.'
+    unknowns:
+    - Attribution of the threat actors is not stated in the FTC releases.
+    applicable_controls:
+    - cybersecurity-governance
+    - network-segmentation
+    - patch-management
+    - centralized-logging
+    - multifactor-authentication
+    - data-minimization-retention
+    confidence: high
+  sources:
+  - inc-ftc-marriott-2024-proposed
+  - inc-ftc-marriott-2024-final
+  related:
+  - OPERATES_IN subsector:lodging
+  - ASSOCIATED_WITH threat:privacy-exposure
+  - MITIGATED_BY control:data-minimization-retention
+  - MITIGATED_BY control:security-monitoring
+  - GOVERNED_BY regulation:ftc-act-section-5
+  last_verified: '2026-12-19'
+- slug: mgm-resorts-cybersecurity-incident-2023
+  name: MGM Resorts cybersecurity incident (2023)
+  category: Cyberattack and operational disruption
+  summary: In September 2023 MGM Resorts shut down systems after detecting a cybersecurity issue, disrupting some properties.
+    Its SEC filings estimated about $100 million in lost September earnings (Adjusted Property EBITDAR).
+  date: 2023-09
+  incident_category: Cyberattack and operational disruption
+  investigation_status: Company disclosures published (SEC 8-K); regulatory reviews not summarised here
+  official_url: https://www.sec.gov/Archives/edgar/data/789570/000119312523251667/d461062d8k.htm
+  lessons:
+  - lesson: Deliberately shutting down systems can contain an intrusion but causes major guest-facing disruption; continuity
+      plans must assume this trade-off.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Manual fallback procedures for check-in, payments and gaming operations reduce revenue loss during system outages.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Cyber insurance was expected to cover the financial impact, showing the value of reviewing coverage before an
+      incident.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: gaming
+    documented_facts:
+    - MGM's October 5, 2023 8-K estimated a negative impact of approximately $100 million to Adjusted Property EBITDAR for
+      September for the Las Vegas Strip Resorts and Regional Operations combined.
+    - The company reported less than $10 million in one-time third-quarter expenses related to the issue.
+    - Per the 8-K, criminal actors obtained personal information (such as names, contact details, dates of birth and driver's
+      license numbers) of some customers who transacted with the company before March 2019.
+    - The company stated it did not believe passwords, bank account numbers or payment card information were obtained.
+    - The company reported occupancy impacts mostly contained to September 2023, when occupancy was 88 percent versus 93 percent
+      a year earlier.
+    timeline:
+    - '2023-09-12: Company statement announces a cybersecurity issue and the shutdown of certain systems.'
+    - '2023-10-05: 8-K reports that domestic operations returned to normal and virtually all guest-facing systems were restored.'
+    business_impact: Lost revenue from disrupted properties, one-time response expenses, and reduced occupancy in September
+      2023.
+    public_impact: Guest-facing services at some properties were disrupted and some customers' personal information was obtained.
+    recovery: Guest-facing systems were restored by early October 2023; the company believed cybersecurity insurance would
+      cover the financial impact.
+    findings:
+    - 'Per MGM''s 8-K: shutting down systems prevented the criminal actors from accessing customer bank account numbers or
+      payment card information.'
+    unknowns:
+    - The intrusion method is not described in the cited filings.
+    - The full scope of costs had not been determined at the time of filing.
+    applicable_controls:
+    - incident-response-plan
+    - containment-procedures
+    - manual-fallback-operations
+    - identity-access-management
+    - cyber-insurance-governance
+    - recovery-planning
+    confidence: high
+  sources:
+  - inc-sec-mgm-8k-2023-09
+  - inc-sec-mgm-8k-2023-10
+  related:
+  - OPERATES_IN subsector:gaming
+  - ASSOCIATED_WITH threat:credential-compromise
+  - MITIGATED_BY control:manual-fallback-operations
+  - MITIGATED_BY control:incident-response-plan
+  - RELATED_TO process:gaming-floor-operations
+  last_verified: '2026-12-19'
+- slug: caesars-loyalty-database-breach-2023
+  name: Caesars Entertainment loyalty database breach (2023)
+  category: Data breach
+  summary: Caesars Entertainment disclosed that an unauthorized actor obtained a copy of its loyalty program database after
+    a social engineering attack on an outsourced IT support vendor.
+  date: '2023-09-07'
+  incident_category: Data breach
+  investigation_status: Company disclosure published (SEC 8-K)
+  official_url: https://www.sec.gov/Archives/edgar/data/1590895/000119312523235015/d537840d8k.htm
+  lessons:
+  - lesson: Outsourced IT support desks are a high-value target for social engineering; vendor help-desk verification procedures
+      need oversight.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Requiring corrective measures from the specific vendor involved is part of post-incident review.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Strong identity verification before credential resets reduces social-engineering risk.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: gaming
+    documented_facts:
+    - The 8-K states the suspicious activity resulted from a social engineering attack on an outsourced IT support vendor.
+    - On September 7, 2023 the company determined the actor acquired a copy of its loyalty program database, including driver's
+      license numbers and/or Social Security numbers for a significant number of members.
+    - The company stated customer-facing operations, including physical properties and online and mobile gaming applications,
+      were not impacted.
+    - The company offered credit monitoring and identity theft protection to all loyalty program members.
+    timeline:
+    - '2023-09-07: Company determines loyalty database was copied.'
+    - '2023-09-14: Form 8-K filed (date of report September 7, 2023).'
+    business_impact: Investigation, notification and credit-monitoring costs; customer-facing operations continued without
+      disruption according to the company.
+    public_impact: Loyalty members' identity numbers were exposed.
+    recovery: Containment and remediation measures, engagement of cybersecurity firms, notification of law enforcement and
+      state gaming regulators.
+    findings:
+    - 'Per Caesars'' 8-K: the company had no evidence that member passwords/PINs, bank account information or payment card
+      information were acquired.'
+    unknowns:
+    - Number of affected members is not stated in the 8-K.
+    - The company stated it could not guarantee deletion of the stolen data.
+    applicable_controls:
+    - vendor-assurance
+    - identity-access-management
+    - security-awareness-training
+    - breach-notification-process
+    - post-incident-review
+    confidence: high
+  sources:
+  - inc-sec-caesars-8k-2023
+  related:
+  - OPERATES_IN subsector:gaming
+  - ASSOCIATED_WITH threat:phishing-social-engineering
+  - ASSOCIATED_WITH threat:third-party-compromise
+  - MITIGATED_BY control:vendor-assurance
+  - RELATED_TO technology:loyalty-platforms
+  last_verified: '2026-12-19'
+- slug: hilton-payment-card-breaches-2015
+  name: Hilton payment card breaches (2014-2015; settlement 2017)
+  category: Data breach
+  summary: Malware on Hilton systems exposed payment card data in two incidents in 2014 and 2015. New York and Vermont settled
+    with Hilton for $700,000, citing late notice and inadequate security.
+  date: '2015-11-24'
+  incident_category: Data breach
+  investigation_status: Closed - New York and Vermont settlement (2017)
+  official_url: https://ag.ny.gov/press-release/2017/ag-schneiderman-announces-700000-joint-settlement-hilton-after-data-breach
+  lessons:
+  - lesson: Breach notification must be timely; the attorneys general found notice came more than nine months after the first
+      intrusion was discovered.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Retaining complete logs supports forensic investigation; investigators could not review all relevant logs.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Annual PCI DSS assessments and intrusion detection support earlier discovery.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: lodging
+    documented_facts:
+    - The NY AG states the incidents exposed over 350,000 credit card numbers.
+    - Malware potentially exposed cardholder data between November 18 and December 5, 2014.
+    - A second intrusion, found by an intrusion detection system on July 10, 2015, potentially exposed card data from April
+      21 to July 27, 2015, with evidence of 363,952 card numbers aggregated for removal.
+    - Hilton did not provide notice until November 24, 2015.
+    - The settlement totalled $700,000.
+    timeline:
+    - '2015-02-10: Hilton learns of suspicious communications from a system it used in the United Kingdom.'
+    - '2015-07-10: Second breach detected by an intrusion detection system.'
+    - '2015-11-24: Consumer notice provided.'
+    - '2017-10-31: Settlement announced by the New York Attorney General.'
+    business_impact: Civil penalties and mandated security program obligations.
+    public_impact: Guests' payment card data was exposed.
+    recovery: Hilton agreed to a comprehensive information security program and data security assessments.
+    findings:
+    - 'Per the NY AG: Hilton did not provide timely notice and did not maintain reasonable data security.'
+    - 'Per the NY AG: the intruders used anti-forensic tools to hide their tracks.'
+    unknowns:
+    - Whether card data was actually removed could not be fully determined from the cited source.
+    applicable_controls:
+    - breach-notification-process
+    - centralized-logging
+    - forensic-readiness
+    - payment-data-protection
+    - security-monitoring
+    confidence: high
+  sources:
+  - inc-nyag-hilton-2017
+  related:
+  - OPERATES_IN subsector:lodging
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:breach-notification-process
+  - GOVERNED_BY regulation:state-breach-notification-laws
+  - GOVERNED_BY regulation:pci-dss
+  last_verified: '2026-12-19'
+- slug: wyndham-hotels-payment-card-breaches-2008
+  name: Wyndham hotels payment card breaches and FTC v. Wyndham (2008-2009)
+  category: Data breach
+  summary: Intruders breached Wyndham hotel systems three times in under two years, starting in 2008. The FTC sued in 2012
+    and Wyndham settled in 2015 with a 20-year security audit order.
+  date: 2008-04
+  incident_category: Data breach
+  investigation_status: Closed - FTC stipulated order (2015)
+  official_url: https://www.ftc.gov/news-events/news/press-releases/2015/12/wyndham-settles-ftc-charges-it-unfairly-placed-consumers-payment-card-information-risk
+  lessons:
+  - lesson: Franchised and managed hotel networks should be treated as untrusted and separated from the corporate network.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Failing to fix known weaknesses after a first breach led to repeat incidents, per the FTC.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Payment card data should never be stored in clear readable text on property management systems.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    subsector: lodging
+    documented_facts:
+    - The FTC alleged three data breaches at Wyndham hotels in less than two years.
+    - Per the FTC complaint, the first breach (April 2008) gave intruders access to property management system servers of
+      41 Wyndham-branded hotels and compromised more than 500,000 payment card accounts.
+    - Per the FTC complaint, a March 2009 intrusion reached information at 39 Wyndham-branded hotels.
+    - The 2015 order requires annual PCI DSS-conforming security audits for 20 years.
+    timeline:
+    - '2008-04: First breach, per FTC complaint.'
+    - '2009-03: Second breach, per FTC complaint.'
+    - '2012-06-26: FTC files suit.'
+    - '2015-12-09: Settlement announced.'
+    business_impact: Litigation with the FTC, a 20-year audit obligation, and fraud losses described by the FTC as millions
+      of dollars.
+    public_impact: Consumers' payment card account information was exported and fraudulent charges followed.
+    recovery: The order requires a comprehensive information security program and certification of the untrusted status of
+      franchisee networks.
+    findings:
+    - 'Per the FTC: Wyndham lacked complex passwords, firewalls and network segmentation between hotels and the corporate
+      network, and stored card data in clear text.'
+    unknowns:
+    - Exact total number of affected consumers across all three breaches is not stated in the 2015 release.
+    applicable_controls:
+    - network-segmentation
+    - secure-configuration
+    - payment-data-protection
+    - vulnerability-management
+    - independent-assurance
+    confidence: high
+  sources:
+  - inc-ftc-wyndham-2012
+  - inc-ftc-wyndham-2015
+  related:
+  - OPERATES_IN subsector:lodging
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:network-segmentation
+  - GOVERNED_BY regulation:ftc-act-section-5
+  - RELATED_TO technology:property-management-system
+  last_verified: '2026-12-19'
+- slug: neiman-marcus-payment-card-breach-2013
+  name: Neiman Marcus payment card breach (2013)
+  category: Data breach
+  summary: Payment card data was stolen at 77 Neiman Marcus stores over several months in 2013. A 2019 settlement with 43
+    states and DC required $1.5 million and security commitments.
+  date: '2013'
+  incident_category: Data breach
+  investigation_status: Closed - multistate settlement (2019)
+  official_url: https://ag.ny.gov/press-release/2019/attorney-general-james-announces-15m-settlement-retailer-neiman-marcus-over-data
+  lessons:
+  - lesson: Network activity logs must be collected and regularly reviewed, a settlement requirement.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Keeping security assessors independent from forensic investigators avoids conflicts of interest.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Software that handles personal information needs written replacement and maintenance plans.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - The states' investigation determined approximately 370,000 payment cards were compromised.
+    - At least 9,200 of the compromised cards were used fraudulently.
+    - The breach affected 77 Neiman Marcus retail stores in the United States.
+    - Neiman Marcus agreed to pay $1.5 million.
+    timeline:
+    - '2013: Breach takes place over several months.'
+    - '2014-01: Neiman Marcus discloses the compromise.'
+    - '2019-01-08: Multistate settlement announced.'
+    business_impact: Settlement payment and mandated security changes.
+    public_impact: Customers' payment card data was compromised and some cards used fraudulently.
+    recovery: Commitments include PCI DSS compliance, log monitoring, agreements with two qualified PCI forensic investigators,
+      and software maintenance planning.
+    findings:
+    - 'Per the NY AG: payment card data collected at several retail stores was compromised by an unknown third party.'
+    unknowns:
+    - Method of intrusion is not described in the cited release.
+    applicable_controls:
+    - payment-data-protection
+    - centralized-logging
+    - patch-management
+    - forensic-readiness
+    - independent-assurance
+    confidence: high
+  sources:
+  - inc-nyag-neiman-marcus-2019
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:centralized-logging
+  - GOVERNED_BY regulation:pci-dss
+  last_verified: '2026-12-19'
+- slug: ticketmaster-presale-failure-2022
+  name: Ticketmaster stadium tour presale failure and Senate hearing (2022-2023)
+  category: Ticketing failure
+  summary: Ticketmaster's systems struggled during a November 2022 presale for a major artist's stadium tour, leaving fans
+    in long queues. The Senate Judiciary Committee held a hearing on ticketing competition in January 2023.
+  date: 2022-11
+  incident_category: Ticketing failure
+  investigation_status: Congressional hearing held (January 24, 2023); no formal technical investigation published
+  official_url: https://www.govinfo.gov/content/pkg/CHRG-118shrg52250/html/CHRG-118shrg52250.htm
+  lessons:
+  - lesson: High-demand on-sales need capacity planning for bot traffic far above historical peaks; the company testified
+      it saw three times its previous bot traffic.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Protect supporting authentication services (such as presale verification systems), not only the storefront.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Queue design and clear customer communication reduce harm when sales must be slowed or paused.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: entertainment-and-media
+    documented_facts:
+    - The hearing record states that in November 2022 Ticketmaster's systems failed during the presale, leaving millions of
+      fans in virtual queues for hours.
+    - Live Nation's president testified the company was hit with three times the amount of bot traffic it had ever experienced.
+    - He testified that, for the first time in 400 Verified Fan on-sales, bots targeted the Verified Fan password servers.
+    - He testified the attack required the company to slow down and even pause sales.
+    timeline:
+    - '2022-11: Presale disruption.'
+    - '2023-01-24: Senate Judiciary Committee hearing (S. Hrg. 118-31).'
+    business_impact: Reputational damage, regulatory and legislative scrutiny of ticketing market structure.
+    public_impact: Fans experienced long queues, failed purchases and frustration.
+    recovery: The company apologised and testified it learned lessons; witnesses proposed expanding the BOTS Act and all-in
+      pricing rules.
+    findings:
+    - 'Per company testimony: bots failed to penetrate systems or acquire tickets, but the attack forced sales to slow or
+      pause.'
+    - Senators characterised the episode as evidence of insufficient competition in live-event ticketing (policy view, not
+      a technical finding).
+    unknowns:
+    - No independent technical root-cause report is cited.
+    - The relative contributions of bot traffic, genuine demand and system design are not independently established.
+    applicable_controls:
+    - service-restoration-priorities
+    - anomaly-detection
+    - incident-communications
+    - risk-assessment
+    confidence: medium
+  sources:
+  - inc-senate-judiciary-ticketing-2023
+  related:
+  - OPERATES_IN subsector:entertainment-and-media
+  - ASSOCIATED_WITH threat:service-disruption-ddos
+  - RELATED_TO technology:ticketing-platforms
+  - RELATED_TO process:ticket-sales-and-distribution
+  - MITIGATED_BY control:anomaly-detection
+  last_verified: '2026-12-19'
+- slug: live-nation-cloud-database-incident-2024
+  name: Live Nation / Ticketmaster third-party cloud database incident (2024)
+  category: Data breach
+  summary: Live Nation disclosed unauthorized activity in a third-party cloud database environment holding mostly Ticketmaster
+    data; a criminal actor offered alleged user data for sale.
+  date: '2024-05-20'
+  incident_category: Data breach
+  investigation_status: Company disclosure published (SEC 8-K); investigation status not summarised here
+  official_url: https://www.sec.gov/Archives/edgar/data/1335258/000133525824000081/lyv-20240520.htm
+  lessons:
+  - lesson: Data held in third-party cloud services remains the organization's responsibility; cloud access controls need
+      governance.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: Multifactor authentication and monitoring for cloud data platforms reduce credential-based access risk.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Prepare user and regulator notification processes before an incident.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: entertainment-and-media
+    documented_facts:
+    - On May 20, 2024 the company identified unauthorized activity within a third-party cloud database environment containing
+      company data, primarily from Ticketmaster.
+    - On May 27, 2024 a criminal threat actor offered alleged company user data for sale on the dark web.
+    - The company stated the incident had not had, and was not reasonably likely to have, a material impact on its business.
+    timeline:
+    - '2024-05-20: Unauthorized activity identified; investigation launched.'
+    - '2024-05-27: Alleged data offered for sale.'
+    - '2024-05-31: Form 8-K filed.'
+    business_impact: Investigation and notification costs; the company did not expect material impact.
+    public_impact: Users' personal information may have been exposed; notifications were made as appropriate.
+    recovery: Forensic investigation, law enforcement cooperation, regulatory and user notifications.
+    findings:
+    - 'Per the 8-K: unauthorized activity occurred in a third-party cloud database environment.'
+    unknowns:
+    - Number of affected users and the access method are not stated in the 8-K.
+    - Media reports about the cloud provider and actor are not confirmed in the filing.
+    applicable_controls:
+    - cloud-security-governance
+    - multifactor-authentication
+    - third-party-inventory
+    - breach-notification-process
+    confidence: medium
+  sources:
+  - inc-sec-live-nation-8k-2024
+  related:
+  - OPERATES_IN subsector:entertainment-and-media
+  - ASSOCIATED_WITH threat:cloud-misconfiguration
+  - ASSOCIATED_WITH threat:third-party-compromise
+  - MITIGATED_BY control:cloud-security-governance
+  last_verified: '2026-12-19'
+- slug: crowdstrike-technology-outage-2024
+  name: CrowdStrike content update technology outage (2024)
+  category: Technology outage
+  summary: A faulty security software content update crashed many Windows computers worldwide on July 19, 2024. CISA stated
+    it was not malicious cyber activity and warned of phishing that exploited the outage.
+  date: '2024-07-19'
+  incident_category: Technology outage
+  investigation_status: Closed - vendor root cause analysis published (per CISA update of August 6, 2024)
+  official_url: https://www.cisa.gov/news-events/alerts/2024/07/19/widespread-it-outage-due-crowdstrike-update
+  lessons:
+  - lesson: Non-malicious vendor updates can cause outages as severe as attacks; continuity planning must cover them.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: Follow only official guidance during an outage; CISA observed threat actors using the incident for phishing.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Manual fallback procedures for point-of-sale, reservations and check-in limit customer impact when endpoints fail.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Staged rollout and change management for third-party updates reduce blast radius.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: retail
+    documented_facts:
+    - CISA stated the outage was due to the CrowdStrike Falcon content update and not to malicious cyber activity.
+    - CISA stated the issue impacted Windows 10 and later systems and did not impact Mac and Linux hosts.
+    - CISA observed threat actors taking advantage of the incident for phishing and other malicious activity.
+    - CISA's August 6, 2024 update noted that CrowdStrike published its root cause analysis.
+    timeline:
+    - '2024-07-19: Outage begins; CISA alert issued.'
+    - '2024-07-26: CISA update advises blocking malicious domains.'
+    - '2024-08-06: Alert revised after the vendor''s root cause analysis.'
+    business_impact: Organizations across many sectors lost use of affected Windows systems until remediated.
+    public_impact: Customers of affected businesses experienced service interruptions.
+    recovery: Affected systems were restored following vendor guidance; CISA urged vigilance against follow-on phishing.
+    findings:
+    - 'Per CISA: the outage was caused by a content update, not a cyberattack.'
+    unknowns:
+    - Sector-specific impacts on retail, lodging and venues are not quantified in the cited source.
+    applicable_controls:
+    - change-management
+    - manual-fallback-operations
+    - recovery-planning
+    - cyber-supply-chain-risk-management
+    - user-reporting
+    confidence: high
+  sources:
+  - inc-cisa-crowdstrike-2024
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:non-malicious-technology-outage
+  - MITIGATED_BY control:manual-fallback-operations
+  - MITIGATED_BY control:change-management
+  - RELATED_TO technology:point-of-sale
+  last_verified: '2026-12-19'
+- slug: station-nightclub-fire-2003
+  name: The Station nightclub fire, West Warwick, Rhode Island (2003)
+  category: Fire
+  summary: Pyrotechnics ignited foam on a nightclub stage and fire spread within minutes; 100 people died. NIST's investigation
+    led to recommendations on sprinklers, materials and egress.
+  date: '2003-02-20'
+  incident_category: Fire
+  investigation_status: Closed - NIST NCST final report (NCSTAR 2, 2005)
+  official_url: https://www.nist.gov/disaster-failure-studies/station-nightclub-fire-2003
+  lessons:
+  - lesson: NIST recommended that model codes require sprinklers in all new and existing nightclubs regardless of size.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Easily ignited finish materials (such as non-fire-retarded polyurethane foam) should be forbidden in nightclubs.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Egress capacity should assume one exit may be unusable, and staff training and evacuation plans are needed where
+      evacuation takes longer than 90 seconds.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Pyrotechnics in small assembly buildings carry extreme risk.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: public-assembly
+    documented_facts:
+    - One hundred people lost their lives (NIST).
+    - Smoke was visible at the main entrance a little more than one minute after ignition (NIST).
+    - About two-thirds of occupants tried to leave through the main entrance; a crowd crush there occurred before 90 seconds
+      (NIST).
+    - Sprinklers were not installed and would not have been required for such existing structures under 2003 model codes (NIST).
+    - The fire alarm activated 41 seconds after the fire started (NIST).
+    timeline:
+    - '2003-02-20: Fire during a band performance.'
+    - '2003-02-27: A NIST team is directed to investigate the fire.'
+    - '2005: NIST final report (NCSTAR 2) published.'
+    business_impact: Total loss of the building; the case drove model code changes affecting nightclub operators.
+    public_impact: One hundred deaths and many injuries.
+    recovery: NIST recommendations were directed to model code organizations and state and local agencies.
+    findings:
+    - 'Per NIST: a sprinkler system installed to NFPA 13 controlled a test fire in the same foam material.'
+    - 'Per NIST: crowding at the main entrance hampered egress.'
+    unknowns:
+    - NIST could not say how outcomes might have changed if recommended fire department staffing levels had been met.
+    applicable_controls:
+    - fire-prevention-program
+    - means-of-egress
+    - occupant-load-management
+    - hot-work-permits
+    - safety-training-and-drills
+    - fire-protection-inspection-testing
+    confidence: high
+  sources:
+  - inc-nist-station-nightclub
+  related:
+  - OPERATES_IN subsector:public-assembly
+  - MITIGATED_BY safety:means-of-egress
+  - MITIGATED_BY safety:fire-prevention-program
+  - GOVERNED_BY regulation:nfpa-101
+  - GOVERNED_BY regulation:nfpa-13
+  last_verified: '2026-12-19'
+- slug: hyatt-regency-walkway-collapse-1981
+  name: Hyatt Regency hotel walkway collapse, Kansas City (1981)
+  category: Structural failure
+  summary: Two suspended walkways in a hotel atrium collapsed during a crowded event. The National Bureau of Standards found
+    the hanger rod connections lacked capacity, worsened by a change made during construction.
+  date: '1981-07-17'
+  incident_category: Structural failure
+  investigation_status: Closed - NBS investigation report (BSS 143, 1982)
+  official_url: https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981
+  lessons:
+  - lesson: Design changes during construction must be re-checked by the engineer of record; a hanger rod change roughly doubled
+      the load on key connections.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Connections deserve the same design scrutiny as main members.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Assembly spaces with suspended structures need verified load capacity for crowds.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: lodging
+    documented_facts:
+    - NIST states the collapse left 113 people dead and 186 injured.
+    - NBS concluded the most probable cause was insufficient load capacity of the box beam-hanger rod connections.
+    - NBS found the maximum load at collapse was only 31 percent of the ultimate capacity expected of a connection designed
+      under the Kansas City Building Code.
+    - Per NBS, as built the walkways had only minimal capacity to resist their own weight and virtually no capacity for loads
+      imposed by people.
+    timeline:
+    - '1981-07-17: Walkways collapse.'
+    - '1981-07-21: NBS researchers arrive in Kansas City.'
+    - '1982-05: NBS Building Science Series 143 issued.'
+    business_impact: Major loss of life in an operating hotel and lasting influence on engineering practice.
+    public_impact: Mass casualties among event attendees.
+    recovery: The NBS report documents the investigation; outcomes for engineering licensure are outside the cited source.
+    findings:
+    - 'Per NBS: two factors contributed - inadequacy of the original connection design and a change in hanger rod arrangement
+      during construction.'
+    unknowns:
+    - Some public sources give a different death toll; this entry uses NIST's stated figure.
+    applicable_controls:
+    - safety-management-system
+    - occupant-load-management
+    - contractor-safety-management
+    - incident-reporting-and-learning
+    confidence: high
+  sources:
+  - inc-nist-hyatt-walkway
+  - inc-nbs-bss-143
+  related:
+  - OPERATES_IN subsector:lodging
+  - RELATED_TO system:structural-systems
+  - MITIGATED_BY safety:occupant-load-management
+  - GOVERNED_BY regulation:international-building-code
+  last_verified: '2026-12-19'
+- slug: astroworld-festival-crowd-crush-2021
+  name: Astroworld Festival crowd crush, Houston (2021)
+  category: Crowd safety
+  summary: Ten concertgoers died and over 300 were injured at a Houston music festival in November 2021. A Texas task force
+    issued recommendations on permitting, unified command, training and risk assessment.
+  date: 2021-11
+  incident_category: Crowd safety
+  investigation_status: Closed - Texas Task Force on Concert Safety final report (April 2022)
+  official_url: https://gov.texas.gov/news/post/governor-abbotts-texas-task-force-on-concert-safety-releases-final-report
+  lessons:
+  - lesson: Large events need a unified on-site command that includes the EMS, fire and police agencies that would respond
+      to 911 calls.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Authorities should stop a show when an event is unpermitted or exceeds its permit.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Clear show-stop triggers, site walkthrough drills and communication trees should be part of event training.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Venues should share safety experience about artists who have performed before.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: outdoor-events
+    documented_facts:
+    - The Governor's office states the tragedy killed 10 concertgoers and injured over 300.
+    - The task force was launched on November 10, 2021.
+    - The task force recommended a universal permitting template with a standardized checklist for County Judges.
+    - The Texas Music Office created an online Event Production Guide.
+    timeline:
+    - '2021-11: Crowd crush at the festival.'
+    - '2021-11-10: Task force formed.'
+    - '2022-04-19: Final report released.'
+    business_impact: Event cancellation, litigation and new expectations for promoters' safety planning.
+    public_impact: Ten deaths and hundreds of injuries.
+    recovery: Texas recommendations on permitting, training and centralized resources for promoters.
+    findings:
+    - 'Per the task force: recommendations grouped into unified command, permitting, training, planning with risk assessment,
+      and centralized resources.'
+    unknowns:
+    - This entry does not summarise criminal or civil proceedings.
+    - Detailed crowd dynamics are outside the cited source.
+    applicable_controls:
+    - crowd-management-principles
+    - event-safety-planning
+    - occupant-load-management
+    - medical-emergency-preparedness
+    - emergency-action-plans
+    confidence: high
+  sources:
+  - inc-texas-concert-safety-2022
+  - inc-texas-concert-safety-2021
+  related:
+  - OPERATES_IN subsector:outdoor-events
+  - MITIGATED_BY safety:crowd-management-principles
+  - MITIGATED_BY safety:event-safety-planning
+  - RELATED_TO guidance:coordination-with-responders
+  last_verified: '2026-12-19'
+- slug: hurricane-katrina-superdome-shelter-2005
+  name: Hurricane Katrina and the Louisiana Superdome as a refuge of last resort (2005)
+  category: Severe weather
+  summary: New Orleans opened the Superdome as a 'refuge of last resort' before Katrina. After the roof was damaged and power
+    failed, conditions deteriorated for thousands of people sheltering there.
+  date: '2005-08-28'
+  incident_category: Severe weather
+  investigation_status: Closed - House Select Bipartisan Committee final report (2006)
+  official_url: https://www.govinfo.gov/content/pkg/CRPT-109hrpt377/pdf/CRPT-109hrpt377.pdf
+  lessons:
+  - lesson: A venue used as a short-term refuge is not designed to house and feed thousands of people for days; plans must
+      say who runs it and for how long.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Shelter sites need backup power sufficient for lighting, cooling and water, not only emergency lighting.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Sites never planned as shelters (such as a convention center) can become shelters; ownership of their operation
+      should be decided in advance.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: sports-leagues
+    documented_facts:
+    - The Superdome was designated a 'shelter of last resort' on Sunday, August 28, 2005 (House report).
+    - The report states the dome's roof opened up early Monday morning and the building lost power.
+    - Per the report, with no power the air conditioning did not work and the water system failed.
+    - The National Guard estimated 19,000 people were at the Convention Center, which had no power, food, water or security
+      on hand.
+    - The report states the Superdome was used as a shelter of last resort even though it was located in a floodplain.
+    timeline:
+    - '2005-08-28: Superdome opened as a refuge of last resort.'
+    - '2005-08-29: Roof damage and power loss at the Superdome.'
+    - '2006-02-15: House Select Bipartisan Committee report submitted.'
+    business_impact: Extensive damage to a major stadium and loss of use while it served emergency needs.
+    public_impact: Thousands of evacuees endured heat, failed sanitation and crowding.
+    recovery: Evacuation of the Superdome followed; the report made findings on shelter planning.
+    findings:
+    - 'Per the House report: the Superdome was set up to allow people to survive a storm passing over, not to house, feed
+      and water thousands for several days.'
+    - 'Per the House report: there was never a shortage of food and water at the Superdome, unlike the Convention Center.'
+    unknowns:
+    - The cited report does not provide a complete count of people sheltered at the Superdome.
+    applicable_controls:
+    - emergency-action-plans
+    - public-health-preparedness
+    - accessible-evacuation-planning
+    - weather-monitoring-thresholds
+    confidence: high
+  sources:
+  - inc-house-katrina-2006
+  related:
+  - OPERATES_IN subsector:sports-leagues
+  - RELATED_TO guidance:severe-weather-planning
+  - RELATED_TO guidance:community-resilience
+  - RELATED_TO system:backup-power
+  last_verified: '2026-12-19'
+- slug: hurricane-sandy-building-impacts-2012
+  name: Hurricane Sandy building performance and code changes, New York and New Jersey (2012)
+  category: Severe weather
+  summary: Hurricane Sandy caused tens of billions of dollars in damage in New Jersey and New York. FEMA's Mitigation Assessment
+    Team made 52 recommendations, and building codes were updated to protect systems from floods.
+  date: 2012-10
+  incident_category: Severe weather
+  investigation_status: Closed - FEMA Mitigation Assessment Team report (FEMA P-942) and follow-up
+  official_url: https://www.fema.gov/sites/default/files/documents/fema_building-science-support-code-changes-sandy.pdf
+  lessons:
+  - lesson: Building systems, cables and fuel storage should be relocated or protected in flood-prone areas, as New York City
+      code amendments required.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Elevating most commercial buildings to base flood elevation plus 2 feet was endorsed by the MAT.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Dry floodproofing that depends on human intervention needs clear requirements and trained staff.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: real-estate
+    documented_facts:
+    - FEMA states Sandy caused tens of billions of dollars in damages in New Jersey and New York.
+    - The MAT report (FEMA P-942) contains 52 observation-based recommendations.
+    - FEMA states 28 of 47 recommended code and standard actions had been partially or fully enacted by November 2014.
+    - New York City amended its fire, electrical and mechanical codes to require relocation and protection of building systems
+      in flood-prone areas.
+    timeline:
+    - '2012-10: Hurricane Sandy landfall.'
+    - '2013: FEMA P-942 released at the one-year anniversary.'
+    - '2014-11: FEMA fact sheet summarises code changes.'
+    business_impact: Flooded mechanical and electrical equipment and lengthy building closures in affected areas.
+    public_impact: Widespread displacement and service loss across the region.
+    recovery: Code updates in New York City, New York State and New Jersey; FEMA building science support to almost 5,000
+      professionals.
+    findings:
+    - 'Per FEMA: the MAT collected field data to determine why certain buildings performed better than others.'
+    unknowns:
+    - Commercial-building-specific damage totals are not stated in the cited fact sheet.
+    applicable_controls:
+    - business-impact-analysis
+    - building-technology-lifecycle
+    - recovery-planning
+    - service-restoration-priorities
+    confidence: medium
+  sources:
+  - inc-fema-sandy-code-changes-2014
+  related:
+  - OPERATES_IN subsector:real-estate
+  - RELATED_TO guidance:flood-preparedness
+  - RELATED_TO system:electrical-distribution
+  - GOVERNED_BY regulation:international-building-code
+  last_verified: '2026-12-19'
+- slug: texas-winter-storm-power-interruption-2021
+  name: February 2021 winter storm power interruptions, Texas and South Central U.S.
+  category: Power interruption
+  summary: Extreme cold in February 2021 caused massive generator outages and the largest controlled firm load shed in U.S.
+    history. More than 4.5 million people in Texas lost power, some for days.
+  date: 2021-02
+  incident_category: Power interruption
+  investigation_status: Closed - FERC-NERC-Regional Entity staff report (November 2021)
+  official_url: https://nerc.com/pa/rrm/ea/Documents/February_2021_Cold_Weather_Report.pdf
+  lessons:
+  - lesson: Commercial facilities should plan for multi-day grid outages during extreme cold, including freeze protection
+      for water and fire systems.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Freezing issues caused 44.2 percent of unplanned generating unit outages, derates and failures; winterization
+      matters across the energy chain.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Backup power and fuel arrangements should be tested against long-duration events.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: real-estate
+    documented_facts:
+    - The report states a combined 23,418 MW of manual firm load shed, the largest controlled firm load shed event in U.S.
+      history.
+    - More than 4.5 million people in Texas lost power, some for as long as four days.
+    - At least 210 people died during the event, most connected to the power outages (per the report).
+    - ERCOT shed a maximum of 20,000 MW of firm load by 7:00 p.m. on February 15.
+    timeline:
+    - '2021-02-08: Freezing precipitation and temperatures begin to fall.'
+    - '2021-02-15: ERCOT firm load shed peaks at 20,000 MW.'
+    - '2021-11: FERC-NERC-Regional Entity final report.'
+    business_impact: Commercial facilities in affected areas were among the customers without power; sector losses are not
+      quantified in the source.
+    public_impact: Loss of power during sub-freezing temperatures, with deaths from hypothermia and carbon monoxide poisoning.
+    recovery: The report made recommendations on generator winterization and gas-electric coordination.
+    findings:
+    - 'Per the report: unplanned generation outages were more than four times as large as in the previous largest event (2011).'
+    - 'Per the report: freezing issues and fuel issues caused most unplanned outages, derates and failures to start.'
+    unknowns:
+    - Commercial-sector losses are not quantified in the cited report.
+    applicable_controls:
+    - business-impact-analysis
+    - recovery-planning
+    - building-system-monitoring
+    - fire-protection-inspection-testing
+    - sprinkler-impairment-management
+    confidence: high
+  sources:
+  - inc-ferc-nerc-feb-2021
+  related:
+  - OPERATES_IN subsector:real-estate
+  - RELATED_TO guidance:power-outage-preparedness
+  - RELATED_TO system:backup-power
+  - RELATED_TO sector:energy
+  last_verified: '2026-12-19'
+- slug: covid-19-hospitality-venue-retail-closures-2020
+  name: COVID-19 closures of hospitality, venues and retail (2020)
+  category: Public health disruption
+  summary: Pandemic containment measures shut restaurants, bars, entertainment venues and hotels in spring 2020. Leisure and
+    hospitality employment fell by 7.7 million in April 2020 alone.
+  date: 2020-04
+  incident_category: Public health disruption
+  investigation_status: Closed - official statistics published (BLS)
+  official_url: https://www.bls.gov/news.release/archives/empsit_05082020.htm
+  lessons:
+  - lesson: Business continuity plans should cover long-duration, sector-wide closures, not only single-site events.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: Public health preparedness (ventilation, occupancy limits, cleaning) is part of commercial facility resilience.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  - lesson: Recovery was uneven across subsectors; by 2023 only performing arts and spectator sports had returned to pre-pandemic
+      employment (BLS).
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: lodging
+    documented_facts:
+    - Total nonfarm payroll employment fell by 20.5 million in April 2020 (BLS).
+    - Employment in leisure and hospitality fell by 7.7 million, or 47 percent, in April 2020 (BLS).
+    - Food services and drinking places lost 5.5 million jobs; arts, entertainment and recreation lost 1.3 million; accommodation
+      lost 839,000 (BLS, April 2020).
+    - Leisure and hospitality employment fell 48.6 percent from February to April 2020 (BLS, 2023).
+    - In July 2023 leisure and hospitality employment was still 2.1 percent below its February 2020 level (BLS).
+    timeline:
+    - '2020-02: Pre-pandemic employment baseline used by BLS for comparison.'
+    - '2020-04: Largest monthly employment decline in leisure and hospitality.'
+    - '2020-05: Industry begins recovering jobs (BLS).'
+    - '2023-07: Employment still 2.1 percent below February 2020 (BLS).'
+    business_impact: Mass closures, layoffs and revenue loss across lodging, venues, restaurants and retail.
+    public_impact: Loss of employment for millions of workers and loss of access to services.
+    recovery: Gradual reopening from May 2020 onward, with uneven recovery by subsector.
+    findings:
+    - 'Per BLS: employment fell sharply in all major industry sectors, with particularly heavy losses in leisure and hospitality.'
+    unknowns:
+    - Figures in the April 2020 release were preliminary and subject to revision.
+    applicable_controls:
+    - business-impact-analysis
+    - public-health-preparedness
+    - indoor-air-quality-management
+    - recovery-planning
+    confidence: high
+  sources:
+  - inc-bls-empsit-2020-04
+  - inc-bls-ted-leisure-2023
+  related:
+  - OPERATES_IN subsector:lodging
+  - RELATED_TO subsector:entertainment-and-media
+  - MITIGATED_BY safety:public-health-preparedness
+  - RELATED_TO guidance:business-continuity-lifecycle
+  last_verified: '2026-12-19'
+- slug: northeast-blackout-2003
+  name: August 14, 2003 Northeast blackout
+  category: Power interruption
+  summary: A cascading grid failure cut power to an estimated 50 million people in eight U.S. states and Ontario. The joint
+    task force traced it to deficiencies in practices, equipment and decisions, including inadequate situational awareness
+    and tree trimming.
+  date: '2003-08-14'
+  incident_category: Power interruption
+  investigation_status: Closed - U.S.-Canada Power System Outage Task Force final report (April 2004)
+  official_url: https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf
+  lessons:
+  - lesson: Operators need reliable monitoring tools and to know when those tools themselves have failed; the task force cited
+      inadequate situational awareness.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Commercial buildings should plan for outages lasting several days, since power was not restored for 4 days in
+      some U.S. areas.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Backup power, emergency lighting and egress plans for high-rise and assembly buildings must work without grid
+      power.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: real-estate
+    documented_facts:
+    - The outage affected an estimated 50 million people and 61,800 MW of electric load (task force).
+    - 'Affected states: Ohio, Michigan, Pennsylvania, New York, Vermont, Massachusetts, Connecticut and New Jersey, plus Ontario.'
+    - Power was not restored for 4 days in some parts of the United States.
+    - Estimates of total U.S. costs ranged between $4 billion and $10 billion.
+    timeline:
+    - '2003-08-14: Blackout begins a few minutes after 4:00 p.m. EDT.'
+    - '2003-11-19: Task force interim report.'
+    - '2004-04: Final report with recommendations.'
+    business_impact: Widespread closure of offices, stores, venues and hotels during the outage.
+    public_impact: Tens of millions without electricity; transport and communications disruptions.
+    recovery: Power restored over hours to days (up to 4 days in parts of the U.S.); the task force issued recommendations
+      to reduce the possibility and scope of future outages.
+    findings:
+    - 'Per the task force: four groups of causes, including failure to understand system inadequacies, inadequate situational
+      awareness, inadequate tree trimming, and failure of the interconnected grid''s reliability organizations to provide
+      effective real-time diagnostic support.'
+    unknowns:
+    - Commercial-sector losses are not separately quantified in the cited report.
+    applicable_controls:
+    - business-impact-analysis
+    - emergency-action-plans
+    - building-system-monitoring
+    - recovery-testing
+    confidence: high
+  sources:
+  - inc-blackout-2003-final-report
+  related:
+  - OPERATES_IN subsector:real-estate
+  - RELATED_TO guidance:power-outage-preparedness
+  - RELATED_TO system:backup-power
+  - RELATED_TO system:emergency-lighting-egress
+  - RELATED_TO sector:energy
+  last_verified: '2026-12-19'
+- slug: heartland-payment-processor-intrusion-2008
+  name: Heartland Payment Systems processing system intrusion (2008)
+  category: Data breach
+  summary: A payment processor used by many merchants found malicious software that collected unencrypted card data in transit
+    during 2008. It disclosed the intrusion in January 2009.
+  date: '2009-01-20'
+  incident_category: Data breach
+  investigation_status: Company disclosures published (SEC Form 10-K); investigation ongoing at time of filing
+  official_url: https://www.sec.gov/Archives/edgar/data/0001144354/000119312509055621/d10k.htm
+  lessons:
+  - lesson: Merchants depend on processors' security; third-party payment providers belong in vendor risk programs.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: Card data was unencrypted in transit during authorization, which industry guidelines did not then require; end-to-end
+      encryption reduces this exposure.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Processor incidents can trigger material loss contingencies and card brand claims.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - Heartland announced the Processing System Intrusion on January 20, 2009; it apparently occurred during some portion
+      of 2008.
+    - Malicious software appears to have collected in-transit, unencrypted payment card data during transaction authorization
+      (10-K).
+    - Affected data included card numbers, expiration dates and other magnetic stripe information; the company believed no
+      unencrypted PIN data was captured.
+    - Heartland reported 2008 bank card processing volume of $66.9 billion.
+    timeline:
+    - '2008: Intrusion occurs during part of the year.'
+    - '2009-01-20: Public announcement.'
+    - '2009-03: Form 10-K describes the intrusion and loss contingency.'
+    business_impact: Loss contingency, legal claims and expected material remediation costs, per the 10-K.
+    public_impact: Cardholders at merchants using the processor faced fraud risk.
+    recovery: The company believed the breach was contained and did not extend beyond 2008.
+    findings:
+    - 'Per the 10-K: such in-transit data was not required to be encrypted under then-current payment card industry guidelines.'
+    unknowns:
+    - The number of affected cards is not stated in the cited filing excerpt.
+    - Investigation was ongoing at the time of filing.
+    applicable_controls:
+    - payment-data-protection
+    - encryption-in-transit
+    - vendor-assurance
+    - third-party-inventory
+    confidence: high
+  sources:
+  - inc-sec-heartland-10k-2008
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:encryption-in-transit
+  - RELATED_TO technology:payment-processing
+  - GOVERNED_BY regulation:pci-dss
+  last_verified: '2026-12-19'
+- slug: sony-pictures-cyberattack-2014
+  name: Sony Pictures Entertainment cyberattack (2014)
+  category: Cyberattack and operational disruption
+  summary: A cyberattack targeted Sony Pictures Entertainment in 2014, followed by threats against movie theaters and moviegoers.
+    The U.S. government responded with sanctions on North Korea in January 2015.
+  date: '2014'
+  incident_category: Cyberattack and operational disruption
+  investigation_status: Closed - U.S. government attribution and sanctions (2015)
+  official_url: https://home.treasury.gov/news/press-releases/jl9733
+  lessons:
+  - lesson: Entertainment companies can face nation-state attacks linked to their content; threat assessment should consider
+      geopolitical risk.
+    kind: organizational_lesson
+    evidence_status: preliminary
+  - lesson: Threats against venues (here, movie theaters) can follow a cyber incident, linking cyber and physical security
+      planning.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Offline backups and recovery planning help organizations recover from disruptive cyberattacks.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: entertainment-and-media
+    documented_facts:
+    - The Treasury Department described the recent cyber-attack targeting Sony Pictures Entertainment and threats against
+      movie theaters and moviegoers.
+    - On January 2, 2015 the President signed an Executive Order authorizing sanctions against the Government of North Korea
+      and the Workers' Party of Korea.
+    - Treasury designated three entities and 10 individuals under the new order.
+    timeline:
+    - '2014: Cyberattack on Sony Pictures Entertainment.'
+    - '2015-01-02: Executive Order and Treasury designations.'
+    business_impact: Business impact is not quantified in the cited source.
+    public_impact: Threats against movie theaters and moviegoers.
+    recovery: Government attribution and sanctions; company recovery details are not in the cited source.
+    findings:
+    - 'Per Treasury: the action responded to North Korea''s provocations, particularly the cyber-attack targeting Sony Pictures
+      Entertainment.'
+    unknowns:
+    - Technical details and financial impact are not stated in the cited source.
+    applicable_controls:
+    - backup-management
+    - recovery-planning
+    - threat-intelligence
+    - incident-response-plan
+    confidence: medium
+  sources:
+  - inc-treasury-dprk-sanctions-2015
+  related:
+  - OPERATES_IN subsector:entertainment-and-media
+  - MITIGATED_BY control:backup-management
+  - RELATED_TO guidance:cyber-physical-convergence
+  last_verified: '2026-12-19'
+- slug: joplin-tornado-commercial-buildings-2011
+  name: Joplin, Missouri tornado and commercial building performance (2011)
+  category: Severe weather
+  summary: An EF-5 tornado killed 161 people in Joplin, Missouri. NIST found that no building type provided life-safety protection
+    and recommended tornado shelters in buildings such as mercantile and assembly occupancies.
+  date: '2011-05-22'
+  incident_category: Severe weather
+  investigation_status: Closed - NIST NCST final report (NCSTAR 3, 2014)
+  official_url: https://nvlpubs.nist.gov/nistpubs/NCSTAR/NIST.NCSTAR.3.pdf
+  lessons:
+  - lesson: NIST recommended tornado shelters in new and existing multi-family, mercantile, school and assembly buildings
+      in tornado hazard areas.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Large box-type buildings with light-gauge metal roofs were vulnerable once roof connections failed.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Warning time alone did not prevent deaths; emergency communications and sheltering plans must work together.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - The tornado caused 161 fatalities and more than 1,000 injuries (NIST).
+    - 135 of the 161 deaths (83.8 percent) occurred inside buildings (NIST).
+    - All 553 damaged non-residential buildings sustained heavy/totaled or demolished damage (NIST).
+    - NIST made 47 findings and 16 recommendations.
+    timeline:
+    - '2011-05-22: Tornado strikes Joplin.'
+    - '2014-03: NIST final report published.'
+    business_impact: Large and small commercial facilities were destroyed or heavily damaged.
+    public_impact: Mass casualties and community-wide destruction.
+    recovery: NIST worked with code development organizations on tornado-resistant design and sheltering standards.
+    findings:
+    - 'Per NIST: structural collapses of surveyed box-type system buildings began with roof failure due to wind uplift.'
+    - 'Per NIST: buildings that totally collapsed shared light-gauge metal roof systems and friction-only wall-to-footing
+      connections.'
+    unknowns:
+    - The specific commercial occupancies of all victims are not summarised in this entry.
+    applicable_controls:
+    - emergency-action-plans
+    - weather-monitoring-thresholds
+    - safety-training-and-drills
+    - accessible-evacuation-planning
+    confidence: high
+  sources:
+  - inc-nist-joplin-ncstar3
+  related:
+  - OPERATES_IN subsector:retail
+  - MITIGATED_BY safety:weather-monitoring-thresholds
+  - RELATED_TO guidance:severe-weather-planning
+  - RELATED_TO system:roofing-systems
+  - DOCUMENTED_BY source:nist-ncst
+  last_verified: '2026-12-19'
+- slug: dallas-cowboys-practice-facility-collapse-2009
+  name: Dallas Cowboys indoor practice facility collapse (2009)
+  category: Structural failure
+  summary: A fabric-covered steel frame practice facility collapsed during a thunderstorm, injuring 12 people. NIST found
+    wind speeds were well below the design wind speed and the frame was under-designed.
+  date: '2009-05-02'
+  incident_category: Structural failure
+  investigation_status: Closed - NIST study (NISTIR 7661, 2010)
+  official_url: https://www.nist.gov/document/recommendations-nist-study-collapse-dallas-cowboys-indoor-practice-facility
+  lessons:
+  - lesson: NIST recommended evaluating fabric-covered frame structures to ensure adequate performance under design wind loads.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Do not rely on fabric covering for lateral bracing without verification, a concern NIST raised.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Weather monitoring and evacuation thresholds are important for lightweight and temporary structures.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: sports-leagues
+    documented_facts:
+    - The structure collapsed during a severe thunderstorm on May 2, 2009, injuring 12 people, one seriously (NIST).
+    - NIST estimated the wind speed at collapse at 55 to 65 mph, well below the 90 mph design wind speed.
+    - At design wind loads, demands significantly exceeded capacities (demand-capacity ratio as high as 6.0).
+    timeline:
+    - '2009-05-02: Collapse.'
+    - '2010-01: NIST final report (NISTIR 7661).'
+    business_impact: Loss of a team training facility.
+    public_impact: Twelve people injured, one seriously.
+    recovery: NIST recommendations were directed to model standards, codes and practices.
+    findings:
+    - 'Per NIST: wind loads used for the original 2003 design and a 2008 upgrade differed from ASCE 7 provisions, producing
+      significantly lower design demands.'
+    unknowns:
+    - Litigation outcomes are outside the cited source.
+    applicable_controls:
+    - temporary-structure-safety
+    - weather-monitoring-thresholds
+    - emergency-action-plans
+    confidence: high
+  sources:
+  - inc-nist-ir-7661
+  - inc-nist-cowboys-recommendations
+  related:
+  - OPERATES_IN subsector:sports-leagues
+  - MITIGATED_BY safety:temporary-structure-safety
+  - MITIGATED_BY safety:weather-monitoring-thresholds
+  - RELATED_TO system:structural-systems
+  last_verified: '2026-12-19'
+- slug: hard-rock-hotel-construction-collapse-2019
+  name: Hard Rock Hotel construction collapse, New Orleans (2019)
+  category: Structural failure
+  summary: Upper floors of a hotel under construction in downtown New Orleans partially collapsed in October 2019. OSHA cited
+    11 employers, including a willful violation for steel connection design.
+  date: '2019-10-12'
+  incident_category: Structural failure
+  investigation_status: Closed - OSHA citations issued (April 2020); contested matters not summarised
+  official_url: https://www.osha.gov/news/newsreleases/dallas/20200403
+  lessons:
+  - lesson: Structural connection designs need adequate design, review and approval; OSHA cited the engineering firm for a
+      willful violation.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Construction sites need maintained structural stability, clear egress and emergency egress training.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Hotel development projects should include contractor safety oversight from the owner side.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: lodging
+    documented_facts:
+    - OSHA states three workers suffered fatal injuries and 18 other workers suffered serious injuries.
+    - OSHA cited 11 employers, who collectively faced $315,536 in proposed penalties.
+    - The New Orleans Fire Department received reports of a major collapse of the sixth to eighth floors at 9:12 a.m. on October
+      12, 2019 (City of New Orleans).
+    timeline:
+    - '2019-10-12: Partial collapse.'
+    - '2020-04-03: OSHA announces citations.'
+    business_impact: Loss of the structure under construction and long disruption to the surrounding downtown area.
+    public_impact: Worker deaths and injuries; evacuation and street closures nearby.
+    recovery: City-led emergency response followed by OSHA enforcement.
+    findings:
+    - 'Per OSHA: the engineering firm failed to adequately design, review or approve steel bolt connections affecting structural
+      integrity; the steel erector failed to maintain structural stability; the general contractor had egress violations.'
+    unknowns:
+    - OSHA citations were proposed penalties and may have been contested.
+    applicable_controls:
+    - contractor-safety-management
+    - occupational-safety-program
+    - means-of-egress
+    - safety-training-and-drills
+    confidence: high
+  sources:
+  - inc-osha-hard-rock-2020
+  - inc-nola-hard-rock-2019
+  related:
+  - OPERATES_IN subsector:lodging
+  - MITIGATED_BY safety:contractor-safety-management
+  - RELATED_TO process:design-and-construction
+  - GOVERNED_BY regulation:osh-act-general-duty
+  last_verified: '2026-12-19'
+- slug: champlain-towers-south-collapse-2021
+  name: Champlain Towers South partial collapse, Surfside, Florida (2021)
+  category: Structural failure
+  summary: A 12-story condominium building partially collapsed on June 24, 2021, killing 98 people. NIST's 2026 technical
+    findings trace it to punching shear failures at the pool deck that progressed into the tower.
+  date: '2021-06-24'
+  incident_category: Structural failure
+  investigation_status: NIST NCST technical findings released (June 2026)
+  official_url: https://www.nist.gov/news-events/news/2026/06/nist-releases-technical-findings-what-caused-2021-partial-collapse
+  lessons:
+  - lesson: Low structural margins from design and construction deviations, added loads and corrosion combined over decades;
+      owners need periodic structural assessment.
+    kind: organizational_lesson
+    evidence_status: verified
+  - lesson: Modifications that add load (such as deck changes) should be evaluated by engineers.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Track and act on deterioration such as corrosion in garages and decks.
+    kind: defensive_recommendation
+    evidence_status: preliminary
+  details:
+    subsector: real-estate
+    documented_facts:
+    - The partial collapse took the lives of 98 people (NIST).
+    - NIST concluded the collapse began in early June 2021 when two garage column connections with the pool deck failed.
+    - The building was built in 1981 and stood 12 stories plus a penthouse (NIST).
+    - The NIST team examined two dozen possible collapse scenarios.
+    timeline:
+    - '1981: Building constructed.'
+    - '2021-06-24: Partial collapse at about 1:30 a.m. EDT.'
+    - '2021-06-25: NIST begins deploying a team.'
+    - '2026-06-22: NIST releases technical findings.'
+    business_impact: Total loss of the building.
+    public_impact: Ninety-eight deaths.
+    recovery: Recovery and regulatory follow-up are outside the cited source.
+    findings:
+    - 'Per NIST: low margins against failure were caused by deviations in the original structural design from codes, limitations
+      in codes and standards, and deviations in construction from the drawings.'
+    - 'Per NIST: vibrations from nearby construction, foundation failure, storm effects and the roof project were ruled out.'
+    unknowns:
+    - Final NIST recommendations may be issued after the technical findings.
+    applicable_controls:
+    - building-technology-lifecycle
+    - contractor-safety-management
+    - incident-reporting-and-learning
+    - emergency-action-plans
+    confidence: high
+  sources:
+  - inc-nist-champlain-2026
+  - inc-nist-champlain-investigation
+  related:
+  - OPERATES_IN subsector:real-estate
+  - RELATED_TO archetype:multifamily-apartment-community
+  - RELATED_TO system:structural-systems
+  - DOCUMENTED_BY source:nist-ncst
+  last_verified: '2026-12-19'
+- slug: tjx-payment-card-breach-2008
+  name: TJX payment card breach and FTC settlement (2008)
+  category: Data breach
+  summary: An intruder obtained tens of millions of payment cards used at TJX stores. The FTC's 2008 settlement required a
+    security program with independent audits every other year for 20 years.
+  date: '2008-03-27'
+  incident_category: Data breach
+  investigation_status: Closed - FTC settlement (2008)
+  official_url: https://www.ftc.gov/news-events/news/press-releases/2008/03/agency-announces-settlement-separate-actions-against-retailer-tjx-data-brokers-reed-elsevier-seisint
+  lessons:
+  - lesson: Wireless access to store networks must be secured; the FTC alleged an intruder connected wirelessly without authorization.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Personal data should not be stored or transmitted in clear text.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Strong, unique administrator passwords and firewalls between networks are basic expectations.
+    kind: defensive_recommendation
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - Per the FTC, TJX operated over 2,500 stores worldwide.
+    - Per the FTC, the intruder obtained tens of millions of payment cards and personal information of approximately 455,000
+      consumers who returned merchandise.
+    - The settlement requires third-party security audits every other year for 20 years.
+    timeline:
+    - '2008-03-27: FTC announces settlement.'
+    business_impact: Mandated 20-year security program; banks claimed tens of millions of dollars in fraudulent charges (per
+      FTC).
+    public_impact: Millions of cards were cancelled and reissued, per the FTC.
+    recovery: Comprehensive information security program and biennial audits.
+    findings:
+    - 'Per the FTC complaint: TJX stored data in clear text, did not limit wireless access, did not require strong passwords,
+      did not use firewalls to limit access, and did not adequately detect unauthorized access.'
+    unknowns:
+    - The date range of the intrusion is not stated in the cited release.
+    applicable_controls:
+    - network-segmentation
+    - encryption-at-rest
+    - encryption-in-transit
+    - identity-access-management
+    - security-monitoring
+    confidence: high
+  sources:
+  - inc-ftc-tjx-2008
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:payment-card-data-theft
+  - MITIGATED_BY control:encryption-in-transit
+  - GOVERNED_BY regulation:ftc-act-section-5
+  last_verified: '2026-12-19'
+- slug: rite-aid-facial-recognition-ftc-2023
+  name: Rite Aid facial recognition surveillance and FTC order (2023)
+  category: Privacy enforcement
+  summary: The FTC alleged that Rite Aid used AI facial recognition in hundreds of stores from 2012 to 2020 without reasonable
+    safeguards, leading to false shoplifting accusations. The order bans its use for surveillance for five years.
+  date: '2023-12-19'
+  incident_category: Privacy enforcement
+  investigation_status: Closed - FTC proposed settlement announced December 2023
+  official_url: https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without
+  lessons:
+  - lesson: Before deploying biometric surveillance, assess risks to consumers and test accuracy; the FTC alleged Rite Aid
+      did neither.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Track false positives and train employees who act on automated matches.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Give clear notice of biometric surveillance and a way to contest decisions.
+    kind: defensive_recommendation
+    evidence_status: verified
+  - lesson: Oversight of service providers is part of data security obligations; the FTC also alleged violation of a 2010
+      order.
+    kind: organizational_lesson
+    evidence_status: verified
+  details:
+    subsector: retail
+    documented_facts:
+    - Per the FTC, Rite Aid used AI-based facial recognition from 2012 to 2020 in hundreds of stores.
+    - The order prohibits Rite Aid from using facial recognition for surveillance for five years.
+    - The FTC alleged false matches led employees to follow, search or remove customers and to call police.
+    - The FTC alleged the harms disproportionately affected people of color.
+    timeline:
+    - '2012: Deployment begins (per FTC).'
+    - '2020: Use ends (per FTC).'
+    - '2023-12-19: FTC announces proposed order.'
+    business_impact: Five-year ban on the technology, deletion obligations and compliance program costs.
+    public_impact: Customers were wrongly accused of shoplifting, per the FTC.
+    recovery: Deletion of images and derived algorithms, consumer notice and complaint procedures, data security program with
+      independent assessments.
+    findings:
+    - 'Per the FTC: Rite Aid did not assess risks to consumers, did not test accuracy, allowed low-quality images, did not
+      track false positives and did not adequately train employees.'
+    unknowns:
+    - The order was a proposed settlement at announcement; final court approval is outside the cited release.
+    applicable_controls:
+    - privacy-by-design
+    - risk-assessment
+    - data-minimization-retention
+    - vendor-assurance
+    - security-awareness-training
+    confidence: high
+  sources:
+  - inc-ftc-rite-aid-2023
+  related:
+  - OPERATES_IN subsector:retail
+  - ASSOCIATED_WITH threat:privacy-exposure
+  - RELATED_TO guidance:biometric-data-governance
+  - RELATED_TO technology:computer-vision-analytics
+  - GOVERNED_BY regulation:ftc-act-section-5
+  last_verified: '2026-12-19'

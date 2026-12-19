@@ -1,0 +1,1391 @@
+table: facility_archetypes
+items:
+  # ---------------------------------------------------------------- Entertainment and Media
+  - slug: movie-theater
+    name: Movie Theater
+    category: Entertainment and Media
+    summary: A building with one or more auditoriums where audiences buy tickets to watch films on a large screen, usually supported by concession sales.
+    subsectors: [entertainment-and-media]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["512131"]
+    details:
+      definition: An indoor exhibition facility containing one or more fixed-seat auditoriums equipped for digital film projection and multichannel sound, operated as a ticketed public venue.
+      classification: "NAICS 512131 (Motion Picture Theaters, except Drive-Ins); CBECS public assembly, entertainment or culture."
+      typical_purpose: Exhibit first-run and repertory films, special screenings and event cinema to paying audiences on a scheduled showtime grid.
+      economic_function: Converts film distribution windows into box office revenue shared with distributors, while concessions, advertising and private rentals typically carry a large part of operating margin.
+      ownership_models: ["Large national circuits owning or leasing many multiplexes", "Regional and family-owned independent theaters", "Nonprofit or municipal art-house and historic cinemas", "Theaters leased as anchor tenants in malls and lifestyle centers"]
+      management_models: ["Circuit headquarters setting programming, pricing and brand standards", "Owner-operator management at independent sites", "Film booking handled by in-house or third-party film buyers"]
+      typical_operations: ["Showtime scheduling and auditorium turnover between screenings", "Ticket sales through kiosks, apps and box office", "Concession preparation and sales", "Digital content ingest, key management and projection checks", "Auditorium cleaning between shows"]
+      major_building_systems: [hvac, air-handling-units, lighting-and-controls, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress, building-management-system]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, digital-signage, loyalty-platforms, crm]
+      resource_requirements: ["Stable electrical supply for digital projectors and sound systems", "Ventilation sized for densely seated auditoriums", "Network connectivity for content delivery and online ticketing"]
+      workforce_categories: ["Theater managers and shift supervisors", "Concession and box office staff", "Projection and audiovisual technicians", "Janitorial staff"]
+      supply_chain_categories: ["Film content and digital cinema packages from distributors", "Concession food, beverage and packaging", "Projector lamps or laser light sources and spare parts", "Seating and auditorium finishes"]
+      sustainability_considerations: ["Demand-controlled ventilation keyed to auditorium occupancy", "Laser projection reducing lamp replacement waste", "Concession packaging and food waste reduction"]
+      accessibility_considerations: ["Wheelchair spaces with companion seating dispersed across auditoriums", "Closed captioning and audio description devices for movie screenings", "Assistive listening systems", "Accessible routes to stadium-style seating platforms"]
+      general_safety_considerations: ["Clear egress paths and illuminated exit signage in darkened auditoriums", "Aisle lighting and step-edge marking", "Kitchen fire protection for concession cooking equipment", "Emergency announcement capability that can interrupt film audio"]
+      cybersecurity_governance: ["Protecting cardholder data on ticketing and concession systems", "Governing loyalty-program personal data", "Segmenting projection and theater management networks from guest and corporate networks"]
+      business_continuity: ["Manual or offline ticketing fallback during platform outages", "Contingency for delayed content delivery or key failures", "Rescheduling and refund procedures for HVAC or power interruptions"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, pci-dss, fda-food-code]
+      related_research_topics: ["Theatrical release windows and streaming competition", "Occupancy-based ventilation in assembly spaces", "Premium large-format and experiential cinema economics"]
+      viewer_profile: theater
+    sources: [census-naics, eia-cbecs, ada-gov, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "USES process:ticket-sales-and-distribution", "RELATED_TO archetype:performing-arts-theater", "PROTECTED_BY safety:means-of-egress", "RELATED_TO archetype:regional-enclosed-mall"]
+    last_verified: "2026-12-19"
+
+  - slug: film-production-studio
+    name: Film Production Studio
+    category: Entertainment and Media
+    summary: A campus of sound stages, workshops and offices where feature films, series and commercials are shot and assembled.
+    subsectors: [entertainment-and-media]
+    building_type: production-studio
+    cbecs_activity: null
+    naics: ["512110", "5121"]
+    details:
+      definition: A purpose-built or converted facility providing acoustically isolated sound stages with high clear heights, rigging grids, heavy power distribution and support space for set construction, wardrobe and production offices.
+      classification: "NAICS 512110 (Motion Picture and Video Production) for production companies; stage rental operators may classify under real estate leasing. CBECS has no dedicated studio category."
+      typical_purpose: Provide a controlled environment for filming scripted content independent of weather, noise and daylight.
+      economic_function: Studios earn stage and equipment rental income, anchor clusters of crew, vendors and post-production firms, and are often tied to state production incentive programs.
+      ownership_models: ["Vertically integrated media companies owning lots", "Independent stage-rental landlords and real estate investors", "Public-private studio developments"]
+      management_models: ["Studio operations teams leasing stages per production", "Production companies managing their own crews within leased space", "Third-party facility management for building systems"]
+      typical_operations: ["Stage booking and production move-in", "Set construction, painting and strike", "Lighting and rigging setup", "Production office and casting activity", "Equipment and vehicle logistics on the lot"]
+      major_building_systems: [structural-systems, electrical-distribution, power-quality-management, hvac, fire-detection-alarm, fire-suppression-sprinklers, backup-power, access-control-systems]
+      common_technologies: [media-asset-management, broadcast-production-systems, network-infrastructure, cloud-infrastructure, cmms, identity-platforms]
+      resource_requirements: ["High-capacity electrical service for lighting loads", "Quiet HVAC capable of being cycled for takes", "Large truck access and staging areas", "High-bandwidth connectivity for footage transfer"]
+      workforce_categories: ["Producers and directors", "Grips, electricians and set carpenters", "Studio facility engineers", "Production office coordinators"]
+      supply_chain_categories: ["Lighting, camera and grip equipment rental houses", "Lumber, paint and set materials", "Catering and craft services", "Post-production and visual effects vendors"]
+      sustainability_considerations: ["Replacing diesel generators with grid power or battery systems on stages", "Set material reuse and recycling programs", "LED lighting reducing heat and cooling loads"]
+      accessibility_considerations: ["Accessible production offices, restrooms and audience areas where shows tape before audiences", "Accessible routes across the lot", "Reasonable accommodation for crew and talent"]
+      general_safety_considerations: ["Fall protection and rigging inspections at catwalks and grids", "Hot work and flame-effect permitting", "Temporary power and cable management", "Fire watch for pyrotechnic or special-effects work"]
+      cybersecurity_governance: ["Protecting unreleased content through access governance and encryption", "Vendor assurance for post-production and cloud partners", "Segregating production networks from studio corporate systems"]
+      business_continuity: ["Redundant storage and off-site copies of camera originals", "Alternative stage availability if a stage is impaired", "Insurance and schedule contingencies for weather or utility interruptions"]
+      regulatory_considerations: [international-building-code, international-fire-code, osh-act-general-duty, nfpa-70, osha-emergency-action-plans]
+      related_research_topics: ["Production incentive programs and regional clustering", "Virtual production and LED volume stages", "Content security in distributed production"]
+      viewer_profile: campus
+    sources: [census-naics, cisa-commercial-facilities, osha]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "USES process:content-production-workflow", "PROTECTED_BY safety:hot-work-permits", "RELATED_TO archetype:television-production-facility", "USES technology:media-asset-management"]
+    last_verified: "2026-12-19"
+
+  - slug: television-production-facility
+    name: Television Production Facility
+    category: Entertainment and Media
+    summary: A building with television studios, control rooms and edit suites used to record or produce programs such as talk shows, game shows and series.
+    subsectors: [entertainment-and-media]
+    building_type: production-studio
+    cbecs_activity: null
+    naics: ["512110"]
+    details:
+      definition: A facility combining one or more multi-camera studios with production control rooms, audio rooms, dressing rooms and, often, a studio audience area, designed for recorded or live-to-tape programming.
+      classification: "NAICS 512110 (Motion Picture and Video Production), which includes producing television programs; distinct from licensed broadcasters in NAICS 5161."
+      typical_purpose: Produce episodic and entertainment television content on repeatable schedules, frequently with live audiences.
+      economic_function: Supplies programming to networks and streaming services and supports a local workforce of technical crew, talent and vendors.
+      ownership_models: ["Media companies and networks", "Independent production-facility landlords", "Facilities leased long-term to a single show"]
+      management_models: ["In-house facility and engineering departments", "Show producers managing crew and schedule", "Outsourced studio management for multi-tenant facilities"]
+      typical_operations: ["Multi-camera recording and live switching", "Audience ticketing, queuing and seating", "Set changeovers between programs", "Editing and media management"]
+      major_building_systems: [electrical-distribution, power-quality-management, hvac, cooling-plant, backup-power, fire-detection-alarm, emergency-communication-systems, emergency-lighting-egress]
+      common_technologies: [broadcast-production-systems, media-asset-management, ticketing-platforms, network-infrastructure, cloud-infrastructure, identity-platforms]
+      resource_requirements: ["Clean, conditioned power for production equipment", "Cooling for control rooms and equipment rooms", "Fiber connectivity for contribution and file delivery"]
+      workforce_categories: ["Producers, directors and stage managers", "Audio and video technicians", "Studio audience coordinators and ushers", "Broadcast engineers"]
+      supply_chain_categories: ["Cameras, switchers and lighting fixtures", "Scenic fabrication", "Audience-services and staffing contractors", "Connectivity and cloud media services"]
+      sustainability_considerations: ["LED studio lighting reducing cooling demand", "Equipment room airflow management", "Reusable modular scenic elements"]
+      accessibility_considerations: ["Accessible audience seating, restrooms and routes for taped shows", "Assistive listening for audiences", "Accessible dressing rooms and green rooms"]
+      general_safety_considerations: ["Overhead lighting grid rigging inspection", "Audience egress and occupant load control", "Cable management on studio floors"]
+      cybersecurity_governance: ["Governing IP-based production networks as operational systems", "Controlling remote access for vendors and editors", "Protecting pre-release content and talent personal information"]
+      business_continuity: ["Redundant power and media storage for recording days", "Alternate studio or remote production arrangements", "Audience communication if tapings are cancelled"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-building-code, osha-emergency-action-plans, nfpa-70]
+      related_research_topics: ["Transition from SDI to IP production infrastructure", "Remote and cloud production workflows", "Studio audience experience and safety"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, cisa-commercial-facilities, ada-gov]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "USES process:content-production-workflow", "RELATED_TO archetype:broadcast-production-center", "RELATED_TO archetype:film-production-studio", "PROTECTED_BY safety:occupant-load-management"]
+    last_verified: "2026-12-19"
+
+  - slug: recording-studio
+    name: Recording Studio
+    category: Entertainment and Media
+    summary: A small, acoustically engineered facility where musicians and voice artists record, mix and master audio.
+    subsectors: [entertainment-and-media]
+    building_type: production-studio
+    cbecs_activity: Service
+    naics: ["5122"]
+    details:
+      definition: A facility with isolated live rooms, vocal booths and control rooms built with sound isolation, acoustic treatment and quiet mechanical systems for professional audio capture and post-production.
+      classification: "NAICS 5122 (Sound Recording Industries), which includes sound recording studios; often occupies small commercial or converted buildings."
+      typical_purpose: Record music, podcasts, audiobooks, voiceover and film sound in a controlled acoustic environment.
+      economic_function: Rents studio time and engineering services to artists, labels and media producers; supports local music economies.
+      ownership_models: ["Owner-operated independent studios", "Studios owned by labels or publishers", "Studios inside universities or mixed-use buildings"]
+      management_models: ["Studio manager booking sessions by the hour or day", "Engineers working as staff or freelancers", "Shared management in multi-room facilities"]
+      typical_operations: ["Session booking and client hosting", "Recording, editing, mixing and mastering", "Instrument and equipment maintenance", "Secure delivery of audio files to clients"]
+      major_building_systems: [building-envelope, hvac, ventilation, electrical-distribution, power-quality-management, fire-detection-alarm]
+      common_technologies: [media-asset-management, network-infrastructure, cloud-infrastructure, payment-processing]
+      resource_requirements: ["Low-noise HVAC with isolated ductwork", "Clean, grounded electrical power", "Reliable storage and backup for session files"]
+      workforce_categories: ["Recording and mix engineers", "Studio managers", "Assistant engineers and technicians"]
+      supply_chain_categories: ["Microphones, consoles and outboard gear", "Acoustic treatment materials", "Software licenses and plug-ins", "Instrument rental"]
+      sustainability_considerations: ["Energy-efficient low-noise mechanical equipment", "Repair and refurbishment of audio equipment", "Lighting retrofits in windowless rooms"]
+      accessibility_considerations: ["Accessible entrances and restrooms where feasible in older buildings", "Control room layouts allowing wheelchair access to the console", "Accessible booking communications"]
+      general_safety_considerations: ["Hearing conservation practices for staff", "Ventilation in sealed, isolated rooms", "Fire detection in rooms with heavy acoustic materials"]
+      cybersecurity_governance: ["Protecting unreleased recordings and client files", "Software license and update management", "Secure file transfer practices"]
+      business_continuity: ["Versioned backups of session data off site", "Spare critical equipment or rental arrangements", "Power conditioning and surge protection"]
+      regulatory_considerations: [ada-title-iii, international-building-code, nfpa-101]
+      related_research_topics: ["Home recording and the studio business model", "Acoustic isolation in mixed-use buildings", "Remote collaboration in music production"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "USES process:content-production-workflow", "RELATED_TO archetype:live-music-venue", "USES system:power-quality-management"]
+    last_verified: "2026-12-19"
+
+  - slug: performing-arts-theater
+    name: Performing Arts Theater
+    category: Entertainment and Media
+    summary: A theater with a stage, fly system and fixed audience seating that presents plays, musicals, dance and other live performances.
+    subsectors: [entertainment-and-media, public-assembly]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["711110", "7113"]
+    details:
+      definition: A single-venue live performance building with proscenium, thrust or black-box stage, stage rigging, backstage support areas and a fixed-seat auditorium served by lobbies and box office.
+      classification: "NAICS 711110 (Theater Companies and Dinner Theaters) for resident companies; NAICS 7113 (Promoters of Performing Arts, Sports and Similar Events) for venue operators that present events."
+      typical_purpose: Present live theatrical, dance and concert productions to ticketed audiences.
+      economic_function: Generates ticket, subscription, donation and rental revenue, and supports nearby restaurants and hotels in downtown districts.
+      ownership_models: ["Nonprofit theater companies", "Commercial theater owners", "Municipal or university-owned venues"]
+      management_models: ["Resident company operating its own house", "Venue management firms on contract", "Booking and presenting organizations renting the house"]
+      typical_operations: ["Load-in, technical rehearsal and performance", "Box office and subscription management", "Front-of-house and usher services", "Scenery and costume shop work"]
+      major_building_systems: [structural-systems, hvac, lighting-and-controls, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, smoke-control, emergency-lighting-egress, accessibility-lifts]
+      common_technologies: [ticketing-platforms, crm, point-of-sale, digital-signage, payment-processing]
+      resource_requirements: ["Quiet, well-distributed ventilation in the house", "Theatrical power distribution for lighting and sound", "Loading dock access for touring productions"]
+      workforce_categories: ["Stagehands, riggers and electricians", "Ushers and ticket takers", "Box office and development staff", "Production and company managers"]
+      supply_chain_categories: ["Touring productions and booking agents", "Scenic, lighting and costume suppliers", "Concession and bar vendors"]
+      sustainability_considerations: ["LED stage and house lighting", "Scenery reuse and material libraries", "Efficient HVAC scheduling around performance times"]
+      accessibility_considerations: ["Dispersed wheelchair and companion seating", "Assistive listening and open-captioned or audio-described performances", "Accessible stage access for performers", "Accessible box office counters"]
+      general_safety_considerations: ["Stage fire protection features such as smoke venting and fire curtains where required", "Fly system and rigging safety", "Crowd egress management at intermission and show end"]
+      cybersecurity_governance: ["Protecting patron and donor data in CRM and ticketing systems", "Payment card governance for box office and bars", "Access governance for lighting and sound control networks"]
+      business_continuity: ["Ticket exchange and refund policies for cancelled performances", "Understudy and production contingency", "Backup ticketing and box office procedures"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, international-fire-code, pci-dss]
+      related_research_topics: ["Nonprofit arts economics and audience recovery", "Cultural districts and urban revitalization", "Stage technology automation safety"]
+      viewer_profile: theater
+    sources: [census-naics, eia-cbecs, ada-gov, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "OPERATES_IN subsector:public-assembly", "RELATED_TO archetype:performing-arts-center", "USES process:event-booking-and-scheduling", "PROTECTED_BY safety:crowd-management-principles"]
+    last_verified: "2026-12-19"
+
+  - slug: live-music-venue
+    name: Live Music Venue
+    category: Entertainment and Media
+    summary: A club, hall or theater built or adapted for amplified concerts, often with standing-room floors and bars.
+    subsectors: [entertainment-and-media, public-assembly]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["7113"]
+    details:
+      definition: An indoor venue whose primary use is presenting live amplified music, typically featuring a stage, flexible general-admission floor, balconies, bars and backstage areas, ranging from small clubs to large concert halls.
+      classification: "NAICS 7113 (Promoters of Performing Arts, Sports and Similar Events) for venue-operating promoters; venues centered on alcohol service may classify as drinking places."
+      typical_purpose: Host touring and local musical acts for ticketed audiences on a nightly or weekly calendar.
+      economic_function: Combines ticket revenue, bar sales, ticketing fees and sponsorships; independent venues are key incubators for emerging artists.
+      ownership_models: ["Independent owner-operators", "National promoter or ticketing companies", "Nonprofit or municipal venues"]
+      management_models: ["Talent buyers booking acts on guarantee or revenue-share terms", "In-house production and bar teams", "Venue management agreements with promoters"]
+      typical_operations: ["Artist advance, load-in and sound check", "Door, ticket scanning and ID checks", "Bar service during shows", "Post-show load-out and cleaning"]
+      major_building_systems: [hvac, ventilation, electrical-distribution, lighting-and-controls, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, crm, guest-wifi]
+      resource_requirements: ["Ventilation capable of handling dense standing crowds", "Show power for lighting and sound systems", "Loading access for touring equipment"]
+      workforce_categories: ["Talent buyers and promoters", "Production and audio technicians", "Bartenders and barbacks", "Ushers, ticket takers and crowd management staff"]
+      supply_chain_categories: ["Artists and booking agencies", "Beverage distributors", "Production equipment rental", "Ticketing service providers"]
+      sustainability_considerations: ["Reusable cups and waste diversion", "Efficient production lighting", "Sound containment to reduce neighborhood impacts"]
+      accessibility_considerations: ["Accessible viewing areas on general-admission floors", "Accessible routes to balconies and bars", "Assistive listening and accessible ticket purchasing"]
+      general_safety_considerations: ["Occupant load limits and counting on standing floors", "Crowd management and front-of-stage care", "Prohibition or strict permitting of pyrotechnics indoors", "Hearing protection for staff and patrons"]
+      cybersecurity_governance: ["Securing ticketing accounts against credential stuffing and fraud", "PCI scope management for bar terminals", "Protecting fan contact data"]
+      business_continuity: ["Show cancellation and rescheduling procedures", "Cash or offline payment fallback", "Insurance for event cancellation"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, international-building-code, pci-dss, osha-emergency-action-plans]
+      related_research_topics: ["Independent venue economics and ticketing market structure", "Crowd dynamics in general-admission spaces", "Noise exposure in live music settings"]
+      viewer_profile: hall
+    sources: [census-naics, cisa-crowded-places, osha-crowd-management, ada-gov]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "OPERATES_IN subsector:public-assembly", "PROTECTED_BY safety:occupant-load-management", "PROTECTED_BY safety:crowd-management-principles", "RELATED_TO archetype:outdoor-amphitheater"]
+    last_verified: "2026-12-19"
+
+  - slug: broadcast-production-center
+    name: Broadcast Production Center
+    category: Entertainment and Media
+    summary: A building where a radio or television broadcaster produces news and programs and sends its signal to transmitters, cable systems and streaming platforms.
+    subsectors: [entertainment-and-media]
+    building_type: production-studio
+    cbecs_activity: Office
+    naics: ["5161", "516"]
+    details:
+      definition: A broadcaster's operations hub containing newsrooms, studios, master control, equipment rooms and network operations, designed for continuous 24-hour content origination and distribution.
+      classification: "NAICS 5161 (Radio and Television Broadcasting Stations); also intersects the Communications sector because broadcast distribution supports public alerting."
+      typical_purpose: Produce live news and programming and manage on-air playout and distribution around the clock.
+      economic_function: Generates advertising and retransmission revenue and serves as a public information channel during emergencies.
+      ownership_models: ["Station groups owning multiple local stations", "Network-owned stations", "Public broadcasting licensees"]
+      management_models: ["Station general manager with news and engineering departments", "Centralized hub master control serving several stations", "Outsourced facility management"]
+      typical_operations: ["Live news production and field contribution", "Master control playout and monitoring", "Emergency alert relay", "Archive and media management"]
+      major_building_systems: [backup-power, electrical-distribution, power-quality-management, cooling-plant, hvac, fire-detection-alarm, fire-suppression-sprinklers, building-management-system]
+      common_technologies: [broadcast-production-systems, media-asset-management, network-infrastructure, cloud-infrastructure, identity-platforms, enterprise-it]
+      resource_requirements: ["Highly reliable power with generator and UPS support", "Precision cooling for equipment rooms", "Diverse fiber and satellite connectivity"]
+      workforce_categories: ["Broadcast engineers", "News producers, reporters and directors", "Master control operators", "Audio and video technicians"]
+      supply_chain_categories: ["Broadcast equipment manufacturers and integrators", "Network and satellite service providers", "Syndicated and network programming", "Generator fuel suppliers"]
+      sustainability_considerations: ["Efficient cooling for continuously operating equipment", "Equipment virtualization reducing hardware footprint", "LED studio lighting"]
+      accessibility_considerations: ["Accessible public lobby and studio audience areas", "Workplace accommodations for staff", "Captioning workflows for on-air content"]
+      general_safety_considerations: ["Fuel storage and generator safety", "Electrical safety in equipment rooms", "Emergency action planning for a continuously staffed facility"]
+      cybersecurity_governance: ["Treating playout and IP production systems as critical operational technology", "Governing remote and vendor access", "Incident response planning to maintain or restore on-air service"]
+      business_continuity: ["Backup master control or disaster recovery site", "Generator fuel contracts for extended outages", "Procedures to stay on air during severe weather"]
+      regulatory_considerations: [international-building-code, nfpa-101, nfpa-70, osha-emergency-action-plans, nist-csf-2]
+      related_research_topics: ["Broadcast resilience and public warning", "IP and cloud playout migration", "Interdependency between broadcasting and the Communications sector"]
+      viewer_profile: midrise
+    sources: [census-naics, cisa-commercial-facilities, nist-csf-2]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "RELATED_TO sector:communications", "USES technology:broadcast-production-systems", "GOVERNED_BY guidance:power-outage-preparedness", "RELATED_TO archetype:television-production-facility"]
+    last_verified: "2026-12-19"
+
+  - slug: family-entertainment-center
+    name: Family Entertainment Center
+    category: Entertainment and Media
+    summary: An indoor attraction offering games, arcades, bowling, trampolines, laser tag or similar activities for children and families.
+    subsectors: [entertainment-and-media]
+    building_type: recreation
+    cbecs_activity: Public assembly
+    naics: ["7139"]
+    details:
+      definition: A mostly indoor, locally oriented recreation facility combining several activity attractions with food service and party rooms, typically located in large-format retail or warehouse-type buildings.
+      classification: "NAICS 7139 (Other Amusement and Recreation Industries), which includes arcades, bowling centers and similar operations; CBECS public assembly, recreation."
+      typical_purpose: Provide short-visit, all-weather entertainment and birthday or group party hosting.
+      economic_function: Earns revenue from game cards, attraction admissions, food and beverage and party packages; often repurposes vacant retail space.
+      ownership_models: ["Multi-unit chains and franchise systems", "Independent operators", "Attractions inside malls owned by the center landlord"]
+      management_models: ["Franchisee operation under brand standards", "General manager with attraction and food leads", "Third-party game route operators supplying machines"]
+      typical_operations: ["Attraction operation and safety checks", "Game card sales and redemption prizes", "Party and group booking", "Food preparation and service"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress, video-surveillance-systems]
+      common_technologies: [point-of-sale, payment-processing, loyalty-platforms, reservation-systems, digital-signage, crm]
+      resource_requirements: ["High plug loads from arcade and attraction equipment", "Ventilation for active, dense occupancy", "Kitchen utilities for food service"]
+      workforce_categories: ["Amusement attendants", "Party hosts and guest services staff", "Game technicians", "Food service workers"]
+      supply_chain_categories: ["Arcade and attraction equipment manufacturers", "Redemption prize suppliers", "Food and beverage distributors"]
+      sustainability_considerations: ["Energy-efficient LED games and lighting", "Equipment standby scheduling after hours", "Prize and packaging waste reduction"]
+      accessibility_considerations: ["Accessible routes among attractions", "Accessible game and counter heights", "Inclusive and sensory-friendly session options"]
+      general_safety_considerations: ["Attraction-specific rules and attendant supervision", "Child safety and lost-child procedures", "Slip, trip and fall prevention in high-traffic areas"]
+      cybersecurity_governance: ["Protecting stored-value card and payment systems", "Privacy of children's and parents' data collected for parties and loyalty", "Vendor access to networked game systems"]
+      business_continuity: ["Offline game card operation", "Attraction closure procedures for maintenance issues", "Party rebooking processes"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-building-code, pci-dss, fda-food-code]
+      related_research_topics: ["Experiential retail and adaptive reuse of vacant stores", "Children's privacy in loyalty programs", "Injury prevention at trampoline and active attractions"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, eia-cbecs, iaapa]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "RELATED_TO archetype:amusement-park", "PROTECTED_BY safety:slip-trip-fall-prevention", "GOVERNED_BY guidance:guest-and-customer-privacy"]
+    last_verified: "2026-12-19"
+
+  - slug: amusement-park
+    name: Amusement Park
+    category: Entertainment and Media
+    summary: An outdoor park with mechanical rides, games and food stands, usually open seasonally and paid for through admission or ride tickets.
+    subsectors: [entertainment-and-media]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["713110"]
+    details:
+      definition: A permanent outdoor attraction site featuring fixed mechanical rides such as roller coasters and flat rides, along with midway games, food service and support buildings.
+      classification: "NAICS 713110 (Amusement and Theme Parks); the open-air site is outside CBECS scope, although individual buildings may be covered."
+      typical_purpose: Offer ride-centered recreation for day visitors, often regional and seasonal.
+      economic_function: Earns admission, season pass, food, merchandise and games revenue; parks are significant seasonal employers.
+      ownership_models: ["Publicly traded regional park operators", "Family-owned parks", "Municipal or nonprofit parks"]
+      management_models: ["Central park management with ride operations, maintenance and guest services departments", "Concession leases for food and games", "Seasonal staffing programs"]
+      typical_operations: ["Daily ride inspections and test runs", "Queue management and ride dispatch", "Food, merchandise and games sales", "Off-season ride maintenance and rebuilds"]
+      major_building_systems: [electrical-distribution, backup-power, potable-water-systems, plumbing-and-drainage, emergency-communication-systems, lighting-and-controls, video-surveillance-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, operational-technology, cmms, loyalty-platforms]
+      resource_requirements: ["Large electrical service for ride motors and launch systems", "Water supply for guests, food service and ride features", "Extensive parking and transportation access"]
+      workforce_categories: ["Amusement attendants and ride operators", "Ride mechanics and electricians", "Food service and games staff", "Guest services and first aid staff"]
+      supply_chain_categories: ["Ride manufacturers and replacement parts", "Food and beverage distributors", "Merchandise suppliers", "Seasonal labor programs"]
+      sustainability_considerations: ["Regenerative braking and efficient drives on rides", "Water conservation in landscaping", "Waste diversion at food outlets"]
+      accessibility_considerations: ["Ride access programs and published ride requirements", "Accessible routes and transfer platforms at rides", "Companion restrooms and quiet rooms"]
+      general_safety_considerations: ["Ride inspection, maintenance and operator training under applicable state ride programs and ASTM F24 standards", "Heat illness prevention for guests and staff", "Lightning and high-wind ride shutdown thresholds", "Lost-child and medical response procedures"]
+      cybersecurity_governance: ["Segmenting ride control systems from business networks", "Protecting season pass and payment data", "Vendor remote access governance for ride and attraction controls"]
+      business_continuity: ["Weather-related closure and rain-check policies", "Spare parts strategy for critical rides", "Manual ticketing and payment fallback"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, osh-act-general-duty, osha-emergency-action-plans, pci-dss, fda-food-code]
+      related_research_topics: ["Ride safety regulation across states", "Queue psychology and virtual queuing", "Climate effects on seasonal attractions"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, iaapa, ada-gov, osha]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "RELATED_TO archetype:theme-park", "PROTECTED_BY safety:weather-monitoring-thresholds", "USES process:ticket-sales-and-distribution", "PROTECTED_BY safety:medical-emergency-preparedness"]
+    last_verified: "2026-12-19"
+
+  - slug: theme-park
+    name: Theme Park
+    category: Entertainment and Media
+    summary: A large park organized around themed lands, story-based attractions and shows, often part of a resort with hotels and restaurants.
+    subsectors: [entertainment-and-media]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["713110"]
+    details:
+      definition: A destination attraction in which rides, shows, retail and dining are designed around immersive themes or intellectual property, frequently supported by hotels, transportation and back-of-house utility infrastructure.
+      classification: "NAICS 713110 (Amusement and Theme Parks); associated hotels classify under NAICS 721110."
+      typical_purpose: Deliver multi-day destination entertainment with high levels of theming and guest service.
+      economic_function: Drives tourism and regional employment, earning revenue from admission, hotels, dining, merchandise and licensing.
+      ownership_models: ["Media and entertainment conglomerates", "Regional operators and investment funds", "Licensing partnerships with local developers"]
+      management_models: ["Integrated resort operations spanning parks, hotels and transport", "Centralized engineering and show control teams", "Third-party concession and staffing partners"]
+      typical_operations: ["Ride and show operations with show-control systems", "Capacity, reservation and queue management", "Entertainment, parades and nighttime spectaculars", "Large-scale food and merchandise logistics"]
+      major_building_systems: [electrical-distribution, backup-power, cooling-plant, hvac, building-management-system, fire-detection-alarm, emergency-communication-systems, water-reuse-systems, video-surveillance-systems]
+      common_technologies: [ticketing-platforms, reservation-systems, operational-technology, iot-platforms, crm, loyalty-platforms, computer-vision-analytics, digital-twins]
+      resource_requirements: ["Utility-scale electrical and chilled water infrastructure", "Water supply and treatment for attractions and landscaping", "Transportation and parking networks"]
+      workforce_categories: ["Attraction operators and entertainment performers", "Show control, ride and facility engineers", "Hospitality and food service staff", "Security officers and guest services"]
+      supply_chain_categories: ["Ride and show system manufacturers", "Themed construction and fabrication", "Food, merchandise and logistics providers", "Utility services"]
+      sustainability_considerations: ["Onsite solar and energy management", "Reclaimed water for irrigation and features", "Fleet electrification for guest transport"]
+      accessibility_considerations: ["Disability access services and accessible attraction design", "Accommodations for guests with cognitive or sensory disabilities", "Accessible transport and lodging connections"]
+      general_safety_considerations: ["Ride and show safety engineering and inspection", "Crowd management during parades and peak times", "Heat and severe weather planning", "Pyrotechnic and special-effects safety"]
+      cybersecurity_governance: ["Governing show control and ride systems as operational technology", "Privacy governance for wearables, apps and camera analytics", "Third-party risk management across concessionaires"]
+      business_continuity: ["Capacity reduction and closure plans for hurricanes or extreme heat", "Redundant ticketing and app infrastructure", "Coordination with regional emergency management"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, osh-act-general-duty, pci-dss, ccpa-cpra, fda-food-code]
+      related_research_topics: ["Destination tourism economics", "Crowd flow modeling and capacity management", "Guest data analytics and privacy"]
+      viewer_profile: resort
+    sources: [census-naics, iaapa, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "RELATED_TO archetype:amusement-park", "RELATED_TO archetype:resort-hotel", "GOVERNED_BY guidance:biometric-data-governance", "PROTECTED_BY safety:crowd-management-principles"]
+    last_verified: "2026-12-19"
+
+  - slug: water-park
+    name: Water Park
+    category: Entertainment and Media
+    summary: An indoor or outdoor attraction with water slides, wave pools and lazy rivers, requiring large-scale water treatment and lifeguard staffing.
+    subsectors: [entertainment-and-media]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["713110"]
+    details:
+      definition: An aquatic attraction combining pools, slides, wave machines and play structures with filtration, disinfection and pumping systems; indoor versions are often attached to hotels.
+      classification: "NAICS 713110 (Amusement and Theme Parks), which includes water parks; outdoor parks fall outside CBECS scope."
+      typical_purpose: Provide seasonal or year-round aquatic recreation for families and groups.
+      economic_function: Earns admission, cabana rental, food and season pass revenue; indoor water parks drive hotel occupancy in off-peak seasons.
+      ownership_models: ["Park operators and chains", "Municipal and park district facilities", "Hotel owners with attached indoor water parks"]
+      management_models: ["Aquatics director overseeing lifeguard teams", "Integrated hotel and water park management", "Contracted pool chemical and maintenance services"]
+      typical_operations: ["Water quality testing and chemical dosing", "Lifeguard rotations and in-service training", "Slide inspection and dispatch", "Cabana and locker rental"]
+      major_building_systems: [potable-water-systems, plumbing-and-drainage, water-metering-monitoring, electrical-distribution, ventilation, indoor-air-quality-monitoring, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, operational-technology, iot-platforms, cmms]
+      resource_requirements: ["Large water volumes and makeup water", "Pumping and filtration energy", "Dehumidification and ventilation for indoor natatoriums", "Disinfection chemicals"]
+      workforce_categories: ["Lifeguards and aquatics supervisors", "Pool operators and maintenance technicians", "Food service and guest services staff"]
+      supply_chain_categories: ["Pool chemicals and filtration media", "Slide and play-structure manufacturers", "Pumps and water treatment equipment"]
+      sustainability_considerations: ["Variable-speed pumping", "Filter backwash water recovery", "Heat recovery in indoor parks"]
+      accessibility_considerations: ["Pool lifts or sloped entries", "Accessible changing rooms and routes", "Published attraction requirements for guests with disabilities"]
+      general_safety_considerations: ["Lifeguard coverage and drowning prevention", "Entrapment prevention consistent with the federal Virginia Graeme Baker Pool and Spa Safety Act", "Safe chemical storage and handling", "Recreational water illness prevention"]
+      cybersecurity_governance: ["Governing networked pool control and dosing systems", "Payment and season pass data protection", "Vendor remote access to water treatment controls"]
+      business_continuity: ["Closure procedures for water quality failures or lightning", "Spare pumps and chemical feed equipment", "Refund and rain-check policies"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, osh-act-general-duty, osha-emergency-action-plans, pci-dss]
+      related_research_topics: ["Drowning prevention and lifeguard effectiveness", "Water and energy intensity of aquatic facilities", "Indoor air quality in natatoriums"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, iaapa, ada-gov]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "PROTECTED_BY safety:aquatic-safety", "RELATED_TO archetype:resort-hotel", "PROTECTED_BY safety:weather-monitoring-thresholds"]
+    last_verified: "2026-12-19"
+
+  - slug: esports-venue
+    name: Esports Venue
+    category: Entertainment and Media
+    summary: An arena or studio built for competitive video gaming events, combining a stage, audience seating and heavy broadcast and network infrastructure.
+    subsectors: [entertainment-and-media, sports-leagues]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["7113", "7139"]
+    details:
+      definition: A dedicated or converted venue for live competitive gaming, featuring player stations, large displays, spectator seating, broadcast control and low-latency, highly reliable networks.
+      classification: "NAICS 7113 when operated as an event promoter with facilities; gaming lounges and centers may fall under NAICS 7139. Esports venues are distinct from gambling facilities."
+      typical_purpose: Host tournaments, league matches and streamed content with live audiences.
+      economic_function: Revenue from tickets, sponsorships, media rights, team hosting and venue rentals; often co-located with entertainment districts or universities.
+      ownership_models: ["Esports organizations and team owners", "Arena operators adding esports programming", "Universities and entertainment developers"]
+      management_models: ["Venue operator partnering with tournament organizers", "Production teams managing broadcast and streaming", "Team-owned venues operated as home arenas"]
+      typical_operations: ["Player station setup and network testing", "Live broadcast and streaming production", "Spectator ticketing and concessions", "Sponsor activation"]
+      major_building_systems: [electrical-distribution, power-quality-management, backup-power, hvac, cooling-plant, lighting-and-controls, fire-detection-alarm, emergency-lighting-egress]
+      common_technologies: [network-infrastructure, broadcast-production-systems, ticketing-platforms, digital-signage, cloud-infrastructure, identity-platforms]
+      resource_requirements: ["Redundant, low-latency internet connectivity", "Conditioned power for gaming and broadcast equipment", "Cooling for equipment-dense areas"]
+      workforce_categories: ["Broadcast producers and audio-video technicians", "Network administrators", "Event and venue staff"]
+      supply_chain_categories: ["Gaming PCs, consoles and peripherals", "Broadcast and display equipment", "Game publishers who license competitions"]
+      sustainability_considerations: ["Efficient equipment power management between events", "Cooling optimization for equipment heat loads", "Electronics recycling"]
+      accessibility_considerations: ["Accessible spectator seating and routes", "Accessible player stations and stage access", "Captioning on broadcast and in-venue displays"]
+      general_safety_considerations: ["Crowd management at popular events", "Cable management and electrical safety on stage", "Egress in dark, display-heavy environments"]
+      cybersecurity_governance: ["Competition network integrity and isolation from guest networks", "DDoS resilience planning for streamed events", "Account security for players and staff"]
+      business_continuity: ["Backup connectivity and match pause procedures", "Hardware spares for player stations", "Alternate broadcast paths"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-building-code, pci-dss]
+      related_research_topics: ["Esports business models and media rights", "Network resilience for live digital competition", "Adaptive reuse of venues for esports"]
+      viewer_profile: arena
+    sources: [census-naics, applied-insight-editorial, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:entertainment-and-media", "OPERATES_IN subsector:sports-leagues", "RELATED_TO archetype:multipurpose-arena", "GOVERNED_BY guidance:security-governance", "USES technology:network-infrastructure"]
+    last_verified: "2026-12-19"
+
+  # ---------------------------------------------------------------- Gaming
+  - slug: commercial-casino
+    name: Commercial Casino
+    category: Gaming
+    summary: A privately owned, state-licensed building where customers gamble on slot machines and table games, regulated by a state gaming commission.
+    subsectors: [gaming]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["713210"]
+    details:
+      definition: A land-based gaming facility operated by a commercial company under a state license, offering slot machines, table games and often sports wagering, with cage, count room, surveillance and food and beverage support.
+      classification: "NAICS 713210 (Casinos, except Casino Hotels); casinos with integrated lodging classify as NAICS 721120 (Casino Hotels)."
+      typical_purpose: Provide legal, regulated gaming entertainment to adult patrons, often alongside dining and live entertainment.
+      economic_function: Generates gaming revenue taxed by the licensing state, supports employment and tourism, and funds state programs through gaming taxes and fees.
+      ownership_models: ["Publicly traded multi-jurisdictional gaming companies", "Regional private operators", "Gaming real estate investment trusts owning property leased to operators"]
+      management_models: ["Licensed operator with state-approved key employees", "Separation of property ownership and gaming operations under lease structures", "Independent internal audit and compliance functions"]
+      typical_operations: ["Gaming floor operations and slot performance management", "Cage, count and cash handling under approved internal controls", "Surveillance of gaming activity as required by regulation", "Player loyalty and marketing programs", "Regulatory reporting to the state gaming commission"]
+      major_building_systems: [hvac, ventilation, indoor-air-quality-monitoring, electrical-distribution, backup-power, fire-detection-alarm, fire-suppression-sprinklers, video-surveillance-systems, access-control-systems]
+      common_technologies: [casino-management-systems, loyalty-platforms, point-of-sale, payment-processing, crm, identity-platforms, machine-learning-analytics]
+      resource_requirements: ["Continuous electrical service for gaming devices and surveillance", "Ventilation for continuous high-occupancy operation", "Secure network infrastructure for slot accounting"]
+      workforce_categories: ["Gaming dealers and floor supervisors", "Cage and count team staff", "Surveillance and compliance personnel", "Security officers", "Food and beverage staff"]
+      supply_chain_categories: ["Licensed gaming device manufacturers and suppliers", "Table game equipment and chips", "Armored car and cash logistics services", "Food and beverage distributors"]
+      sustainability_considerations: ["Lighting and HVAC optimization in continuously operating spaces", "Energy-efficient gaming device replacement cycles", "Food waste reduction in buffets and restaurants"]
+      accessibility_considerations: ["Accessible gaming positions and slot seating", "Accessible cage and loyalty counters", "Accessible routes across multi-level floors"]
+      general_safety_considerations: ["24-hour emergency action planning", "Medical emergency response and AED access on the gaming floor", "Fire protection in large open floor areas", "Workplace violence prevention for cash-handling roles"]
+      cybersecurity_governance: ["Protecting casino management and slot accounting systems under regulatory technical standards", "Governing patron and loyalty data and Bank Secrecy Act records", "Payment card scope management for non-gaming outlets", "Vendor access governance for gaming device suppliers"]
+      business_continuity: ["Procedures for gaming system outages consistent with approved internal controls", "Generator support for surveillance and cage functions", "Regulatory notification requirements for significant disruptions"]
+      regulatory_considerations: [bank-secrecy-act-casinos, ada-title-iii, nfpa-101, international-building-code, pci-dss, state-breach-notification-laws]
+      related_research_topics: ["State gaming tax policy and regional market saturation", "Responsible gaming program effectiveness", "Casino-sector anti-money-laundering compliance"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, aga-gaming, fincen, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:gaming", "USES process:gaming-floor-operations", "USES process:cage-and-cash-governance", "USES process:responsible-gaming-programs", "RELATED_TO archetype:casino-resort"]
+    last_verified: "2026-12-19"
+
+  - slug: casino-resort
+    name: Casino Resort
+    category: Gaming
+    summary: A large integrated property combining a casino with a hotel, restaurants, entertainment venues and meeting space.
+    subsectors: [gaming, lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721120"]
+    details:
+      definition: An integrated resort in which a licensed gaming floor is co-located with hotel towers, convention and meeting space, showrooms, spas, retail and many food and beverage outlets under one operator.
+      classification: "NAICS 721120 (Casino Hotels); CBECS would classify the principal activity by the largest floor area use, typically lodging."
+      typical_purpose: Attract overnight leisure, group and convention visitors with gaming, entertainment and hospitality in a single destination.
+      economic_function: Diversifies revenue across gaming, rooms, food and beverage, entertainment and meetings; often among the largest private employers in its region.
+      ownership_models: ["Integrated gaming and hospitality companies", "Gaming REITs owning real estate with operating leases", "Tribal nations owning resort properties under tribal regulation"]
+      management_models: ["Single integrated operator with gaming and hotel divisions", "Branded hotel management within a casino property", "Third-party operators for restaurants and entertainment"]
+      typical_operations: ["Gaming operations under state or tribal regulation", "Hotel front desk, housekeeping and revenue management", "Convention and group event services", "Entertainment and nightlife operations"]
+      major_building_systems: [hvac, cooling-plant, heating-plant, building-management-system, elevators, electrical-distribution, backup-power, fire-detection-alarm, smoke-control]
+      common_technologies: [casino-management-systems, property-management-system, reservation-systems, loyalty-platforms, point-of-sale, payment-processing, crm, guest-wifi]
+      resource_requirements: ["Central utility plants with high-capacity cooling and heating", "Large potable water and wastewater capacity", "Extensive parking and transportation access"]
+      workforce_categories: ["Gaming dealers and supervisors", "Hotel desk clerks and housekeeping staff", "Lodging managers and event planners", "Stationary engineers and maintenance workers"]
+      supply_chain_categories: ["Gaming equipment suppliers", "Hotel linen and amenities", "Food and beverage purveyors", "Entertainment booking and production vendors"]
+      sustainability_considerations: ["Central plant optimization and energy management", "Water conservation in hotel rooms and landscaping", "Large-scale food waste diversion"]
+      accessibility_considerations: ["Accessible guest rooms with mobility and communication features", "Accessible gaming positions and showroom seating", "Accessible routes across large multi-building campuses"]
+      general_safety_considerations: ["High-rise fire and smoke control for hotel towers", "Crowd management for shows and large events", "Pool and spa safety", "Food safety across many outlets"]
+      cybersecurity_governance: ["Network segmentation between gaming, hotel, payment and guest systems", "Governance of integrated loyalty data spanning gaming and hospitality", "Incident response planning across many interconnected systems"]
+      business_continuity: ["Manual procedures for hotel check-in, gaming and point of sale during outages", "Multi-day continuity for severe weather affecting guests in house", "Coordinated communications with guests, regulators and employees"]
+      regulatory_considerations: [bank-secrecy-act-casinos, ada-title-iii, ada-2010-standards, nfpa-101, pci-dss, fda-food-code, state-breach-notification-laws]
+      related_research_topics: ["Integrated resort economics and diversification", "Interdependent system failures in large hospitality complexes", "Destination tourism and local labor markets"]
+      viewer_profile: resort
+    sources: [census-naics, aga-gaming, ahla, fincen]
+    related: ["OPERATES_IN subsector:gaming", "OPERATES_IN subsector:lodging", "RELATED_TO archetype:commercial-casino", "RELATED_TO archetype:resort-hotel", "USES process:revenue-management", "GOVERNED_BY guidance:business-continuity-lifecycle"]
+    last_verified: "2026-12-19"
+
+  - slug: tribal-gaming-facility
+    name: Tribal Gaming Facility
+    category: Gaming
+    summary: A gaming facility owned by a federally recognized tribal nation on Indian lands, regulated under the Indian Gaming Regulatory Act by the tribe and the National Indian Gaming Commission.
+    subsectors: [gaming]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["713210", "721120"]
+    details:
+      definition: A bingo hall, casino or casino resort owned by a tribal government and operated on Indian lands, offering Class II and, where a tribal-state compact exists, Class III gaming as defined by IGRA.
+      classification: "NAICS 713210 for casinos without lodging and 721120 for casino hotels; regulatory status is defined by IGRA gaming classes rather than by NAICS."
+      typical_purpose: Generate governmental revenue for tribal nations while providing regulated gaming and hospitality to the public.
+      economic_function: "IGRA directs that net gaming revenues fund tribal government operations, the general welfare of the tribe and its members, economic development, charitable purposes and local government operations; facilities are often major regional employers."
+      ownership_models: ["Sole proprietary interest of the tribal nation as required by IGRA", "Tribal gaming enterprises or authorities", "Management contracts with outside companies subject to NIGC approval"]
+      management_models: ["Tribal gaming enterprise management reporting to tribal leadership", "Independent tribal gaming regulatory authority as primary on-site regulator", "Approved third-party management contracts"]
+      typical_operations: ["Class II bingo-based and Class III gaming operations", "Compliance with tribal gaming ordinances and internal control standards", "Licensing of key employees and primary management officials", "Audits and reporting to the tribal regulator and the NIGC"]
+      major_building_systems: [hvac, ventilation, electrical-distribution, backup-power, fire-detection-alarm, fire-suppression-sprinklers, video-surveillance-systems, access-control-systems]
+      common_technologies: [casino-management-systems, loyalty-platforms, point-of-sale, payment-processing, identity-platforms, crm]
+      resource_requirements: ["Reliable utilities, sometimes in rural locations with limited redundancy", "Secure networks for gaming systems", "Transportation access for regional visitors"]
+      workforce_categories: ["Gaming dealers and slot technicians", "Tribal gaming regulatory inspectors and compliance staff", "Cage and count staff", "Hospitality and food service workers"]
+      supply_chain_categories: ["Licensed gaming equipment vendors", "Class II electronic bingo system suppliers", "Construction and facility service providers", "Food and beverage distributors"]
+      sustainability_considerations: ["Onsite renewable energy on tribal lands", "Water stewardship in arid regions", "Energy efficiency in continuous operations"]
+      accessibility_considerations: ["Accessible gaming, dining and hotel facilities", "Accessible routes and parking for regional visitors", "Accessibility practices adopted through tribal policy and compacts"]
+      general_safety_considerations: ["Fire and life safety under tribal codes, which commonly adopt model codes", "Emergency planning coordinated with tribal emergency services", "Medical response and AED access"]
+      cybersecurity_governance: ["Tribal regulator oversight of gaming system technical standards", "Protecting patron data and financial records", "Coordination with federal and sector partners on threat information"]
+      business_continuity: ["Continuity planning integrated with tribal government operations", "Backup power for remote facilities", "Communication plans with tribal members, employees and guests"]
+      regulatory_considerations: [igra, nigc-mics, bank-secrecy-act-casinos, nfpa-101, international-building-code, pci-dss]
+      related_research_topics: ["Tribal sovereignty and gaming as governmental revenue", "Tribal-state compact negotiation", "Economic development outcomes of tribal gaming"]
+      viewer_profile: resort
+    sources: [nigc, census-naics, fincen, cisa-commercial-facilities]
+    related: ["OPERATES_IN subsector:gaming", "REGULATED_BY regulation:igra", "USES process:gaming-regulatory-reporting", "RELATED_TO archetype:casino-resort", "RELATED_TO archetype:commercial-casino"]
+    last_verified: "2026-12-19"
+
+  - slug: card-room
+    name: Card Room
+    category: Gaming
+    summary: A licensed establishment where patrons play poker and other card games against each other, with the house earning a fee rather than betting against players.
+    subsectors: [gaming]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["713290"]
+    details:
+      definition: A gaming establishment offering player-versus-player card games where the operator collects a rake, time charge or table fee, authorized in jurisdictions whose law permits card clubs.
+      classification: "NAICS 713290 (Other Gambling Industries), which includes card rooms; regulated by state or local authorities depending on jurisdiction."
+      typical_purpose: Provide regulated poker and card-game play, tournaments and social gaming.
+      economic_function: Generates fee revenue and local tax or license revenue; often a smaller-footprint alternative to full casinos.
+      ownership_models: ["Independent licensed operators", "Card rooms within racetracks or entertainment venues", "Local partnerships under municipal licensing"]
+      management_models: ["Licensed owners and key employees", "Floor managers overseeing games and disputes", "Cage operations under approved internal controls"]
+      typical_operations: ["Table assignment, game selection and tournaments", "Rake or fee collection and chip management", "Cage and cash handling", "Surveillance of tables"]
+      major_building_systems: [hvac, ventilation, lighting-and-controls, electrical-distribution, fire-detection-alarm, video-surveillance-systems, access-control-systems]
+      common_technologies: [casino-management-systems, point-of-sale, payment-processing, loyalty-platforms, workforce-management-systems]
+      resource_requirements: ["Ventilation for extended occupancy", "Secure cage and count space", "Network for player tracking and tournament management"]
+      workforce_categories: ["Card dealers", "Floor supervisors", "Cage cashiers", "Security officers"]
+      supply_chain_categories: ["Tables, cards and chips", "Player tracking and tournament software", "Food and beverage suppliers"]
+      sustainability_considerations: ["Efficient lighting for table play", "HVAC scheduling around operating hours", "Durable, refurbishable tables and seating"]
+      accessibility_considerations: ["Accessible table positions", "Accessible cage and restroom facilities", "Accessible tournament registration and information displays"]
+      general_safety_considerations: ["Cash-handling safety and workplace violence prevention", "Egress and occupant load in dense table areas", "Medical emergency readiness"]
+      cybersecurity_governance: ["Player data and transaction record protection", "Access governance for player tracking systems", "Recordkeeping integrity for regulatory and AML purposes"]
+      business_continuity: ["Manual tournament and chip tracking procedures", "Cash reconciliation after system disruptions", "Tournament suspension and resumption rules for power or system interruptions"]
+      regulatory_considerations: [bank-secrecy-act-casinos, ada-title-iii, nfpa-101, pci-dss]
+      related_research_topics: ["Jurisdictional variation in card room law", "Player-banked game regulation", "Small-venue AML compliance"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, fincen, aga-gaming]
+    related: ["OPERATES_IN subsector:gaming", "USES process:cage-and-cash-governance", "RELATED_TO archetype:commercial-casino", "PROTECTED_BY safety:workplace-violence-prevention"]
+    last_verified: "2026-12-19"
+
+  - slug: racino
+    name: Racino
+    category: Gaming
+    summary: A horse or greyhound racetrack that is also licensed to offer slot machines or other casino-style gaming.
+    subsectors: [gaming, sports-leagues]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: ["711212", "713290"]
+    details:
+      definition: A combined facility in which a pari-mutuel racetrack, with grandstands, barns and track, operates alongside a gaming floor of slot machines or video lottery terminals authorized by state law.
+      classification: "NAICS 711212 (Racetracks) for racing operations; gaming components may classify under NAICS 713290 or 713210 depending on the operation."
+      typical_purpose: Sustain live racing while generating gaming revenue that, in many states, supports racing purses and breeding programs.
+      economic_function: Links agricultural racing industries with gaming tax revenue and regional employment.
+      ownership_models: ["Gaming companies owning racetrack properties", "Racing associations and family-owned tracks", "State-authorized partnerships"]
+      management_models: ["Separate racing and gaming management under one license holder", "Oversight by both racing and gaming regulators", "Contracted simulcast and wagering services"]
+      typical_operations: ["Live race days and simulcast wagering", "Slot or video lottery terminal operations", "Barn area and animal welfare operations", "Food service for grandstands and gaming floor"]
+      major_building_systems: [hvac, electrical-distribution, lighting-and-controls, backup-power, potable-water-systems, fire-detection-alarm, video-surveillance-systems]
+      common_technologies: [casino-management-systems, point-of-sale, payment-processing, broadcast-production-systems, loyalty-platforms]
+      resource_requirements: ["Track surface maintenance water and equipment", "Sports lighting for evening racing", "Barn and veterinary facilities"]
+      workforce_categories: ["Mutuel clerks and gaming staff", "Track maintenance and grounds crews", "Stable and animal care workers", "Security officers"]
+      supply_chain_categories: ["Gaming devices and terminals", "Totalisator system providers", "Feed, bedding and veterinary supplies", "Simulcast signal providers"]
+      sustainability_considerations: ["Manure and stable waste management", "Water management on track surfaces", "Efficient sports lighting"]
+      accessibility_considerations: ["Accessible grandstand seating and wagering windows", "Accessible gaming floor positions", "Accessible parking and routes across large sites"]
+      general_safety_considerations: ["Animal and rider safety programs", "Grandstand egress and crowd management", "Severe weather and heat protocols for racing"]
+      cybersecurity_governance: ["Integrity of totalisator and wagering systems", "Separation of gaming and racing networks", "Protection of wagering account data"]
+      business_continuity: ["Race cancellation procedures for weather or track conditions", "Simulcast backup arrangements", "Gaming system outage procedures"]
+      regulatory_considerations: [bank-secrecy-act-casinos, ada-title-iii, nfpa-101, osh-act-general-duty, pci-dss]
+      related_research_topics: ["Cross-subsidy between gaming and racing", "Racing integrity and animal welfare regulation", "Pari-mutuel market trends"]
+      viewer_profile: stadium
+    sources: [census-naics, aga-gaming, fincen]
+    related: ["OPERATES_IN subsector:gaming", "OPERATES_IN subsector:sports-leagues", "RELATED_TO archetype:pari-mutuel-racetrack", "USES process:gaming-regulatory-reporting"]
+    last_verified: "2026-12-19"
+
+  - slug: pari-mutuel-racetrack
+    name: Pari-Mutuel Racetrack
+    category: Gaming
+    summary: A racetrack where spectators bet on horse races through pooled wagering, with winnings shared among winning bettors after the track's deduction.
+    subsectors: [gaming, sports-leagues]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: ["711212"]
+    details:
+      definition: A racing facility with a track, grandstand, paddock, barns and wagering areas, where bets are placed into pools managed by a totalisator system and payouts are determined by the pool after takeout.
+      classification: "NAICS 711212 (Racetracks); off-track betting parlors classify under NAICS 713290 (Other Gambling Industries)."
+      typical_purpose: Conduct live thoroughbred, harness or quarter horse racing and accept on-track and simulcast pari-mutuel wagers.
+      economic_function: Generates wagering handle that funds purses, track operations and state revenue, supporting breeding, training and agricultural employment.
+      ownership_models: ["Racing associations and corporations", "Gaming companies", "Nonprofit or state fair-affiliated tracks"]
+      management_models: ["Racing secretary and stewards managing race conditions and rules", "Mutuel department running wagering", "Oversight by a state racing commission"]
+      typical_operations: ["Race scheduling and entries", "Totalisator operation and odds display", "Simulcast import and export", "Track and barn maintenance"]
+      major_building_systems: [electrical-distribution, lighting-and-controls, potable-water-systems, plumbing-and-drainage, fire-detection-alarm, emergency-communication-systems, video-surveillance-systems]
+      common_technologies: [payment-processing, point-of-sale, broadcast-production-systems, digital-signage, network-infrastructure]
+      resource_requirements: ["Track surface water and grading equipment", "Barn housing, feed and veterinary space", "Broadband for simulcast signals"]
+      workforce_categories: ["Mutuel clerks", "Grounds and track maintenance crews", "Racing officials and stewards", "Animal care workers"]
+      supply_chain_categories: ["Totalisator and wagering technology providers", "Feed, bedding and farrier services", "Simulcast distributors"]
+      sustainability_considerations: ["Stormwater and manure management", "Water reuse for track and landscaping", "Grandstand energy efficiency"]
+      accessibility_considerations: ["Accessible grandstand and paddock viewing", "Accessible wagering windows and kiosks", "Accessible routes on large, uneven sites"]
+      general_safety_considerations: ["Equine and jockey safety programs, including the federal horseracing integrity and safety program for Thoroughbred racing", "Crowd management on major race days", "Heat and lightning protocols"]
+      cybersecurity_governance: ["Wagering system integrity and audit trails", "Advance deposit wagering account protection", "Vendor governance for totalisator providers"]
+      business_continuity: ["Race-day cancellation and refund procedures", "Totalisator backup systems", "Barn evacuation plans for fire or flooding"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, osh-act-general-duty, osha-emergency-action-plans, pci-dss]
+      related_research_topics: ["Pari-mutuel pool economics and takeout", "Equine safety and racing integrity", "Simulcast and advance deposit wagering"]
+      viewer_profile: stadium
+    sources: [census-naics, cisa-commercial-facilities, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:gaming", "OPERATES_IN subsector:sports-leagues", "RELATED_TO archetype:racino", "PROTECTED_BY safety:event-safety-planning", "RELATED_TO archetype:motorsports-speedway"]
+    last_verified: "2026-12-19"
+
+  - slug: distributed-gaming-location
+    name: Distributed Gaming Location
+    category: Gaming
+    summary: A bar, restaurant, truck stop or similar business licensed to host a small number of video gaming terminals connected to a state-monitored system.
+    subsectors: [gaming]
+    building_type: food-service
+    cbecs_activity: Food service
+    naics: ["713290"]
+    details:
+      definition: A non-casino establishment that hosts video gaming terminals or similar devices under a state licensing program, where devices are typically owned by licensed terminal operators and monitored through a central system.
+      classification: "Gaming activity falls under NAICS 713290 (Other Gambling Industries); the host business keeps its own primary classification, such as food service or fuel retail."
+      typical_purpose: Offer limited, regulated gaming as a secondary activity in a primary hospitality or retail business.
+      economic_function: Splits net terminal income among the host establishment, terminal operator, state and, in some programs, local governments.
+      ownership_models: ["Host establishments licensed by the state", "Licensed terminal operators owning and servicing devices", "Multi-unit hospitality or fuel retail chains"]
+      management_models: ["Host business staff supervising the gaming area", "Terminal operator handling device maintenance and cash collection", "Central monitoring by the state regulator or its vendor"]
+      typical_operations: ["Age verification and supervision of the gaming area", "Terminal cash collection and reconciliation", "Device maintenance by licensed technicians", "Responsible gaming signage"]
+      major_building_systems: [electrical-distribution, hvac, lighting-and-controls, fire-detection-alarm, video-surveillance-systems]
+      common_technologies: [point-of-sale, payment-processing, network-infrastructure, operational-technology]
+      resource_requirements: ["Dedicated network connectivity for central monitoring", "Designated, supervised gaming area", "Secure cash handling"]
+      workforce_categories: ["Bartenders and restaurant staff", "Terminal operator technicians and collectors", "Store and restaurant managers"]
+      supply_chain_categories: ["Licensed terminal manufacturers and operators", "Central monitoring system vendors", "Cash logistics"]
+      sustainability_considerations: ["Device energy use in small premises", "Equipment lifecycle and recycling through terminal operators", "Scheduling device displays and lighting to business hours"]
+      accessibility_considerations: ["Accessible routes to the gaming area", "Accessible seating at terminals where provided", "Accessible responsible gaming information and signage"]
+      general_safety_considerations: ["Cash handling and robbery prevention practices", "Responsible alcohol service near gaming", "Workplace violence prevention"]
+      cybersecurity_governance: ["Terminal network isolation from the host business network", "Third-party governance of terminal operators and monitoring vendors", "Protection of point-of-sale systems"]
+      business_continuity: ["Procedures when central monitoring connectivity is lost", "Reconciliation after device outages", "Terminal operator service-level arrangements for device repair"]
+      regulatory_considerations: [ada-title-iii, pci-dss, fda-food-code, international-fire-code]
+      related_research_topics: ["Convenience gaming and problem gambling prevalence", "Revenue sharing in distributed gaming programs", "Central monitoring system design"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, aga-gaming, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:gaming", "USES process:responsible-gaming-programs", "PROTECTED_BY control:network-segmentation", "RELATED_TO archetype:convenience-store"]
+    last_verified: "2026-12-19"
+
+  - slug: riverboat-casino
+    name: Riverboat Casino
+    category: Gaming
+    summary: A casino located on a vessel or barge on a river or lake, a format some states required when they first legalized casino gaming.
+    subsectors: [gaming]
+    building_type: entertainment-culture
+    cbecs_activity: null
+    naics: ["713210"]
+    details:
+      definition: A gaming facility aboard a self-propelled vessel or permanently moored barge on navigable water, typically connected to a land-based pavilion with parking, dining and hotel facilities.
+      classification: "NAICS 713210 (Casinos, except Casino Hotels), which includes floating casinos; vessels are outside CBECS building scope."
+      typical_purpose: Provide licensed casino gaming in states whose law confines casinos to riverboats or water-based sites.
+      economic_function: Supports gaming tax revenue and riverfront redevelopment; several states have since allowed moves to land-based or dockside structures.
+      ownership_models: ["Regional gaming companies", "Multi-jurisdictional operators", "Gaming REIT ownership with operating leases"]
+      management_models: ["Licensed operator under the state gaming commission", "Marine operations staff for vessel compliance", "Shared management with land-based pavilion and hotel"]
+      typical_operations: ["Gaming floor, cage and count operations", "Vessel or barge maintenance and inspection", "River level monitoring", "Pavilion food service and entertainment"]
+      major_building_systems: [electrical-distribution, backup-power, hvac, plumbing-and-drainage, fire-detection-alarm, fire-suppression-sprinklers, video-surveillance-systems]
+      common_technologies: [casino-management-systems, loyalty-platforms, point-of-sale, payment-processing, crm]
+      resource_requirements: ["Shore power and onboard generation", "Mooring and gangway infrastructure", "Flood-resistant landside utilities"]
+      workforce_categories: ["Gaming dealers and supervisors", "Marine and maintenance crews", "Cage and count staff", "Security officers"]
+      supply_chain_categories: ["Gaming equipment suppliers", "Marine maintenance contractors", "Food and beverage distributors"]
+      sustainability_considerations: ["Spill prevention and waterway protection", "Energy efficiency of onboard systems", "Shoreline stormwater management"]
+      accessibility_considerations: ["Accessible gangways and ramps that adapt to water level changes", "Accessible vertical access between decks", "Accessible landside facilities"]
+      general_safety_considerations: ["Marine safety requirements applicable to the vessel", "Flood and high-water closure thresholds", "Evacuation planning from a vessel environment"]
+      cybersecurity_governance: ["Gaming system protection under state technical standards", "Patron data governance", "Segmentation of vessel operational systems"]
+      business_continuity: ["Closure procedures for flooding or low water", "Relocation or land-based contingency arrangements", "Insurance for flood and marine risks"]
+      regulatory_considerations: [bank-secrecy-act-casinos, ada-title-iii, nfpa-101, pci-dss, state-breach-notification-laws]
+      related_research_topics: ["History of riverboat gaming legislation", "Flood risk to waterfront commercial facilities", "Land-based conversion of riverboat licenses"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, aga-gaming, fincen]
+    related: ["OPERATES_IN subsector:gaming", "GOVERNED_BY guidance:flood-preparedness", "RELATED_TO archetype:commercial-casino", "USES process:cage-and-cash-governance"]
+    last_verified: "2026-12-19"
+
+  # ---------------------------------------------------------------- Lodging
+  - slug: full-service-hotel
+    name: Full-Service Hotel
+    category: Lodging
+    summary: A hotel offering guest rooms plus restaurants, bars, room service, meeting space and a broad range of staffed guest services.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A lodging property, often mid- or high-rise, combining guest rooms with on-site food and beverage outlets, banquet and meeting rooms, fitness and sometimes spa facilities, and extensive front- and back-of-house staffing.
+      classification: "NAICS 721110 (Hotels, except Casino Hotels, and Motels); CBECS lodging."
+      typical_purpose: Serve business, leisure and group travelers who expect dining, meetings and personal service on site.
+      economic_function: Earns room, food and beverage, and meeting revenue; typically operated under a brand franchise or management agreement and held as a real estate investment.
+      ownership_models: ["Lodging REITs and institutional investors", "Private owners and family offices", "Brand-owned flagship properties"]
+      management_models: ["Brand management agreements", "Franchised properties run by third-party management companies", "Owner-operated independent hotels"]
+      typical_operations: ["Reservations, revenue management and distribution", "Front desk check-in and check-out", "Housekeeping and laundry", "Banquets, restaurants and room service", "Engineering and preventive maintenance"]
+      major_building_systems: [hvac, heating-plant, cooling-plant, elevators, potable-water-systems, fire-detection-alarm, fire-suppression-sprinklers, emergency-communication-systems, building-management-system]
+      common_technologies: [property-management-system, reservation-systems, point-of-sale, payment-processing, guest-wifi, crm, loyalty-platforms, cmms]
+      resource_requirements: ["Hot water and laundry capacity", "Commercial kitchen utilities", "Continuous HVAC for occupied rooms"]
+      workforce_categories: ["Lodging managers", "Hotel desk clerks", "Housekeeping cleaners", "Cooks and food service staff", "Maintenance workers and engineers"]
+      supply_chain_categories: ["Linen and laundry services", "Guest amenities and furnishings", "Food and beverage purveyors", "Brand-approved technology vendors"]
+      sustainability_considerations: ["Towel and linen reuse programs", "Guest room occupancy-based HVAC controls", "Water-efficient fixtures and laundry systems", "Benchmarking energy use with ENERGY STAR Portfolio Manager"]
+      accessibility_considerations: ["Required proportion of accessible guest rooms with mobility and communication features", "Accessible reservation practices", "Pool lifts and accessible meeting spaces"]
+      general_safety_considerations: ["Guest room smoke alarms and sprinklers, reflecting the federal Hotel and Motel Fire Safety Act for federal travel", "Kitchen fire suppression", "Emergency procedures for guests unfamiliar with the building", "Human trafficking awareness training"]
+      cybersecurity_governance: ["PCI DSS scope management across front desk, outlets and booking channels", "Guest network isolation from operational systems", "Governance of brand-mandated and third-party technology vendors", "Guest data privacy practices"]
+      business_continuity: ["Manual check-in and key issuance procedures", "Generator support for life safety and critical guest services", "Guest relocation agreements with nearby hotels"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, pci-dss, fda-food-code]
+      related_research_topics: ["Hotel revenue management and dynamic pricing", "Energy intensity of lodging buildings", "Franchise and management contract structures"]
+      viewer_profile: hotel-tower
+    sources: [census-naics, eia-cbecs, ahla, ada-gov]
+    related: ["OPERATES_IN subsector:lodging", "USES process:revenue-management", "USES process:housekeeping-operations", "USES process:franchise-brand-standards", "RELATED_TO archetype:conference-hotel"]
+    last_verified: "2026-12-19"
+
+  - slug: limited-service-hotel
+    name: Limited-Service Hotel
+    category: Lodging
+    summary: A hotel focused on clean, comfortable rooms with a lean staff and few amenities, often including a simple breakfast and a small fitness room.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A lodging property, typically low- to mid-rise with interior corridors, offering guest rooms and limited amenities without a full-service restaurant or extensive meeting space.
+      classification: "NAICS 721110 (Hotels, except Casino Hotels, and Motels); CBECS lodging."
+      typical_purpose: Provide efficient, predictable accommodations for budget- and value-conscious business and leisure travelers.
+      economic_function: Achieves operating efficiency with lean staffing and standardized prototypes, making it a common format for franchise development.
+      ownership_models: ["Franchisee owner groups", "Private equity and regional investors", "Small owner-operators"]
+      management_models: ["Franchise systems with brand standards", "Third-party management companies operating portfolios", "Owner-managed properties"]
+      typical_operations: ["Front desk with cross-trained staff", "Housekeeping and breakfast service", "Channel distribution through online travel agencies and brand sites", "Routine maintenance by small engineering teams"]
+      major_building_systems: [hvac, potable-water-systems, elevators, fire-detection-alarm, fire-suppression-sprinklers, lighting-and-controls, access-control-systems]
+      common_technologies: [property-management-system, reservation-systems, payment-processing, guest-wifi, loyalty-platforms, cmms]
+      resource_requirements: ["Packaged terminal or variable refrigerant flow room HVAC", "Hot water for guest rooms and laundry", "Reliable internet for guests and reservations"]
+      workforce_categories: ["General managers", "Hotel desk clerks", "Housekeeping cleaners", "Maintenance workers"]
+      supply_chain_categories: ["Brand-specified furniture, fixtures and equipment", "Breakfast food supplies", "Linen and laundry services"]
+      sustainability_considerations: ["Room HVAC setback when unoccupied", "LED lighting and efficient laundry", "Low-flow fixtures"]
+      accessibility_considerations: ["Accessible guest rooms with roll-in showers or tubs", "Accessible breakfast area and routes", "Communication features for guests who are deaf or hard of hearing"]
+      general_safety_considerations: ["Smoke alarms and sprinklers in guest rooms", "Electronic lock and key control practices", "Slip and fall prevention in pool and breakfast areas"]
+      cybersecurity_governance: ["Protecting cardholder data with lean IT staff through managed services", "Securing franchise-connected systems", "Guest Wi-Fi isolation"]
+      business_continuity: ["Offline check-in and key encoding procedures", "Brand support for reservation system outages", "Vendor arrangements for emergency repairs"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, pci-dss]
+      related_research_topics: ["Hotel prototype design and construction cost", "Franchise economics", "Labor productivity in lodging"]
+      viewer_profile: midrise
+    sources: [census-naics, eia-cbecs, ahla]
+    related: ["OPERATES_IN subsector:lodging", "USES process:franchise-brand-standards", "USES process:guest-check-in-out", "RELATED_TO archetype:extended-stay-hotel"]
+    last_verified: "2026-12-19"
+
+  - slug: motel
+    name: Motel
+    category: Lodging
+    summary: A low-rise roadside lodging property where rooms usually open directly onto exterior walkways and parking.
+    subsectors: [lodging]
+    building_type: motel-inn
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A one- or two-story lodging property with exterior-corridor guest rooms, surface parking adjacent to rooms and minimal common amenities.
+      classification: "NAICS 721110 (Hotels, except Casino Hotels, and Motels); CBECS lodging."
+      typical_purpose: Provide convenient, affordable overnight stays for motorists and budget travelers.
+      economic_function: Low-cost lodging often owned by small businesses and families, serving highway corridors and smaller communities.
+      ownership_models: ["Family and small-business owners", "Economy brand franchisees", "Independent operators"]
+      management_models: ["Owner-operators living on or near site", "Economy franchise systems", "Small regional management companies"]
+      typical_operations: ["Front office registration", "Daily housekeeping", "Basic maintenance and grounds care", "Online travel agency distribution"]
+      major_building_systems: [hvac, potable-water-systems, electrical-distribution, fire-detection-alarm, lighting-and-controls, roofing-systems]
+      common_technologies: [property-management-system, payment-processing, guest-wifi, reservation-systems]
+      resource_requirements: ["Individual room heating and cooling units", "Water heating for guest rooms", "Exterior lighting"]
+      workforce_categories: ["Owner-managers", "Desk clerks", "Housekeeping cleaners", "Maintenance workers"]
+      supply_chain_categories: ["Linen and amenities", "Replacement room HVAC units", "Local repair contractors"]
+      sustainability_considerations: ["Replacing aging room units with efficient heat pumps", "Exterior LED lighting", "Water-efficient fixtures"]
+      accessibility_considerations: ["Accessible ground-floor rooms and parking", "Accessible routes from parking to office", "Visual alarm and notification devices"]
+      general_safety_considerations: ["Smoke alarms in each room", "Exterior lighting and walkway maintenance", "Carbon monoxide safety for fuel-burning equipment"]
+      cybersecurity_governance: ["Payment terminal security and vendor support", "Basic password and update practices on property systems", "Guest Wi-Fi separation"]
+      business_continuity: ["Paper registration fallback", "Arrangements for room unit replacement", "Severe weather procedures"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, pci-dss]
+      related_research_topics: ["Small-business lodging ownership", "Conversion of motels to housing", "Highway corridor tourism"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, eia-cbecs, ahla]
+    related: ["OPERATES_IN subsector:lodging", "RELATED_TO archetype:limited-service-hotel", "USES process:guest-check-in-out", "PROTECTED_BY safety:fire-prevention-program"]
+    last_verified: "2026-12-19"
+
+  - slug: resort-hotel
+    name: Resort Hotel
+    category: Lodging
+    summary: A destination hotel set on extensive grounds with recreation such as pools, golf, beaches, spas or skiing, designed for longer leisure stays.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A lodging property where on-site recreation and amenities are a primary reason for the stay, often spread across a campus of guest buildings, restaurants, pools and recreation facilities.
+      classification: "NAICS 721110; resorts with gaming classify as NAICS 721120 (Casino Hotels)."
+      typical_purpose: Provide multi-night leisure, group incentive and wedding stays with integrated recreation.
+      economic_function: Drives tourism spending and seasonal employment; revenue mixes rooms, food and beverage, spa, recreation and resort fees.
+      ownership_models: ["Lodging REITs and private equity", "Brand-owned destination properties", "Mixed ownership with residential or timeshare components"]
+      management_models: ["Luxury and upper-upscale brand management", "Independent resort operators", "Outsourced golf, spa or marina operators"]
+      typical_operations: ["Recreation programming and activity scheduling", "Pool, beach and spa operations", "Event and wedding services", "Grounds and landscape management"]
+      major_building_systems: [hvac, cooling-plant, potable-water-systems, water-reuse-systems, electrical-distribution, backup-power, fire-detection-alarm, emergency-communication-systems]
+      common_technologies: [property-management-system, reservation-systems, point-of-sale, crm, loyalty-platforms, guest-wifi, cmms]
+      resource_requirements: ["Irrigation and landscape water", "Pool heating and filtration", "Transportation for guests across the property"]
+      workforce_categories: ["Lodging managers", "Recreation and spa staff", "Lifeguards", "Grounds and maintenance workers", "Food service workers"]
+      supply_chain_categories: ["Food and beverage purveyors", "Recreation equipment", "Landscaping and pool chemicals", "Seasonal labor"]
+      sustainability_considerations: ["Water reuse for irrigation", "Protection of coastal or mountain ecosystems", "Onsite renewable energy"]
+      accessibility_considerations: ["Accessible routes across campus grounds", "Accessible recreation, including pool lifts and beach access", "Accessible transportation between buildings"]
+      general_safety_considerations: ["Aquatic safety at pools and beaches", "Hurricane, wildfire or winter storm planning depending on location", "Medical response for remote locations"]
+      cybersecurity_governance: ["Securing distributed point-of-sale across outlets and activities", "Guest data and preference governance", "Vendor management for recreation concessionaires"]
+      business_continuity: ["Guest evacuation and shelter-in-place plans for natural hazards", "Backup power and water storage", "Seasonal reopening and recovery planning"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, pci-dss, fda-food-code]
+      related_research_topics: ["Climate risk to coastal and mountain resorts", "Tourism economics and seasonality", "Resort fee transparency"]
+      viewer_profile: resort
+    sources: [census-naics, ahla, eia-cbecs]
+    related: ["OPERATES_IN subsector:lodging", "PROTECTED_BY safety:aquatic-safety", "GOVERNED_BY guidance:severe-weather-planning", "RELATED_TO archetype:timeshare-resort", "GOVERNED_BY guidance:climate-adaptation"]
+    last_verified: "2026-12-19"
+
+  - slug: extended-stay-hotel
+    name: Extended-Stay Hotel
+    category: Lodging
+    summary: A hotel designed for stays of a week or longer, with suites that include kitchens and services such as on-site laundry.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A lodging property with studio or suite units containing kitchenettes or full kitchens, priced and serviced for longer stays, with reduced housekeeping frequency.
+      classification: "NAICS 721110; CBECS lodging."
+      typical_purpose: Accommodate project workers, relocating employees, medical travelers and others needing temporary housing.
+      economic_function: Delivers stable occupancy and lower operating costs per occupied room through reduced turnover and leaner services.
+      ownership_models: ["Brand-owned extended-stay chains", "Franchisees", "Institutional real estate investors"]
+      management_models: ["Franchised or brand-managed", "Lean on-site teams with centralized support", "Corporate housing partnerships for long-term placements"]
+      typical_operations: ["Weekly or periodic housekeeping", "Guest laundry and pantry services", "Long-stay billing and corporate accounts", "In-suite appliance maintenance"]
+      major_building_systems: [hvac, potable-water-systems, plumbing-and-drainage, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, elevators]
+      common_technologies: [property-management-system, reservation-systems, payment-processing, guest-wifi, cmms]
+      resource_requirements: ["In-suite kitchen electrical capacity", "Guest laundry utilities", "Durable furnishings for long stays"]
+      workforce_categories: ["General managers", "Desk clerks", "Housekeeping cleaners", "Maintenance workers"]
+      supply_chain_categories: ["Kitchen appliances and housewares", "Linen and laundry supplies", "Corporate housing intermediaries"]
+      sustainability_considerations: ["Efficient in-suite appliances", "Reduced linen changes", "Recycling access for long-stay guests"]
+      accessibility_considerations: ["Accessible kitchens with reachable controls and work surfaces", "Accessible laundry facilities", "Accessible suites dispersed across unit types"]
+      general_safety_considerations: ["Cooking fire prevention in guest suites", "Guest welfare checks for long stays", "Carbon monoxide and appliance safety"]
+      cybersecurity_governance: ["Protection of corporate account and long-stay billing data", "Payment security for recurring charges", "Guest network separation"]
+      business_continuity: ["Continuity for guests relying on the property as temporary housing", "Vendor support for appliance failures", "Manual billing procedures"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, pci-dss]
+      related_research_topics: ["Extended-stay demand drivers", "Hotel-to-housing conversions", "Long-stay guest tenancy considerations under state law"]
+      viewer_profile: midrise
+    sources: [census-naics, ahla, eia-cbecs]
+    related: ["OPERATES_IN subsector:lodging", "RELATED_TO archetype:limited-service-hotel", "PROTECTED_BY safety:fire-prevention-program", "USES process:hotel-reservations"]
+    last_verified: "2026-12-19"
+
+  - slug: boutique-hotel
+    name: Boutique Hotel
+    category: Lodging
+    summary: A smaller, design-led hotel with a distinctive character, often in a renovated historic building or urban neighborhood.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: An independent or soft-branded lodging property with relatively few rooms, individualized design and personalized service, frequently featuring a signature restaurant or bar open to the public.
+      classification: "NAICS 721110; CBECS lodging. Boutique is a market positioning term, not a statistical category."
+      typical_purpose: Offer experiential stays reflecting local culture and design for leisure and business travelers.
+      economic_function: Commands rate premiums through differentiation and supports neighborhood revitalization through adaptive reuse.
+      ownership_models: ["Independent owners and developers", "Boutique hotel groups", "Soft-brand collection affiliates"]
+      management_models: ["Independent management companies", "Soft-brand affiliations providing distribution while retaining identity", "Owner-operated"]
+      typical_operations: ["Personalized guest services and concierge", "Restaurant and bar operations serving locals and guests", "Event and private dining", "Design-intensive housekeeping and maintenance"]
+      major_building_systems: [building-envelope, hvac, elevators, potable-water-systems, fire-detection-alarm, fire-suppression-sprinklers, lighting-and-controls]
+      common_technologies: [property-management-system, reservation-systems, crm, point-of-sale, guest-wifi, payment-processing]
+      resource_requirements: ["Systems adapted to historic or converted structures", "Kitchen and bar utilities", "Strong digital marketing and distribution"]
+      workforce_categories: ["Lodging managers", "Concierge and front desk staff", "Bartenders and chefs", "Housekeeping cleaners"]
+      supply_chain_categories: ["Local food and beverage producers", "Custom furnishings and art", "Third-party distribution channels"]
+      sustainability_considerations: ["Embodied carbon savings from adaptive reuse", "Locally sourced amenities", "Efficient retrofits within historic constraints"]
+      accessibility_considerations: ["Providing accessible rooms and routes in historic buildings", "Accessible restaurant and bar seating", "Communicating accessibility features accurately in reservations"]
+      general_safety_considerations: ["Fire protection retrofits in older buildings", "Egress planning in irregular floor plans", "Alcohol service practices"]
+      cybersecurity_governance: ["Guest data protection with small IT teams", "Vendor management for cloud property systems", "Payment security across hotel and restaurant"]
+      business_continuity: ["Cloud-system outage procedures", "Relationships with nearby properties for relocation", "Contractor arrangements for specialty systems"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, pci-dss, fda-food-code]
+      related_research_topics: ["Adaptive reuse and historic preservation", "Soft-brand distribution economics", "Experiential travel demand"]
+      viewer_profile: midrise
+    sources: [census-naics, ahla, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:lodging", "USES process:renovation-and-repositioning", "USES process:food-and-beverage-operations", "RELATED_TO archetype:bed-and-breakfast-inn"]
+    last_verified: "2026-12-19"
+
+  - slug: conference-hotel
+    name: Conference Hotel
+    category: Lodging
+    summary: A hotel built around large ballrooms and meeting rooms, designed to host conventions, conferences and group events alongside guest rooms.
+    subsectors: [lodging, public-assembly]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A full-service lodging property with substantial dedicated meeting and event space, banquet kitchens and audiovisual infrastructure, frequently adjacent to or connected with a convention center.
+      classification: "NAICS 721110; CBECS lodging. Large event spaces also function as public assembly occupancies under building and fire codes."
+      typical_purpose: House and host group business, association conventions and social events in one property.
+      economic_function: Relies on group sales booked years ahead; headquarters hotels are often supported by public-private partnerships to strengthen convention districts.
+      ownership_models: ["Institutional and REIT ownership", "Public or quasi-public ownership of convention headquarters hotels", "Joint ventures with brands"]
+      management_models: ["Brand management agreements", "Group sales and convention services teams", "Coordination with convention and visitors bureaus"]
+      typical_operations: ["Group sales and contract management", "Banquet event orders and room setups", "Audiovisual and event technology services", "High-volume check-in for group arrivals"]
+      major_building_systems: [hvac, air-handling-units, elevators, escalators-moving-walkways, fire-detection-alarm, smoke-control, emergency-communication-systems, emergency-lighting-egress, building-management-system]
+      common_technologies: [property-management-system, reservation-systems, crm, point-of-sale, guest-wifi, digital-signage, payment-processing]
+      resource_requirements: ["Banquet kitchen and storage capacity", "High-density wireless and event power", "Loading docks for exhibits and events"]
+      workforce_categories: ["Event planners and convention services managers", "Banquet servers and culinary staff", "Audio-video technicians", "Housekeeping cleaners"]
+      supply_chain_categories: ["Banquet food purveyors", "Event rental and audiovisual vendors", "Exhibition decorators and contractors"]
+      sustainability_considerations: ["Event food waste reduction and donation programs", "Ventilation scheduling for event spaces", "Sustainable event standards for planners"]
+      accessibility_considerations: ["Accessible meeting room seating and stages", "Assistive listening in ballrooms", "Accessible group registration and signage"]
+      general_safety_considerations: ["Occupant load management for ballroom setups", "Crowd flow during session breaks", "Kitchen and event fire safety"]
+      cybersecurity_governance: ["Protection of group attendee data shared by planners", "Event network management and isolation", "Business email compromise awareness for group contracts and deposits"]
+      business_continuity: ["Group relocation and force majeure procedures", "Backup audiovisual and power for major events", "Coordination with convention center partners"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, pci-dss, fda-food-code]
+      related_research_topics: ["Convention headquarters hotel finance", "Meeting industry demand cycles", "Event-space ventilation"]
+      viewer_profile: hotel-tower
+    sources: [census-naics, ahla, ada-gov]
+    related: ["OPERATES_IN subsector:lodging", "OPERATES_IN subsector:public-assembly", "USES process:group-sales-and-events", "RELATED_TO archetype:convention-center", "PROTECTED_BY safety:occupant-load-management"]
+    last_verified: "2026-12-19"
+
+  - slug: airport-hotel
+    name: Airport Hotel
+    category: Lodging
+    summary: A hotel located at or near an airport that serves travelers with flight connections, delays and early departures, often with shuttle service.
+    subsectors: [lodging]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["721110"]
+    details:
+      definition: A lodging property on or adjacent to airport property, oriented to short stays, crew contracts and distressed passengers, with round-the-clock operations and ground transportation links.
+      classification: "NAICS 721110; CBECS lodging. Interdependent with the Transportation Systems sector."
+      typical_purpose: Provide convenient overnight and day-use lodging for air travelers and airline crews.
+      economic_function: Demand tracks air traffic and airline disruptions; airline crew and distressed-passenger contracts are important revenue sources.
+      ownership_models: ["Institutional and REIT investors", "Airport authority ground leases with private developers", "Franchisees"]
+      management_models: ["Brand management or franchise", "Contract relationships with airlines", "Shuttle operations in house or contracted"]
+      typical_operations: ["24-hour front desk and late arrivals", "Airline crew block management", "Shuttle dispatch", "Short-stay and day-use room turnover"]
+      major_building_systems: [building-envelope, hvac, elevators, fire-detection-alarm, fire-suppression-sprinklers, backup-power, emergency-communication-systems]
+      common_technologies: [property-management-system, reservation-systems, guest-wifi, payment-processing, digital-signage, crm]
+      resource_requirements: ["Sound attenuation against aircraft noise", "Continuous operations staffing", "Ground transportation fleet"]
+      workforce_categories: ["Desk clerks working overnight shifts", "Shuttle drivers", "Housekeeping cleaners", "Lodging managers"]
+      supply_chain_categories: ["Shuttle vehicles and fuel", "Linen and amenities", "Airline and travel intermediaries"]
+      sustainability_considerations: ["Electrified shuttle fleets", "High-performance glazing for noise and energy", "Efficient continuous-operation lighting"]
+      accessibility_considerations: ["Accessible shuttle vehicles", "Accessible rooms and routes for travelers with mobility devices", "Accessible flight information displays"]
+      general_safety_considerations: ["Height and lighting restrictions near airfields under aviation rules", "Shuttle and driver safety", "Fatigue management for overnight staff"]
+      cybersecurity_governance: ["Protection of crew and corporate contract data", "Guest network isolation", "Payment security in high-volume short stays"]
+      business_continuity: ["Surge procedures for mass flight cancellations", "Coordination with airport operations during emergencies", "Backup power for continuous operation"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, pci-dss]
+      related_research_topics: ["Lodging demand interdependence with aviation", "Irregular operations and passenger accommodation", "Aircraft noise mitigation in buildings"]
+      viewer_profile: hotel-tower
+    sources: [census-naics, ahla, bts]
+    related: ["OPERATES_IN subsector:lodging", "RELATED_TO sector:transportation-systems", "USES process:guest-check-in-out", "RELATED_TO archetype:full-service-hotel"]
+    last_verified: "2026-12-19"
+
+  - slug: hostel
+    name: Hostel
+    category: Lodging
+    summary: A budget lodging property that rents beds in shared dormitory rooms, along with some private rooms, communal kitchens and social spaces.
+    subsectors: [lodging]
+    building_type: motel-inn
+    cbecs_activity: Lodging
+    naics: ["721199"]
+    details:
+      definition: A lodging establishment offering per-bed rentals in shared rooms, communal bathrooms, kitchens and lounges, often in converted urban buildings.
+      classification: "NAICS 721199 (All Other Traveler Accommodation), which includes hostels; CBECS lodging."
+      typical_purpose: Provide low-cost, social accommodation for students, backpackers and budget travelers.
+      economic_function: Maximizes revenue per square foot through bed-based pricing and lean staffing.
+      ownership_models: ["Independent operators", "Nonprofit hostel associations", "Hostel brands and small chains"]
+      management_models: ["Owner-managed", "Small brand management teams", "Volunteer or work-exchange staffing in some nonprofits"]
+      typical_operations: ["Bed assignment and check-in", "Shared space cleaning", "Locker and luggage storage", "Social programming and tours"]
+      major_building_systems: [hvac, potable-water-systems, plumbing-and-drainage, fire-detection-alarm, fire-suppression-sprinklers, access-control-systems]
+      common_technologies: [property-management-system, reservation-systems, payment-processing, guest-wifi]
+      resource_requirements: ["High-capacity shared bathrooms", "Communal kitchen utilities", "Secure storage for guest belongings"]
+      workforce_categories: ["Front desk staff", "Housekeeping cleaners", "Hostel managers"]
+      supply_chain_categories: ["Bunk beds and linens", "Lockers", "Cleaning supplies"]
+      sustainability_considerations: ["Low per-guest energy and water use", "Shared kitchen food waste programs", "Reuse of existing buildings"]
+      accessibility_considerations: ["Accessible bunk-free sleeping options", "Accessible shared bathrooms and kitchens", "Accessible routes in converted buildings"]
+      general_safety_considerations: ["Fire safety in sleeping rooms with multiple occupants", "Guest key and room access control", "Communal kitchen fire prevention"]
+      cybersecurity_governance: ["Guest identity document handling and retention", "Payment data security", "Shared-network safeguards"]
+      business_continuity: ["Manual bed allocation during system outages", "Relationships with nearby lodging for overflow", "Communication plans for guests without local phone service"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, pci-dss]
+      related_research_topics: ["Youth and budget travel trends", "Fire safety in shared sleeping accommodations", "Urban building reuse"]
+      viewer_profile: midrise
+    sources: [census-naics, eia-cbecs, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:lodging", "PROTECTED_BY safety:fire-alarm-response", "RELATED_TO archetype:bed-and-breakfast-inn", "GOVERNED_BY guidance:guest-and-customer-privacy"]
+    last_verified: "2026-12-19"
+
+  - slug: bed-and-breakfast-inn
+    name: Bed-and-Breakfast Inn
+    category: Lodging
+    summary: A small lodging business, often in a converted house, offering a few guest rooms and breakfast, typically run by resident owners.
+    subsectors: [lodging]
+    building_type: motel-inn
+    cbecs_activity: Lodging
+    naics: ["721191"]
+    details:
+      definition: A small-scale lodging establishment, usually in a residential-style or historic building, providing a limited number of guest rooms and breakfast prepared on site.
+      classification: "NAICS 721191 (Bed-and-Breakfast Inns); CBECS lodging where the building meets the commercial building definition."
+      typical_purpose: Provide personal, home-like accommodations in tourist towns, rural areas and historic districts.
+      economic_function: Supports small-business ownership and local tourism, often in places without large hotels.
+      ownership_models: ["Owner-occupants", "Small family businesses", "Inn collections"]
+      management_models: ["Resident innkeepers", "Small staff supplementing owners", "Booking through online platforms and inn associations"]
+      typical_operations: ["Reservations and guest communication", "Breakfast preparation", "Room cleaning and laundry", "Local hospitality and recommendations"]
+      major_building_systems: [hvac, heating-plant, potable-water-systems, plumbing-and-drainage, fire-detection-alarm, emergency-lighting-egress]
+      common_technologies: [reservation-systems, payment-processing, guest-wifi, property-management-system]
+      resource_requirements: ["Residential-scale kitchen meeting local food rules", "Water heating for guest bathrooms", "Parking"]
+      workforce_categories: ["Innkeepers", "Housekeeping cleaners", "Cooks"]
+      supply_chain_categories: ["Local food producers", "Linen and amenities", "Online booking platforms"]
+      sustainability_considerations: ["Efficient heating in older homes", "Local food sourcing", "Water-efficient fixtures"]
+      accessibility_considerations: ["ADA Title III applies to lodging, with a limited exception for very small owner-occupied establishments", "Accessible ground-floor rooms where feasible", "Clear disclosure of accessibility features"]
+      general_safety_considerations: ["Smoke and carbon monoxide alarms in guest rooms", "Egress from upper floors in converted houses", "Food safety for breakfast service"]
+      cybersecurity_governance: ["Account security for booking platforms and email", "Payment security", "Guest data minimization"]
+      business_continuity: ["Owner absence and illness planning", "Booking platform outage procedures", "Seasonal cash flow planning"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, fda-food-code, pci-dss]
+      related_research_topics: ["Small lodging businesses and rural tourism", "Historic house conversion", "Competition with short-term rentals"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, ada-gov, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:lodging", "PROTECTED_BY safety:food-safety-management", "RELATED_TO archetype:vacation-rental-property", "RELATED_TO archetype:boutique-hotel"]
+    last_verified: "2026-12-19"
+
+  - slug: vacation-rental-property
+    name: Vacation Rental Property
+    category: Lodging
+    summary: A house, condominium or apartment rented to travelers for short stays, typically booked through online platforms and managed remotely.
+    subsectors: [lodging]
+    building_type: motel-inn
+    cbecs_activity: null
+    naics: ["721199"]
+    details:
+      definition: A residential dwelling used for transient guest stays, with self-service check-in and cleaning between stays, managed by owners or professional rental managers.
+      classification: "Often classified under NAICS 721199 (All Other Traveler Accommodation) when operated as a business; residential buildings are outside CBECS scope."
+      typical_purpose: Offer travelers home-style space, kitchens and multi-bedroom layouts for families and groups.
+      economic_function: Provides income to property owners and managers; local governments regulate it through permits, zoning and occupancy taxes.
+      ownership_models: ["Individual homeowners", "Professional short-term rental investors", "Vacation rental management companies"]
+      management_models: ["Owner self-management via online platforms", "Professional property managers", "Hybrid models with local cleaning and maintenance contractors"]
+      typical_operations: ["Listing and dynamic pricing", "Remote check-in with smart locks", "Turnover cleaning and inspection", "Guest communication and issue resolution"]
+      major_building_systems: [hvac, potable-water-systems, plumbing-and-drainage, electrical-distribution, fire-detection-alarm]
+      common_technologies: [reservation-systems, payment-processing, iot-platforms, guest-wifi, crm]
+      resource_requirements: ["Reliable internet for guests and connected devices", "Local cleaning and maintenance capacity", "Insurance appropriate to commercial use"]
+      workforce_categories: ["Property managers", "Housekeeping cleaners", "Maintenance workers"]
+      supply_chain_categories: ["Booking platforms", "Cleaning and linen services", "Smart lock and device vendors"]
+      sustainability_considerations: ["Smart thermostats for vacant periods", "Guest guidance on energy and water use", "Neighborhood waste management"]
+      accessibility_considerations: ["Clear, accurate description of accessibility features in listings", "Step-free entry where possible", "Platform accessibility filters"]
+      general_safety_considerations: ["Smoke and carbon monoxide alarms", "Posted emergency information and exits", "Pool and hot tub safety where present"]
+      cybersecurity_governance: ["Securing smart locks and connected devices and resetting codes between guests", "Platform account protection with multifactor authentication", "Guest privacy regarding cameras and devices under platform rules and local law"]
+      business_continuity: ["Backup physical key procedures", "Emergency contact availability", "Cancellation handling for weather or utility failures"]
+      regulatory_considerations: [state-breach-notification-laws, ftc-act-section-5, nfpa-101]
+      related_research_topics: ["Short-term rental regulation and housing markets", "Platform economy in lodging", "IoT security in residential rentals"]
+      viewer_profile: lowrise-box
+    sources: [census-naics, ftc-data-security, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:lodging", "RELATED_TO archetype:bed-and-breakfast-inn", "PROTECTED_BY control:secure-configuration", "GOVERNED_BY guidance:guest-and-customer-privacy"]
+    last_verified: "2026-12-19"
+
+  - slug: timeshare-resort
+    name: Timeshare Resort
+    category: Lodging
+    summary: A resort whose units are sold as shared ownership or points, giving owners rights to use accommodations for set periods each year.
+    subsectors: [lodging, real-estate]
+    building_type: hotel
+    cbecs_activity: Lodging
+    naics: ["7211", "5313"]
+    details:
+      definition: A lodging property in which fractional use rights, deeded weeks or vacation club points are sold to owners, with units operated like a resort and maintained through owner association fees.
+      classification: "Accommodation operations fall within NAICS 7211 (Traveler Accommodation); sales and exchange activities relate to NAICS 5313 (Activities Related to Real Estate)."
+      typical_purpose: Provide recurring vacation accommodations to owners and members, with rentals to the public for unused inventory.
+      economic_function: Combines real estate sales, financing, management fees and rentals; owner associations fund maintenance and reserves.
+      ownership_models: ["Owner associations holding common elements", "Timeshare developers and vacation ownership companies", "Points-based vacation clubs"]
+      management_models: ["Developer-affiliated management companies under contract to associations", "Exchange networks enabling owner trades", "Independent resort management"]
+      typical_operations: ["Owner reservation and points management", "Unit turnover and housekeeping", "Sales presentations and contracts", "Association budgeting and reserve planning"]
+      major_building_systems: [hvac, potable-water-systems, elevators, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, roofing-systems]
+      common_technologies: [property-management-system, reservation-systems, crm, payment-processing, erp]
+      resource_requirements: ["Condominium-style units with kitchens", "Recreation amenities", "Long-term capital reserves"]
+      workforce_categories: ["Resort managers", "Sales staff", "Housekeeping cleaners", "Maintenance workers"]
+      supply_chain_categories: ["Furniture refresh cycles", "Housekeeping supplies", "Exchange and financing partners"]
+      sustainability_considerations: ["Capital planning for efficient system replacement", "Water conservation in kitchen-equipped units", "Owner engagement on sustainability"]
+      accessibility_considerations: ["Accessible units across ownership inventory", "Accessible amenities and common areas", "Accessible reservation channels"]
+      general_safety_considerations: ["Cooking safety in units with kitchens", "Pool and recreation safety", "Natural hazard planning for resort locations"]
+      cybersecurity_governance: ["Protecting owner financial and contract records", "Consumer protection in marketing and data use", "Payment and financing data security"]
+      business_continuity: ["Owner communication during closures", "Reserve funding for storm or disaster repairs", "Reservation system outage procedures"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, ftc-act-section-5, state-breach-notification-laws, pci-dss]
+      related_research_topics: ["Vacation ownership economics", "Consumer protection in timeshare sales", "Association governance and reserve adequacy"]
+      viewer_profile: resort
+    sources: [census-naics, ftc, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:lodging", "OPERATES_IN subsector:real-estate", "RELATED_TO archetype:resort-hotel", "USES process:capital-planning"]
+    last_verified: "2026-12-19"
+
+  # ---------------------------------------------------------------- Outdoor Events
+  - slug: music-festival-site
+    name: Music Festival Site
+    category: Outdoor Events
+    summary: A large outdoor site temporarily built out with stages, vendors, camping and utilities for a multi-day music festival.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113"]
+    details:
+      definition: An open-air site, such as a park, farm or fairground, where an event producer installs temporary stages, fencing, power, sanitation, medical, vendor and sometimes camping infrastructure for a multi-stage music event.
+      classification: "Event producers fall under NAICS 7113 (Promoters of Performing Arts, Sports and Similar Events); outdoor temporary sites are outside CBECS scope."
+      typical_purpose: Present multiple artists across stages over one or more days to large ticketed audiences.
+      economic_function: Generates ticket, sponsorship, vendor and media revenue and significant short-term local tourism spending.
+      ownership_models: ["Event promoters leasing public or private land", "Festival producers owning dedicated sites", "Municipal partnerships for park-based festivals"]
+      management_models: ["Promoter-led production with contracted site operations", "Unified event command with public safety agencies", "Specialist contractors for staging, power and sanitation"]
+      typical_operations: ["Site build, show days and teardown", "Ticketing, wristband scanning and entry flow", "Vendor and concession management", "Medical, welfare and lost-person services"]
+      major_building_systems: [electrical-distribution, backup-power, potable-water-systems, plumbing-and-drainage, emergency-communication-systems, lighting-and-controls]
+      common_technologies: [ticketing-platforms, payment-processing, point-of-sale, digital-signage, network-infrastructure, cloud-infrastructure]
+      resource_requirements: ["Temporary generators or grid tie-ins", "Potable water distribution and sanitation units", "Transportation and parking plans"]
+      workforce_categories: ["Event planners and production managers", "Stagehands and riggers", "Crowd management staff", "Medical and welfare teams", "Concession workers"]
+      supply_chain_categories: ["Staging, rigging and sound rental", "Generator and fuel suppliers", "Portable sanitation", "Fencing and temporary structures"]
+      sustainability_considerations: ["Waste diversion and reusable cup schemes", "Lower-carbon temporary power and battery hybrids", "Site restoration after the event"]
+      accessibility_considerations: ["Accessible viewing platforms", "Accessible camping, toilets and pathways on uneven terrain", "Accessible shuttle and drop-off points"]
+      general_safety_considerations: ["Event safety planning with defined weather thresholds", "Temporary structure inspection and wind limits", "Crowd management at stages and entries", "Heat illness and medical preparedness"]
+      cybersecurity_governance: ["Cashless payment and wristband system security", "Ticket fraud prevention", "Temporary network governance and vendor access"]
+      business_continuity: ["Weather delay and evacuation decision procedures", "Cancellation insurance", "Offline payment fallback for vendors"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, osh-act-general-duty, pci-dss, fda-food-code]
+      related_research_topics: ["Crowd dynamics at mass gatherings", "Weather risk decision-making for outdoor events", "Festival environmental impact"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, cisa-crowded-places, nws-weather-ready, osha-crowd-management]
+    related: ["OPERATES_IN subsector:outdoor-events", "PROTECTED_BY safety:event-safety-planning", "PROTECTED_BY safety:weather-monitoring-thresholds", "PROTECTED_BY safety:temporary-structure-safety", "USES process:event-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: cultural-festival
+    name: Cultural Festival
+    category: Outdoor Events
+    summary: An outdoor celebration of a community's heritage, food, arts or traditions, often held in streets, plazas or parks and free to attend.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113"]
+    details:
+      definition: A recurring community-organized outdoor event featuring performances, food vendors, crafts and exhibits in public spaces, typically with open or low-cost admission.
+      classification: "Organizers commonly classify under NAICS 7113; many are run by nonprofit or civic organizations."
+      typical_purpose: Celebrate and share cultural heritage and strengthen community identity.
+      economic_function: Supports small vendors, artists and local businesses; often funded by sponsorships, grants and vendor fees.
+      ownership_models: ["Nonprofit cultural organizations", "Municipal events offices", "Business improvement districts"]
+      management_models: ["Volunteer committees with professional event support", "City-permitted events with public works and safety coordination", "Sponsor and grant-funded production partnerships"]
+      typical_operations: ["Vendor recruitment and permitting", "Performance scheduling on temporary stages", "Street closure and traffic management", "Cleanup and waste management"]
+      major_building_systems: [electrical-distribution, potable-water-systems, plumbing-and-drainage, emergency-communication-systems, lighting-and-controls]
+      common_technologies: [payment-processing, point-of-sale, digital-signage, crm]
+      resource_requirements: ["Temporary power for vendors and stages", "Handwashing and sanitation facilities", "Barricades and traffic control"]
+      workforce_categories: ["Event planners", "Volunteers", "Food vendors", "Public works and safety personnel"]
+      supply_chain_categories: ["Tents, tables and staging rental", "Food vendors and suppliers", "Sanitation and waste services"]
+      sustainability_considerations: ["Compostable serviceware and waste sorting", "Shared vendor power", "Public transit promotion"]
+      accessibility_considerations: ["Accessible routes through vendor areas", "Interpretation and multilingual information", "Accessible seating near performance areas"]
+      general_safety_considerations: ["Food safety at temporary food stands", "Crowd management in narrow streets", "Weather monitoring for tents and stages"]
+      cybersecurity_governance: ["Vendor mobile payment security", "Volunteer contact data protection", "Social media account security"]
+      business_continuity: ["Rain plans and alternate dates", "Vendor communication procedures", "Insurance coverage"]
+      regulatory_considerations: [ada-title-iii, fda-food-code, international-fire-code, nims]
+      related_research_topics: ["Cultural events and community resilience", "Economic impact of local festivals", "Temporary food vendor safety"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, cisa-crowded-places, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:outdoor-events", "PROTECTED_BY safety:food-safety-management", "GOVERNED_BY guidance:community-resilience", "RELATED_TO archetype:community-celebration"]
+    last_verified: "2026-12-19"
+
+  - slug: outdoor-amphitheater
+    name: Outdoor Amphitheater
+    category: Outdoor Events
+    summary: A permanent open-air concert venue with a covered stage, reserved seating and a lawn area, mainly used for seasonal concerts.
+    subsectors: [outdoor-events, entertainment-and-media]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["7113"]
+    details:
+      definition: A permanent outdoor performance facility with a stage house or shell, fixed seating, a general-admission lawn, concession buildings and backstage support, operating primarily in warm months.
+      classification: "Operators classify under NAICS 7113; the open-air seating bowl is outside CBECS scope although ancillary buildings may be covered."
+      typical_purpose: Host touring concerts and seasonal performances for large audiences outdoors.
+      economic_function: Revenue from tickets, concessions, parking, sponsorships and premium seating; often owned publicly and operated by national promoters.
+      ownership_models: ["Municipal or county ownership with operating agreements", "National promoter ownership", "Nonprofit or park district venues"]
+      management_models: ["Promoter-operated venue leases", "Public venue authorities", "Contracted concession and parking operators"]
+      typical_operations: ["Seasonal booking and show production", "Parking and traffic management", "Concession and premium seating services", "Lawn and grounds maintenance"]
+      major_building_systems: [structural-systems, electrical-distribution, lighting-and-controls, potable-water-systems, plumbing-and-drainage, emergency-communication-systems, emergency-lighting-egress]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, digital-signage, crm]
+      resource_requirements: ["Show power and stage infrastructure", "Large parking and traffic management capacity", "Restroom and water capacity for peak crowds"]
+      workforce_categories: ["Ushers and ticket takers", "Stagehands", "Parking and traffic staff", "Concession workers"]
+      supply_chain_categories: ["Touring productions", "Concession suppliers", "Parking and transportation contractors"]
+      sustainability_considerations: ["Sound management for nearby residents", "Waste diversion", "Transit and rideshare planning"]
+      accessibility_considerations: ["Accessible seating and lawn platforms", "Accessible parking and shuttle service", "Assistive listening"]
+      general_safety_considerations: ["Lightning and wind thresholds with shelter guidance", "Lawn crowd management", "Egress and traffic at show end"]
+      cybersecurity_governance: ["Mobile ticketing fraud prevention", "Payment security at concessions", "Fan data governance with promoters"]
+      business_continuity: ["Weather delay procedures and show cancellation policies", "Backup power for life safety communications", "Refund and rescheduling coordination with promoters and ticketing providers"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, pci-dss]
+      related_research_topics: ["Severe weather decision-making at outdoor venues", "Public ownership of entertainment venues", "Community noise impacts"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, nws-weather-ready, ada-gov]
+    related: ["OPERATES_IN subsector:outdoor-events", "OPERATES_IN subsector:entertainment-and-media", "PROTECTED_BY safety:weather-monitoring-thresholds", "RELATED_TO archetype:live-music-venue"]
+    last_verified: "2026-12-19"
+
+  - slug: fairgrounds
+    name: Fairgrounds
+    category: Outdoor Events
+    summary: A permanent site with exhibition buildings, barns, grandstands and open space used for county or state fairs and year-round events.
+    subsectors: [outdoor-events, public-assembly]
+    building_type: outdoor-venue
+    cbecs_activity: Public assembly
+    naics: ["7113"]
+    details:
+      definition: A multi-use campus of exhibit halls, livestock barns, arenas, grandstands, midway space and parking, hosting an annual agricultural fair and rentals such as shows, auctions and festivals.
+      classification: "Fair operators commonly classify under NAICS 7113; permanent exhibit buildings fall within CBECS public assembly."
+      typical_purpose: Host agricultural exhibitions, carnivals, concerts, trade shows and community events.
+      economic_function: Sustains agricultural education and rural economies; often owned by counties, states or fair associations and funded by rentals and fair revenue.
+      ownership_models: ["State or county ownership", "Nonprofit fair associations", "Agricultural societies"]
+      management_models: ["Fair boards with professional managers", "Contracted carnival and midway operators", "Year-round rental programs"]
+      typical_operations: ["Annual fair production", "Livestock exhibition and animal health checks", "Facility rental and event scheduling", "Grounds and barn maintenance"]
+      major_building_systems: [electrical-distribution, potable-water-systems, plumbing-and-drainage, lighting-and-controls, fire-detection-alarm, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, reservation-systems]
+      resource_requirements: ["Large-scale temporary and permanent power", "Animal water and waste management", "Extensive parking"]
+      workforce_categories: ["Fair managers", "Grounds and maintenance workers", "Amusement attendants", "Seasonal event staff"]
+      supply_chain_categories: ["Carnival ride operators", "Concession vendors", "Livestock bedding and feed", "Tent and staging rental"]
+      sustainability_considerations: ["Manure and stormwater management", "Building retrofits for exhibition halls", "Waste diversion during fair season"]
+      accessibility_considerations: ["Accessible routes on large unpaved grounds", "Accessible grandstand seating", "Accessible restrooms and handwashing near animal areas"]
+      general_safety_considerations: ["Public health precautions near livestock, such as handwashing", "Mobile ride inspection under state programs", "Grandstand and crowd safety", "Severe weather shelter planning"]
+      cybersecurity_governance: ["Payment and ticketing security", "Exhibitor and entrant data protection", "Vendor network access controls"]
+      business_continuity: ["Weather and animal disease contingency plans", "Use as emergency shelter or staging areas in disasters", "Insurance and reserve planning"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, fda-food-code, osh-act-general-duty]
+      related_research_topics: ["Fairgrounds as community emergency assets", "Zoonotic disease prevention at agricultural fairs", "Rural public assembly facility finance"]
+      viewer_profile: campus
+    sources: [census-naics, cisa-commercial-facilities, ada-gov]
+    related: ["OPERATES_IN subsector:outdoor-events", "OPERATES_IN subsector:public-assembly", "PROTECTED_BY safety:public-health-preparedness", "RELATED_TO sector:food-and-agriculture", "GOVERNED_BY guidance:community-resilience"]
+    last_verified: "2026-12-19"
+
+  - slug: parade-route
+    name: Parade Route
+    category: Outdoor Events
+    summary: A temporary event space made of closed public streets along which a parade travels and spectators gather.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: []
+    details:
+      definition: A linear temporary event footprint on public roads, including staging and dispersal areas, spectator zones along sidewalks, crossing points and support services, established by permit for a defined period.
+      classification: "Parades are typically organized by civic groups, municipalities or nonprofits and do not have a dedicated NAICS facility category; streets are outside CBECS scope."
+      typical_purpose: Hold civic, holiday, cultural or celebratory processions viewed by the public.
+      economic_function: Draws visitors to downtown businesses and supports civic identity; costs are often shared by sponsors and municipalities.
+      ownership_models: ["Public right-of-way under municipal control", "Event organized by nonprofit or civic committees", "City-produced events"]
+      management_models: ["Permit-based coordination among organizers, police, fire, EMS and public works", "Unified command for large parades", "Volunteer marshals along the route"]
+      typical_operations: ["Street closure and detour implementation", "Parade unit staging and spacing", "Spectator information and crossing management", "Cleanup and reopening of streets"]
+      major_building_systems: [emergency-communication-systems, electrical-distribution, lighting-and-controls, "potable-water-systems", "plumbing-and-drainage"]
+      common_technologies: [digital-signage, network-infrastructure, cloud-infrastructure, crm]
+      resource_requirements: ["Barricades and traffic control devices", "Portable sanitation and first aid stations", "Public communication channels"]
+      workforce_categories: ["Event planners", "Volunteer marshals", "Public works crews", "Public safety personnel"]
+      supply_chain_categories: ["Barricade and traffic equipment", "Float construction materials", "Sanitation services"]
+      sustainability_considerations: ["Litter and confetti cleanup", "Low-emission float vehicles", "Transit service promotion"]
+      accessibility_considerations: ["Accessible viewing areas along the route", "Accessible crossing points and information", "Accessible transit and parking"]
+      general_safety_considerations: ["Separation between parade vehicles and spectators", "Emergency vehicle access lanes", "Lost-child and medical response points", "Weather monitoring for cold or heat"]
+      cybersecurity_governance: ["Official information channel and social media account security", "Participant registration data protection", "Verification of route and closure updates before public release"]
+      business_continuity: ["Weather postponement procedures", "Route modification contingencies", "Public notification plans"]
+      regulatory_considerations: [ada-title-iii, nims, osh-act-general-duty]
+      related_research_topics: ["Linear crowd management", "Coordination of public safety for planned events", "Civic events and downtown economies"]
+      viewer_profile: outdoor-site
+    sources: [cisa-crowded-places, fema-nims, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:outdoor-events", "GOVERNED_BY guidance:coordination-with-responders", "PROTECTED_BY safety:crowd-management-principles", "RELATED_TO archetype:community-celebration"]
+    last_verified: "2026-12-19"
+
+  - slug: road-race-event
+    name: Road Race Event
+    category: Outdoor Events
+    summary: A running, cycling or similar race held on closed public roads, with start and finish areas, aid stations and spectators along the course.
+    subsectors: [outdoor-events, sports-leagues]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113"]
+    details:
+      definition: A permitted temporary sporting event on public roads or paths, with a measured course, staging, start corrals, aid and medical stations, timing infrastructure and a finish festival area.
+      classification: "Race organizers commonly classify under NAICS 7113 as sports event promoters; the course is outside CBECS scope."
+      typical_purpose: Stage mass-participation and elite endurance competitions and charity events.
+      economic_function: Generates registration, sponsorship and charity revenue and draws visitors to host cities.
+      ownership_models: ["Nonprofit running clubs and foundations", "Commercial event management companies", "City-supported signature events"]
+      management_models: ["Race director with operations, medical and volunteer leads", "Unified command with public safety agencies", "Contracted timing and logistics vendors"]
+      typical_operations: ["Participant registration and packet pickup", "Course setup and road closures", "Aid station and medical operations", "Timing, results and finish-line management"]
+      major_building_systems: [emergency-communication-systems, electrical-distribution, potable-water-systems, "lighting-and-controls", "plumbing-and-drainage"]
+      common_technologies: [ticketing-platforms, payment-processing, crm, iot-platforms, cloud-infrastructure]
+      resource_requirements: ["Drinking water and supplies for aid stations", "Medical tents and transport", "Barricades and traffic control"]
+      workforce_categories: ["Race directors and event planners", "Volunteers", "Medical personnel", "Public safety staff"]
+      supply_chain_categories: ["Timing chips and systems", "Hydration and nutrition supplies", "Medals, bibs and apparel", "Tents and staging"]
+      sustainability_considerations: ["Cup and packaging waste reduction", "Donation of discarded clothing", "Shuttle and transit planning"]
+      accessibility_considerations: ["Divisions and accommodations for athletes with disabilities", "Accessible spectator areas", "Accessible packet pickup venues"]
+      general_safety_considerations: ["Heat and cold weather thresholds and course closure policies", "Medical response along the course", "Separation of participants and traffic"]
+      cybersecurity_governance: ["Registration and participant health data protection", "Payment security", "Results and timing system integrity"]
+      business_continuity: ["Weather cancellation and deferral policies", "Course rerouting contingencies", "Backup timing systems"]
+      regulatory_considerations: [ada-title-iii, nims, pci-dss, state-breach-notification-laws]
+      related_research_topics: ["Exertional heat illness at mass-participation events", "Public safety coordination for linear events", "Economic impact of sporting events"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, nws-weather-ready, fema-nims]
+    related: ["OPERATES_IN subsector:outdoor-events", "OPERATES_IN subsector:sports-leagues", "PROTECTED_BY safety:medical-emergency-preparedness", "GOVERNED_BY guidance:extreme-heat-preparedness", "RELATED_TO archetype:parade-route"]
+    last_verified: "2026-12-19"
+
+  - slug: temporary-event-venue
+    name: Temporary Event Venue
+    category: Outdoor Events
+    summary: A short-term venue assembled from tents, staging, seating and fencing for a specific event, then removed afterward.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113", "561920"]
+    details:
+      definition: A temporary assembly facility built from membrane structures, demountable grandstands, temporary flooring, power and sanitation for a defined event period, such as a pop-up concert, sports exhibition or corporate event.
+      classification: "Producers fall under NAICS 7113 or NAICS 561920 (Convention and Trade Show Organizers) depending on the event; temporary structures are outside CBECS scope."
+      typical_purpose: Create event capacity where no permanent venue exists or where a unique setting is desired.
+      economic_function: Supports event rental, staging and temporary infrastructure industries; enables events in parks, plazas and waterfronts.
+      ownership_models: ["Event producers renting land", "Temporary structure rental companies", "Municipal or institutional hosts"]
+      management_models: ["Producer-led with engineered structure contractors", "Permit review by building and fire officials", "Site operations management firms"]
+      typical_operations: ["Structural design review and permitting", "Installation, inspection and sign-off", "Event operations", "Dismantling and site restoration"]
+      major_building_systems: [structural-systems, electrical-distribution, backup-power, lighting-and-controls, emergency-lighting-egress, fire-detection-alarm, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, payment-processing, digital-signage, network-infrastructure]
+      resource_requirements: ["Engineered anchoring and ballast for structures", "Temporary power distribution", "Sanitation and water"]
+      workforce_categories: ["Event planners", "Riggers and structure installers", "Electricians", "Crowd management staff"]
+      supply_chain_categories: ["Tent and membrane structure rental", "Demountable seating", "Generators and power distribution", "Flooring and fencing"]
+      sustainability_considerations: ["Reusable structures and components", "Ground protection and restoration", "Lower-carbon temporary power"]
+      accessibility_considerations: ["Accessible temporary ramps, flooring and seating", "Accessible temporary restrooms", "Accessible wayfinding"]
+      general_safety_considerations: ["Wind load limits and evacuation triggers for tents and structures", "Flame-resistant materials and fire separation", "Temporary electrical safety", "Occupant load and exit capacity"]
+      cybersecurity_governance: ["Temporary network and payment security", "Vendor access management", "Attendee data protection"]
+      business_continuity: ["Weather contingency and structure evacuation plans", "Backup power for life safety", "Event cancellation coverage"]
+      regulatory_considerations: [international-building-code, international-fire-code, nfpa-101, ada-title-iii, osh-act-general-duty]
+      related_research_topics: ["Temporary structure failures and wind engineering", "Permitting of temporary assembly", "Circular economy in event infrastructure"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, icc-codes, nfpa]
+    related: ["OPERATES_IN subsector:outdoor-events", "PROTECTED_BY safety:temporary-structure-safety", "PROTECTED_BY safety:occupant-load-management", "USES process:event-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: seasonal-holiday-market
+    name: Seasonal Holiday Market
+    category: Outdoor Events
+    summary: An outdoor market of temporary stalls selling gifts, crafts and food during a holiday season, often in a downtown plaza.
+    subsectors: [outdoor-events, retail]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113", "561920"]
+    details:
+      definition: A recurring seasonal marketplace of small temporary vendor structures, food stalls and attractions arranged in public or private outdoor space for several weeks.
+      classification: "Market organizers may classify under NAICS 561920 or 7113; vendors retain their own retail or food service classifications."
+      typical_purpose: Provide seasonal shopping, dining and festive activity that draws visitors to a district.
+      economic_function: Gives small businesses low-cost retail presence and supports foot traffic for surrounding stores and restaurants.
+      ownership_models: ["Business improvement districts", "Private market organizers", "Municipal events departments"]
+      management_models: ["Organizer leasing stalls to vendors", "Coordination with property owners and city agencies", "Vendor rules covering hours, fire safety and stall appearance"]
+      typical_operations: ["Vendor selection and stall assignment", "Daily opening and closing", "Food vendor inspections", "Overnight protection of stalls and goods"]
+      major_building_systems: [electrical-distribution, lighting-and-controls, potable-water-systems, emergency-communication-systems, "plumbing-and-drainage"]
+      common_technologies: [point-of-sale, payment-processing, digital-signage, ecommerce-platforms]
+      resource_requirements: ["Temporary power for lighting, heating and food stalls", "Winter weather protection", "Waste and recycling services"]
+      workforce_categories: ["Vendors and retail salespersons", "Market managers", "Maintenance and cleaning workers"]
+      supply_chain_categories: ["Stall and structure rental", "Holiday lighting and decoration", "Food and merchandise suppliers"]
+      sustainability_considerations: ["LED holiday lighting", "Reusable stall structures", "Food waste reduction"]
+      accessibility_considerations: ["Accessible aisle widths between stalls", "Accessible counters and payment terminals", "Snow and ice management on routes"]
+      general_safety_considerations: ["Heater and cooking equipment fire safety", "Snow, ice and slip prevention", "Electrical cord management"]
+      cybersecurity_governance: ["Vendor mobile payment and point-of-sale security", "Public Wi-Fi governance", "Vendor data handling"]
+      business_continuity: ["Weather closure procedures", "Power failure procedures for vendors", "Insurance requirements for vendors"]
+      regulatory_considerations: [ada-title-iii, fda-food-code, international-fire-code, pci-dss]
+      related_research_topics: ["Pop-up retail and small business incubation", "Seasonal downtown economies", "Winter outdoor event safety"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, census-retail, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:outdoor-events", "OPERATES_IN subsector:retail", "USES process:vendor-and-concession-management", "PROTECTED_BY safety:slip-trip-fall-prevention"]
+    last_verified: "2026-12-19"
+
+  - slug: outdoor-trade-fair
+    name: Outdoor Trade Fair
+    category: Outdoor Events
+    summary: A business-to-business exhibition held outdoors where heavy equipment, vehicles, boats or agricultural machinery are displayed and demonstrated.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["561920"]
+    details:
+      definition: An organized industry exhibition on open grounds, with exhibitor plots, temporary pavilions, demonstration areas and visitor services, suited to products too large for indoor halls.
+      classification: "Organizers classify under NAICS 561920 (Convention and Trade Show Organizers); open-air exhibition grounds are outside CBECS scope."
+      typical_purpose: Connect manufacturers and dealers with buyers through live product display and demonstration.
+      economic_function: Supports sales pipelines in industries like construction, agriculture and marine; generates exhibitor fees and visitor spending.
+      ownership_models: ["Trade show organizing companies", "Industry associations", "Fairground or exhibition ground owners"]
+      management_models: ["Organizer with contracted general service contractor", "Exhibitor-managed plots under show rules", "Industry association oversight of show policies"]
+      typical_operations: ["Exhibitor plot allocation and move-in of large equipment", "Live equipment demonstrations", "Attendee registration and badge scanning", "Move-out and ground restoration"]
+      major_building_systems: [electrical-distribution, backup-power, potable-water-systems, emergency-communication-systems, lighting-and-controls]
+      common_technologies: [ticketing-platforms, crm, payment-processing, network-infrastructure, cloud-infrastructure]
+      resource_requirements: ["Ground conditions able to bear heavy equipment", "Temporary power and water", "Large vehicle access routes"]
+      workforce_categories: ["Event planners", "Exhibitor sales staff", "Equipment operators", "Grounds crews"]
+      supply_chain_categories: ["General service contractors", "Heavy equipment transport", "Tents and temporary structures"]
+      sustainability_considerations: ["Soil protection and restoration", "Shared shuttle transport", "Display material reuse"]
+      accessibility_considerations: ["Accessible routes across grass or gravel", "Accessible registration and pavilions", "Accessible shuttles"]
+      general_safety_considerations: ["Exclusion zones around operating equipment demonstrations", "Vehicle and pedestrian separation during move-in", "Weather thresholds for structures"]
+      cybersecurity_governance: ["Attendee lead data protection", "Event app and badge scanning security", "Business email compromise awareness for exhibitor payments"]
+      business_continuity: ["Weather and ground-condition contingencies", "Exhibitor communication plans", "Event cancellation insurance"]
+      regulatory_considerations: [osh-act-general-duty, ada-title-iii, international-fire-code, state-breach-notification-laws]
+      related_research_topics: ["B2B event economics", "Equipment demonstration safety", "Hybrid physical and digital trade shows"]
+      viewer_profile: outdoor-site
+    sources: [census-naics, osha, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:outdoor-events", "RELATED_TO archetype:exhibition-hall", "RELATED_TO archetype:fairgrounds", "PROTECTED_BY safety:contractor-safety-management"]
+    last_verified: "2026-12-19"
+
+  - slug: community-celebration
+    name: Community Celebration
+    category: Outdoor Events
+    summary: A local public event such as a holiday fireworks show, town anniversary or block party held in parks or streets for residents.
+    subsectors: [outdoor-events]
+    building_type: temporary-event-site
+    cbecs_activity: null
+    naics: ["7113"]
+    details:
+      definition: A locally organized public gathering in parks, waterfronts or streets, often featuring fireworks, music, food and family activities, produced with municipal support.
+      classification: "Organizers may classify under NAICS 7113 or operate as municipal or nonprofit programs; outdoor sites are outside CBECS scope."
+      typical_purpose: Mark holidays and community milestones and strengthen social ties.
+      economic_function: Usually publicly funded or sponsor-supported; supports local vendors and civic engagement rather than generating profit.
+      ownership_models: ["Municipal parks and recreation departments", "Community associations", "Civic and service organizations"]
+      management_models: ["City staff with volunteer committees", "Licensed pyrotechnic contractors for fireworks", "Coordination with police, fire and EMS"]
+      typical_operations: ["Permitting and site layout", "Fireworks setup within safety zones by licensed operators", "Food vendor coordination", "Crowd dispersal and cleanup"]
+      major_building_systems: [emergency-communication-systems, electrical-distribution, lighting-and-controls, potable-water-systems, "plumbing-and-drainage"]
+      common_technologies: [digital-signage, payment-processing, cloud-infrastructure, "network-infrastructure"]
+      resource_requirements: ["Open space with fireworks separation distances", "Temporary sanitation", "Traffic and parking management"]
+      workforce_categories: ["Event planners", "Volunteers", "Public safety personnel", "Pyrotechnic operators"]
+      supply_chain_categories: ["Fireworks contractors", "Tents and staging", "Food vendors", "Sanitation services"]
+      sustainability_considerations: ["Debris cleanup after fireworks", "Waste reduction", "Consideration of drone light shows as alternatives"]
+      accessibility_considerations: ["Accessible viewing areas and routes", "Accessible restrooms", "Sensory considerations for loud fireworks"]
+      general_safety_considerations: ["Fireworks safety zones and fallout areas", "Crowd egress after shows end", "Heat and storm monitoring", "Lost-child procedures"]
+      cybersecurity_governance: ["Official communication channel security", "Volunteer and registration data protection", "Guarding against fraudulent ticket or donation pages impersonating the event"]
+      business_continuity: ["Rain dates and postponement communications", "Fire danger restrictions on fireworks", "Coordination with emergency management"]
+      regulatory_considerations: [ada-title-iii, international-fire-code, nims, fda-food-code]
+      related_research_topics: ["Community events and social cohesion", "Fireworks injury prevention", "Small-jurisdiction planned event management"]
+      viewer_profile: outdoor-site
+    sources: [cisa-crowded-places, usfa, applied-insight-editorial]
+    related: ["OPERATES_IN subsector:outdoor-events", "GOVERNED_BY guidance:community-resilience", "PROTECTED_BY safety:event-safety-planning", "RELATED_TO archetype:cultural-festival"]
+    last_verified: "2026-12-19"

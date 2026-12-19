@@ -1,0 +1,1446 @@
+table: facility_archetypes
+items:
+  # ---------------------------------------------------------------- Public Assembly
+  - slug: convention-center
+    name: Convention center
+    category: Public Assembly
+    summary: A large purpose-built venue with exhibit halls, meeting rooms and ballrooms that hosts trade shows, conventions and public consumer shows.
+    subsectors: [public-assembly]
+    building_type: convention-exhibition
+    cbecs_activity: Public assembly
+    naics: ["531120", "561920"]
+    details:
+      definition: A facility designed around column-free exhibit floors, divisible meeting rooms and large ballrooms, rented to event organizers who bring exhibitors and attendees for multi-day events.
+      classification: Venue operation is commonly classified as nonresidential building rental, while the organizers who produce the shows are classified as convention and trade show organizers; many are publicly owned.
+      typical_purpose: Concentrating buyers, sellers and professional communities in one place for a few days to exchange products, ideas and contracts.
+      economic_function: Acts as a visitor-economy anchor that generates hotel nights, restaurant spending and transportation demand across a host destination.
+      ownership_models: ["Municipal, county or state ownership", "Public authority or special district ownership", "Public ownership with privately contracted operations", "Private ownership attached to a hotel or mixed-use district"]
+      management_models: ["Private venue management company under a public contract", "Public agency staff operation", "Convention and visitors bureau handles long-range sales while the venue handles short-term bookings"]
+      typical_operations: ["Long-range booking of citywide conventions", "Move-in and move-out of exhibits with general service contractors", "Exclusive or preferred food and beverage service", "Utility, rigging and network services sold to exhibitors", "Room-set changeovers between sessions"]
+      major_building_systems: [hvac, air-handling-units, electrical-distribution, lighting-and-controls, fire-suppression-sprinklers, smoke-control, emergency-communication-systems, building-management-system, escalators-moving-walkways]
+      common_technologies: [crm, ticketing-platforms, digital-signage, guest-wifi, network-infrastructure, cafm-software]
+      resource_requirements: ["High-capacity electrical service distributed to floor boxes", "Loading docks and marshalling yards for freight", "Large ventilation capacity sized for crowded halls", "Robust wired and wireless network capacity for exhibitors"]
+      workforce_categories: ["Event managers and coordinators", "Building engineers and electricians", "Stagehands and exhibit labor through contractors", "Food service staff", "Guest services and ushers"]
+      supply_chain_categories: ["General service contractors and decorators", "Freight and drayage carriers", "Food service contractors", "Audiovisual providers", "Utility providers"]
+      sustainability_considerations: ["Scheduling HVAC to event occupancy rather than fixed hours", "Waste diversion and food donation programs after events", "Roof area suited to solar generation", "Reusable exhibit materials and carpet"]
+      accessibility_considerations: ["Long walking distances between halls and meeting rooms", "Accessible routes through temporary exhibit layouts", "Assistive listening in session rooms", "Accessible seating in ballroom and keynote configurations"]
+      general_safety_considerations: ["Occupant load management that changes with each floor plan", "Keeping exits and aisles clear during move-in and move-out", "Forklift and vehicle traffic on exhibit floors", "Coordination with organizer and responder plans for large events"]
+      cybersecurity_governance: ["Separating exhibitor and guest networks from building and business systems", "Vendor assurance for ticketing and registration platforms run by organizers", "Clear responsibility split between venue, organizer and contractors for event data"]
+      business_continuity: ["Event cancellation and relocation planning with organizers", "Backup power priorities for life safety and core services", "Contract terms that address force majeure and service interruption"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, international-building-code, ashrae-62-1, osha-emergency-action-plans]
+      related_research_topics: ["Visitor economy multiplier analysis", "Crowd flow modelling in large halls", "Energy use in intermittently occupied buildings"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, iavm, census-naics, eia-cbecs]
+    related: ["USES process:event-booking-and-scheduling", "USES process:venue-changeover", "PROTECTED_BY safety:occupant-load-management", "RELATED_TO archetype:exhibition-hall", "RELATED_TO archetype:conference-hotel"]
+    last_verified: "2026-12-19"
+  - slug: conference-center
+    name: Conference center
+    category: Public Assembly
+    summary: A facility built mainly for meetings, training and small conferences, with flexible meeting rooms, breakout spaces and catering.
+    subsectors: [public-assembly]
+    building_type: social-meeting
+    cbecs_activity: Public assembly
+    naics: ["531120", "561920"]
+    details:
+      definition: A meeting-focused venue whose floor area is dominated by divisible meeting rooms, breakout spaces and dining areas, sometimes with overnight rooms on the same campus.
+      classification: Freestanding meeting venues are commonly classified as nonresidential building rental; conference centers with guest rooms are usually classified with hotels.
+      typical_purpose: Hosting corporate meetings, association education, training programs and retreats that need focused, distraction-free space.
+      economic_function: Sells packaged meeting services that bundle room rental, catering and technology, often serving the same regional clients repeatedly.
+      ownership_models: ["Private owner-operator", "University or nonprofit ownership", "Corporate ownership for internal training", "Public ownership in smaller cities"]
+      management_models: ["Owner-operated", "Third-party hospitality management company", "University conference services office"]
+      typical_operations: ["Package sales for day meetings", "Room set-up and audiovisual support", "Banquet and break service", "Group registration and badging support"]
+      major_building_systems: [hvac, thermal-comfort-controls, lighting-and-controls, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress, building-management-system]
+      common_technologies: [crm, reservation-systems, point-of-sale, guest-wifi, digital-signage, workforce-management-systems]
+      resource_requirements: ["Reliable high-density wireless network", "Commercial kitchen capacity", "Flexible power and audiovisual infrastructure", "Parking or transit access for day attendees"]
+      workforce_categories: ["Conference sales managers", "Event coordinators", "Audiovisual technicians", "Banquet and culinary staff", "Facilities maintenance staff"]
+      supply_chain_categories: ["Food and beverage distributors", "Audiovisual equipment suppliers", "Linen and furniture rental", "Janitorial services"]
+      sustainability_considerations: ["Occupancy-based room ventilation and lighting", "Reducing single-use catering items", "Daylighting in meeting and dining rooms"]
+      accessibility_considerations: ["Accessible stages and lecterns", "Assistive listening and captioning support", "Accessible routes between breakout rooms"]
+      general_safety_considerations: ["Room capacity postings that reflect each set-up", "Food safety in banquet service", "Clear evacuation guidance for first-time visitors"]
+      cybersecurity_governance: ["Guest network isolation from operations", "Protection of attendee and client contact data", "Secure configuration of shared presentation equipment"]
+      business_continuity: ["Alternate room assignments when a space is unavailable", "Supplier redundancy for catering", "Power outage procedures for active meetings"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, fda-food-code, international-fire-code, state-breach-notification-laws]
+      related_research_topics: ["Meeting space utilization analytics", "Hybrid meeting technology adoption", "Indoor environmental quality and cognitive performance"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, census-naics, eia-cbecs, applied-insight-editorial]
+    related: ["USES process:group-sales-and-events", "USES process:food-and-beverage-operations", "RELATED_TO archetype:convention-center", "RELATED_TO archetype:banquet-event-hall", "PROTECTED_BY safety:food-safety-management"]
+    last_verified: "2026-12-19"
+  - slug: exhibition-hall
+    name: Exhibition hall
+    category: Public Assembly
+    summary: A large open hall built to hold temporary exhibits, trade shows and consumer expos, often with little permanent fit-out.
+    subsectors: [public-assembly]
+    building_type: convention-exhibition
+    cbecs_activity: Public assembly
+    naics: ["531120", "561920"]
+    details:
+      definition: A long-span, high-ceiling enclosed space with heavy floor loading and wide doors so exhibits, vehicles and equipment can be brought in and arranged for temporary shows.
+      classification: Usually classified as nonresidential building rental; may stand alone, sit within a convention center or form part of a fairgrounds complex.
+      typical_purpose: Providing a blank floor that organizers can configure for booths, product displays, competitions or public expos.
+      economic_function: Earns rental income per show day and supports exhibitors' sales and marketing activities.
+      ownership_models: ["Public ownership", "Fair or exposition association ownership", "Private ownership by an exhibition company"]
+      management_models: ["Venue management contract", "Organizer-owned and operated", "Fair board operation"]
+      typical_operations: ["Floor plan approval and booth layout", "Freight receiving and marshalling", "Utility drops to booths", "Overnight cleaning and security patrols between show days"]
+      major_building_systems: [structural-systems, roofing-systems, hvac, ventilation, electrical-distribution, lighting-and-controls, fire-suppression-sprinklers, smoke-control, fire-detection-alarm]
+      common_technologies: [crm, ticketing-platforms, guest-wifi, network-infrastructure, cmms]
+      resource_requirements: ["Long-span roof structure", "High floor load capacity", "Overhead rigging points", "Large freight doors and dock space"]
+      workforce_categories: ["Exhibit labor and riggers", "Electricians", "Event managers", "Custodial crews"]
+      supply_chain_categories: ["Exhibit builders", "Freight forwarders", "Equipment rental firms", "Waste haulers"]
+      sustainability_considerations: ["Heating and cooling large volumes only when occupied", "LED high-bay lighting retrofits", "Construction waste from temporary booths"]
+      accessibility_considerations: ["Accessible aisles within booth layouts", "Rest areas across large floors", "Accessible entry points and ticketing"]
+      general_safety_considerations: ["Vehicle and forklift movement during set-up", "Rigging and overhead load safety", "Temporary structures and booth materials", "Exit access across changing layouts"]
+      cybersecurity_governance: ["Short-term network services for exhibitors kept separate from building controls", "Contractor access management for event networks", "Payment terminals supplied by third parties assessed for compliance"]
+      business_continuity: ["Weather and transport disruption planning for freight schedules", "Alternate dates or halls for displaced shows", "Insurance coordination with organizers"]
+      regulatory_considerations: [international-fire-code, nfpa-101, international-building-code, osha-walking-working-surfaces, ada-title-iii]
+      related_research_topics: ["Long-span structure performance", "Event logistics optimization", "Temporary event waste flows"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, iavm, census-naics]
+    related: ["USES process:venue-changeover", "PROTECTED_BY safety:temporary-structure-safety", "RELATED_TO archetype:convention-center", "RELATED_TO archetype:fairgrounds"]
+    last_verified: "2026-12-19"
+  - slug: multipurpose-arena
+    name: Multipurpose arena
+    category: Public Assembly
+    summary: An enclosed seating bowl that converts between concerts, family shows, sporting events and community gatherings.
+    subsectors: [public-assembly, sports-leagues]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: ["7113", "711211"]
+    details:
+      definition: An indoor venue built around a central floor surrounded by tiered seating, with rigging grids, ice or court systems and back-of-house space that allow rapid conversion between event types.
+      classification: Facility operators that promote or host events in their own venues are classified with promoters of performing arts and sports with facilities; resident teams are classified as sports teams and clubs.
+      typical_purpose: Hosting a varied calendar of ticketed events so the building is used on as many dates as possible.
+      economic_function: Combines ticket, premium seating, concessions, sponsorship and naming-rights revenue, and often anchors a surrounding entertainment district.
+      ownership_models: ["Public ownership with long-term lease to a team or operator", "Private ownership by a team or entertainment company", "Joint public-private arrangements"]
+      management_models: ["Venue management company", "Team-affiliated operating company", "Public authority staff"]
+      typical_operations: ["Overnight changeovers between ice, court and concert floors", "Ticketing and entry management", "Concessions and premium hospitality", "Production rigging and staging", "Event-day staffing at scale"]
+      major_building_systems: [hvac, air-handling-units, smoke-control, electrical-distribution, backup-power, fire-detection-alarm, emergency-communication-systems, building-management-system, commercial-refrigeration]
+      common_technologies: [ticketing-platforms, point-of-sale, digital-signage, guest-wifi, crm, loyalty-platforms, network-infrastructure]
+      resource_requirements: ["Ice plant or floor conversion equipment", "Large electrical service for productions", "Rigging grid capacity", "Transit, parking and rideshare capacity"]
+      workforce_categories: ["Ushers and ticket takers", "Stagehands and conversion crews", "Concessions staff", "Building engineers", "Event operations managers"]
+      supply_chain_categories: ["Concessionaires and food distributors", "Touring production companies", "Ticketing platform providers", "Crowd management contractors"]
+      sustainability_considerations: ["Efficient refrigeration for ice systems", "Event-day waste and recycling programs", "Demand management during peak events"]
+      accessibility_considerations: ["Wheelchair and companion seating dispersed across price levels", "Assistive listening and captioning on displays", "Accessible routes from transit and drop-off zones"]
+      general_safety_considerations: ["Crowd management at ingress and egress", "Rigging safety during load-in", "Medical response planning for large crowds", "Coordination with public safety agencies"]
+      cybersecurity_governance: ["Governance of ticketing and fan data across partners", "Separation of production, guest and building networks", "Vendor assurance for touring production equipment that connects to venue networks"]
+      business_continuity: ["Rescheduling and refund processes for cancelled events", "Manual entry and cash fallback if ticketing or payments fail", "Backup power for life safety and broadcast commitments"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, safety-act, pci-dss]
+      related_research_topics: ["Pedestrian dynamics at venue egress", "Arena district economic impact studies", "Ice rink refrigeration efficiency"]
+      viewer_profile: arena
+    sources: [cisa-commercial-facilities, iavm, cisa-crowded-places, census-naics]
+    related: ["USES process:venue-changeover", "USES process:ticket-sales-and-distribution", "PROTECTED_BY safety:crowd-management-principles", "RELATED_TO archetype:indoor-sports-arena", "RELATED_TO archetype:live-music-venue"]
+    last_verified: "2026-12-19"
+  - slug: auditorium
+    name: Auditorium
+    category: Public Assembly
+    summary: A fixed-seat hall with a stage or platform used for lectures, ceremonies, performances and community meetings.
+    subsectors: [public-assembly]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["531120", "7113"]
+    details:
+      definition: A room or building with raked or flat fixed seating oriented toward a stage, designed for audiences to see and hear presenters clearly.
+      classification: Auditoriums rented to outside users are commonly classified as nonresidential building rental; many are part of schools, universities or civic complexes and classified with their parent.
+      typical_purpose: Gathering an audience for talks, graduations, performances, worship services or public meetings.
+      economic_function: Provides rentable assembly space for community, educational and commercial users, often at low or subsidized rates.
+      ownership_models: ["Municipal or civic ownership", "University or school ownership", "Nonprofit ownership", "Private ownership by an events company"]
+      management_models: ["Owner-staffed operation", "Contracted venue management", "Shared-use agreements with community groups"]
+      typical_operations: ["Rental booking and scheduling", "Basic stage lighting and sound support", "House management and ushering", "Routine cleaning between events"]
+      major_building_systems: [hvac, ventilation, lighting-and-controls, emergency-lighting-egress, fire-detection-alarm, fire-suppression-sprinklers, accessibility-lifts]
+      common_technologies: [ticketing-platforms, digital-signage, cafm-software, cmms]
+      resource_requirements: ["Quiet ventilation suited to speech", "Stage power and lighting circuits", "Acoustic treatment"]
+      workforce_categories: ["House managers and ushers", "Audio and video technicians", "Maintenance workers", "Custodial staff"]
+      supply_chain_categories: ["Audio and lighting equipment vendors", "Seating maintenance contractors", "Cleaning suppliers"]
+      sustainability_considerations: ["Scheduling ventilation to booked events", "Upgrading theatrical lighting to LED", "Envelope improvements in older civic buildings"]
+      accessibility_considerations: ["Accessible stage access for presenters", "Dispersed wheelchair seating", "Assistive listening systems"]
+      general_safety_considerations: ["Fixed-seat aisle and exit widths", "Stage fly and rigging hazards where present", "Emergency announcements and house lighting control"]
+      cybersecurity_governance: ["Account management for shared booking systems", "Managing aging presentation and control equipment", "Removing access for departed staff and renters promptly"]
+      business_continuity: ["Alternate venues for booked community events", "Preventive maintenance on HVAC before peak seasons", "Clear cancellation and refund terms for renters"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-building-code, nfpa-72]
+      related_research_topics: ["Room acoustics and speech intelligibility", "Utilization of civic facilities", "Retrofit of legacy assembly buildings"]
+      viewer_profile: theater
+    sources: [cisa-commercial-facilities, eia-cbecs, applied-insight-editorial]
+    related: ["USES process:event-booking-and-scheduling", "PROTECTED_BY safety:means-of-egress", "RELATED_TO archetype:performing-arts-center", "RELATED_TO archetype:community-center"]
+    last_verified: "2026-12-19"
+  - slug: museum
+    name: Museum
+    category: Public Assembly
+    summary: An institution that collects, preserves and exhibits objects of artistic, cultural, historical or scientific interest for the public.
+    subsectors: [public-assembly]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["712110"]
+    details:
+      definition: A building or campus combining exhibition galleries, collection storage, conservation labs, education spaces and visitor amenities under tightly controlled environmental conditions.
+      classification: Classified with museums, historical sites and similar institutions; most are nonprofit or government operated, with some private and university museums.
+      typical_purpose: Preserving collections over the long term while offering exhibitions, education programs and research access.
+      economic_function: Supports cultural tourism and education, funded through admissions, memberships, philanthropy, grants, retail and event rentals.
+      ownership_models: ["Nonprofit institution", "Municipal, state or federal ownership", "University ownership", "Private foundation"]
+      management_models: ["Director and board governance with in-house facilities staff", "Public agency operation with nonprofit support group", "Contracted facility management for building services"]
+      typical_operations: ["Exhibition design and installation", "Collection care and environmental monitoring", "Visitor services and timed admissions", "Education programs and after-hours rentals", "Museum store and cafe operations"]
+      major_building_systems: [hvac, indoor-air-quality-monitoring, thermal-comfort-controls, fire-detection-alarm, fire-suppression-sprinklers, lighting-and-controls, building-management-system, access-control-systems]
+      common_technologies: [ticketing-platforms, crm, point-of-sale, digital-signage, cafm-software, iot-platforms]
+      resource_requirements: ["Stable temperature and humidity for collections", "Conservation-appropriate lighting", "Secure collection storage", "Freight access for crated objects"]
+      workforce_categories: ["Curators and collections managers", "Conservators", "Visitor services staff", "Facilities engineers", "Security officers"]
+      supply_chain_categories: ["Fine art shipping and crating", "Exhibition fabricators", "Conservation material suppliers", "Insurance providers"]
+      sustainability_considerations: ["Balancing tight environmental set points with energy use", "Collections-safe retrofits of HVAC", "Lighting that limits light damage and energy"]
+      accessibility_considerations: ["Exhibit heights and labels readable from seated positions", "Audio description and tactile experiences", "Quiet hours and sensory-friendly programming"]
+      general_safety_considerations: ["Fire suppression choices that protect collections", "Crowd flow in popular exhibitions", "Safe handling of heavy objects during installation"]
+      cybersecurity_governance: ["Protecting donor and member data", "Governance of collection databases and digitization archives", "Managing remote access for environmental monitoring vendors"]
+      business_continuity: ["Collections emergency and salvage planning", "Backup environmental control during outages", "Insurance and indemnity for loaned objects"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, nfpa-13, ashrae-62-1, state-breach-notification-laws]
+      related_research_topics: ["Preventive conservation and climate control", "Visitor flow and dwell time analysis", "Digital access to collections"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, census-naics, eia-cbecs, applied-insight-editorial]
+    related: ["USES process:ticket-sales-and-distribution", "PROTECTED_BY safety:fire-prevention-program", "RELATED_TO archetype:art-gallery", "RELATED_TO archetype:cultural-center", "EXPLAINED_BY guidance:all-hazards-planning"]
+    last_verified: "2026-12-19"
+  - slug: art-gallery
+    name: Art gallery
+    category: Public Assembly
+    summary: A space that exhibits artworks, either as a nonprofit or public exhibition venue or as a commercial gallery that sells work on behalf of artists.
+    subsectors: [public-assembly]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["712110", "459"]
+    details:
+      definition: A gallery space with flexible wall systems, controlled lighting and modest storage, used for rotating exhibitions of paintings, sculpture, photography or media art.
+      classification: Noncommercial exhibition galleries are classified with museums; commercial galleries that sell art are classified with retailers as art dealers.
+      typical_purpose: Presenting artworks to the public and, for commercial galleries, connecting artists with collectors.
+      economic_function: Supports the art market through sales commissions and the cultural economy through free or low-cost public exhibitions.
+      ownership_models: ["Independent commercial gallery tenant", "Nonprofit or artist-run space", "University or municipal gallery", "Gallery within a mixed-use or retail property"]
+      management_models: ["Owner-director operation", "Small nonprofit staff with volunteers", "Landlord provides base building services under a lease"]
+      typical_operations: ["Exhibition rotation and installation", "Opening receptions and private viewings", "Art handling and storage", "Sales and consignment administration"]
+      major_building_systems: [hvac, thermal-comfort-controls, lighting-and-controls, fire-detection-alarm, fire-suppression-sprinklers, video-surveillance-systems]
+      common_technologies: [point-of-sale, payment-processing, crm, inventory-management-systems, ecommerce-platforms]
+      resource_requirements: ["Adjustable gallery lighting", "Stable indoor climate", "Secure storage and packing space", "Street-level visibility for commercial galleries"]
+      workforce_categories: ["Gallery directors", "Art handlers and preparators", "Sales associates", "Registrars"]
+      supply_chain_categories: ["Fine art shippers", "Framers and fabricators", "Insurance brokers", "Event caterers"]
+      sustainability_considerations: ["LED track lighting with low ultraviolet output", "Reusable exhibition walls and plinths", "Shipping-related emissions from loans and sales"]
+      accessibility_considerations: ["Step-free entry in older storefront buildings", "Clear floor space around works", "Large-print or digital labels"]
+      general_safety_considerations: ["Crowding during opening receptions", "Safe ladder and lift use during hanging", "Fire load from packing materials"]
+      cybersecurity_governance: ["Payment fraud awareness for high-value transactions", "Business email compromise awareness for invoice and wire requests", "Protecting collector and consignment records"]
+      business_continuity: ["Inventory documentation for insurance claims", "Offsite backup of sales and provenance records", "Relocation planning if a lease ends"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, pci-dss, ftc-act-section-5]
+      related_research_topics: ["Cultural districts and neighborhood change", "Art market digitization", "Small cultural organization resilience"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, census-naics, applied-insight-editorial]
+    related: ["RELATED_TO archetype:museum", "RELATED_TO archetype:cultural-center", "MITIGATED_BY control:email-security", "USES process:payment-acceptance"]
+    last_verified: "2026-12-19"
+  - slug: cultural-center
+    name: Cultural center
+    category: Public Assembly
+    summary: A community-oriented venue that combines exhibition, performance, classroom and gathering space to celebrate heritage, arts or a particular community.
+    subsectors: [public-assembly]
+    building_type: social-meeting
+    cbecs_activity: Public assembly
+    naics: ["712110", "7113"]
+    details:
+      definition: A multi-function building that houses small galleries, a hall or black-box theater, classrooms and community rooms under one roof, programmed for a community or cultural mission.
+      classification: Classification depends on the dominant activity; exhibition-led centers align with museums and performance-led centers with promoters and presenters.
+      typical_purpose: Providing a home for cultural programming, education, celebrations and civic dialogue.
+      economic_function: Supports local cultural participation and tourism, funded by grants, memberships, rentals, classes and philanthropy.
+      ownership_models: ["Nonprofit ownership", "Municipal ownership leased to a nonprofit operator", "Faith or heritage organization ownership"]
+      management_models: ["Small nonprofit staff with volunteers", "Municipal cultural affairs department", "Shared-use agreements with resident groups"]
+      typical_operations: ["Classes and workshops", "Festivals and performances", "Exhibition rotation", "Private event rentals"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress, accessibility-lifts]
+      common_technologies: [ticketing-platforms, crm, point-of-sale, guest-wifi, digital-signage]
+      resource_requirements: ["Flexible multipurpose rooms", "Basic stage and audiovisual equipment", "Kitchen or catering area for celebrations"]
+      workforce_categories: ["Program directors", "Volunteer coordinators", "Facility maintenance staff", "Teaching artists"]
+      supply_chain_categories: ["Performance equipment rental", "Caterers", "Cleaning and maintenance contractors"]
+      sustainability_considerations: ["Energy upgrades financed through community grants", "Shared use that keeps buildings busy and efficient", "Reuse of historic buildings"]
+      accessibility_considerations: ["Multilingual signage and materials", "Accessible stage and classroom access", "Programming for older adults and people with disabilities"]
+      general_safety_considerations: ["Volunteer training for emergency roles", "Occupant limits during festivals", "Kitchen fire prevention"]
+      cybersecurity_governance: ["Basic account security for small staff", "Protecting donor and participant information", "Choosing reputable cloud services for ticketing and donations"]
+      business_continuity: ["Diversified funding sources", "Documented procedures for volunteer turnover", "Alternate spaces for recurring programs"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, osha-emergency-action-plans]
+      related_research_topics: ["Social infrastructure and community resilience", "Cultural participation and well-being", "Nonprofit facility capitalization"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, applied-insight-editorial, census-naics]
+    related: ["RELATED_TO archetype:community-center", "RELATED_TO archetype:museum", "SUPPORTS guidance:community-resilience", "USES process:event-booking-and-scheduling"]
+    last_verified: "2026-12-19"
+  - slug: performing-arts-center
+    name: Performing arts center
+    category: Public Assembly
+    summary: A complex with one or more professionally equipped theaters and concert halls that presents and hosts music, theater, dance and touring productions.
+    subsectors: [public-assembly, entertainment-and-media]
+    building_type: entertainment-culture
+    cbecs_activity: Public assembly
+    naics: ["7113", "711110"]
+    details:
+      definition: A venue complex with fly towers, orchestra pits, acoustic shells, rehearsal rooms and back-of-house support that can host resident companies and touring shows.
+      classification: Presenting organizations that operate their own halls are classified with promoters with facilities; resident theater companies are classified as performing arts companies.
+      typical_purpose: Providing technically capable stages and acoustically refined halls for professional and community performances.
+      economic_function: Anchors downtown cultural districts and draws pre- and post-show restaurant and parking spending.
+      ownership_models: ["Nonprofit ownership", "Municipal or county ownership", "University ownership", "Public authority ownership with nonprofit operator"]
+      management_models: ["Nonprofit presenting organization", "Venue management company", "University arts administration"]
+      typical_operations: ["Season programming and touring show booking", "Load-in, rehearsal and performance cycles", "Subscription and single-ticket sales", "Front-of-house and bar service", "Education and outreach programs"]
+      major_building_systems: [hvac, air-handling-units, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, smoke-control, emergency-communication-systems, elevators]
+      common_technologies: [ticketing-platforms, crm, point-of-sale, digital-signage, loyalty-platforms, media-asset-management]
+      resource_requirements: ["Very quiet low-velocity ventilation", "Stage rigging and fly systems", "Dedicated production power", "Truck docks for touring shows"]
+      workforce_categories: ["Stagehands and technicians", "House managers and ushers", "Box office staff", "Production managers", "Development and marketing staff"]
+      supply_chain_categories: ["Touring production companies", "Theatrical equipment suppliers", "Ticketing service providers", "Bar and concession suppliers"]
+      sustainability_considerations: ["Stage lighting energy and heat", "HVAC scheduling around rehearsals and performances", "Reuse of sets and costumes"]
+      accessibility_considerations: ["Wheelchair seating at multiple price levels", "Open captioning and audio-described performances", "Accessible backstage areas for performers"]
+      general_safety_considerations: ["Fly system and rigging safety", "Stage pyrotechnic and special effects controls", "Egress from multiple tiers"]
+      cybersecurity_governance: ["Patron data governance across ticketing and fundraising systems", "Protecting show control and lighting networks from general networks", "Vendor access management for touring production equipment"]
+      business_continuity: ["Show cancellation and refund procedures", "Alternate venues for resident companies", "Backup power for safe show stops"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, pci-dss, osha-walking-working-surfaces]
+      related_research_topics: ["Concert hall acoustics", "Cultural district economics", "Audience development and digital ticketing"]
+      viewer_profile: theater
+    sources: [cisa-commercial-facilities, iavm, census-naics, eia-cbecs]
+    related: ["RELATED_TO archetype:performing-arts-theater", "RELATED_TO archetype:auditorium", "USES process:ticket-sales-and-distribution", "PROTECTED_BY safety:means-of-egress"]
+    last_verified: "2026-12-19"
+  - slug: community-center
+    name: Community center
+    category: Public Assembly
+    summary: A neighborhood building offering recreation, classes, meeting rooms and social services for local residents.
+    subsectors: [public-assembly]
+    building_type: social-meeting
+    cbecs_activity: Public assembly
+    naics: ["713940"]
+    details:
+      definition: A publicly or nonprofit-run facility that typically combines a gymnasium or fitness room, multipurpose rooms, a kitchen and offices for community programs.
+      classification: Recreation-focused centers align with fitness and recreational sports centers; centers run by local government are counted as public facilities in many statistics.
+      typical_purpose: Offering an accessible place for recreation, education, senior programs, youth activities and civic meetings.
+      economic_function: Provides low-cost services and rentable rooms, and often serves as a cooling, warming or emergency information site.
+      ownership_models: ["Municipal parks and recreation ownership", "Nonprofit ownership", "Faith-based organization ownership", "Homeowners association ownership"]
+      management_models: ["Parks department staff", "Nonprofit operator under municipal agreement", "Volunteer board"]
+      typical_operations: ["Program registration", "Room and gym rentals", "Senior meal programs", "Youth camps and after-school programs"]
+      major_building_systems: [hvac, heating-plant, lighting-and-controls, potable-water-systems, fire-detection-alarm, emergency-lighting-egress, backup-power]
+      common_technologies: [reservation-systems, payment-processing, crm, guest-wifi, cmms]
+      resource_requirements: ["Durable finishes for heavy use", "Commercial or warming kitchen", "Gym and locker room ventilation", "Parking and transit access"]
+      workforce_categories: ["Recreation program staff", "Custodians", "Maintenance workers", "Front desk staff", "Volunteers"]
+      supply_chain_categories: ["Sports equipment vendors", "Food programs and distributors", "Janitorial suppliers"]
+      sustainability_considerations: ["Deferred maintenance on aging public buildings", "Solar and storage for resilience hub roles", "Efficient gym lighting and ventilation"]
+      accessibility_considerations: ["Accessible locker rooms and showers", "Programs for people with disabilities", "Accessible transport links"]
+      general_safety_considerations: ["Supervision of youth programs", "AED and first aid readiness in fitness areas", "Slip and fall prevention near pools and locker rooms"]
+      cybersecurity_governance: ["Protecting registration data for children and families", "Payment card handling for program fees", "Shared municipal IT governance"]
+      business_continuity: ["Role as a cooling or warming site during emergencies", "Backup power for critical functions", "Relocation of programs during repairs"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-building-code, osha-recordkeeping, pci-dss]
+      related_research_topics: ["Resilience hubs and social infrastructure", "Public facility deferred maintenance", "Heat vulnerability and cooling centers"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, census-naics, fema-preparedness, applied-insight-editorial]
+    related: ["SUPPORTS guidance:community-resilience", "PROTECTED_BY safety:aed-and-first-aid", "RELATED_TO archetype:cultural-center", "EXPLAINED_BY guidance:extreme-heat-preparedness"]
+    last_verified: "2026-12-19"
+  - slug: zoo-or-aquarium
+    name: Zoo or aquarium
+    category: Public Assembly
+    summary: A living-collection institution that houses animals or aquatic life for conservation, education and public visitation.
+    subsectors: [public-assembly]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["712130"]
+    details:
+      definition: A campus of outdoor exhibits, animal buildings, life-support systems and visitor amenities, or for aquariums a large building dominated by tanks and water treatment equipment.
+      classification: Classified with zoos and botanical gardens, which include aquariums; mostly nonprofit or government operated.
+      typical_purpose: Caring for animals, supporting species conservation and research, and educating visitors.
+      economic_function: Draws regional and tourist visitation, supported by admissions, memberships, concessions, events and philanthropy.
+      ownership_models: ["Municipal ownership with nonprofit zoological society operator", "Independent nonprofit", "Private for-profit attractions"]
+      management_models: ["Nonprofit society under city agreement", "Public agency operation", "Private operator"]
+      typical_operations: ["Animal care and veterinary services", "Life-support water filtration and temperature control", "Admissions and visitor services", "Education programs and after-hours events", "Food service and retail"]
+      major_building_systems: [hvac, potable-water-systems, water-reuse-systems, water-metering-monitoring, backup-power, electrical-distribution, sensors-and-actuators, building-management-system]
+      common_technologies: [ticketing-platforms, point-of-sale, crm, iot-platforms, cmms, loyalty-platforms]
+      resource_requirements: ["Continuous power for life-support systems", "Large volumes of treated water", "Specialized animal diets and veterinary supplies", "Climate-controlled animal habitats"]
+      workforce_categories: ["Animal keepers and aquarists", "Veterinarians", "Life-support system operators", "Guest services staff", "Maintenance trades"]
+      supply_chain_categories: ["Animal food suppliers", "Water treatment chemicals", "Veterinary suppliers", "Concessionaires"]
+      sustainability_considerations: ["Water and energy intensity of life-support systems", "Conservation messaging and operations alignment", "Habitat and stormwater management on large sites"]
+      accessibility_considerations: ["Long outdoor routes with grades", "Rest and shade along paths", "Accessible viewing heights at exhibits"]
+      general_safety_considerations: ["Separation between visitors and animals", "Heat and weather exposure for guests and staff", "Aquatic and chemical safety in life-support areas"]
+      cybersecurity_governance: ["Securing remote monitoring of life-support controls", "Separating operational technology from guest networks", "Protecting member and donor data"]
+      business_continuity: ["Backup power and alarms for life-support systems", "Animal care plans during closures or severe weather", "Staff call-out procedures for after-hours alarms"]
+      regulatory_considerations: [ada-title-iii, osh-act-general-duty, nfpa-101, nist-sp-800-82, pci-dss]
+      related_research_topics: ["Life-support system reliability", "Conservation education outcomes", "Visitor heat exposure in outdoor attractions"]
+      viewer_profile: outdoor-site
+    sources: [cisa-commercial-facilities, census-naics, applied-insight-editorial]
+    related: ["PROTECTED_BY safety:weather-monitoring-thresholds", "MITIGATED_BY control:building-network-separation", "RELATED_TO archetype:museum", "RELATED_TO archetype:theme-park"]
+    last_verified: "2026-12-19"
+  - slug: banquet-event-hall
+    name: Banquet and event hall
+    category: Public Assembly
+    summary: A rentable hall for weddings, galas, receptions and private parties, usually with catering and dance or stage areas.
+    subsectors: [public-assembly]
+    building_type: social-meeting
+    cbecs_activity: Public assembly
+    naics: ["531120"]
+    details:
+      definition: A building or suite with one or more open ballrooms, a catering kitchen, bar areas and prep rooms, rented by the event for private social and corporate functions.
+      classification: Halls rented without catering are classified as nonresidential building rental; halls that provide their own catering are commonly classified with caterers in food services.
+      typical_purpose: Hosting celebrations and functions where guests dine, dance and gather for a few hours.
+      economic_function: Generates rental and per-guest catering revenue and supports local vendors such as florists, musicians and photographers.
+      ownership_models: ["Family-owned independent business", "Fraternal or civic organization ownership", "Hotel or club-owned venue", "Investor-owned event venue"]
+      management_models: ["Owner-operated", "Exclusive caterer operation", "Rental-only with preferred vendor list"]
+      typical_operations: ["Event sales and contract management", "Catering and bar service", "Room set and teardown", "Vendor coordination on event days"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, potable-water-systems, fire-detection-alarm, fire-suppression-sprinklers, emergency-lighting-egress]
+      common_technologies: [crm, point-of-sale, payment-processing, reservation-systems, workforce-management-systems]
+      resource_requirements: ["Catering kitchen and refrigeration", "Flexible lighting and sound", "Parking capacity for peak arrivals"]
+      workforce_categories: ["Event sales staff", "Banquet servers and bartenders", "Cooks", "Custodial staff"]
+      supply_chain_categories: ["Food and beverage distributors", "Rental equipment suppliers", "Entertainment and decor vendors", "Waste haulers"]
+      sustainability_considerations: ["Food waste reduction and donation", "Efficient kitchen equipment", "Reusable linens and tableware"]
+      accessibility_considerations: ["Accessible restrooms and routes", "Accessible head tables and stages", "Accessible parking near entrances"]
+      general_safety_considerations: ["Posted occupant limits for each layout", "Responsible alcohol service", "Kitchen fire suppression maintenance", "Candle and decoration fire risks"]
+      cybersecurity_governance: ["Invoice and deposit fraud awareness", "Protecting client payment details", "Securing small-business email accounts"]
+      business_continuity: ["Deposit and rescheduling policies", "Backup refrigeration plans during outages", "Preferred vendor alternates"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, fda-food-code, pci-dss]
+      related_research_topics: ["Small venue business resilience", "Food waste in event catering", "Occupancy compliance in private event spaces"]
+      viewer_profile: hall
+    sources: [cisa-commercial-facilities, census-naics, nfpa]
+    related: ["USES process:food-and-beverage-operations", "PROTECTED_BY safety:occupant-load-management", "MITIGATED_BY control:email-security", "RELATED_TO archetype:conference-center"]
+    last_verified: "2026-12-19"
+  # ---------------------------------------------------------------- Real Estate
+  - slug: high-rise-office-tower
+    name: High-rise office tower
+    category: Real Estate
+    summary: A tall, multi-tenant office building in a dense business district, served by banks of elevators and centralized building systems.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120", "531312"]
+    details:
+      definition: A multi-story office building tall enough to require sophisticated vertical transportation, pressurized stairs, high-pressure water systems and centralized plant, typically leased floor by floor.
+      classification: Building ownership and leasing is classified as lessors of nonresidential buildings; third-party management firms are classified as nonresidential property managers.
+      typical_purpose: Providing concentrated, prestigious workspace near transit, clients and talent.
+      economic_function: Produces rental income for institutional investors and supports downtown employment, retail and transit ridership.
+      ownership_models: ["Real estate investment trust", "Pension fund or insurance company", "Private equity fund", "Owner-occupier corporation", "Condominium ownership of floors"]
+      management_models: ["Third-party property management firm", "Owner's in-house property management", "Separate leasing agent and building engineering contractor"]
+      typical_operations: ["Tenant leasing and renewals", "Central plant operation and tuning", "Elevator dispatching and maintenance", "Tenant service requests", "Common area maintenance reconciliation"]
+      major_building_systems: [elevators, cooling-plant, heating-plant, air-handling-units, smoke-control, fire-suppression-sprinklers, emergency-communication-systems, building-management-system, submetering]
+      common_technologies: [property-management-system, tenant-experience-platforms, cmms, iwms, smart-building-platforms, identity-platforms, operational-technology]
+      resource_requirements: ["Redundant electrical service and emergency generation", "Water pressure boosting for upper floors", "Large chilled water and heating capacity", "Transit and street access for commuters"]
+      workforce_categories: ["Property managers", "Stationary engineers", "Elevator mechanics", "Janitors and cleaners", "Security officers"]
+      supply_chain_categories: ["Elevator maintenance contractors", "Mechanical service contractors", "Janitorial service firms", "Energy suppliers"]
+      sustainability_considerations: ["Compliance with local building performance standards", "Benchmarking energy and water use", "Tenant engagement in energy reduction", "Electrification of heating plant"]
+      accessibility_considerations: ["Accessible elevator controls and signage", "Accessible tenant entrances and restrooms on each floor", "Evacuation planning for people who cannot use stairs"]
+      general_safety_considerations: ["Phased high-rise evacuation and relocation strategies", "Smoke control system testing", "Fire warden programs on each floor"]
+      cybersecurity_governance: ["Inventory and segmentation of building automation networks", "Governance of remote vendor access to building systems", "Coordination of tenant and landlord responsibilities for shared networks"]
+      business_continuity: ["Tenant communication plans during building system outages", "Backup power priorities for elevators and life safety", "Critical spare parts for central plant"]
+      regulatory_considerations: [international-building-code, nfpa-101, nfpa-72, ashrae-90-1, building-performance-standards, energy-star-portfolio-manager, ada-2010-standards]
+      related_research_topics: ["Office demand after hybrid work", "Vertical transportation optimization", "Grid-interactive efficient buildings"]
+      viewer_profile: tower
+    sources: [cisa-commercial-facilities, boma, eia-cbecs, census-naics]
+    related: ["USES process:leasing", "USES process:cam-reconciliation", "USES system:building-management-system", "PROTECTED_BY safety:emergency-action-plans", "RELATED_TO archetype:mid-rise-office-building"]
+    last_verified: "2026-12-19"
+  - slug: mid-rise-office-building
+    name: Mid-rise office building
+    category: Real Estate
+    summary: A multi-story office building of moderate height found in downtowns and suburban centers, often leased to several tenants.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120", "531312"]
+    details:
+      definition: An office building of several stories served by a small elevator bank and packaged or central mechanical systems, without the specialized life-safety features required in tall towers.
+      classification: Classified as lessors of nonresidential buildings when leased; owner-occupied buildings are classified with the occupying business.
+      typical_purpose: Offering practical workspace for professional services, government contractors, regional offices and small firms.
+      economic_function: Provides a large share of everyday office inventory and stable rental income for regional investors.
+      ownership_models: ["Local or regional private investors", "Real estate funds", "Owner-occupiers", "Medical or professional condominium associations"]
+      management_models: ["Regional property management firm", "Owner self-management", "Shared engineering staff across a portfolio"]
+      typical_operations: ["Lease administration", "Rooftop unit and boiler maintenance", "Janitorial service coordination", "Tenant improvements between leases"]
+      major_building_systems: [hvac, air-handling-units, lighting-and-controls, elevators, electrical-distribution, fire-detection-alarm, fire-suppression-sprinklers, building-automation-controllers]
+      common_technologies: [property-management-system, cmms, cafm-software, enterprise-it, iot-platforms]
+      resource_requirements: ["Surface or structured parking", "Reliable utility service", "Flexible floor plates for tenant fit-outs"]
+      workforce_categories: ["Property managers", "Maintenance technicians", "HVAC mechanics", "Leasing agents"]
+      supply_chain_categories: ["HVAC service contractors", "Tenant improvement contractors", "Janitorial firms", "Landscaping services"]
+      sustainability_considerations: ["Lighting and controls upgrades", "Rooftop equipment replacement with higher-efficiency units", "Energy benchmarking for tenant reporting"]
+      accessibility_considerations: ["Accessible parking and entrances", "Upgrades to restrooms during renovations", "Elevator accessibility features"]
+      general_safety_considerations: ["Fire alarm and sprinkler inspection programs", "Exit signage and lighting maintenance", "Contractor safety during tenant build-outs"]
+      cybersecurity_governance: ["Managing default credentials on building controllers", "Defining which party manages shared internet service", "Vendor remote access governance"]
+      business_continuity: ["Rapid response contracts for HVAC failures", "Tenant notification procedures", "Insurance coverage reviews"]
+      regulatory_considerations: [international-building-code, international-energy-conservation-code, nfpa-101, ada-title-iii, energy-star-portfolio-manager]
+      related_research_topics: ["Office obsolescence and conversion", "Small commercial building energy retrofits", "Tenant preferences for building amenities"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, boma, eia-cbecs, census-naics]
+    related: ["USES process:lease-administration", "USES process:preventive-maintenance", "RELATED_TO archetype:high-rise-office-tower", "RELATED_TO archetype:suburban-office-park"]
+    last_verified: "2026-12-19"
+  - slug: suburban-office-park
+    name: Suburban office park
+    category: Real Estate
+    summary: A planned cluster of low- and mid-rise office buildings set among parking and landscaping, usually near highways.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120", "531312"]
+    details:
+      definition: A master-planned development of several office buildings sharing roads, parking, landscaping and sometimes amenities, governed by common covenants.
+      classification: Classified as lessors of nonresidential buildings and nonresidential property managers; owners' associations may manage common areas.
+      typical_purpose: Offering affordable, car-accessible office space with room to expand.
+      economic_function: Supports suburban employment centers and municipal tax bases, and is increasingly a candidate for redevelopment.
+      ownership_models: ["Single institutional owner of the whole park", "Multiple building owners under an owners' association", "Developer-retained ownership"]
+      management_models: ["Park-wide property management firm", "Owners' association for common areas", "Individual building managers"]
+      typical_operations: ["Common area landscaping and snow removal", "Parking lot maintenance", "Shared amenity operation", "Leasing across multiple buildings"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, plumbing-and-drainage, fire-detection-alarm, fire-suppression-sprinklers, ev-charging]
+      common_technologies: [property-management-system, cmms, tenant-experience-platforms, iot-platforms, cafm-software]
+      resource_requirements: ["Large parking areas", "Stormwater management", "Road access and shuttle links"]
+      workforce_categories: ["Property managers", "Grounds and maintenance workers", "Leasing agents", "Security officers"]
+      supply_chain_categories: ["Landscaping and snow removal contractors", "Paving contractors", "HVAC contractors"]
+      sustainability_considerations: ["Car dependence and commute emissions", "Stormwater runoff from paved areas", "Solar canopies over parking", "Adaptive reuse potential"]
+      accessibility_considerations: ["Accessible routes between buildings across parking areas", "Accessible shuttle or transit stops", "Snow and ice management on routes"]
+      general_safety_considerations: ["Lighting of parking areas and paths", "Traffic safety within the park", "Severe weather sheltering"]
+      cybersecurity_governance: ["Portfolio-wide building technology inventory", "Shared network services governance across buildings", "Access management for parking and amenity systems"]
+      business_continuity: ["Snow and storm response contracts", "Utility outage coordination across buildings", "Vacancy and re-tenanting plans"]
+      regulatory_considerations: [international-building-code, international-energy-conservation-code, ada-title-iii, nfpa-101, building-performance-standards]
+      related_research_topics: ["Suburban office redevelopment", "Commuting patterns and hybrid work", "Land use change in office parks"]
+      viewer_profile: campus
+    sources: [cisa-commercial-facilities, uli, boma, census-naics]
+    related: ["USES process:renovation-and-repositioning", "RELATED_TO archetype:corporate-campus", "RELATED_TO archetype:flex-business-park", "EXPLAINED_BY guidance:severe-weather-planning"]
+    last_verified: "2026-12-19"
+  - slug: corporate-campus
+    name: Corporate campus
+    category: Real Estate
+    summary: A set of buildings owned or controlled by one organization for its own staff, often with amenities such as dining, fitness and conference facilities.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531312", "531120"]
+    details:
+      definition: A single-occupier campus of office, lab, data and amenity buildings planned around one organization's operations and culture.
+      classification: Owner-occupied campuses are classified with the owning company's industry; when leased or managed by third parties, real estate classifications apply.
+      typical_purpose: Concentrating headquarters functions, collaboration and brand identity in a controlled environment.
+      economic_function: Represents a major corporate real estate asset and a significant employer for its community.
+      ownership_models: ["Corporate ownership", "Sale-leaseback to an investor", "Build-to-suit lease from a developer"]
+      management_models: ["Corporate real estate department", "Integrated facility management outsourcing", "Hybrid in-house and outsourced model"]
+      typical_operations: ["Workplace services and space planning", "Dining and amenity operations", "Central plant operation", "Visitor management", "Campus mobility and shuttles"]
+      major_building_systems: [cooling-plant, heating-plant, building-management-system, energy-management-system, electrical-distribution, backup-power, onsite-solar-pv, access-control-systems, ev-charging]
+      common_technologies: [iwms, cafm-software, cmms, workforce-management-systems, identity-platforms, digital-twins, smart-building-platforms]
+      resource_requirements: ["Central utility plant", "Large network and IT infrastructure", "Transportation demand management", "Food service facilities"]
+      workforce_categories: ["Facilities managers", "Stationary engineers", "Workplace experience staff", "Security officers", "Food service staff"]
+      supply_chain_categories: ["Integrated facility management providers", "Food service contractors", "Energy and renewable suppliers", "Furniture suppliers"]
+      sustainability_considerations: ["Corporate climate commitments and reporting", "Onsite renewables and storage", "Water reuse in landscapes", "Electrification of fleets and shuttles"]
+      accessibility_considerations: ["Accessible campus wayfinding", "Accessible shuttles", "Workplace accommodations in amenity spaces"]
+      general_safety_considerations: ["Campus-wide emergency notification", "Workplace violence prevention programs", "Contractor management across many projects"]
+      cybersecurity_governance: ["Integrating building technology into enterprise cybersecurity governance", "Network separation between corporate IT and building systems", "Privacy governance for occupancy sensing and badge data"]
+      business_continuity: ["Alternate work arrangements and remote work capability", "Redundant utility feeds and backup generation", "Business impact analysis of campus functions"]
+      regulatory_considerations: [osh-act-general-duty, osha-emergency-action-plans, ada-title-iii, building-performance-standards, nist-csf-2, illinois-bipa]
+      related_research_topics: ["Workplace utilization analytics", "Campus energy microgrids", "Corporate real estate strategy after hybrid work"]
+      viewer_profile: campus
+    sources: [cisa-commercial-facilities, ifma, nist-csf-2, eia-cbecs]
+    related: ["USES process:space-planning", "USES process:occupancy-planning", "PROTECTED_BY safety:workplace-violence-prevention", "RELATED_TO archetype:suburban-office-park", "EXPLAINED_BY guidance:cyber-physical-convergence"]
+    last_verified: "2026-12-19"
+  - slug: mixed-use-development
+    name: Mixed-use development
+    category: Real Estate
+    summary: A development that combines housing, offices, shops, restaurants and sometimes hotels in one building or walkable district.
+    subsectors: [real-estate, retail]
+    building_type: mixed-use
+    cbecs_activity: null
+    naics: ["531120", "531311", "5313"]
+    details:
+      definition: A vertically or horizontally integrated project where several property types share structure, parking, utilities and public spaces under coordinated ownership or association governance.
+      classification: Leasing of commercial space falls under nonresidential lessors, residential portions under residential property management, and shared services under activities related to real estate.
+      typical_purpose: Creating places where people can live, work, shop and spend leisure time within walking distance.
+      economic_function: Diversifies income across property types and supports urban infill, transit use and street-level commerce.
+      ownership_models: ["Single developer-owner of all components", "Separate owners for each component under a master association", "Public-private partnership on public land", "Condominium regimes for residential portions"]
+      management_models: ["Master developer with component managers", "Owners' association managing shared areas", "Third-party management for each use"]
+      typical_operations: ["Shared parking and loading management", "Retail merchandising and leasing", "Residential leasing and services", "Public space programming and events"]
+      major_building_systems: [hvac, electrical-distribution, submetering, potable-water-systems, plumbing-and-drainage, elevators, fire-suppression-sprinklers, fire-detection-alarm, building-management-system]
+      common_technologies: [property-management-system, tenant-experience-platforms, cmms, digital-signage, network-infrastructure, identity-platforms]
+      resource_requirements: ["Separate metering and cost allocation between uses", "Loading and refuse management for restaurants and shops", "Shared parking structures"]
+      workforce_categories: ["Property managers", "Leasing agents", "Maintenance technicians", "Concierge and front desk staff", "Janitors"]
+      supply_chain_categories: ["Retail and restaurant tenants", "Janitorial and waste services", "Parking operators", "Utility providers"]
+      sustainability_considerations: ["Walkability and reduced car trips", "District energy or shared plant opportunities", "Allocating energy costs fairly between uses"]
+      accessibility_considerations: ["Different accessibility requirements for residential and public areas", "Accessible public plazas and transitions between uses", "Accessible parking distribution"]
+      general_safety_considerations: ["Fire separations between occupancy types", "Restaurant grease and kitchen fire risks below housing", "Coordinated emergency plans across uses"]
+      cybersecurity_governance: ["Clear ownership of shared networks and building systems among component owners", "Resident and tenant data privacy", "Access control governance for residents, tenants and visitors"]
+      business_continuity: ["Cross-use dependencies on shared plant and parking", "Retail vacancy and re-tenanting strategy", "Utility outage communication to residents and businesses"]
+      regulatory_considerations: [international-building-code, international-fire-code, ada-title-iii, nfpa-101, building-performance-standards, ccpa-cpra]
+      related_research_topics: ["Urban form and walkability", "Mixed-use financing structures", "Interdependencies between co-located uses"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, uli, icsc, applied-insight-editorial]
+    related: ["USES process:cam-reconciliation", "USES process:leasing", "RELATED_TO archetype:lifestyle-center", "RELATED_TO archetype:multifamily-apartment-community", "CONTAINS archetype:specialty-retail-store"]
+    last_verified: "2026-12-19"
+  - slug: flex-business-park
+    name: Flex business park
+    category: Real Estate
+    summary: A park of single-story buildings with adaptable space that tenants can configure for offices, light assembly, showrooms or storage.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120", "531312"]
+    details:
+      definition: Low-rise buildings with higher ceilings than offices, grade-level or dock doors and a front office area, allowing tenants to mix office and light industrial or storage uses.
+      classification: Classified as nonresidential lessors; CBECS assigns each building to the activity that uses the most floor space, so flex buildings may be reported as office, warehouse or service.
+      typical_purpose: Giving small and growing firms affordable space that can change as their operations change.
+      economic_function: Incubates small businesses, trades and light manufacturing, with relatively low tenant improvement costs.
+      ownership_models: ["Industrial or diversified real estate investment trusts", "Private investors", "Local developers"]
+      management_models: ["Industrial property management firm", "Owner self-management", "Net lease with tenant responsibility for interior systems"]
+      typical_operations: ["Short-to-medium term leasing", "Roof and parking maintenance", "Tenant fit-out approvals", "Truck court management"]
+      major_building_systems: [hvac, roofing-systems, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, fire-detection-alarm]
+      common_technologies: [property-management-system, cmms, iot-platforms, payment-processing]
+      resource_requirements: ["Adequate electrical capacity for light industrial use", "Truck and van access", "Clear-height space"]
+      workforce_categories: ["Property managers", "Maintenance workers", "Leasing agents", "Electricians"]
+      supply_chain_categories: ["Roofing contractors", "Paving and landscaping contractors", "Electrical contractors"]
+      sustainability_considerations: ["Rooftop solar on large flat roofs", "LED lighting retrofits", "Tenant uses that change energy and waste profiles"]
+      accessibility_considerations: ["Accessible office entrances and restrooms", "Accessible routes from parking", "Accessible showroom spaces"]
+      general_safety_considerations: ["Changing hazards as tenant uses change", "Storage height and sprinkler adequacy", "Vehicle and pedestrian separation"]
+      cybersecurity_governance: ["Tenant-managed networks with landlord-managed building systems", "Basic security for shared access gates and cameras", "Lease clauses that define responsibility for connected equipment", "Vendor remote access governance for building controls"]
+      business_continuity: ["Roof and storm damage response", "Tenant default and vacancy management", "Utility service resilience"]
+      regulatory_considerations: [international-building-code, international-fire-code, nfpa-13, ada-title-iii, osh-act-general-duty]
+      related_research_topics: ["Small business incubation and real estate", "Industrial-office hybrids", "Rooftop solar adoption on commercial buildings"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, eia-cbecs, nareit, census-naics]
+    related: ["USES process:lease-administration", "PROTECTED_BY safety:sprinkler-impairment-management", "RELATED_TO archetype:suburban-office-park", "RELATED_TO archetype:self-storage-facility"]
+    last_verified: "2026-12-19"
+  - slug: coworking-center
+    name: Coworking center
+    category: Real Estate
+    summary: A shared workspace that rents desks, private offices and meeting rooms on flexible terms, with services and amenities included.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120"]
+    details:
+      definition: An operator-run office floor or building divided into open desks, enclosed offices and bookable rooms, sold as memberships rather than conventional leases.
+      classification: Generally classified with nonresidential building lessors; operators may lease space from landlords or manage it under revenue-sharing agreements.
+      typical_purpose: Offering ready-to-use, flexible workspace for freelancers, startups and distributed teams.
+      economic_function: Converts long-term landlord leases into short-term memberships, trading higher service costs for flexibility.
+      ownership_models: ["Operator leases space from a landlord", "Management agreement with landlord sharing revenue", "Landlord-branded flexible space", "Independent local operator"]
+      management_models: ["Community manager on site", "Centralized booking and billing platform", "Franchise of a coworking brand"]
+      typical_operations: ["Membership sales and onboarding", "Meeting room booking", "Mail and reception services", "Community events", "Cleaning and kitchen restocking"]
+      major_building_systems: [hvac, thermal-comfort-controls, lighting-and-controls, indoor-air-quality-monitoring, access-control-systems, electrical-distribution]
+      common_technologies: [tenant-experience-platforms, guest-wifi, identity-platforms, payment-processing, crm, cloud-infrastructure]
+      resource_requirements: ["High-capacity shared internet", "Acoustic separation for calls", "Frequent cleaning and kitchen supplies"]
+      workforce_categories: ["Community managers", "Front desk staff", "Facility technicians", "Sales staff"]
+      supply_chain_categories: ["Internet service providers", "Furniture suppliers", "Coffee and pantry suppliers", "Cleaning contractors"]
+      sustainability_considerations: ["Higher density use of existing office space", "Occupancy-based HVAC and lighting", "Furniture reuse"]
+      accessibility_considerations: ["Accessible phone booths and meeting rooms", "Accessible kitchen counters", "Accessible digital booking tools"]
+      general_safety_considerations: ["Visitor management for many companies", "Space planning that maintains exit access", "Emergency communication to members who may not know the building"]
+      cybersecurity_governance: ["Isolating member networks from each other and from building systems", "Strong authentication for member portals", "Privacy governance for access logs and occupancy data"]
+      business_continuity: ["Lease exposure and landlord relationships", "Internet service redundancy", "Member communication during closures"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, ccpa-cpra, pci-dss, illinois-bipa]
+      related_research_topics: ["Flexible workspace demand", "Shared network security", "Space-as-a-service business models"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, boma, applied-insight-editorial]
+    related: ["USES process:tenant-onboarding", "PROTECTED_BY control:guest-network-isolation", "PROTECTED_BY safety:visitor-management", "RELATED_TO archetype:mid-rise-office-building"]
+    last_verified: "2026-12-19"
+  - slug: medical-office-building
+    name: Medical office building
+    category: Real Estate
+    summary: An office building leased to physician practices, outpatient clinics and diagnostic services, often near a hospital.
+    subsectors: [real-estate]
+    building_type: office
+    cbecs_activity: Office
+    naics: ["531120", "531312"]
+    details:
+      definition: A multi-tenant building with exam-room layouts, enhanced plumbing, higher ventilation needs and sometimes imaging suites, leased to healthcare providers.
+      classification: Classified as nonresidential lessors and managers; CBECS reports nondiagnostic medical offices with offices and buildings dominated by diagnostic or outpatient care under health care.
+      typical_purpose: Placing outpatient care in convenient locations with parking and patient-friendly access.
+      economic_function: Provides stable, long-term leases backed by healthcare tenants and supports outpatient care networks.
+      ownership_models: ["Healthcare real estate investment trusts", "Health system ownership", "Physician group ownership", "Private investors"]
+      management_models: ["Specialized healthcare property managers", "Health system real estate department", "Net leases with tenant-managed interiors"]
+      typical_operations: ["Healthcare tenant leasing", "Enhanced cleaning protocols", "Patient parking and drop-off management", "Coordination of tenant-specific equipment installations"]
+      major_building_systems: [hvac, ventilation, indoor-air-quality-monitoring, potable-water-systems, plumbing-and-drainage, elevators, backup-power, fire-suppression-sprinklers]
+      common_technologies: [property-management-system, cmms, identity-platforms, enterprise-it, digital-signage]
+      resource_requirements: ["Higher ventilation and filtration", "Reliable power for clinical equipment", "Accessible drop-off and parking", "Plumbing at exam rooms"]
+      workforce_categories: ["Property managers", "HVAC mechanics", "Janitors with healthcare cleaning training", "Maintenance workers"]
+      supply_chain_categories: ["Specialty cleaning contractors", "Medical gas and imaging installers", "Waste haulers for regulated waste"]
+      sustainability_considerations: ["Balancing ventilation requirements with energy use", "Water management to control waterborne pathogens", "Long operating hours"]
+      accessibility_considerations: ["High share of visitors with mobility needs", "Accessible exam rooms in tenant spaces", "Covered accessible drop-off"]
+      general_safety_considerations: ["Infection control in shared areas", "Water management programs", "Medical emergency response in common areas"]
+      cybersecurity_governance: ["Separation between tenant clinical networks and building systems", "Landlord awareness that tenants handle protected health information", "Vendor access governance for shared systems"]
+      business_continuity: ["Backup power expectations for clinical tenants", "Rapid HVAC repair commitments", "Coordination with health system emergency plans"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, ashrae-62-1, nfpa-101, international-building-code]
+      related_research_topics: ["Outpatient care real estate trends", "Ventilation and infection risk", "Legionella risk management in buildings"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, eia-cbecs, nareit, boma]
+    related: ["USES process:lease-administration", "PROTECTED_BY safety:indoor-air-quality-management", "RELATED_TO sector:healthcare-and-public-health", "RELATED_TO archetype:mid-rise-office-building"]
+    last_verified: "2026-12-19"
+  - slug: multifamily-apartment-community
+    name: Multifamily apartment community
+    category: Real Estate
+    summary: A professionally managed rental housing property with many units and shared amenities, operated as an income-producing commercial asset.
+    subsectors: [real-estate]
+    building_type: mixed-use
+    cbecs_activity: null
+    naics: ["531311", "5311"]
+    details:
+      definition: A garden, mid-rise or high-rise apartment property with leasing offices, amenity spaces, parking and shared building systems, owned and operated as investment real estate.
+      classification: Apartment leasing falls under lessors of real estate and residential property managers; residential buildings are outside CBECS and are covered by residential energy surveys.
+      typical_purpose: Providing rental homes at scale with professional maintenance and services.
+      economic_function: Generates rental income for investors and supplies a large share of the nation's rental housing.
+      ownership_models: ["Residential real estate investment trusts", "Private equity and institutional funds", "Local private owners", "Affordable housing partnerships"]
+      management_models: ["Third-party residential property management", "Owner-operator platforms", "Mission-driven nonprofit management"]
+      typical_operations: ["Leasing and renewals", "Rent collection", "Maintenance requests and unit turns", "Amenity and package room operations", "Resident communications"]
+      major_building_systems: [hvac, potable-water-systems, plumbing-and-drainage, elevators, fire-detection-alarm, fire-suppression-sprinklers, access-control-systems, ev-charging]
+      common_technologies: [property-management-system, payment-processing, crm, iot-platforms, guest-wifi, identity-platforms]
+      resource_requirements: ["Utility metering and billing arrangements", "Parking and package handling", "Unit turn materials and labor"]
+      workforce_categories: ["Property managers", "Leasing agents", "Maintenance technicians", "Janitors and porters"]
+      supply_chain_categories: ["Appliance and flooring suppliers", "Plumbing and HVAC contractors", "Waste and recycling haulers", "Internet service providers"]
+      sustainability_considerations: ["Submetering and resident energy behavior", "Electrification of heating and hot water", "Water conservation fixtures"]
+      accessibility_considerations: ["Fair housing accessibility requirements for covered units", "Accessible leasing offices and amenities open to the public", "Reasonable accommodation requests"]
+      general_safety_considerations: ["Smoke alarm and sprinkler maintenance in units", "Balcony and pool safety", "Severe weather communications to residents"]
+      cybersecurity_governance: ["Protecting resident applications, screening and payment data", "Governance of smart locks and connected thermostats", "Vendor assurance for property management software"]
+      business_continuity: ["Resident relocation plans after damage", "Rent collection continuity during system outages", "Emergency maintenance coverage"]
+      regulatory_considerations: [international-building-code, international-fire-code, nfpa-72, state-breach-notification-laws, ftc-act-section-5]
+      related_research_topics: ["Rental housing affordability", "Smart home technology in rentals", "Building electrification in multifamily housing"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, nareit, census-naics, applied-insight-editorial]
+    related: ["USES process:rent-collection", "USES process:leasing", "MITIGATED_BY control:data-minimization-retention", "RELATED_TO archetype:mixed-use-development"]
+    last_verified: "2026-12-19"
+  - slug: commercial-parking-structure
+    name: Commercial parking structure
+    category: Real Estate
+    summary: A multi-level garage that sells parking to the public, monthly permit holders or the tenants of nearby buildings.
+    subsectors: [real-estate]
+    building_type: parking-structure
+    cbecs_activity: null
+    naics: []
+    details:
+      definition: An open or enclosed concrete or steel structure with ramps, drive aisles and stalls, plus revenue control, lighting, ventilation where enclosed and pedestrian stairs and elevators.
+      classification: NAICS places commercial parking lots and garages in the other services sector rather than real estate, so no code from this atlas's taxonomy applies; garages attached to other buildings are classified with their parent property.
+      typical_purpose: Storing vehicles close to offices, venues, shops and transit.
+      economic_function: Generates parking revenue and enables the operation of dense commercial districts and event venues.
+      ownership_models: ["Municipal parking authority", "Private parking investors", "Building owner as part of an office or retail property", "Venue or university ownership"]
+      management_models: ["Parking operator under management contract", "Lease to a parking operator", "In-house municipal operation"]
+      typical_operations: ["Revenue collection and permit management", "Event-day traffic flow", "Sweeping, lighting and signage maintenance", "Structural inspection and repair"]
+      major_building_systems: [structural-systems, lighting-and-controls, ventilation, elevators, ev-charging, emergency-lighting-egress, video-surveillance-systems]
+      common_technologies: [payment-processing, iot-platforms, computer-vision-analytics, cloud-infrastructure, digital-signage]
+      resource_requirements: ["Durable concrete and corrosion protection", "Lighting that is maintained around the clock", "Payment and gate equipment", "Electrical capacity for vehicle charging"]
+      workforce_categories: ["Parking attendants and cashiers", "Maintenance workers", "Electricians", "Security officers"]
+      supply_chain_categories: ["Parking revenue control vendors", "Concrete repair contractors", "Charging equipment providers"]
+      sustainability_considerations: ["EV charging growth and electrical upgrades", "LED lighting with occupancy controls", "Possible future conversion if parking demand falls"]
+      accessibility_considerations: ["Accessible stalls and van-accessible spaces", "Accessible routes to elevators and exits", "Accessible payment machines"]
+      general_safety_considerations: ["Lighting and natural surveillance", "Pedestrian and vehicle conflicts", "Structural deterioration from deicing salts", "Vehicle fire considerations"]
+      cybersecurity_governance: ["Payment card environment scoping for pay stations", "Privacy governance for license plate data", "Managing cloud-connected gate equipment"]
+      business_continuity: ["Manual revenue procedures if pay systems fail", "Structural closure and repair planning", "Event-day contingency traffic plans"]
+      regulatory_considerations: [ada-2010-standards, international-building-code, international-fire-code, pci-dss, nfpa-70]
+      related_research_topics: ["Parking demand and adaptive reuse", "EV charging infrastructure planning", "Concrete durability"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, census-naics, icc-codes]
+    related: ["USES system:ev-charging", "PROTECTED_BY control:payment-data-protection", "RELATED_TO archetype:high-rise-office-tower", "RELATED_TO archetype:regional-enclosed-mall"]
+    last_verified: "2026-12-19"
+  - slug: self-storage-facility
+    name: Self-storage facility
+    category: Real Estate
+    summary: A property that rents lockable storage units to households and businesses on month-to-month terms.
+    subsectors: [real-estate]
+    building_type: warehouse-distribution
+    cbecs_activity: Warehouse and storage
+    naics: ["531130"]
+    details:
+      definition: Single-story drive-up buildings or multi-story climate-controlled buildings divided into units of different sizes, with a leasing office, gated access and minimal staffing.
+      classification: Classified as lessors of miniwarehouses and self-storage units; CBECS includes self-storage within warehouse and storage.
+      typical_purpose: Providing flexible storage for people moving, downsizing or running small businesses.
+      economic_function: Produces rental income with low operating staff needs, increasingly through online rental and contactless access.
+      ownership_models: ["Self-storage real estate investment trusts", "Private regional operators", "Independent owners", "Franchise-affiliated owners"]
+      management_models: ["Owner-operator brand", "Third-party management platform", "Remote management with minimal onsite staff"]
+      typical_operations: ["Online rental and unit assignment", "Gate access management", "Lien and auction procedures for unpaid units", "Retail sales of moving supplies"]
+      major_building_systems: [roofing-systems, hvac, lighting-and-controls, fire-detection-alarm, fire-suppression-sprinklers, access-control-systems, video-surveillance-systems]
+      common_technologies: [property-management-system, payment-processing, ecommerce-platforms, iot-platforms, cloud-infrastructure]
+      resource_requirements: ["Climate control for some unit types", "Site lighting", "Drive aisles for trucks and trailers"]
+      workforce_categories: ["Property managers", "Maintenance workers", "Customer service staff"]
+      supply_chain_categories: ["Door and partition manufacturers", "Access control vendors", "Software platforms"]
+      sustainability_considerations: ["Rooftop solar on large roofs", "Efficient climate control of interior units", "Low water use operations"]
+      accessibility_considerations: ["Accessible units near entrances", "Accessible rental offices and kiosks", "Accessible digital rental process"]
+      general_safety_considerations: ["Prohibited storage of hazardous materials", "Fire detection in unoccupied areas", "Lone worker safety"]
+      cybersecurity_governance: ["Securing cloud-based gate and unit access", "Protecting tenant identity and payment information", "Vendor assurance for remote management platforms"]
+      business_continuity: ["Manual access procedures if cloud access fails", "Storm and flood protection for units", "Tenant notification processes"]
+      regulatory_considerations: [international-fire-code, international-building-code, ada-title-iii, pci-dss, state-breach-notification-laws]
+      related_research_topics: ["Contactless property operations", "Storage demand and household mobility", "Rooftop solar economics"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, eia-cbecs, census-naics, nareit]
+    related: ["USES process:rent-collection", "MITIGATED_BY control:remote-access-security", "PROTECTED_BY safety:fire-prevention-program", "RELATED_TO archetype:flex-business-park"]
+    last_verified: "2026-12-19"
+  # ---------------------------------------------------------------- Retail
+  - slug: regional-enclosed-mall
+    name: Regional enclosed mall
+    category: Retail
+    summary: A large climate-controlled shopping center where stores face interior concourses, traditionally anchored by department stores.
+    subsectors: [retail, real-estate]
+    building_type: enclosed-mall
+    cbecs_activity: Mercantile
+    naics: ["531120", "531312"]
+    details:
+      definition: A large retail property with inward-facing shops along enclosed, conditioned walkways, anchor stores at the ends, food courts and surrounding parking.
+      classification: The mall owner is classified as a lessor of nonresidential buildings; each store is classified by its own retail activity; CBECS reports malls in a mercantile subcategory for enclosed and strip malls.
+      typical_purpose: Offering a one-stop, weather-protected shopping and leisure destination for a region.
+      economic_function: Collects base and percentage rent and common area charges from many tenants, and anchors surrounding retail corridors.
+      ownership_models: ["Retail real estate investment trusts", "Institutional investors", "Private owners of repositioned malls", "Anchor stores owning their own parcels"]
+      management_models: ["Mall management company", "Owner in-house management", "Reciprocal easement agreements governing anchors and owner"]
+      typical_operations: ["Leasing and merchandising mix planning", "Common area maintenance and climate control", "Marketing events and seasonal programs", "Security and guest services in common areas", "Tenant coordination for deliveries and construction"]
+      major_building_systems: [hvac, air-handling-units, smoke-control, escalators-moving-walkways, elevators, lighting-and-controls, fire-suppression-sprinklers, emergency-communication-systems, building-management-system]
+      common_technologies: [property-management-system, digital-signage, guest-wifi, computer-vision-analytics, cmms, loyalty-platforms]
+      resource_requirements: ["Large conditioned common areas", "Extensive parking and roadway access", "Service corridors and loading docks", "Common area utility allocation"]
+      workforce_categories: ["Mall general managers", "Maintenance and engineering staff", "Security officers", "Janitors", "Marketing staff"]
+      supply_chain_categories: ["Retail tenants and anchors", "Janitorial and security contractors", "Escalator and elevator contractors", "Marketing agencies"]
+      sustainability_considerations: ["Large common-area energy loads", "Redevelopment of vacant anchors", "Parking lot solar and stormwater management"]
+      accessibility_considerations: ["Long concourses requiring rest seating", "Accessible routes between levels", "Accessible family restrooms", "Sensory-friendly shopping hours"]
+      general_safety_considerations: ["Crowd management during peak seasons and events", "Smoke control in enclosed concourses", "Emergency communication across many tenants", "Slip and fall prevention in concourses"]
+      cybersecurity_governance: ["Separating guest wifi and tenant networks from building systems", "Privacy governance for shopper analytics and video", "Vendor assurance for digital signage networks"]
+      business_continuity: ["Anchor closure and re-tenanting strategy", "Coordinated tenant communication during outages", "Backup power for life safety and common areas"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, international-building-code, ccpa-cpra, safety-act]
+      related_research_topics: ["Mall redevelopment and adaptive reuse", "Shopper movement analytics", "Retail real estate valuation"]
+      viewer_profile: mall
+    sources: [cisa-commercial-facilities, icsc, eia-cbecs, cisa-crowded-places]
+    related: ["USES process:cam-reconciliation", "USES process:merchandising-and-assortment", "PROTECTED_BY safety:crowd-management-principles", "CONTAINS archetype:department-store", "RELATED_TO archetype:lifestyle-center"]
+    last_verified: "2026-12-19"
+  - slug: strip-shopping-center
+    name: Strip shopping center
+    category: Retail
+    summary: A row of stores with storefronts facing a parking lot, typically serving daily needs of a nearby neighborhood.
+    subsectors: [retail, real-estate]
+    building_type: strip-shopping-center
+    cbecs_activity: Mercantile
+    naics: ["531120", "531312"]
+    details:
+      definition: An open-air, usually single-story line of retail bays with individual entrances, shared parking and often a grocery or drug store anchor.
+      classification: The center owner is classified as a nonresidential lessor; tenants are classified by their own activities, from food sales to personal services.
+      typical_purpose: Providing convenient access to groceries, services and quick food for nearby residents.
+      economic_function: Delivers neighborhood-scale rental income and space for small and local businesses.
+      ownership_models: ["Shopping center real estate investment trusts", "Local private owners", "Family offices", "Grocery-anchored center funds"]
+      management_models: ["Regional property management firm", "Owner self-management", "Triple-net leases with tenant-paid expenses"]
+      typical_operations: ["Small-shop leasing", "Parking lot sweeping and lighting", "Roof and facade maintenance", "Common area charge reconciliation"]
+      major_building_systems: [roofing-systems, hvac, lighting-and-controls, electrical-distribution, plumbing-and-drainage, fire-suppression-sprinklers]
+      common_technologies: [property-management-system, point-of-sale, payment-processing, cmms]
+      resource_requirements: ["Visible street frontage and signage", "Convenient surface parking", "Separate utility meters for each bay"]
+      workforce_categories: ["Property managers", "Maintenance workers", "Retail salespersons", "Cashiers"]
+      supply_chain_categories: ["Roofing and paving contractors", "Sign contractors", "Landscaping services"]
+      sustainability_considerations: ["Rooftop units serving each bay", "Parking lot lighting efficiency", "Stormwater runoff from paving"]
+      accessibility_considerations: ["Curb ramps and accessible parking near entrances", "Accessible routes along storefront walks", "Door hardware and entry thresholds"]
+      general_safety_considerations: ["Parking lot lighting", "Vehicle and pedestrian conflicts", "Snow and ice on walks"]
+      cybersecurity_governance: ["Small tenants using third-party payment providers", "Landlord-tenant clarity on shared camera and network equipment", "Securing cloud-connected parking lot lighting controls", "Protecting tenant payment and lease records"]
+      business_continuity: ["Anchor loss and co-tenancy clauses", "Storm damage to roofs and signage", "Tenant mix diversification"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, international-building-code, international-fire-code]
+      related_research_topics: ["Neighborhood retail and access to food", "Small business survival", "Suburban retail redevelopment"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, icsc, eia-cbecs, census-naics]
+    related: ["USES process:leasing", "USES process:cam-reconciliation", "CONTAINS archetype:convenience-store", "CONTAINS archetype:supermarket", "RELATED_TO archetype:power-center"]
+    last_verified: "2026-12-19"
+  - slug: lifestyle-center
+    name: Lifestyle center
+    category: Retail
+    summary: An open-air, walkable shopping center with upscale shops, restaurants and entertainment arranged along streets and plazas.
+    subsectors: [retail, real-estate]
+    building_type: strip-shopping-center
+    cbecs_activity: Mercantile
+    naics: ["531120", "531312"]
+    details:
+      definition: A retail center designed like a main street, with storefronts, landscaped plazas, dining, cinemas and sometimes offices or housing above.
+      classification: Owners are classified as nonresidential lessors; centers with housing or offices may also be described as mixed-use developments.
+      typical_purpose: Combining shopping, dining and leisure in an outdoor setting that encourages longer visits.
+      economic_function: Earns rent from experiential tenants and restaurants and often supports higher property values nearby.
+      ownership_models: ["Retail real estate investment trusts", "Institutional investors", "Developer ownership"]
+      management_models: ["Center management team with marketing staff", "Third-party retail property management", "Merchants association or marketing fund governance"]
+      typical_operations: ["Event and placemaking programs", "Outdoor landscaping and seasonal decor", "Restaurant grease and waste management", "Parking and valet management"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, potable-water-systems, plumbing-and-drainage, fire-suppression-sprinklers, ev-charging]
+      common_technologies: [property-management-system, digital-signage, guest-wifi, loyalty-platforms, crm]
+      resource_requirements: ["Outdoor lighting and power for events", "Irrigation for landscaping", "Structured or surface parking"]
+      workforce_categories: ["Center managers", "Marketing and event staff", "Maintenance and landscaping workers", "Security officers"]
+      supply_chain_categories: ["Restaurant and retail tenants", "Event production vendors", "Landscaping contractors"]
+      sustainability_considerations: ["Outdoor water use for landscaping", "Shade and heat mitigation in plazas", "Walkable design that supports transit"]
+      accessibility_considerations: ["Accessible routes across plazas and streets", "Seating and shade along walkways", "Accessible outdoor dining"]
+      general_safety_considerations: ["Vehicle and pedestrian separation in shared streets", "Weather exposure during outdoor events", "Crowd management at seasonal events"]
+      cybersecurity_governance: ["Governance of shopper loyalty and marketing data", "Guest network isolation", "Vendor assurance for event and signage systems"]
+      business_continuity: ["Severe weather event cancellation procedures", "Tenant mix resilience", "Power outage plans for outdoor lighting"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, international-fire-code, ccpa-cpra]
+      related_research_topics: ["Placemaking and retail performance", "Experiential retail", "Urban heat in outdoor retail spaces"]
+      viewer_profile: mall
+    sources: [cisa-commercial-facilities, icsc, uli]
+    related: ["USES process:event-planning", "RELATED_TO archetype:mixed-use-development", "RELATED_TO archetype:regional-enclosed-mall", "PROTECTED_BY safety:weather-monitoring-thresholds"]
+    last_verified: "2026-12-19"
+  - slug: outlet-center
+    name: Outlet center
+    category: Retail
+    summary: A shopping center of manufacturer and brand outlet stores selling discounted merchandise, often located near highways or tourist routes.
+    subsectors: [retail]
+    building_type: strip-shopping-center
+    cbecs_activity: Mercantile
+    naics: ["531120", "458"]
+    details:
+      definition: An open-air or enclosed center of brand-operated stores selling past-season, overstock or made-for-outlet goods, with large parking areas sized for tour buses and weekend crowds.
+      classification: The center owner is a nonresidential lessor; most tenants are apparel, footwear and accessory retailers.
+      typical_purpose: Giving brands a channel to sell excess or value merchandise while attracting destination shoppers.
+      economic_function: Supports brand inventory management and regional tourism, with rents often tied to tenant sales.
+      ownership_models: ["Outlet-focused real estate investment trusts", "Joint ventures with institutional investors", "Private developers"]
+      management_models: ["Specialized outlet center management", "Owner-operated with centralized marketing", "Brand tenants managing their own store operations under lease standards"]
+      typical_operations: ["Seasonal and holiday promotions", "Tourism and bus group programs", "High-volume weekend parking management", "Merchandise delivery coordination"]
+      major_building_systems: [hvac, roofing-systems, lighting-and-controls, electrical-distribution, plumbing-and-drainage, fire-suppression-sprinklers]
+      common_technologies: [point-of-sale, payment-processing, loyalty-platforms, inventory-management-systems, digital-signage]
+      resource_requirements: ["Highway access and parking capacity", "Loading areas behind stores", "Restroom and food facilities for travelers"]
+      workforce_categories: ["Retail salespersons", "Retail supervisors", "Center maintenance staff", "Security officers"]
+      supply_chain_categories: ["Brand distribution centers", "Freight carriers", "Marketing and tourism partners"]
+      sustainability_considerations: ["Travel emissions of destination shoppers", "Packaging and returns waste", "Large roof areas for solar"]
+      accessibility_considerations: ["Accessible routes across large sites", "Accessible fitting rooms", "Accessible tour bus drop-off"]
+      general_safety_considerations: ["Peak crowd and traffic management", "Heat exposure in open-air centers", "Lost child procedures"]
+      cybersecurity_governance: ["Brands manage their own store systems while the center manages shared networks", "Payment security across many independent tenants", "Fraud awareness during peak sales"]
+      business_continuity: ["Peak season disruption planning", "Supply chain delays for promotional merchandise", "Weather closures"]
+      regulatory_considerations: [ada-title-iii, pci-dss, ftc-act-section-5, international-fire-code]
+      related_research_topics: ["Retail inventory channels", "Destination retail and tourism", "Peak demand management"]
+      viewer_profile: mall
+    sources: [cisa-commercial-facilities, icsc, nrf, census-retail]
+    related: ["USES process:pricing-and-promotions", "USES process:inventory-replenishment", "RELATED_TO archetype:specialty-retail-store", "RELATED_TO archetype:power-center"]
+    last_verified: "2026-12-19"
+  - slug: power-center
+    name: Power center
+    category: Retail
+    summary: An open-air center dominated by several large-format big-box stores sharing a big parking field.
+    subsectors: [retail]
+    building_type: strip-shopping-center
+    cbecs_activity: Mercantile
+    naics: ["531120", "455", "449"]
+    details:
+      definition: A retail property anchored by three or more big-box category retailers, with few small shops, outparcel restaurants and shared parking and access roads.
+      classification: The center owner is a nonresidential lessor; anchors are typically general merchandise, home furnishings and electronics retailers.
+      typical_purpose: Clustering destination big-box stores so shoppers can visit several in one car trip.
+      economic_function: Provides long-term anchor leases and high-volume sales tax generation for municipalities.
+      ownership_models: ["Retail real estate investment trusts", "Private investors", "Anchor ownership of their own pads"]
+      management_models: ["Regional retail property management", "Net leases with anchors responsible for their own buildings", "Reciprocal easement agreements for shared access and parking"]
+      typical_operations: ["Big-box leasing and backfilling", "Parking field maintenance", "Outparcel ground leasing", "Truck route management"]
+      major_building_systems: [roofing-systems, hvac, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, ev-charging]
+      common_technologies: [property-management-system, point-of-sale, inventory-management-systems, cmms]
+      resource_requirements: ["Large parcels with highway access", "Heavy truck access to rear docks", "Large parking fields"]
+      workforce_categories: ["Property managers", "Retail supervisors", "Maintenance workers", "Cashiers"]
+      supply_chain_categories: ["Retailer distribution networks", "Paving contractors", "Sign contractors"]
+      sustainability_considerations: ["Parking lot heat island effects", "Rooftop solar on big-box roofs", "EV charging in parking fields"]
+      accessibility_considerations: ["Long distances across parking", "Accessible routes between stores", "Accessible parking distribution near each anchor"]
+      general_safety_considerations: ["Traffic safety in parking fields", "Lighting maintenance", "Loading dock safety"]
+      cybersecurity_governance: ["Retailer-managed store networks with landlord-managed site systems", "Coordination on shared camera and lighting controls", "Vendor remote access governance for site systems"]
+      business_continuity: ["Big-box vacancy and backfill planning", "Severe weather damage to large roofs", "Access road disruption"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, international-building-code, international-fire-code]
+      related_research_topics: ["Big-box retail redevelopment", "Retail sales tax and land use", "Parking reform"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, icsc, census-naics]
+    related: ["CONTAINS archetype:home-improvement-store", "CONTAINS archetype:consumer-electronics-store", "CONTAINS archetype:warehouse-club", "USES process:renovation-and-repositioning"]
+    last_verified: "2026-12-19"
+  - slug: department-store
+    name: Department store
+    category: Retail
+    summary: A large store selling a wide range of goods organized into departments such as apparel, cosmetics and home goods.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["455110", "4551"]
+    details:
+      definition: A multi-department retail building, often of several floors, frequently serving as an anchor at malls or in downtowns, with stockrooms, alteration and receiving areas.
+      classification: Classified as department stores within general merchandise retailers.
+      typical_purpose: Offering broad assortments and services such as fitting, gift wrapping and alterations under one roof.
+      economic_function: Historically anchors malls and downtowns, driving foot traffic for adjacent retailers.
+      ownership_models: ["Publicly traded retail chains", "Private-equity-owned chains", "Retailer-owned real estate or sale-leaseback"]
+      management_models: ["Store manager with corporate merchandising", "Regional operations management", "Leased departments operated by brands"]
+      typical_operations: ["Merchandising and visual displays", "Receiving and stock replenishment", "Omnichannel order pickup", "Returns processing", "Seasonal staffing peaks"]
+      major_building_systems: [hvac, lighting-and-controls, escalators-moving-walkways, elevators, electrical-distribution, fire-suppression-sprinklers, fire-detection-alarm]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, loyalty-platforms, ecommerce-platforms, workforce-management-systems]
+      resource_requirements: ["Large sales floors with display lighting", "Receiving docks", "Seasonal labor capacity"]
+      workforce_categories: ["Retail salespersons", "Cashiers", "Retail supervisors", "Stock and receiving staff", "Visual merchandisers"]
+      supply_chain_categories: ["Apparel and cosmetics brands", "Distribution centers", "Parcel carriers", "Store fixture suppliers"]
+      sustainability_considerations: ["Display lighting energy", "Packaging and returns waste", "Reuse of large vacated stores"]
+      accessibility_considerations: ["Accessible fitting rooms", "Aisle widths between fixtures", "Accessible service counters"]
+      general_safety_considerations: ["Escalator safety", "Stockroom storage and ladder safety", "Crowd management during major sales"]
+      cybersecurity_governance: ["Payment card data protection", "Loyalty and customer data governance", "Third-party risk for ecommerce and fulfillment platforms"]
+      business_continuity: ["Manual sales procedures if payment systems fail", "Peak season supply disruptions", "Store closure and liquidation planning"]
+      regulatory_considerations: [ada-title-iii, pci-dss, ccpa-cpra, ftc-act-section-5, state-breach-notification-laws, nfpa-101]
+      related_research_topics: ["Department store decline and mall impacts", "Omnichannel retail operations", "Retail employment change"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, nrf, census-retail, census-naics]
+    related: ["USES process:omnichannel-fulfillment", "USES process:returns-processing", "MITIGATED_BY control:payment-data-protection", "RELATED_TO archetype:regional-enclosed-mall"]
+    last_verified: "2026-12-19"
+  - slug: supermarket
+    name: Supermarket
+    category: Retail
+    summary: A full-line grocery store selling fresh produce, meat, dairy, frozen and packaged foods, plus household goods.
+    subsectors: [retail]
+    building_type: food-sales
+    cbecs_activity: Food sales
+    naics: ["445110"]
+    details:
+      definition: A large self-service food store with extensive refrigerated and frozen display cases, prepared food departments, back-room coolers and freezers and receiving docks.
+      classification: Classified as supermarkets and other grocery retailers; CBECS reports grocery stores within the food sales activity.
+      typical_purpose: Supplying households with a broad range of food and everyday essentials.
+      economic_function: Provides essential food access and anchors neighborhood shopping centers, operating on high volume and thin margins.
+      ownership_models: ["National and regional grocery chains", "Cooperatives", "Independent grocers", "Wholesaler-supplied independents"]
+      management_models: ["Store director with department managers", "Corporate category management", "Cooperative member governance"]
+      typical_operations: ["Daily receiving and stocking", "Fresh department preparation", "Refrigeration monitoring", "Online order picking and pickup", "Food safety and sanitation"]
+      major_building_systems: [commercial-refrigeration, hvac, lighting-and-controls, electrical-distribution, backup-power, plumbing-and-drainage, energy-management-system, fire-suppression-sprinklers]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, loyalty-platforms, ecommerce-platforms, iot-platforms, predictive-maintenance-analytics]
+      resource_requirements: ["Continuous power for refrigeration", "Frequent deliveries", "Refrigerant supply and management", "Water for food preparation and sanitation"]
+      workforce_categories: ["Cashiers", "Stock clerks", "Butchers and deli staff", "Refrigeration technicians", "Store managers"]
+      supply_chain_categories: ["Food wholesalers and distribution centers", "Direct-store-delivery vendors", "Refrigeration service contractors", "Packaging suppliers"]
+      sustainability_considerations: ["Refrigerant leak reduction and lower global warming potential refrigerants", "Refrigeration energy efficiency", "Food waste reduction and donation"]
+      accessibility_considerations: ["Reachable shelving and assistance", "Accessible checkout lanes", "Accessible online ordering"]
+      general_safety_considerations: ["Food safety and cold chain control", "Slip and fall prevention in wet areas", "Cutting and slicer safety"]
+      cybersecurity_governance: ["Payment card data protection", "Securing connected refrigeration monitoring", "Third-party risk for delivery and loyalty platforms"]
+      business_continuity: ["Generator or emergency refrigeration plans", "Supplier disruption response", "Role in community recovery after disasters"]
+      regulatory_considerations: [fda-food-code, epa-section-608, pci-dss, ada-title-iii, osha-walking-working-surfaces]
+      related_research_topics: ["Food access and food deserts", "Supermarket refrigeration efficiency", "Grocery supply chain resilience"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, eia-cbecs, epa-section-608, census-naics]
+    related: ["USES system:commercial-refrigeration", "USES process:inventory-replenishment", "PROTECTED_BY safety:food-safety-management", "RELATED_TO sector:food-and-agriculture", "RELATED_TO archetype:micro-fulfillment-dark-store"]
+    last_verified: "2026-12-19"
+  - slug: convenience-store
+    name: Convenience store
+    category: Retail
+    summary: A small store with long opening hours selling snacks, drinks, basic groceries and often fuel or prepared food.
+    subsectors: [retail]
+    building_type: food-sales
+    cbecs_activity: Food sales
+    naics: ["445131"]
+    details:
+      definition: A compact retail building, frequently open around the clock, with walk-in coolers, beverage cases, a food service counter and sometimes fuel pumps outside.
+      classification: Classified as convenience retailers; stores combined with fuel stations may be classified with gasoline stations, and CBECS reports convenience stores within food sales.
+      typical_purpose: Selling quick, everyday purchases close to homes, workplaces and highways.
+      economic_function: Provides high-frequency small transactions, fuel sales and prepared food in dense networks of stores.
+      ownership_models: ["National chains", "Franchisees", "Independent owner-operators", "Fuel brand dealers"]
+      management_models: ["Store manager with corporate operations support", "Franchise operations standards", "Owner-operated"]
+      typical_operations: ["Overnight staffing", "Frequent vendor deliveries", "Food service preparation", "Lottery and money services where offered", "Cash handling"]
+      major_building_systems: [commercial-refrigeration, hvac, lighting-and-controls, electrical-distribution, video-surveillance-systems, ev-charging]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, loyalty-platforms, cloud-infrastructure]
+      resource_requirements: ["Continuous power for refrigeration", "Frequent direct-store deliveries", "Exterior lighting"]
+      workforce_categories: ["Cashiers", "Store managers", "Food preparation workers", "Maintenance contractors"]
+      supply_chain_categories: ["Wholesale distributors", "Beverage and snack direct-store-delivery vendors", "Fuel suppliers", "Equipment service providers"]
+      sustainability_considerations: ["Refrigeration efficiency and door retrofits", "EV charging alongside or replacing fuel", "Packaging waste"]
+      accessibility_considerations: ["Narrow aisles in small footprints", "Accessible counters and restrooms", "Accessible parking near entrance"]
+      general_safety_considerations: ["Workplace violence prevention for late-night staff", "Cash handling procedures", "Fuel spill and fire safety where fuel is sold"]
+      cybersecurity_governance: ["Payment security at counters and fuel dispensers", "Managed service provider oversight", "Securing loyalty app accounts"]
+      business_continuity: ["Backup power during storms", "Delivery disruptions", "Offline payment procedures"]
+      regulatory_considerations: [pci-dss, fda-food-code, osh-act-general-duty, ada-title-iii, epa-section-608]
+      related_research_topics: ["Late-night retail worker safety", "Small-format retail networks", "EV charging and fuel retail transition"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, osha-workplace-violence, census-naics, eia-cbecs]
+    related: ["PROTECTED_BY safety:workplace-violence-prevention", "USES process:payment-acceptance", "MITIGATED_BY control:payment-data-protection", "RELATED_TO archetype:strip-shopping-center"]
+    last_verified: "2026-12-19"
+  - slug: specialty-retail-store
+    name: Specialty retail store
+    category: Retail
+    summary: A store focused on one product category, such as apparel, books, sporting goods, beauty or hobbies.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["458", "459"]
+    details:
+      definition: A small to mid-size store, usually a tenant in a mall, center or downtown street, with a curated assortment in a single category and a compact stockroom.
+      classification: Classified across several retail subsectors, mainly clothing and accessories retailers and sporting goods, hobby, book and miscellaneous retailers.
+      typical_purpose: Offering depth of selection and knowledgeable service in one category.
+      economic_function: Fills malls and main streets with tenant variety and supports brand building.
+      ownership_models: ["National specialty chains", "Franchisees", "Independent local retailers"]
+      management_models: ["Store manager under district management", "Owner-operated", "Franchise system standards"]
+      typical_operations: ["Visual merchandising", "Inventory receiving and counts", "Customer service and fitting", "Online order pickup and returns"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, fire-detection-alarm]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, ecommerce-platforms, loyalty-platforms]
+      resource_requirements: ["Storefront visibility", "Display lighting", "Small stockroom"]
+      workforce_categories: ["Retail salespersons", "Cashiers", "Retail supervisors", "Visual merchandisers"]
+      supply_chain_categories: ["Brand suppliers", "Distribution centers", "Parcel carriers"]
+      sustainability_considerations: ["Display lighting efficiency", "Packaging and returns", "Product take-back programs"]
+      accessibility_considerations: ["Aisle widths and fixture placement", "Accessible fitting rooms", "Accessible checkout counters"]
+      general_safety_considerations: ["Stockroom storage safety", "Maintaining clear exits during busy periods", "Slip and trip hazards from displays"]
+      cybersecurity_governance: ["Payment card data protection", "Customer marketing consent and data governance", "Securing ecommerce accounts"]
+      business_continuity: ["Offline sales procedures", "Supplier delays for seasonal goods", "Lease and location planning"]
+      regulatory_considerations: [ada-title-iii, pci-dss, ftc-act-section-5, ccpa-cpra]
+      related_research_topics: ["Main street retail vitality", "Omnichannel specialty retail", "Retail labor scheduling"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, nrf, census-retail]
+    related: ["USES process:merchandising-and-assortment", "USES process:store-operations", "RELATED_TO archetype:regional-enclosed-mall", "RELATED_TO archetype:lifestyle-center"]
+    last_verified: "2026-12-19"
+  - slug: luxury-flagship-store
+    name: Luxury flagship store
+    category: Retail
+    summary: A brand's showcase store in a prominent shopping district, designed for high-end merchandise, brand experience and personal service.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["458"]
+    details:
+      definition: A multi-level store with high-specification interiors, private client rooms, secure storage for high-value goods and sometimes event or hospitality spaces.
+      classification: Classified with clothing, accessories, shoe and jewelry retailers; flagships often sit in leased or brand-owned buildings.
+      typical_purpose: Expressing brand identity and serving high-value clients with a premium experience.
+      economic_function: Functions as both a sales point and a marketing investment that supports a brand's global image.
+      ownership_models: ["Global luxury brand groups", "Brand-owned real estate", "Long-term leases from district landlords"]
+      management_models: ["Store director reporting to brand regional management", "Clienteling teams", "Brand-standard facility programs"]
+      typical_operations: ["Private appointments and clienteling", "High-value inventory control", "Window and visual displays", "Events and product launches"]
+      major_building_systems: [hvac, thermal-comfort-controls, lighting-and-controls, elevators, electrical-distribution, access-control-systems, video-surveillance-systems]
+      common_technologies: [crm, point-of-sale, payment-processing, inventory-management-systems, digital-signage, identity-platforms]
+      resource_requirements: ["Premium interior finishes and lighting", "Secure stock rooms", "High-visibility frontage"]
+      workforce_categories: ["Client advisors", "Store managers", "Visual merchandisers", "Security officers"]
+      supply_chain_categories: ["Brand manufacturing and distribution", "Secure logistics providers", "Interior fit-out contractors"]
+      sustainability_considerations: ["Frequent interior refits and material waste", "Lighting energy for displays", "Product repair and resale programs"]
+      accessibility_considerations: ["Step-free access in historic buildings", "Accessible private client rooms", "Accessible vertical circulation"]
+      general_safety_considerations: ["Crowd management at launches", "Robbery response procedures that prioritize people", "Safe handling during window installations"]
+      cybersecurity_governance: ["Protecting high-value client personal data", "Fraud monitoring for large transactions", "Social engineering awareness for client advisors"]
+      business_continuity: ["Insurance for high-value inventory", "Temporary relocation during refits", "Global brand incident coordination"]
+      regulatory_considerations: [ada-title-iii, pci-dss, ccpa-cpra, state-breach-notification-laws]
+      related_research_topics: ["Experiential retail design", "Luxury retail geography", "Clienteling and customer data"]
+      viewer_profile: midrise
+    sources: [cisa-commercial-facilities, nrf, applied-insight-editorial]
+    related: ["USES process:customer-data-management", "MITIGATED_BY control:fraud-monitoring", "RELATED_TO archetype:specialty-retail-store", "RELATED_TO archetype:department-store"]
+    last_verified: "2026-12-19"
+  - slug: consumer-electronics-store
+    name: Consumer electronics store
+    category: Retail
+    summary: A large-format store selling computers, phones, appliances and entertainment devices, often with repair and installation services.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["4492"]
+    details:
+      definition: A big-box or mid-size store with demonstration areas, secured high-value merchandise, service counters and pickup zones for online orders.
+      classification: Classified as electronics and appliance retailers.
+      typical_purpose: Letting customers compare, buy and get help with devices and appliances.
+      economic_function: Sells high-value goods with services such as setup, repair, warranties and trade-ins.
+      ownership_models: ["National chains", "Regional chains", "Brand-operated stores"]
+      management_models: ["Store general manager with department leads", "Corporate service programs", "Third-party installation partners"]
+      typical_operations: ["Product demonstrations", "Repair and setup services", "Online order pickup", "Trade-in and recycling programs", "Returns processing"]
+      major_building_systems: [hvac, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, fire-detection-alarm, video-surveillance-systems]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, ecommerce-platforms, crm, workforce-management-systems]
+      resource_requirements: ["Power for many demonstration devices", "Secure stock areas", "Loading for large appliances"]
+      workforce_categories: ["Retail salespersons", "Repair technicians", "Cashiers", "Stock and delivery staff"]
+      supply_chain_categories: ["Device manufacturers", "Distribution centers", "Delivery and installation contractors", "Electronics recyclers"]
+      sustainability_considerations: ["Electronic waste take-back programs", "Energy use of display devices", "Lithium battery handling"]
+      accessibility_considerations: ["Accessible demonstration stations", "Accessibility features explained during sales", "Accessible service counters"]
+      general_safety_considerations: ["Lithium battery storage and fire risk", "Heavy appliance handling", "Crowd management at product launches"]
+      cybersecurity_governance: ["Protecting customer data on devices received for repair", "Payment card security", "Third-party risk for service partners"]
+      business_continuity: ["Supply allocation during component shortages", "Offline sales procedures", "Launch-day contingency planning"]
+      regulatory_considerations: [pci-dss, ftc-act-section-5, state-breach-notification-laws, ada-title-iii, international-fire-code]
+      related_research_topics: ["Electronic waste flows", "Retail repair services", "Product launch demand surges"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, nrf, census-naics, ftc-data-security]
+    related: ["USES process:returns-processing", "MITIGATED_BY control:data-minimization-retention", "RELATED_TO archetype:power-center", "PROTECTED_BY safety:fire-prevention-program"]
+    last_verified: "2026-12-19"
+  - slug: home-improvement-store
+    name: Home improvement store
+    category: Retail
+    summary: A very large store selling building materials, tools, garden supplies and appliances to homeowners and contractors.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["44-45"]
+    details:
+      definition: A warehouse-style retail building with high racking, a lumber yard, garden center, contractor desk and loading areas for bulky goods.
+      classification: Classified within building material and garden equipment retailers, part of the retail trade sector.
+      typical_purpose: Supplying do-it-yourself customers and trade professionals with materials and tools.
+      economic_function: Supports housing maintenance, renovation and small contractors, with demand linked to housing activity.
+      ownership_models: ["National chains", "Regional chains", "Cooperative-affiliated independents"]
+      management_models: ["Store manager with department supervisors", "Corporate supply chain and merchandising", "Pro desk teams for contractors"]
+      typical_operations: ["Forklift stocking of high racks", "Lumber cutting and key cutting services", "Garden center seasonal operations", "Contractor order fulfillment", "Tool rental"]
+      major_building_systems: [roofing-systems, hvac, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, fire-detection-alarm, potable-water-systems]
+      common_technologies: [point-of-sale, inventory-management-systems, ecommerce-platforms, workforce-management-systems, robotics-automation, crm]
+      resource_requirements: ["Large footprint and outdoor yards", "High clear-height racking", "Truck access for bulk deliveries", "Water for garden centers"]
+      workforce_categories: ["Retail salespersons", "Forklift operators", "Cashiers", "Retail supervisors"]
+      supply_chain_categories: ["Building material manufacturers", "Lumber suppliers", "Nursery growers", "Freight carriers"]
+      sustainability_considerations: ["Sale of efficient appliances and fixtures", "Garden center water use", "Handling of paints and chemicals"]
+      accessibility_considerations: ["Reach to high shelving and assistance", "Accessible garden center surfaces", "Accessible loading assistance"]
+      general_safety_considerations: ["Falling objects from high racks", "Forklift operation near shoppers", "Storage of flammable and hazardous products", "Severe weather in garden centers"]
+      cybersecurity_governance: ["Contractor account and credit governance", "Payment card security", "Third-party risk for delivery and installation partners"]
+      business_continuity: ["Surge demand before and after storms", "Supplier disruption for key materials", "Role in community recovery"]
+      regulatory_considerations: [osha-walking-working-surfaces, international-fire-code, nfpa-13, pci-dss, ada-title-iii]
+      related_research_topics: ["Disaster recovery demand patterns", "Retail racking safety", "Housing activity and retail sales"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, osha, census-retail]
+    related: ["PROTECTED_BY safety:occupational-safety-program", "USES process:demand-forecasting", "RELATED_TO archetype:power-center", "EXPLAINED_BY guidance:severe-weather-planning"]
+    last_verified: "2026-12-19"
+  - slug: warehouse-club
+    name: Warehouse club
+    category: Retail
+    summary: A membership-based big-box store selling groceries and general merchandise in bulk at low prices.
+    subsectors: [retail]
+    building_type: retail-store
+    cbecs_activity: Mercantile
+    naics: ["455211"]
+    details:
+      definition: A very large warehouse-style building with pallet racking, refrigerated and frozen sections, membership services and often fuel stations, optical or pharmacy counters.
+      classification: Classified as warehouse clubs and supercenters within general merchandise retailers.
+      typical_purpose: Selling bulk goods to households and small businesses through paid memberships.
+      economic_function: Combines membership fees with high-volume, low-margin sales and efficient pallet-based logistics.
+      ownership_models: ["National membership warehouse chains", "Retailer-owned real estate", "Ground leases in power centers"]
+      management_models: ["Warehouse general manager with department managers", "Centralized buying and logistics", "Corporate energy and refrigeration programs across the chain"]
+      typical_operations: ["Pallet receiving and forklift stocking", "Membership sign-up and renewal", "Refrigerated and frozen food handling", "Fuel and ancillary services", "Bulk order pickup"]
+      major_building_systems: [commercial-refrigeration, hvac, lighting-and-controls, electrical-distribution, fire-suppression-sprinklers, roofing-systems, onsite-solar-pv]
+      common_technologies: [point-of-sale, payment-processing, inventory-management-systems, loyalty-platforms, ecommerce-platforms, crm]
+      resource_requirements: ["Large footprint with high racking", "Refrigeration capacity", "Truck docks for full pallets", "Large parking fields"]
+      workforce_categories: ["Cashiers", "Forklift operators", "Stock clerks", "Food service staff", "Retail supervisors"]
+      supply_chain_categories: ["Cross-dock distribution centers", "Food manufacturers", "Fuel suppliers", "Refrigeration service providers"]
+      sustainability_considerations: ["Rooftop solar on very large roofs", "Refrigerant management", "Pallet and packaging recycling"]
+      accessibility_considerations: ["Heavy bulk items and assistance", "Accessible checkout and carts", "Long distances inside the building"]
+      general_safety_considerations: ["Forklift and pallet safety around members", "Food safety and cold chain", "Fuel station safety"]
+      cybersecurity_governance: ["Membership data governance", "Payment card security", "Securing connected refrigeration and energy systems"]
+      business_continuity: ["Generator plans for refrigeration", "Supply disruptions for staple goods", "Demand surges before emergencies"]
+      regulatory_considerations: [fda-food-code, epa-section-608, pci-dss, osha-walking-working-surfaces, ada-title-iii]
+      related_research_topics: ["Bulk retail and household purchasing", "Rooftop solar at scale", "Emergency demand surges"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, census-naics, census-retail, epa-section-608]
+    related: ["USES process:inventory-replenishment", "USES system:commercial-refrigeration", "PROTECTED_BY safety:food-safety-management", "RELATED_TO archetype:supermarket"]
+    last_verified: "2026-12-19"
+  - slug: micro-fulfillment-dark-store
+    name: Micro-fulfillment center or dark store
+    category: Retail
+    summary: A store-like facility closed to shoppers that is used only to pick and pack online orders for fast local delivery or pickup.
+    subsectors: [retail]
+    building_type: warehouse-distribution
+    cbecs_activity: Warehouse and storage
+    naics: ["445110", "44-45"]
+    details:
+      definition: A compact urban or suburban building, sometimes a converted store, with dense shelving or automated storage, cold zones and staging areas for couriers.
+      classification: Facilities run by grocers and retailers are classified with retail trade; those run by logistics firms are classified with warehousing; CBECS would generally report them within warehouse and storage.
+      typical_purpose: Fulfilling online orders close to customers within short delivery windows.
+      economic_function: Shifts retail labor from customer-facing service to order picking and supports rapid delivery business models.
+      ownership_models: ["Grocery and retail chains", "Quick-commerce startups", "Third-party logistics providers", "Landlords converting vacant stores"]
+      management_models: ["Retailer-operated", "Technology partner operates automation", "Third-party logistics contract"]
+      typical_operations: ["Order picking and packing", "Courier handoff", "Inventory replenishment", "Temperature-controlled storage", "Automated storage maintenance"]
+      major_building_systems: [commercial-refrigeration, hvac, electrical-distribution, lighting-and-controls, fire-suppression-sprinklers, backup-power, sensors-and-actuators]
+      common_technologies: [ecommerce-platforms, inventory-management-systems, robotics-automation, workforce-management-systems, cloud-infrastructure, machine-learning-analytics]
+      resource_requirements: ["Reliable power and network connectivity", "Curbside or loading access for couriers", "Cold storage capacity"]
+      workforce_categories: ["Order pickers", "Inventory clerks", "Automation technicians", "Delivery drivers"]
+      supply_chain_categories: ["Food and goods distributors", "Automation vendors", "Courier and delivery services"]
+      sustainability_considerations: ["Delivery vehicle trips and emissions", "Packaging use", "Reuse of vacant retail buildings"]
+      accessibility_considerations: ["Accessible online ordering for customers", "Workplace accommodations for pickers", "Accessible pickup points for customers collecting orders"]
+      general_safety_considerations: ["Machine guarding around automation", "Ergonomic strain from repetitive picking", "Traffic around courier staging"]
+      cybersecurity_governance: ["Dependence on cloud order management", "Segmenting automation controllers", "Vendor assurance for robotics providers"]
+      business_continuity: ["Manual picking fallback when automation fails", "Network and cloud outage procedures", "Power backup for cold storage"]
+      regulatory_considerations: [fda-food-code, osh-act-general-duty, pci-dss, ccpa-cpra, nist-sp-800-82]
+      related_research_topics: ["Last-mile logistics", "Warehouse automation and labor", "Neighborhood impacts of delivery hubs"]
+      viewer_profile: lowrise-box
+    sources: [cisa-commercial-facilities, census-naics, nrf, applied-insight-editorial]
+    related: ["USES process:omnichannel-fulfillment", "MITIGATED_BY control:manual-fallback-operations", "RELATED_TO archetype:supermarket", "RELATED_TO technology:robotics-automation"]
+    last_verified: "2026-12-19"
+  # ---------------------------------------------------------------- Sports Leagues
+  - slug: open-air-stadium
+    name: Open-air stadium
+    category: Sports Leagues
+    summary: A large uncovered stadium built for field sports such as football, with tiered seating around the field and extensive concourses.
+    subsectors: [sports-leagues, public-assembly]
+    building_type: stadium-arena
+    cbecs_activity: null
+    naics: ["711211", "7113"]
+    details:
+      definition: A large open-roof venue with a natural or synthetic turf field, seating bowl, concourses, premium suites, press and broadcast areas and surrounding parking or transit plazas.
+      classification: Resident teams are classified as sports teams and clubs and venue operators as promoters with facilities; open-air stadiums are generally outside the enclosed-building scope of CBECS.
+      typical_purpose: Hosting professional or collegiate games plus concerts and special events for very large crowds.
+      economic_function: Generates ticket, media, sponsorship, concessions and premium seating revenue and is often financed partly with public funds.
+      ownership_models: ["Public ownership leased to a team", "Team ownership", "Stadium authority ownership", "University ownership"]
+      management_models: ["Team-operated", "Venue management company", "Stadium authority staff"]
+      typical_operations: ["Game-day operations with large temporary workforces", "Field maintenance and turf management", "Ingress screening and crowd flow", "Concessions and premium hospitality", "Broadcast production support"]
+      major_building_systems: [structural-systems, electrical-distribution, lighting-and-controls, backup-power, emergency-communication-systems, potable-water-systems, plumbing-and-drainage, fire-suppression-sprinklers]
+      common_technologies: [ticketing-platforms, point-of-sale, digital-signage, guest-wifi, network-infrastructure, crm, computer-vision-analytics]
+      resource_requirements: ["Field lighting and broadcast power", "Large potable water and restroom capacity", "Transit, parking and traffic management", "Stormwater drainage for field and plazas"]
+      workforce_categories: ["Ushers and ticket takers", "Security officers", "Concessions staff", "Grounds crew", "Event operations managers"]
+      supply_chain_categories: ["Concessionaires", "Turf and grounds suppliers", "Broadcast partners", "Crowd management contractors"]
+      sustainability_considerations: ["Waste diversion on event days", "Field irrigation and water reuse", "Lighting efficiency and renewable energy procurement"]
+      accessibility_considerations: ["Wheelchair and companion seating across the bowl", "Accessible routes from parking and transit", "Captioning on video boards"]
+      general_safety_considerations: ["Lightning and severe weather thresholds and shelter plans", "Crowd management during ingress and egress", "Heat illness prevention", "Coordination with public safety agencies"]
+      cybersecurity_governance: ["Mobile ticketing and fan data governance", "Separating broadcast, guest and venue operations networks", "Vendor assurance across concessions and technology partners"]
+      business_continuity: ["Weather delay and postponement procedures", "Manual entry and cash fallback", "Alternate venue agreements for major damage"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, safety-act, pci-dss, osha-emergency-action-plans]
+      related_research_topics: ["Stadium economic impact and public financing", "Crowd dynamics in large venues", "Weather risk decision-making for outdoor events"]
+      viewer_profile: stadium
+    sources: [cisa-commercial-facilities, cisa-crowded-places, nws-weather-ready, iavm]
+    related: ["PROTECTED_BY safety:weather-monitoring-thresholds", "PROTECTED_BY safety:crowd-management-principles", "USES process:sponsorship-management", "RELATED_TO archetype:domed-stadium"]
+    last_verified: "2026-12-19"
+  - slug: domed-stadium
+    name: Domed stadium
+    category: Sports Leagues
+    summary: A stadium with a fixed or retractable roof that allows field sports and large events in any weather.
+    subsectors: [sports-leagues, public-assembly]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: ["711211", "7113"]
+    details:
+      definition: A very large enclosed or convertible venue whose roof structure, mechanical systems and smoke management must serve an immense interior volume and crowd.
+      classification: Teams are classified as sports teams and clubs and operators as promoters with facilities; fully enclosed stadiums fall within public assembly in building surveys.
+      typical_purpose: Hosting games, championships, concerts and conventions regardless of weather.
+      economic_function: Enables a fuller year-round calendar than open stadiums, including major one-time events.
+      ownership_models: ["Public authority ownership", "Team ownership", "Public-private partnership"]
+      management_models: ["Team-affiliated operating company", "Venue management company", "Public authority staff"]
+      typical_operations: ["Roof operation for convertible designs", "Field conversion between sports and events", "Climate control of large volumes", "Game-day and event-day operations"]
+      major_building_systems: [roofing-systems, structural-systems, hvac, air-handling-units, smoke-control, electrical-distribution, backup-power, emergency-communication-systems, building-management-system]
+      common_technologies: [ticketing-platforms, point-of-sale, digital-signage, guest-wifi, operational-technology, digital-twins, crm]
+      resource_requirements: ["Large HVAC and smoke management capacity", "Roof drive systems where retractable", "High electrical demand on event days"]
+      workforce_categories: ["Building engineers", "Ushers and ticket takers", "Conversion crews", "Security officers", "Concessions staff"]
+      supply_chain_categories: ["Roof and structural maintenance specialists", "Concessionaires", "Touring event producers", "Energy suppliers"]
+      sustainability_considerations: ["Energy demand of conditioning large volumes", "Daylighting through roof materials", "Event waste diversion"]
+      accessibility_considerations: ["Accessible seating across levels", "Accessible vertical circulation for large crowds", "Assistive listening in a reverberant space"]
+      general_safety_considerations: ["Smoke control and evacuation of a very large enclosed volume", "Crowd management", "Rigging over the field for concerts"]
+      cybersecurity_governance: ["Governance of roof and building control systems", "Network separation between operations and guest services", "Remote access management for specialist vendors"]
+      business_continuity: ["Roof system failure contingency", "Backup power for safe operations", "Rebooking and refund processes"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-building-code, safety-act, nist-sp-800-82, pci-dss]
+      related_research_topics: ["Smoke management in large enclosed spaces", "Retractable roof engineering", "Large venue energy use"]
+      viewer_profile: stadium
+    sources: [cisa-commercial-facilities, cisa-crowded-places, iavm, nfpa]
+    related: ["USES system:smoke-control", "PROTECTED_BY safety:crowd-management-principles", "MITIGATED_BY control:building-network-separation", "RELATED_TO archetype:open-air-stadium"]
+    last_verified: "2026-12-19"
+  - slug: indoor-sports-arena
+    name: Indoor sports arena
+    category: Sports Leagues
+    summary: An enclosed arena built primarily for basketball, hockey or similar indoor sports and home to one or more professional or collegiate teams.
+    subsectors: [sports-leagues, public-assembly]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: ["711211", "7113"]
+    details:
+      definition: An enclosed seating bowl around a court and ice surface, with team locker rooms, training areas, broadcast facilities, premium spaces and concourses.
+      classification: Resident teams are classified as sports teams and clubs; the arena operator as a promoter with facilities.
+      typical_purpose: Providing a home venue for team games while hosting concerts and events on other dates.
+      economic_function: Combines team revenues with event rentals, sponsorships and premium seating.
+      ownership_models: ["Team ownership", "Public ownership with team lease", "Sports and entertainment company ownership"]
+      management_models: ["Team-affiliated operator", "Venue management company", "Public authority oversight under a lease"]
+      typical_operations: ["Ice making and court conversion", "Game-night operations", "Broadcast support", "Team practice scheduling"]
+      major_building_systems: [commercial-refrigeration, hvac, air-handling-units, smoke-control, electrical-distribution, lighting-and-controls, fire-detection-alarm, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, crm, loyalty-platforms, digital-signage, broadcast-production-systems]
+      resource_requirements: ["Ice plant and dehumidification", "Broadcast-grade lighting", "Transit and parking access"]
+      workforce_categories: ["Coaches and team staff", "Ushers and ticket takers", "Building engineers", "Conversion crews", "Concessions staff"]
+      supply_chain_categories: ["Concessionaires", "Broadcast partners", "Ice and refrigeration service providers", "Ticketing providers"]
+      sustainability_considerations: ["Refrigeration efficiency and refrigerant choice", "Heat recovery from ice plants", "Event-day waste"]
+      accessibility_considerations: ["Dispersed accessible seating", "Accessible premium spaces", "Captioning on scoreboards"]
+      general_safety_considerations: ["Crowd management", "Medical response for athletes and fans", "Ice resurfacing equipment and refrigerant safety"]
+      cybersecurity_governance: ["Fan data and ticketing governance", "Protecting team performance data", "Broadcast network separation"]
+      business_continuity: ["Ice plant failure contingencies", "Game postponement and refund processes", "Backup power for broadcasts and life safety"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, epa-section-608, safety-act, pci-dss]
+      related_research_topics: ["Ice rink energy and refrigerants", "Fan engagement analytics", "Arena district development"]
+      viewer_profile: arena
+    sources: [cisa-commercial-facilities, iavm, epa-section-608, census-naics]
+    related: ["USES process:ticket-sales-and-distribution", "USES process:media-rights-management", "RELATED_TO archetype:multipurpose-arena", "PROTECTED_BY safety:medical-emergency-preparedness"]
+    last_verified: "2026-12-19"
+  - slug: ballpark
+    name: Ballpark
+    category: Sports Leagues
+    summary: An open-air stadium designed for baseball, with an asymmetric field, close seating and a long season of games.
+    subsectors: [sports-leagues, public-assembly]
+    building_type: stadium-arena
+    cbecs_activity: null
+    naics: ["711211"]
+    details:
+      definition: A baseball-specific venue with a diamond and outfield, dugouts, clubhouses, seating bowls and concourses, often integrated into an urban neighborhood.
+      classification: Resident clubs are classified as sports teams and clubs; open ballparks are generally outside the enclosed-building scope of CBECS.
+      typical_purpose: Hosting a long home schedule of baseball games and occasional concerts or community events.
+      economic_function: Many game dates support neighborhood businesses, with revenue from tickets, concessions, sponsorships and media.
+      ownership_models: ["Team ownership", "Public ownership with team lease", "Stadium authority ownership"]
+      management_models: ["Club-operated", "Venue management company for non-baseball events", "Stadium authority oversight of capital repairs"]
+      typical_operations: ["Daily field preparation", "Frequent game-day operations across a long season", "Concessions and group sales", "Community events on off-days"]
+      major_building_systems: [structural-systems, electrical-distribution, lighting-and-controls, potable-water-systems, plumbing-and-drainage, emergency-communication-systems, fire-suppression-sprinklers]
+      common_technologies: [ticketing-platforms, point-of-sale, crm, digital-signage, guest-wifi, machine-learning-analytics]
+      resource_requirements: ["Field irrigation and drainage", "Field lighting for night games", "Transit and parking access"]
+      workforce_categories: ["Grounds crew", "Ushers and ticket takers", "Concessions staff", "Coaches and scouts", "Security officers"]
+      supply_chain_categories: ["Concessionaires", "Turf and infield material suppliers", "Merchandise suppliers"]
+      sustainability_considerations: ["Water use for natural grass", "Waste diversion across many games", "Lighting upgrades"]
+      accessibility_considerations: ["Accessible seating with sightlines over standing fans", "Accessible routes in hillside or urban sites", "Accessible concessions"]
+      general_safety_considerations: ["Foul ball and bat protection netting", "Heat and lightning thresholds", "Crowd egress into city streets"]
+      cybersecurity_governance: ["Ticketing and fan data governance", "Protection of player performance analytics", "Guest network isolation"]
+      business_continuity: ["Rain delay and postponement procedures", "Manual entry and cash fallback", "Neighborhood traffic contingency plans"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, safety-act, pci-dss]
+      related_research_topics: ["Ballparks and urban revitalization", "Sports analytics", "Spectator injury prevention"]
+      viewer_profile: stadium
+    sources: [cisa-commercial-facilities, cisa-crowded-places, nws-weather-ready]
+    related: ["PROTECTED_BY safety:weather-monitoring-thresholds", "USES process:ticket-sales-and-distribution", "RELATED_TO archetype:open-air-stadium", "RELATED_TO archetype:team-training-facility"]
+    last_verified: "2026-12-19"
+  - slug: soccer-specific-stadium
+    name: Soccer-specific stadium
+    category: Sports Leagues
+    summary: A mid-size stadium built for soccer, with seating close to a rectangular pitch and often a supporters' standing section.
+    subsectors: [sports-leagues, public-assembly]
+    building_type: stadium-arena
+    cbecs_activity: null
+    naics: ["711211", "7113"]
+    details:
+      definition: An open-air stadium of moderate capacity with steep stands, partial canopies, a natural or hybrid grass pitch and facilities that also suit rugby, lacrosse and concerts.
+      classification: Clubs are classified as sports teams and clubs; operators that host other events are promoters with facilities.
+      typical_purpose: Creating an intimate atmosphere for soccer and other rectangular-field sports.
+      economic_function: Supports club revenues and frequently anchors suburban or urban redevelopment districts.
+      ownership_models: ["Club ownership", "Municipal ownership with club lease", "Developer partnership as part of a mixed-use district"]
+      management_models: ["Club-operated", "Venue management company", "District partnership managing shared plazas and parking"]
+      typical_operations: ["Pitch maintenance", "Match-day operations", "Supporter section coordination", "Youth and community events"]
+      major_building_systems: [structural-systems, roofing-systems, electrical-distribution, lighting-and-controls, potable-water-systems, emergency-communication-systems]
+      common_technologies: [ticketing-platforms, point-of-sale, crm, digital-signage, guest-wifi]
+      resource_requirements: ["Pitch irrigation and drainage", "Broadcast lighting", "Transit and parking access"]
+      workforce_categories: ["Grounds crew", "Ushers and ticket takers", "Security officers", "Concessions staff"]
+      supply_chain_categories: ["Turf specialists", "Concessionaires", "Merchandise suppliers"]
+      sustainability_considerations: ["Water use for grass pitches", "Canopy-mounted solar opportunities", "Transit access to reduce car trips"]
+      accessibility_considerations: ["Accessible seating among supporters", "Accessible routes in steep stands", "Accessible transit links"]
+      general_safety_considerations: ["Standing section crowd management", "Pyrotechnic and flare policies", "Weather thresholds"]
+      cybersecurity_governance: ["Ticketing and membership data governance", "Guest network isolation", "Vendor assurance for streaming partners"]
+      business_continuity: ["Match postponement procedures", "Pitch damage recovery plans", "Alternate venue agreements"]
+      regulatory_considerations: [ada-title-iii, ada-2010-standards, nfpa-101, international-fire-code, safety-act]
+      related_research_topics: ["Supporter culture and crowd dynamics", "Stadium-anchored development", "Natural turf management"]
+      viewer_profile: stadium
+    sources: [cisa-commercial-facilities, cisa-crowded-places, iavm]
+    related: ["PROTECTED_BY safety:crowd-management-principles", "USES process:sponsorship-management", "RELATED_TO archetype:open-air-stadium", "RELATED_TO archetype:mixed-use-development"]
+    last_verified: "2026-12-19"
+  - slug: collegiate-athletic-complex
+    name: Collegiate athletic complex
+    category: Sports Leagues
+    summary: A university's group of stadiums, arenas, practice fields and athletic support buildings used by its varsity teams.
+    subsectors: [sports-leagues]
+    building_type: stadium-arena
+    cbecs_activity: Public assembly
+    naics: []
+    details:
+      definition: A campus cluster of competition venues, field houses, training facilities, sports medicine areas and administrative offices owned and operated by a college or university.
+      classification: Collegiate athletics is classified with the parent educational institution rather than with commercial sports teams, so no code from this atlas's taxonomy applies; enclosed field houses and arenas are public assembly buildings in building surveys.
+      typical_purpose: Supporting student-athlete competition and training and hosting fans, alumni and community events.
+      economic_function: Generates ticket, media and donor revenue for universities and draws visitors to college towns.
+      ownership_models: ["Public university ownership", "Private university ownership", "Athletic foundation ownership of some buildings"]
+      management_models: ["University athletics department", "Campus facilities department for building services", "Contracted concessions and event management"]
+      typical_operations: ["Practice and competition scheduling across many sports", "Game-day operations", "Sports medicine and strength training", "Camps and community events"]
+      major_building_systems: [hvac, electrical-distribution, lighting-and-controls, potable-water-systems, fire-detection-alarm, emergency-communication-systems, building-management-system]
+      common_technologies: [ticketing-platforms, crm, point-of-sale, cmms, digital-signage, machine-learning-analytics]
+      resource_requirements: ["Field lighting and irrigation", "Shared campus utilities", "Parking for game days"]
+      workforce_categories: ["Coaches and scouts", "Athletic trainers", "Facilities maintenance staff", "Event staff and ushers"]
+      supply_chain_categories: ["Athletic equipment suppliers", "Concessionaires", "Turf contractors"]
+      sustainability_considerations: ["Integration with campus energy plans", "Field water use", "Game-day waste diversion"]
+      accessibility_considerations: ["Accessible seating at multiple venues", "Accessible athlete facilities", "Accessible campus routes on game days"]
+      general_safety_considerations: ["Heat illness prevention for athletes", "Lightning policies for outdoor practice", "Crowd management at major games"]
+      cybersecurity_governance: ["Student-athlete data privacy", "Integration with university security governance", "Ticketing vendor assurance"]
+      business_continuity: ["Alternate practice and competition venues", "Weather contingency plans", "Coordination with campus emergency management"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, osha-emergency-action-plans, safety-act, pci-dss]
+      related_research_topics: ["College sports economics", "Athlete heat safety", "Campus venue utilization"]
+      viewer_profile: campus
+    sources: [cisa-commercial-facilities, nws-weather-ready, applied-insight-editorial]
+    related: ["PROTECTED_BY safety:medical-emergency-preparedness", "USES process:event-booking-and-scheduling", "RELATED_TO archetype:team-training-facility", "RELATED_TO archetype:open-air-stadium"]
+    last_verified: "2026-12-19"
+  - slug: team-training-facility
+    name: Team training facility
+    category: Sports Leagues
+    summary: A private facility where a professional team practices, trains, rehabilitates injuries and runs daily operations.
+    subsectors: [sports-leagues]
+    building_type: recreation
+    cbecs_activity: Public assembly
+    naics: ["711211"]
+    details:
+      definition: A building and field complex with practice fields or courts, strength and conditioning areas, sports medicine and recovery suites, film rooms, team offices and sometimes media areas.
+      classification: Classified with the team as a sports team and club; buildings dominated by gymnasium and training space are recreation-type public assembly in building surveys.
+      typical_purpose: Supporting player development, performance and team administration outside game days.
+      economic_function: An investment in player performance and recruitment, sometimes paired with community or retail uses.
+      ownership_models: ["Team ownership", "Public-private partnership with a municipality", "Developer partnership as part of a mixed-use project"]
+      management_models: ["Team operations department", "Contracted facility management", "Shared-use agreement where community programs use the site"]
+      typical_operations: ["Daily practices and conditioning", "Sports medicine and rehabilitation", "Video and performance analysis", "Media availability"]
+      major_building_systems: [hvac, indoor-air-quality-monitoring, potable-water-systems, electrical-distribution, lighting-and-controls, access-control-systems, fire-detection-alarm]
+      common_technologies: [machine-learning-analytics, computer-vision-analytics, media-asset-management, identity-platforms, cloud-infrastructure, cmms]
+      resource_requirements: ["Practice fields and lighting", "Hydrotherapy and recovery equipment", "High-capacity video and data networks"]
+      workforce_categories: ["Coaches and scouts", "Athletic trainers", "Performance analysts", "Facilities staff"]
+      supply_chain_categories: ["Sports science technology vendors", "Equipment suppliers", "Food service providers"]
+      sustainability_considerations: ["Water use for fields and hydrotherapy", "Efficient lighting for indoor practice", "Building electrification"]
+      accessibility_considerations: ["Accessible staff and media areas", "Accessible public areas where community programs operate", "Adaptive training spaces for para-athletes"]
+      general_safety_considerations: ["Athlete medical emergency response", "Aquatic safety in hydrotherapy areas", "Weather policies for outdoor practice"]
+      cybersecurity_governance: ["Protecting player health and performance data", "Governance of wearable and tracking technologies", "Access management for sensitive scouting information"]
+      business_continuity: ["Alternate practice venues", "Backup of video and performance data", "Recovery equipment maintenance"]
+      regulatory_considerations: [osh-act-general-duty, ada-title-iii, ccpa-cpra, illinois-bipa, nfpa-101]
+      related_research_topics: ["Sports science and athlete monitoring", "Biometric data governance", "Training facility design"]
+      viewer_profile: campus
+    sources: [cisa-commercial-facilities, nist-privacy-framework, applied-insight-editorial]
+    related: ["EXPLAINED_BY guidance:biometric-data-governance", "PROTECTED_BY safety:aquatic-safety", "RELATED_TO archetype:indoor-sports-arena", "RELATED_TO archetype:collegiate-athletic-complex"]
+    last_verified: "2026-12-19"
+  - slug: motorsports-speedway
+    name: Motorsports speedway
+    category: Sports Leagues
+    summary: A racetrack venue for auto or motorcycle racing, with grandstands, pit areas, infield spaces and large campgrounds or parking areas.
+    subsectors: [sports-leagues, outdoor-events]
+    building_type: outdoor-venue
+    cbecs_activity: null
+    naics: ["711212", "7113"]
+    details:
+      definition: A large outdoor site with an oval or road course, grandstands, garages and pit lanes, safety barriers, media centers and extensive temporary camping and parking areas.
+      classification: Classified as racetracks within spectator sports; promoters operating their own tracks are classified with promoters with facilities; the open site is outside CBECS.
+      typical_purpose: Hosting race weekends, driving experiences, festivals and other outdoor events.
+      economic_function: Concentrates very large multi-day visitor numbers into rural or exurban regions, supported by tickets, media and sponsorships.
+      ownership_models: ["Motorsports company ownership", "Private family ownership", "Public ownership of smaller tracks"]
+      management_models: ["Track operator staff", "Seasonal event workforce", "Contracted security and concessions"]
+      typical_operations: ["Race weekend operations over several days", "Campground and parking management", "Track safety and emergency crews", "Off-season events and rentals"]
+      major_building_systems: [electrical-distribution, backup-power, lighting-and-controls, emergency-communication-systems, potable-water-systems, plumbing-and-drainage, fire-suppression-sprinklers]
+      common_technologies: [ticketing-platforms, point-of-sale, digital-signage, broadcast-production-systems, network-infrastructure, crm]
+      resource_requirements: ["Large land area", "Temporary power and water for camping", "Fuel storage", "Road access and traffic control"]
+      workforce_categories: ["Event operations managers", "Track safety crews", "Ushers and ticket takers", "Security officers", "Concessions staff"]
+      supply_chain_categories: ["Racing series and teams", "Fuel and tire suppliers", "Temporary infrastructure rental", "Broadcast partners"]
+      sustainability_considerations: ["Waste and wastewater from camping areas", "Fuel and noise impacts", "Land and stormwater management"]
+      accessibility_considerations: ["Accessible grandstand seating", "Accessible routes across large unpaved areas", "Accessible camping and shuttles"]
+      general_safety_considerations: ["Spectator separation from the track", "Fuel and fire safety in garages and pits", "Weather thresholds for large outdoor crowds", "Medical response across a large site"]
+      cybersecurity_governance: ["Timing and scoring system integrity", "Ticketing and camping reservation data governance", "Temporary network governance for race weekends"]
+      business_continuity: ["Rain delay and postponement procedures", "Traffic incident contingency", "Backup power for timing and broadcast"]
+      regulatory_considerations: [ada-title-iii, nfpa-101, international-fire-code, osha-emergency-action-plans, safety-act]
+      related_research_topics: ["Large rural event logistics", "Spectator safety engineering", "Event-driven regional economics"]
+      viewer_profile: outdoor-site
+    sources: [cisa-commercial-facilities, cisa-crowded-places, nws-weather-ready, census-naics]
+    related: ["PROTECTED_BY safety:event-safety-planning", "PROTECTED_BY safety:weather-monitoring-thresholds", "RELATED_TO archetype:pari-mutuel-racetrack", "RELATED_TO archetype:music-festival-site"]
+    last_verified: "2026-12-19"

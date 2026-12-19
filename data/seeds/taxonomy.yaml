@@ -1,0 +1,321 @@
+# NAICS 2022 nodes used by the Commercial Facilities Atlas.
+system: NAICS2022
+source: census-naics
+note: Titles from the 2022 North American Industry Classification System (U.S. Census Bureau). Only nodes used by the Commercial Facilities crosswalk
+  and its supporting ecosystem are included; this is not the full classification.
+industries:
+- code: 44-45
+  title: Retail Trade
+  level: 2
+- code: '444'
+  title: Building Material and Garden Equipment and Supplies Dealers
+  level: 3
+  parent: 44-45
+- code: '4441'
+  title: Building Material and Supplies Dealers
+  level: 4
+  parent: '444'
+- code: '444110'
+  title: Home Centers
+  level: 6
+  parent: '4441'
+  description: Parent shown is the nearest industry group in this taxonomy (4441); the intermediate 5-digit NAICS industry is omitted.
+- code: '445'
+  title: Food and Beverage Retailers
+  level: 3
+  parent: 44-45
+- code: '4451'
+  title: Grocery and Convenience Retailers
+  level: 4
+  parent: '445'
+- code: '445110'
+  title: Supermarkets and Other Grocery Retailers (except Convenience Retailers)
+  level: 6
+  parent: '4451'
+  description: Parent shown is the nearest industry group in this taxonomy (4451); the intermediate 5-digit NAICS industry is omitted.
+- code: '445131'
+  title: Convenience Retailers
+  level: 6
+  parent: '4451'
+  description: Parent shown is the nearest industry group in this taxonomy (4451); the intermediate 5-digit NAICS industry is omitted.
+- code: '449'
+  title: Furniture, Home Furnishings, Electronics, and Appliance Retailers
+  level: 3
+  parent: 44-45
+- code: '4492'
+  title: Electronics and Appliance Retailers
+  level: 4
+  parent: '449'
+- code: '455'
+  title: General Merchandise Retailers
+  level: 3
+  parent: 44-45
+- code: '4551'
+  title: Department Stores
+  level: 4
+  parent: '455'
+- code: '455110'
+  title: Department Stores
+  level: 6
+  parent: '4551'
+  description: Parent shown is the nearest industry group in this taxonomy (4551); the intermediate 5-digit NAICS industry is omitted.
+- code: '4552'
+  title: Warehouse Clubs, Supercenters, and Other General Merchandise Retailers
+  level: 4
+  parent: '455'
+- code: '455211'
+  title: Warehouse Clubs and Supercenters
+  level: 6
+  parent: '4552'
+  description: Parent shown is the nearest industry group in this taxonomy (4552); the intermediate 5-digit NAICS industry is omitted.
+- code: '456'
+  title: Health and Personal Care Retailers
+  level: 3
+  parent: 44-45
+- code: '457'
+  title: Gasoline Stations and Fuel Dealers
+  level: 3
+  parent: 44-45
+- code: '458'
+  title: Clothing, Clothing Accessories, Shoe, and Jewelry Retailers
+  level: 3
+  parent: 44-45
+- code: '459'
+  title: Sporting Goods, Hobby, Musical Instrument, Book, and Miscellaneous Retailers
+  level: 3
+  parent: 44-45
+- code: '51'
+  title: Information
+  level: 2
+- code: '512'
+  title: Motion Picture and Sound Recording Industries
+  level: 3
+  parent: '51'
+- code: '5121'
+  title: Motion Picture and Video Industries
+  level: 4
+  parent: '512'
+- code: '512110'
+  title: Motion Picture and Video Production
+  level: 6
+  parent: '5121'
+  description: Parent shown is the nearest industry group in this taxonomy (5121); the intermediate 5-digit NAICS industry is omitted.
+- code: '512131'
+  title: Motion Picture Theaters (except Drive-Ins)
+  level: 6
+  parent: '5121'
+  description: Parent shown is the nearest industry group in this taxonomy (5121); the intermediate 5-digit NAICS industry is omitted.
+- code: '5122'
+  title: Sound Recording Industries
+  level: 4
+  parent: '512'
+- code: '516'
+  title: Broadcasting and Content Providers
+  level: 3
+  parent: '51'
+- code: '5161'
+  title: Radio and Television Broadcasting Stations
+  level: 4
+  parent: '516'
+- code: '53'
+  title: Real Estate and Rental and Leasing
+  level: 2
+- code: '531'
+  title: Real Estate
+  level: 3
+  parent: '53'
+- code: '5311'
+  title: Lessors of Real Estate
+  level: 4
+  parent: '531'
+- code: '531120'
+  title: Lessors of Nonresidential Buildings (except Miniwarehouses)
+  level: 6
+  parent: '5311'
+  description: Parent shown is the nearest industry group in this taxonomy (5311); the intermediate 5-digit NAICS industry is omitted.
+- code: '531130'
+  title: Lessors of Miniwarehouses and Self-Storage Units
+  level: 6
+  parent: '5311'
+  description: Parent shown is the nearest industry group in this taxonomy (5311); the intermediate 5-digit NAICS industry is omitted.
+- code: '5312'
+  title: Offices of Real Estate Agents and Brokers
+  level: 4
+  parent: '531'
+- code: '5313'
+  title: Activities Related to Real Estate
+  level: 4
+  parent: '531'
+- code: '531311'
+  title: Residential Property Managers
+  level: 6
+  parent: '5313'
+  description: Parent shown is the nearest industry group in this taxonomy (5313); the intermediate 5-digit NAICS industry is omitted.
+- code: '531312'
+  title: Nonresidential Property Managers
+  level: 6
+  parent: '5313'
+  description: Parent shown is the nearest industry group in this taxonomy (5313); the intermediate 5-digit NAICS industry is omitted.
+- code: '56'
+  title: Administrative and Support and Waste Management and Remediation Services
+  level: 2
+- code: '561'
+  title: Administrative and Support Services
+  level: 3
+  parent: '56'
+- code: '5612'
+  title: Facilities Support Services
+  level: 4
+  parent: '561'
+- code: '5616'
+  title: Investigation and Security Services
+  level: 4
+  parent: '561'
+- code: '561612'
+  title: Security Guards and Patrol Services
+  level: 6
+  parent: '5616'
+  description: Parent shown is the nearest industry group in this taxonomy (5616); the intermediate 5-digit NAICS industry is omitted.
+- code: '5617'
+  title: Services to Buildings and Dwellings
+  level: 4
+  parent: '561'
+- code: '561720'
+  title: Janitorial Services
+  level: 6
+  parent: '5617'
+  description: Parent shown is the nearest industry group in this taxonomy (5617); the intermediate 5-digit NAICS industry is omitted.
+- code: '5619'
+  title: Other Support Services
+  level: 4
+  parent: '561'
+- code: '561920'
+  title: Convention and Trade Show Organizers
+  level: 6
+  parent: '5619'
+  description: Parent shown is the nearest industry group in this taxonomy (5619); the intermediate 5-digit NAICS industry is omitted.
+- code: '71'
+  title: Arts, Entertainment, and Recreation
+  level: 2
+- code: '711'
+  title: Performing Arts, Spectator Sports, and Related Industries
+  level: 3
+  parent: '71'
+- code: '7111'
+  title: Performing Arts Companies
+  level: 4
+  parent: '711'
+- code: '711110'
+  title: Theater Companies and Dinner Theaters
+  level: 6
+  parent: '7111'
+  description: Parent shown is the nearest industry group in this taxonomy (7111); the intermediate 5-digit NAICS industry is omitted.
+- code: '7112'
+  title: Spectator Sports
+  level: 4
+  parent: '711'
+- code: '711211'
+  title: Sports Teams and Clubs
+  level: 6
+  parent: '7112'
+  description: Parent shown is the nearest industry group in this taxonomy (7112); the intermediate 5-digit NAICS industry is omitted.
+- code: '711212'
+  title: Racetracks
+  level: 6
+  parent: '7112'
+  description: Parent shown is the nearest industry group in this taxonomy (7112); the intermediate 5-digit NAICS industry is omitted.
+- code: '7113'
+  title: Promoters of Performing Arts, Sports, and Similar Events
+  level: 4
+  parent: '711'
+- code: '7114'
+  title: Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures
+  level: 4
+  parent: '711'
+- code: '712'
+  title: Museums, Historical Sites, and Similar Institutions
+  level: 3
+  parent: '71'
+- code: '712110'
+  title: Museums
+  level: 6
+  parent: '712'
+- code: '712130'
+  title: Zoos and Botanical Gardens
+  level: 6
+  parent: '712'
+- code: '713'
+  title: Amusement, Gambling, and Recreation Industries
+  level: 3
+  parent: '71'
+- code: '7131'
+  title: Amusement Parks and Arcades
+  level: 4
+  parent: '713'
+- code: '713110'
+  title: Amusement and Theme Parks
+  level: 6
+  parent: '7131'
+  description: Parent shown is the nearest industry group in this taxonomy (7131); the intermediate 5-digit NAICS industry is omitted.
+- code: '7132'
+  title: Gambling Industries
+  level: 4
+  parent: '713'
+- code: '713210'
+  title: Casinos (except Casino Hotels)
+  level: 6
+  parent: '7132'
+  description: Parent shown is the nearest industry group in this taxonomy (7132); the intermediate 5-digit NAICS industry is omitted.
+- code: '713290'
+  title: Other Gambling Industries
+  level: 6
+  parent: '7132'
+  description: Parent shown is the nearest industry group in this taxonomy (7132); the intermediate 5-digit NAICS industry is omitted.
+- code: '7139'
+  title: Other Amusement and Recreation Industries
+  level: 4
+  parent: '713'
+- code: '713940'
+  title: Fitness and Recreational Sports Centers
+  level: 6
+  parent: '7139'
+  description: Parent shown is the nearest industry group in this taxonomy (7139); the intermediate 5-digit NAICS industry is omitted.
+- code: '72'
+  title: Accommodation and Food Services
+  level: 2
+- code: '721'
+  title: Accommodation
+  level: 3
+  parent: '72'
+- code: '7211'
+  title: Traveler Accommodation
+  level: 4
+  parent: '721'
+- code: '721110'
+  title: Hotels (except Casino Hotels) and Motels
+  level: 6
+  parent: '7211'
+  description: Parent shown is the nearest industry group in this taxonomy (7211); the intermediate 5-digit NAICS industry is omitted.
+- code: '721120'
+  title: Casino Hotels
+  level: 6
+  parent: '7211'
+  description: Parent shown is the nearest industry group in this taxonomy (7211); the intermediate 5-digit NAICS industry is omitted.
+- code: '721191'
+  title: Bed-and-Breakfast Inns
+  level: 6
+  parent: '7211'
+  description: Parent shown is the nearest industry group in this taxonomy (7211); the intermediate 5-digit NAICS industry is omitted.
+- code: '721199'
+  title: All Other Traveler Accommodation
+  level: 6
+  parent: '7211'
+  description: Parent shown is the nearest industry group in this taxonomy (7211); the intermediate 5-digit NAICS industry is omitted.
+- code: '7212'
+  title: RV (Recreational Vehicle) Parks and Recreational Camps
+  level: 4
+  parent: '721'
+- code: '7213'
+  title: Rooming and Boarding Houses, Dormitories, and Workers' Camps
+  level: 4
+  parent: '721'

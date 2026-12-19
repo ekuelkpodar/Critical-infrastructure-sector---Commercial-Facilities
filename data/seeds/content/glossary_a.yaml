@@ -1,0 +1,1516 @@
+table: glossary_terms
+items:
+- slug: net-operating-income
+  name: Net operating income (NOI)
+  category: Real estate finance
+  summary: A property's effective gross income minus its operating expenses, before debt service, depreciation and
+    income taxes.
+  details:
+    definition: Net operating income equals potential rental and other income, less vacancy and credit loss, less
+      operating expenses such as utilities, repairs, cleaning, insurance, property taxes and management fees. By
+      convention it excludes mortgage payments, depreciation, income taxes and, in most presentations, capital expenditures,
+      so that it measures the property's earning power independent of how it is financed.
+    plain_language: NOI is the money a building earns from operations after paying the bills to run it, but before
+      paying the mortgage.
+    see_also:
+    - /real-estate
+    - /calculators
+  sources:
+  - nareit
+  - boma
+  last_verified: 2026-12-19
+- slug: capitalization-rate
+  name: Capitalization rate (cap rate)
+  category: Real estate finance
+  summary: The ratio of a property's net operating income to its value or price, used to convert income into an
+    estimate of value.
+  details:
+    definition: The capitalization rate equals NOI divided by property value. In direct capitalization, value is
+      estimated as stabilized NOI divided by a market-derived cap rate. Cap rates reflect investors' required returns,
+      expected income growth and perceived risk; lower cap rates imply higher prices for the same income.
+    plain_language: If a building earns $1 million a year and sells for $20 million, its cap rate is 5 percent.
+      Lower cap rates mean buyers are paying more for each dollar of income.
+    see_also:
+    - /real-estate
+    - /calculators
+    - /markets
+  sources:
+  - nareit
+  - uli
+  last_verified: 2026-12-19
+- slug: effective-gross-income
+  name: Effective gross income
+  category: Real estate finance
+  summary: Potential gross income minus vacancy and credit losses, plus other income.
+  details:
+    definition: 'Effective gross income (EGI) is the income a property is expected to actually collect: scheduled
+      rent at full occupancy (potential gross income) less allowances for vacant space and tenants who fail to pay,
+      plus miscellaneous income such as parking, storage and expense recoveries, depending on the presentation used.'
+    plain_language: EGI is what a landlord realistically collects, after accounting for empty space and unpaid rent.
+    see_also:
+    - /real-estate
+    - /calculators
+  sources:
+  - nareit
+  last_verified: 2026-12-19
+- slug: vacancy-rate
+  name: Vacancy rate
+  category: Real estate finance
+  summary: The share of a property's or market's rentable space that is unoccupied at a point in time.
+  details:
+    definition: Vacancy rate equals vacant rentable area divided by total rentable area. Analysts distinguish physical
+      vacancy (space not occupied) from economic vacancy (income lost to vacancy, concessions and non-payment),
+      and may separately track availability, which includes occupied space being marketed for lease.
+    plain_language: Vacancy rate tells you how much of a building or market is empty.
+    see_also:
+    - /real-estate
+    - /markets
+  sources:
+  - uli
+  - fred
+  last_verified: 2026-12-19
+- slug: net-absorption
+  name: Net absorption
+  category: Real estate finance
+  summary: The change in occupied commercial space in a market over a period.
+  details:
+    definition: Net absorption equals space newly occupied minus space vacated during a period. Positive net absorption
+      indicates growing demand for space; negative absorption indicates shrinking occupied space. Together with
+      new supply, it explains changes in the vacancy rate.
+    plain_language: If tenants move into more space than other tenants leave, absorption is positive and the market
+      is getting fuller.
+    see_also:
+    - /markets
+    - /real-estate
+  sources:
+  - uli
+  last_verified: 2026-12-19
+- slug: debt-service-coverage-ratio
+  name: Debt service coverage ratio (DSCR)
+  category: Real estate finance
+  summary: A property's net operating income divided by its annual loan payments.
+  details:
+    definition: The debt service coverage ratio measures a property's ability to pay its mortgage from operations.
+      A DSCR of 1.0 means NOI exactly covers debt service; lenders typically require a cushion above 1.0, set according
+      to property type, loan program and risk.
+    plain_language: DSCR shows whether a building earns enough to comfortably pay its loan.
+    see_also:
+    - /calculators
+    - /real-estate
+  sources:
+  - federal-reserve
+  - fdic
+  last_verified: 2026-12-19
+- slug: loan-to-value-ratio
+  name: Loan-to-value ratio (LTV)
+  category: Real estate finance
+  summary: The amount of a loan divided by the appraised value of the property securing it.
+  details:
+    definition: Loan-to-value expresses leverage and the lender's equity cushion. A lower LTV means the borrower
+      has more equity at risk and the lender has more protection if values fall. Lenders set maximum LTVs that vary
+      by property type and market conditions.
+    plain_language: LTV compares how much is borrowed with what the property is worth.
+    see_also:
+    - /calculators
+    - /markets
+  sources:
+  - federal-reserve
+  - fdic
+  last_verified: 2026-12-19
+- slug: real-estate-investment-trust
+  name: Real estate investment trust (REIT)
+  category: Real estate finance
+  summary: A company that owns, operates or finances income-producing real estate and meets tax rules including
+    distributing most of its taxable income to shareholders.
+  details:
+    definition: To qualify for REIT tax treatment, a company must meet requirements on asset composition, income
+      sources and ownership, and must distribute at least 90 percent of its taxable income to shareholders as dividends.
+      Equity REITs own properties; mortgage REITs hold real estate debt. Public REITs file reports with the SEC.
+    plain_language: A REIT lets people invest in large commercial properties by buying shares, much like buying
+      stock.
+    see_also:
+    - /real-estate
+    - /organizations
+  sources:
+  - nareit
+  - sec-edgar
+  last_verified: 2026-12-19
+- slug: discounted-cash-flow
+  name: Discounted cash flow (DCF)
+  category: Real estate finance
+  summary: A valuation method that converts projected future cash flows, including a sale value, into present value
+    using a discount rate.
+  details:
+    definition: DCF analysis forecasts income, expenses, capital costs and a terminal or reversion value over a
+      holding period and discounts each to present value at a rate reflecting the investment's risk. It captures
+      lease rollover and changing conditions that single-year capitalization cannot, but results are sensitive to
+      assumptions.
+    plain_language: DCF asks what all the money a property will earn in future years is worth today.
+    see_also:
+    - /calculators
+    - /real-estate
+  sources:
+  - uli
+  last_verified: 2026-12-19
+- slug: capital-stack
+  name: Capital stack
+  category: Real estate finance
+  summary: The layers of debt and equity used to finance a property, ranked by priority of repayment and risk.
+  details:
+    definition: A typical capital stack includes senior debt (first claim on cash flow and collateral), mezzanine
+      debt or preferred equity, and common equity (last to be paid, with the highest potential return). Position
+      in the stack determines both risk and expected return.
+    plain_language: The capital stack is the list of who put money into a deal and who gets paid back first.
+    see_also:
+    - /real-estate
+    - /markets
+  sources:
+  - uli
+  last_verified: 2026-12-19
+- slug: commercial-mortgage-backed-securities
+  name: Commercial mortgage-backed securities (CMBS)
+  category: Real estate finance
+  summary: Bonds backed by pools of commercial real estate loans.
+  details:
+    definition: CMBS are created by pooling commercial mortgages and issuing securities in tranches with different
+      priority and risk. Loans in CMBS are serviced by servicers and, when troubled, by special servicers. CMBS
+      are one of several major sources of commercial real estate debt alongside banks, insurers and debt funds.
+    plain_language: CMBS bundle many building loans into bonds that investors can buy.
+    see_also:
+    - /markets
+    - /real-estate
+  sources:
+  - federal-reserve
+  last_verified: 2026-12-19
+- slug: rentable-square-footage
+  name: Rentable square footage
+  category: Real estate finance
+  summary: The floor area for which a tenant pays rent, including its usable area plus a share of common areas.
+  details:
+    definition: Rentable area typically includes a tenant's usable area plus a pro rata share of building common
+      areas such as lobbies, corridors and restrooms, measured according to a recognized standard such as those
+      published by BOMA. Measurement standard and version should be stated in leases.
+    plain_language: Rentable square feet are the space you pay for, including your share of hallways and lobbies.
+    see_also:
+    - /real-estate
+  sources:
+  - boma
+  last_verified: 2026-12-19
+- slug: load-factor
+  name: Load factor
+  category: Real estate finance
+  summary: The ratio between rentable and usable area, reflecting a tenant's share of common areas.
+  details:
+    definition: The load factor, often expressed as the rentable-to-usable ratio or as an add-on percentage, indicates
+      how much common area is allocated to each tenant. A higher load factor means a tenant pays rent on more common
+      space for the same usable area.
+    plain_language: The load factor shows how much extra space you pay for to cover shared areas.
+    see_also:
+    - /real-estate
+    - /calculators
+  sources:
+  - boma
+  last_verified: 2026-12-19
+- slug: building-class
+  name: Building class (Class A, B, C)
+  category: Real estate finance
+  summary: A market convention for grouping commercial buildings by quality, location, age and amenities.
+  details:
+    definition: Office and other commercial buildings are commonly labeled Class A, B or C to indicate relative
+      quality within a market. The classes are not a formal national standard; definitions vary by market and data
+      provider and change as buildings age and markets evolve.
+    plain_language: Class A buildings are the newest and best-located in a market; Class C are older and more basic.
+    see_also:
+    - /real-estate
+    - /compare
+  sources:
+  - boma
+  last_verified: 2026-12-19
+- slug: tenant-improvement-allowance
+  name: Tenant improvement allowance
+  category: Leasing
+  summary: Money a landlord provides to fund the build-out or renovation of a tenant's leased space.
+  details:
+    definition: Tenant improvement (TI) allowances are typically expressed per square foot and negotiated as part
+      of a lease. They cover construction of walls, finishes, lighting and systems tailored to the tenant. Along
+      with free rent, TI allowances are concessions that reduce the landlord's effective rent.
+    plain_language: A TI allowance is the landlord helping pay to fix up your space before you move in.
+    see_also:
+    - /real-estate
+    - /construction
+  sources:
+  - boma
+  last_verified: 2026-12-19
+- slug: triple-net-lease
+  name: Triple net lease (NNN)
+  category: Leasing
+  summary: A lease in which the tenant pays base rent plus its share of property taxes, insurance and maintenance.
+  details:
+    definition: In a triple net lease, operating costs are passed through to the tenant, usually as pro rata shares
+      of property taxes, building insurance and common area maintenance. The landlord's income is closer to pure
+      base rent. NNN structures are common in retail and single-tenant properties; exact pass-throughs depend on
+      lease terms.
+    plain_language: In a triple net lease, the tenant pays rent plus most of the building's running costs.
+    see_also:
+    - /real-estate
+  sources:
+  - icsc
+  - nareit
+  last_verified: 2026-12-19
+- slug: gross-lease
+  name: Gross lease
+  category: Leasing
+  summary: A lease in which the tenant pays a single rent and the landlord pays operating expenses.
+  details:
+    definition: Under a gross or full-service lease, the landlord bears operating costs out of the rent, though
+      many gross leases pass through increases above a base year or expense stop. Gross leases are common in multi-tenant
+      office buildings.
+    plain_language: In a gross lease, the rent covers everything and the landlord pays the bills.
+    see_also:
+    - /real-estate
+  sources:
+  - boma
+  last_verified: 2026-12-19
+- slug: common-area-maintenance
+  name: Common area maintenance (CAM)
+  category: Leasing
+  summary: Charges tenants pay for operating and maintaining shared areas of a property.
+  details:
+    definition: CAM charges cover costs such as cleaning, landscaping, snow removal, parking lot upkeep, common
+      utilities, security and repairs of shared areas. Tenants usually pay monthly estimates, which are reconciled
+      to actual costs after year end according to lease terms that define recoverable expenses and pro rata shares.
+    plain_language: CAM is each tenant's share of the cost of keeping hallways, parking lots and other shared spaces
+      running.
+    see_also:
+    - /real-estate
+    - /facility-management
+  sources:
+  - icsc
+  - boma
+  last_verified: 2026-12-19
+- slug: cam-reconciliation
+  name: CAM reconciliation
+  category: Leasing
+  summary: The annual true-up comparing tenants' estimated common area charges with actual costs.
+  details:
+    definition: After year end, the landlord calculates actual recoverable expenses, determines each tenant's share
+      under its lease, and bills or credits the difference from estimates paid. Leases govern exclusions, caps and
+      audit rights, and errors are a frequent source of disputes.
+    plain_language: Once a year the landlord checks whether tenants paid too much or too little for shared costs
+      and settles up.
+    see_also:
+    - /real-estate
+  sources:
+  - icsc
+  last_verified: 2026-12-19
+- slug: percentage-rent
+  name: Percentage rent
+  category: Leasing
+  summary: Additional rent equal to a percentage of a retail tenant's sales above a breakpoint.
+  details:
+    definition: Percentage rent clauses let landlords share in tenant sales success. The breakpoint may be natural
+      (base rent divided by the percentage rate) or negotiated. Percentage rent requires tenants to report sales,
+      which also gives shopping center owners data on tenant performance.
+    plain_language: With percentage rent, a store pays extra rent when its sales are high.
+    see_also:
+    - /subsectors/retail
+    - /real-estate
+  sources:
+  - icsc
+  last_verified: 2026-12-19
+- slug: anchor-tenant
+  name: Anchor tenant
+  category: Leasing
+  summary: A major retailer or other large tenant that draws traffic to a shopping center or mixed-use property.
+  details:
+    definition: Anchors such as department stores, supermarkets or big-box retailers generate visits that benefit
+      smaller in-line tenants. Anchors often receive favorable lease terms, and anchor closures can trigger co-tenancy
+      clauses and affect a center's viability.
+    plain_language: An anchor is the big store that brings shoppers to the rest of the mall.
+    see_also:
+    - /subsectors/retail
+    - /facilities/regional-enclosed-mall
+  sources:
+  - icsc
+  last_verified: 2026-12-19
+- slug: co-tenancy-clause
+  name: Co-tenancy clause
+  category: Leasing
+  summary: A lease provision that lets a tenant reduce rent or terminate if specified anchors or occupancy levels
+    are not maintained.
+  details:
+    definition: Co-tenancy clauses protect retail tenants that depend on traffic from other tenants. If a named
+      anchor closes or overall center occupancy falls below a threshold, the tenant may pay reduced rent or exit
+      after a cure period, depending on lease terms.
+    plain_language: A co-tenancy clause protects a store if the big stores nearby close.
+    see_also:
+    - /subsectors/retail
+    - /real-estate
+  sources:
+  - icsc
+  last_verified: 2026-12-19
+- slug: occupancy-rate
+  name: Occupancy rate (lodging)
+  category: Hospitality
+  summary: In lodging, rooms sold divided by rooms available for a period.
+  details:
+    definition: Hotel occupancy measures the share of available room-nights sold. Rooms out of service may or may
+      not be excluded from rooms available depending on the reporting convention, so comparisons should use consistent
+      definitions.
+    plain_language: Occupancy tells you what share of a hotel's rooms were filled.
+    see_also:
+    - /subsectors/lodging
+    - /calculators
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: average-daily-rate
+  name: Average daily rate (ADR)
+  category: Hospitality
+  summary: Room revenue divided by rooms sold.
+  details:
+    definition: ADR measures the average price paid per occupied room for a period. It is influenced by rate strategy,
+      segment mix (group, transient, contract), channel mix and seasonality. ADR excludes non-room revenue such
+      as food and beverage.
+    plain_language: ADR is the average price guests paid for a room night.
+    see_also:
+    - /subsectors/lodging
+    - /calculators
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: revpar
+  name: Revenue per available room (RevPAR)
+  category: Hospitality
+  summary: Room revenue divided by rooms available, equal to occupancy multiplied by ADR.
+  details:
+    definition: RevPAR combines occupancy and pricing into one measure of room revenue performance. Because it divides
+      by available rather than sold rooms, it rewards both filling rooms and achieving rate. It excludes non-room
+      revenue and costs.
+    plain_language: RevPAR shows how much room money a hotel makes for each room it has, whether rented or not.
+    see_also:
+    - /subsectors/lodging
+    - /calculators
+    - /simulation
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: trevpar
+  name: Total revenue per available room (TRevPAR)
+  category: Hospitality
+  summary: All hotel operating revenue divided by rooms available.
+  details:
+    definition: TRevPAR adds food and beverage, meeting space, parking, spa and other revenue to room revenue before
+      dividing by rooms available, giving a fuller view of revenue performance for full-service and resort properties.
+    plain_language: TRevPAR counts all of a hotel's sales, not just rooms, per available room.
+    see_also:
+    - /subsectors/lodging
+    - /calculators
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: franchise-agreement
+  name: Franchise agreement
+  category: Hospitality
+  summary: A contract allowing an owner to operate a business under a brand's name and systems in exchange for fees
+    and adherence to standards.
+  details:
+    definition: In lodging and retail, franchise agreements grant use of trademarks, reservation and loyalty systems
+      and operating know-how. Owners typically pay initial fees and ongoing royalties and program fees, and must
+      meet brand standards subject to inspection. Federal rules require franchisors to provide a franchise disclosure
+      document before sale.
+    plain_language: A franchise lets an owner use a famous brand name by paying fees and following the brand's rules.
+    see_also:
+    - /subsectors/lodging
+    - /ecosystem
+  sources:
+  - ftc
+  - ahla
+  last_verified: 2026-12-19
+- slug: management-agreement
+  name: Management agreement
+  category: Hospitality
+  summary: A contract under which an operator manages a property on behalf of its owner for fees.
+  details:
+    definition: Hotel management agreements give an operator authority over day-to-day operations, staffing and
+      often purchasing, in exchange for a base fee usually tied to revenue and an incentive fee tied to profit.
+      Key terms include term length, performance tests, owner approvals and termination rights.
+    plain_language: A management agreement hires a company to run a hotel for the owner.
+    see_also:
+    - /subsectors/lodging
+    - /ecosystem
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: brand-standards
+  name: Brand standards
+  category: Hospitality
+  summary: Required specifications for design, amenities, service and technology that franchised or managed properties
+    must meet.
+  details:
+    definition: Brand standards define guest-facing elements such as room design, amenities and service procedures,
+      and back-of-house requirements such as approved systems and vendors. Compliance is monitored through inspections
+      and may require property improvement plans at renewal or sale.
+    plain_language: Brand standards are the rules that make every hotel of a brand look and work alike.
+    see_also:
+    - /subsectors/lodging
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: competitive-set
+  name: Competitive set
+  category: Hospitality
+  summary: A group of comparable properties used to benchmark a hotel's performance.
+  details:
+    definition: A competitive set includes nearby hotels of similar type and quality. Index measures compare a hotel's
+      occupancy, ADR and RevPAR with its set to estimate market share, separating property performance from overall
+      market movement.
+    plain_language: A competitive set is the group of similar nearby hotels a hotel compares itself with.
+    see_also:
+    - /markets
+    - /subsectors/lodging
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: online-travel-agency
+  name: Online travel agency (OTA)
+  category: Hospitality
+  summary: A website or app that sells hotel rooms and other travel products from many providers.
+  details:
+    definition: OTAs operate under merchant models (buying and reselling inventory at a markup) or agency models
+      (earning commissions). They provide reach and marketing but carry distribution costs, so hotels balance OTA
+      bookings with direct channels.
+    plain_language: An OTA is a travel booking website that lists many hotels.
+    see_also:
+    - /subsectors/lodging
+    - /technology
+  sources:
+  - ahla
+  - ftc
+  last_verified: 2026-12-19
+- slug: revenue-management
+  name: Revenue management
+  category: Hospitality
+  summary: The practice of adjusting prices and inventory availability based on forecast demand to maximize revenue.
+  details:
+    definition: Revenue management uses demand forecasts, booking pace, segment and channel mix and competitive
+      data to set rates and controls such as minimum length of stay. Originating in airlines, it is now standard
+      in hotels and used by venues, parking and other perishable-inventory businesses.
+    plain_language: Revenue management means charging more when demand is high and less when it is low, to earn
+      the most overall.
+    see_also:
+    - /simulation
+    - /subsectors/lodging
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: usali
+  name: Uniform System of Accounts for the Lodging Industry (USALI)
+  category: Hospitality
+  summary: A standardized framework for hotel financial statements that enables comparison across properties.
+  details:
+    definition: USALI defines revenue and expense categories, departmental reporting and standard schedules so that
+      owners, operators, lenders and analysts can compare hotel performance consistently. It is periodically revised
+      by industry committees.
+    plain_language: USALI is a common accounting playbook so every hotel reports its numbers the same way.
+    see_also:
+    - /subsectors/lodging
+    - /economy
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: omnichannel
+  name: Omnichannel retail
+  category: Retail
+  summary: A retail model integrating stores, websites, apps and other channels into one customer experience.
+  details:
+    definition: Omnichannel retailers share inventory, pricing, customer data and fulfillment across channels so
+      customers can browse, buy, pick up and return anywhere. It requires accurate real-time inventory, integrated
+      order management and store processes that support fulfillment.
+    plain_language: Omnichannel means you can shop online, in the store or on an app and it all works together.
+    see_also:
+    - /subsectors/retail
+    - /supply-chain
+  sources:
+  - nrf
+  - census-retail
+  last_verified: 2026-12-19
+- slug: shrink
+  name: Shrink
+  category: Retail
+  summary: Inventory loss from theft, error or fraud, measured as the gap between recorded and physical inventory.
+  details:
+    definition: Shrink is calculated when physical counts are compared with book inventory and is usually expressed
+      as a percentage of sales. Sources include external theft, internal theft, administrative and process errors
+      and vendor fraud. Because shrink is measured in aggregate, attributing it to specific causes involves estimation.
+    plain_language: Shrink is merchandise that disappears without being sold.
+    see_also:
+    - /subsectors/retail
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: sell-through-rate
+  name: Sell-through rate
+  category: Retail
+  summary: Units sold divided by units received or available over a period.
+  details:
+    definition: Sell-through measures how quickly merchandise sells relative to the amount bought, often tracked
+      by week across a season. It guides reorders and markdowns and is a key indicator for seasonal and fashion
+      merchandise.
+    plain_language: Sell-through tells you what share of the items a store got have actually sold.
+    see_also:
+    - /subsectors/retail
+    - /calculators
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: planogram
+  name: Planogram
+  category: Retail
+  summary: A diagram specifying where and how products are placed on shelves and fixtures.
+  details:
+    definition: Planograms define product location, facings, shelf height and adjacency to support sales, brand
+      agreements and efficient replenishment. They are typically produced centrally and executed in stores, with
+      compliance checks.
+    plain_language: A planogram is a map showing exactly where each product goes on a shelf.
+    see_also:
+    - /subsectors/retail
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: inventory-turnover
+  name: Inventory turnover
+  category: Retail
+  summary: Cost of goods sold divided by average inventory at cost for a period.
+  details:
+    definition: Inventory turnover indicates how many times a retailer sells through its average inventory in a
+      period. Higher turnover generally means less capital tied up in stock, though it must be balanced against
+      availability and lost sales.
+    plain_language: Turnover tells you how many times a store sells and replaces its stock in a year.
+    see_also:
+    - /subsectors/retail
+    - /calculators
+  sources:
+  - census-retail
+  last_verified: 2026-12-19
+- slug: gmroi
+  name: Gross margin return on inventory investment (GMROI)
+  category: Retail
+  summary: Gross margin divided by average inventory at cost.
+  details:
+    definition: GMROI measures how many dollars of gross margin each dollar invested in inventory produces. It combines
+      margin and turnover, so a low-margin, fast-turning category may outperform a high-margin, slow-turning one.
+    plain_language: GMROI shows how much profit a store earns for every dollar it spends on stock.
+    see_also:
+    - /calculators
+    - /subsectors/retail
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: gross-margin
+  name: Gross margin
+  category: Retail
+  summary: Net sales minus cost of goods sold, often expressed as a percentage of sales.
+  details:
+    definition: Gross margin is the core earnings measure in merchandising, reflecting pricing, purchasing costs,
+      markdowns and shrink. Operating expenses such as rent and labor are paid from gross margin.
+    plain_language: Gross margin is what a store keeps from a sale after paying for the product itself.
+    see_also:
+    - /subsectors/retail
+    - /economy
+  sources:
+  - census-retail
+  last_verified: 2026-12-19
+- slug: markdown
+  name: Markdown
+  category: Retail
+  summary: A permanent or temporary reduction in a product's selling price.
+  details:
+    definition: Markdowns clear slow-selling, seasonal or damaged merchandise and support promotions. Markdown planning
+      balances recovering cash and space against reduced margin. Markdowns differ from shrink because they are recorded
+      price changes rather than unexplained losses.
+    plain_language: A markdown is when a store lowers a price, often to clear out stock.
+    see_also:
+    - /subsectors/retail
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: bopis
+  name: Buy online, pick up in store (BOPIS)
+  category: Retail
+  summary: A fulfillment option in which customers order online and collect purchases at a store.
+  details:
+    definition: BOPIS uses store inventory and staff to pick orders, requiring accurate store-level inventory and
+      designated pickup areas or lockers. Variants include curbside pickup. It shortens fulfillment time and can
+      drive additional in-store purchases.
+    plain_language: BOPIS means you order online and pick it up at the store.
+    see_also:
+    - /subsectors/retail
+    - /supply-chain
+  sources:
+  - nrf
+  last_verified: 2026-12-19
+- slug: same-store-sales
+  name: Same-store sales
+  category: Retail
+  summary: Sales growth at stores open for a defined comparable period, excluding new and closed stores.
+  details:
+    definition: Also called comparable or like-for-like sales, the metric isolates organic performance from expansion.
+      Definitions of which stores qualify, and whether digital sales are included, vary among retailers and are
+      disclosed in their reports.
+    plain_language: Same-store sales compare this year with last year using only stores that were open both years.
+    see_also:
+    - /subsectors/retail
+    - /markets
+  sources:
+  - sec-edgar
+  last_verified: 2026-12-19
+- slug: sales-per-square-foot
+  name: Sales per square foot
+  category: Retail
+  summary: A retailer's or store's sales divided by its selling or gross floor area.
+  details:
+    definition: Sales per square foot measures space productivity and is used by retailers and shopping center owners
+      to compare stores and evaluate occupancy cost. Definitions of area and sales must be consistent for comparisons
+      to be valid.
+    plain_language: It shows how much a store sells for each square foot of space.
+    see_also:
+    - /subsectors/retail
+    - /calculators
+  sources:
+  - icsc
+  last_verified: 2026-12-19
+- slug: box-office
+  name: Box office
+  category: Venues and events
+  summary: The ticket sales function of a venue or event, and the revenue those sales produce.
+  details:
+    definition: Box office refers both to the physical or digital point of ticket sale and to ticket revenue. Box
+      office operations manage ticket inventory, pricing, holds, will-call, accessibility seating and settlement
+      reporting with promoters.
+    plain_language: The box office is where tickets are sold, and the term also means how much ticket money an event
+      made.
+    see_also:
+    - /technology/ticketing-platforms
+    - /subsectors/entertainment-and-media
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: promoter
+  name: Promoter
+  category: Venues and events
+  summary: A company or individual that organizes, finances and markets live events.
+  details:
+    definition: Promoters book talent, rent or contract venues, set ticket prices, market events and bear much of
+      the financial risk. NAICS subsector 7113 covers promoters of performing arts, sports and similar events, with
+      or without facilities.
+    plain_language: A promoter puts on a concert or show and takes the risk on ticket sales.
+    see_also:
+    - /ecosystem
+    - /subsectors/entertainment-and-media
+  sources:
+  - census-naics
+  - iavm
+  last_verified: 2026-12-19
+- slug: venue-management-company
+  name: Venue management company
+  category: Venues and events
+  summary: A firm contracted to operate a venue on behalf of its owner, often a public entity.
+  details:
+    definition: Venue management firms provide booking, operations, staffing, food service and financial management
+      under contracts that define fees, performance incentives and capital responsibilities. They are common for
+      publicly owned arenas and convention centers.
+    plain_language: A venue management company runs an arena or convention center for the city or authority that
+      owns it.
+    see_also:
+    - /ecosystem
+    - /subsectors/public-assembly
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: changeover
+  name: Changeover
+  category: Venues and events
+  summary: Converting a venue's configuration from one event to the next.
+  details:
+    definition: Changeover involves removing and installing staging, seating, flooring, rigging and equipment, followed
+      by cleaning and inspection. Speed affects how many events a venue can host, while safety requires managing
+      contractors, heavy equipment and fatigue.
+    plain_language: Changeover is resetting a venue between events, like turning a hockey rink into a concert floor.
+    see_also:
+    - /subsectors/public-assembly
+    - /lifecycle
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: premium-seating
+  name: Premium seating
+  category: Venues and events
+  summary: Higher-priced seating products such as suites, club seats and lounges with added amenities.
+  details:
+    definition: Premium seating is sold through multi-year licenses, season packages or single events and often
+      includes hospitality, parking and exclusive spaces. It is a significant revenue source for sports and entertainment
+      venues.
+    plain_language: Premium seats are the luxury boxes and club seats that cost more and come with extras.
+    see_also:
+    - /subsectors/sports-leagues
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: dynamic-pricing
+  name: Dynamic pricing
+  category: Venues and events
+  summary: Adjusting prices over time in response to demand, inventory and other factors.
+  details:
+    definition: Venues, hotels and retailers use dynamic pricing to change ticket, room or product prices as demand
+      signals change. It can increase revenue and fill capacity, but raises transparency and fairness considerations,
+      and some jurisdictions regulate how prices and fees are disclosed.
+    plain_language: Dynamic pricing means prices go up or down depending on how many people want to buy.
+    see_also:
+    - /simulation
+    - /technology/ticketing-platforms
+  sources:
+  - ftc
+  last_verified: 2026-12-19
+- slug: secondary-ticket-market
+  name: Secondary ticket market
+  category: Venues and events
+  summary: The resale of event tickets after their initial sale.
+  details:
+    definition: Secondary markets include resale platforms and brokers. They affect pricing, fan access and fraud
+      risk, and are subject to varying state laws and consumer protection oversight regarding disclosure, speculative
+      listings and automated purchasing.
+    plain_language: The secondary market is where people resell tickets they already bought.
+    see_also:
+    - /technology/ticketing-platforms
+  sources:
+  - ftc
+  last_verified: 2026-12-19
+- slug: destination-marketing-organization
+  name: Destination marketing organization (DMO)
+  category: Venues and events
+  summary: An organization that promotes a destination to attract leisure visitors, meetings and events.
+  details:
+    definition: DMOs, often called convention and visitors bureaus, market cities or regions, help book conventions
+      into local venues and hotels, and are frequently funded by lodging taxes or assessments.
+    plain_language: A DMO is the group that advertises a city to tourists and conference planners.
+    see_also:
+    - /subsectors/public-assembly
+    - /subsectors/lodging
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: media-rights
+  name: Media rights
+  category: Sports and media
+  summary: Contractual rights to broadcast, stream or otherwise distribute events or content.
+  details:
+    definition: Leagues, teams, events and content owners license media rights to broadcasters and streaming platforms
+      for fees, often over multi-year terms. Media rights are a major revenue source in professional sports and
+      shape scheduling and production requirements.
+    plain_language: Media rights are what TV channels and streaming services pay to show games or shows.
+    see_also:
+    - /subsectors/sports-leagues
+    - /subsectors/entertainment-and-media
+  sources:
+  - census-naics
+  last_verified: 2026-12-19
+- slug: sponsorship-activation
+  name: Sponsorship activation
+  category: Sports and media
+  summary: The programs and experiences that deliver a sponsorship's value to the audience and the sponsor.
+  details:
+    definition: Activation includes on-site experiences, signage, digital content, promotions and hospitality that
+      bring a sponsorship to life. It is often measured through engagement and attribution data, which raises data
+      governance and privacy considerations.
+    plain_language: Activation is how a sponsor actually shows up at an event, beyond just paying for a logo.
+    see_also:
+    - /subsectors/sports-leagues
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: naming-rights
+  name: Naming rights
+  category: Sports and media
+  summary: A sponsorship in which a company pays to have its name on a venue or event.
+  details:
+    definition: Naming rights agreements are typically long-term and may include signage, marketing and hospitality
+      benefits. Revenue may flow to teams, venue owners or public authorities depending on lease terms.
+    plain_language: Naming rights are when a company pays to put its name on a stadium.
+    see_also:
+    - /subsectors/sports-leagues
+    - /facilities/open-air-stadium
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: closed-league
+  name: Closed league
+  category: Sports and media
+  summary: A sports league with a fixed set of member franchises and no promotion or relegation.
+  details:
+    definition: Closed leagues, the dominant model in U.S. professional sports, admit new teams through expansion.
+      They typically use collective mechanisms such as drafts, revenue sharing and salary caps negotiated with players'
+      unions.
+    plain_language: In a closed league, the same teams stay in the league each year regardless of how they finish.
+    see_also:
+    - /subsectors/sports-leagues
+  sources:
+  - census-naics
+  last_verified: 2026-12-19
+- slug: distribution-window
+  name: Distribution window
+  category: Sports and media
+  summary: A period during which content is released through one channel before becoming available through others.
+  details:
+    definition: Windows sequence content through theaters, purchase and rental, subscription streaming and broadcast.
+      Window length affects theater attendance and the value of each channel, and has become shorter and more variable.
+    plain_language: A window is how long a movie stays only in theaters before you can stream it.
+    see_also:
+    - /subsectors/entertainment-and-media
+  sources:
+  - census-naics
+  last_verified: 2026-12-19
+- slug: concessions
+  name: Concessions
+  category: Sports and media
+  summary: Food, beverage and merchandise sold at venues, often a high-margin revenue source.
+  details:
+    definition: Concessions may be operated by the venue, a team or a food service contractor under exclusive agreements
+      with revenue shares. Operations require food safety management, alcohol service controls, payment systems
+      and supply logistics.
+    plain_language: Concessions are the snacks, drinks and souvenirs sold at a game or movie.
+    see_also:
+    - /subsectors/sports-leagues
+    - /ecosystem
+  sources:
+  - iavm
+  last_verified: 2026-12-19
+- slug: house-edge
+  name: House edge
+  category: Gaming
+  summary: The average percentage of each wager a casino expects to keep, based on the mathematics of the game.
+  details:
+    definition: House edge arises when payouts are less than true odds. For example, a single-number bet in American
+      roulette with 38 pockets pays 35 to 1, giving an edge of about 5.26 percent. Actual results over short periods
+      vary around the theoretical edge.
+    plain_language: House edge is the built-in advantage that lets a casino win over time.
+    see_also:
+    - /subsectors/gaming
+    - /calculators
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: hold-percentage
+  name: Hold percentage
+  category: Gaming
+  summary: The share of money wagered or dropped that a casino actually retains over a period.
+  details:
+    definition: Hold differs from house edge because it reflects actual outcomes and, for table games, is often
+      measured against drop rather than total wagers. Regulators and operators track hold to monitor performance
+      and game integrity.
+    plain_language: Hold is how much of the money played the casino actually kept.
+    see_also:
+    - /subsectors/gaming
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: gross-gaming-revenue
+  name: Gross gaming revenue (GGR)
+  category: Gaming
+  summary: Total amounts wagered minus winnings paid to players, before operating expenses.
+  details:
+    definition: GGR, sometimes called gaming win, is the standard measure of gaming market size and the base for
+      many state gaming taxes. It excludes non-gaming revenue such as hotel, food and entertainment.
+    plain_language: GGR is what a casino keeps after paying winners, before paying its own costs.
+    see_also:
+    - /subsectors/gaming
+    - /economy
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: igra
+  name: Indian Gaming Regulatory Act (IGRA)
+  category: Gaming
+  summary: The 1988 federal law governing gaming by federally recognized tribes on Indian lands.
+  details:
+    definition: IGRA established the National Indian Gaming Commission, defined Class I, II and III gaming, recognized
+      tribes as primary regulators, required tribal-state compacts for Class III gaming, and specified permitted
+      uses of net gaming revenue such as funding tribal government and general welfare.
+    plain_language: IGRA is the federal law that sets the rules for casinos run by tribes.
+    see_also:
+    - /regulations
+    - /subsectors/gaming
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: nigc
+  name: National Indian Gaming Commission (NIGC)
+  category: Gaming
+  summary: The independent federal agency that oversees tribal gaming under IGRA.
+  details:
+    definition: The NIGC approves tribal gaming ordinances and certain management contracts, sets minimum internal
+      control standards, conducts audits and enforcement, and provides training and technical assistance, working
+      alongside tribal gaming regulatory authorities.
+    plain_language: The NIGC is the federal agency that watches over tribal casinos.
+    see_also:
+    - /organizations
+    - /subsectors/gaming
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: class-ii-gaming
+  name: Class II gaming
+  category: Gaming
+  summary: Under IGRA, bingo and similar games and non-banked card games.
+  details:
+    definition: Class II gaming includes bingo, including electronic aids, pull-tabs and similar games when played
+      with bingo, and non-banked card games permitted by state law. It is regulated by tribes with NIGC oversight
+      and does not require a tribal-state compact.
+    plain_language: Class II covers bingo and card games where players play against each other, not the house.
+    see_also:
+    - /subsectors/gaming
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: class-iii-gaming
+  name: Class III gaming
+  category: Gaming
+  summary: Under IGRA, all gaming not in Classes I or II, including slot machines and house-banked table games.
+  details:
+    definition: Class III gaming requires that the state permit such gaming for any purpose, a tribal gaming ordinance
+      approved by the NIGC Chair, and a tribal-state compact approved by the Secretary of the Interior.
+    plain_language: Class III is full casino gaming, like slots and blackjack, which needs a deal between the tribe
+      and the state.
+    see_also:
+    - /subsectors/gaming
+    - /facilities/tribal-gaming-facility
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: tribal-state-compact
+  name: Tribal-state compact
+  category: Gaming
+  summary: An agreement between a tribe and a state that governs Class III gaming.
+  details:
+    definition: Compacts address games permitted, regulatory responsibilities, standards of operation and, in some
+      cases, payments to states. They take effect after approval by the Secretary of the Interior.
+    plain_language: A compact is the agreement that lets a tribe offer casino games in a state.
+    see_also:
+    - /subsectors/gaming
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: card-room
+  name: Card room
+  category: Gaming
+  summary: An establishment where patrons play card games against each other, with the house earning fees rather
+    than betting against players.
+  details:
+    definition: Card rooms earn revenue from rake (a share of each pot), seat rental or time charges. They are authorized
+      and regulated by states or localities where permitted. Card clubs above a revenue threshold are covered by
+      Bank Secrecy Act obligations.
+    plain_language: A card room is a place to play poker against other players, where the house charges a fee.
+    see_also:
+    - /facilities/card-room
+    - /subsectors/gaming
+  sources:
+  - fincen
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: racino
+  name: Racino
+  category: Gaming
+  summary: A racetrack that also offers slot machines or other casino-style gaming.
+  details:
+    definition: Racinos combine pari-mutuel horse or dog racing with gaming machines, often under state laws that
+      direct a share of gaming revenue to racing purses and breeding programs.
+    plain_language: A racino is a horse track with a casino attached.
+    see_also:
+    - /facilities/racino
+    - /subsectors/gaming
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: pari-mutuel-wagering
+  name: Pari-mutuel wagering
+  category: Gaming
+  summary: A betting system in which wagers are pooled and winners share the pool after the operator's takeout.
+  details:
+    definition: In pari-mutuel wagering, used for horse racing and some other events, odds are determined by the
+      distribution of bets rather than set by the house. The operator deducts a takeout for purses, taxes and operations
+      before paying winners.
+    plain_language: In pari-mutuel betting, everyone's bets go into a pot and winners split it after the track takes
+      a cut.
+    see_also:
+    - /facilities/pari-mutuel-racetrack
+    - /subsectors/gaming
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: minimum-internal-control-standards
+  name: Minimum Internal Control Standards (MICS)
+  category: Gaming
+  summary: Baseline control requirements for gaming operations covering cash handling, games, surveillance and records.
+  details:
+    definition: The NIGC publishes minimum internal control standards for tribal gaming, and tribal regulators adopt
+      standards at least as stringent. Commercial gaming jurisdictions set their own internal control requirements.
+      MICS address segregation of duties, dual control, count procedures and audit.
+    plain_language: MICS are the basic rules casinos must follow to keep money and games honest.
+    see_also:
+    - /regulations
+    - /subsectors/gaming
+  sources:
+  - nigc
+  last_verified: 2026-12-19
+- slug: currency-transaction-report
+  name: Currency transaction report (CTR)
+  category: Gaming
+  summary: A report filed with FinCEN for cash transactions over $10,000 in one business or gaming day.
+  details:
+    definition: Casinos and card clubs subject to the Bank Secrecy Act must file CTRs for currency transactions
+      exceeding $10,000, including multiple transactions by or for the same person that aggregate above the threshold
+      in a gaming day.
+    plain_language: A CTR is a government report a casino files when someone handles more than $10,000 in cash in
+      a day.
+    see_also:
+    - /regulations
+    - /subsectors/gaming
+  sources:
+  - fincen
+  last_verified: 2026-12-19
+- slug: self-exclusion
+  name: Self-exclusion
+  category: Gaming
+  summary: A program allowing individuals to ban themselves from gaming venues or platforms for a set period.
+  details:
+    definition: Self-exclusion programs, operated by regulators or operators, let people voluntarily bar themselves
+      from gaming as part of responsible gaming. Operators must have processes to identify excluded individuals
+      and stop marketing to them.
+    plain_language: Self-exclusion lets a person sign up to be kept out of casinos to help control gambling.
+    see_also:
+    - /subsectors/gaming
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: sports-wagering
+  name: Sports wagering
+  category: Gaming
+  summary: Betting on the outcome of sporting events, legal in states that authorize it.
+  details:
+    definition: After the Supreme Court struck down the Professional and Amateur Sports Protection Act in Murphy
+      v. NCAA (2018), states may authorize sports wagering. Models include retail sportsbooks at casinos and online
+      or mobile platforms, with requirements set by each state.
+    plain_language: Sports wagering is betting on games, allowed in states that have legalized it.
+    see_also:
+    - /subsectors/gaming
+    - /subsectors/sports-leagues
+  sources:
+  - aga-gaming
+  last_verified: 2026-12-19
+- slug: establishment
+  name: Establishment
+  category: Statistics and classification
+  summary: A single physical location where business is conducted or services are performed.
+  details:
+    definition: The establishment is the unit counted by County Business Patterns and the Quarterly Census of Employment
+      and Wages, and is assigned a NAICS code based on its primary activity. A firm may own many establishments,
+      and an establishment may occupy part of a building or several buildings.
+    plain_language: An establishment is one business location, like a single store or hotel.
+    see_also:
+    - /economy
+    - /data
+  sources:
+  - census-cbp
+  last_verified: 2026-12-19
+- slug: firm
+  name: Firm
+  category: Statistics and classification
+  summary: A business organization consisting of one or more establishments under common ownership or control.
+  details:
+    definition: Statistics of U.S. Businesses reports data by firm, allowing analysis of business size based on
+      total employment across all locations. A chain with hundreds of stores is one firm with many establishments.
+    plain_language: A firm is the whole company, including all its locations.
+    see_also:
+    - /economy
+    - /data
+  sources:
+  - census-susb
+  last_verified: 2026-12-19
+- slug: naics
+  name: North American Industry Classification System (NAICS)
+  category: Statistics and classification
+  summary: The standard system federal statistical agencies use to classify business establishments by primary activity.
+  details:
+    definition: NAICS uses a hierarchical code of two to six digits, from sectors such as 72 (accommodation and
+      food services) to national industries such as 721110 (hotels, except casino hotels, and motels). It is revised
+      every five years; NAICS 2022 is the current edition and substantially reorganized retail trade.
+    plain_language: NAICS codes are numbers that sort businesses into industries.
+    see_also:
+    - /industries
+    - /data
+  sources:
+  - census-naics
+  last_verified: 2026-12-19
+- slug: location-quotient
+  name: Location quotient
+  category: Statistics and classification
+  summary: A ratio comparing an industry's share of local employment or output with its national share.
+  details:
+    definition: LQ equals the industry's share of local employment divided by its share of national employment.
+      Values above 1.0 indicate local specialization. LQs measure relative concentration, not size, and can be volatile
+      for small areas or industries.
+    plain_language: A location quotient shows whether a place has more of an industry than the national average.
+    see_also:
+    - /economy
+    - /calculators
+  sources:
+  - bls-qcew
+  last_verified: 2026-12-19
+- slug: cbecs
+  name: Commercial Buildings Energy Consumption Survey (CBECS)
+  category: Statistics and classification
+  summary: EIA's national sample survey of U.S. commercial buildings, their characteristics and their energy use.
+  details:
+    definition: CBECS samples buildings larger than 1,000 square feet in which at least half of the floorspace is
+      used for purposes other than residential, industrial or agricultural, and estimates building counts, floorspace,
+      characteristics and energy consumption by principal building activity. Its building population is broader
+      than the DHS Commercial Facilities Sector.
+    plain_language: CBECS is a federal survey that counts commercial buildings and measures how much energy they
+      use.
+    see_also:
+    - /building-types
+    - /energy
+    - /data
+  sources:
+  - eia-cbecs
+  last_verified: 2026-12-19
+- slug: principal-building-activity
+  name: Principal building activity
+  category: Statistics and classification
+  summary: The CBECS classification of a building based on the activity occupying the most floorspace.
+  details:
+    definition: CBECS assigns each building a principal activity such as office, mercantile, food sales, food service,
+      lodging, public assembly, warehouse and storage, education or health care. Buildings with mixed uses are classified
+      by their predominant use, so a mixed-use building appears in only one category.
+    plain_language: Principal building activity is the main thing a building is used for, which decides its category
+      in CBECS.
+    see_also:
+    - /building-types
+    - /data
+  sources:
+  - eia-cbecs
+  last_verified: 2026-12-19
+- slug: energy-use-intensity
+  name: Energy use intensity (EUI)
+  category: Statistics and classification
+  summary: Annual energy use divided by gross floor area.
+  details:
+    definition: EUI is typically expressed in thousand Btu per square foot per year in the U.S. and may be reported
+      as site or source energy. It allows comparison across buildings of different sizes within similar building
+      types and climates.
+    plain_language: EUI shows how much energy a building uses per square foot.
+    see_also:
+    - /energy
+    - /building-types
+  sources:
+  - eia-cbecs
+  - epa-energy-star-pm
+  last_verified: 2026-12-19
+- slug: county-business-patterns
+  name: County Business Patterns (CBP)
+  category: Statistics and classification
+  summary: An annual Census Bureau series reporting establishments, employment and payroll by industry and geography.
+  details:
+    definition: CBP covers most private employer establishments and reports mid-March employment, first-quarter
+      and annual payroll, and establishment counts by size class. It excludes self-employed individuals without
+      employees, most government employment and certain industries, and uses disclosure protection for small cells.
+    plain_language: CBP tells you how many business locations and jobs an industry has in each county.
+    see_also:
+    - /economy
+    - /data
+  sources:
+  - census-cbp
+  last_verified: 2026-12-19
+- slug: qcew
+  name: Quarterly Census of Employment and Wages (QCEW)
+  category: Statistics and classification
+  summary: A BLS program reporting employment and wages by industry and area from unemployment insurance records.
+  details:
+    definition: QCEW covers the large majority of U.S. jobs, including government, and publishes quarterly establishment
+      counts, monthly employment and quarterly wages by NAICS industry for counties, states and the nation.
+    plain_language: QCEW is a count of jobs and wages based on records employers file for unemployment insurance.
+    see_also:
+    - /economy
+    - /workforce
+  sources:
+  - bls-qcew
+  last_verified: 2026-12-19
+- slug: statistics-of-us-businesses
+  name: Statistics of U.S. Businesses (SUSB)
+  category: Statistics and classification
+  summary: An annual Census Bureau series reporting firms, establishments, employment and payroll by enterprise
+    size.
+  details:
+    definition: SUSB enables analysis of industry structure by firm size, showing how employment is distributed
+      between small and large businesses within an industry and geography.
+    plain_language: SUSB shows how many small and large companies are in an industry.
+    see_also:
+    - /economy
+    - /data
+  sources:
+  - census-susb
+  last_verified: 2026-12-19
+- slug: economic-census
+  name: Economic Census
+  category: Statistics and classification
+  summary: The Census Bureau's comprehensive survey of U.S. businesses conducted every five years.
+  details:
+    definition: Conducted for years ending in 2 and 7, the Economic Census provides detailed data on revenue, employment,
+      payroll and industry-specific measures, forming the benchmark for many other economic statistics.
+    plain_language: The Economic Census is a big survey of American businesses taken every five years.
+    see_also:
+    - /economy
+    - /data
+  sources:
+  - census-ecn
+  last_verified: 2026-12-19
+- slug: value-added
+  name: Value added
+  category: Statistics and classification
+  summary: An industry's gross output minus its purchases of intermediate inputs; its contribution to GDP.
+  details:
+    definition: BEA's GDP by Industry accounts measure value added, which equals compensation of employees, taxes
+      on production and imports less subsidies, and gross operating surplus. Summing value added across industries
+      yields GDP.
+    plain_language: Value added is the new economic value an industry creates, after subtracting what it buys from
+      others.
+    see_also:
+    - /economy
+  sources:
+  - bea-gdp-industry
+  last_verified: 2026-12-19
+- slug: disclosure-suppression
+  name: Disclosure suppression
+  category: Statistics and classification
+  summary: Withholding published statistics that could reveal information about an individual business or person.
+  details:
+    definition: Federal statistical agencies suppress cells, report ranges, or add noise to protect respondent confidentiality.
+      Suppressed values are not zeros, and complementary suppression may hide additional cells to prevent back-calculation.
+    plain_language: Some numbers are hidden in government tables so no one can figure out a single company's data.
+    see_also:
+    - /data
+  sources:
+  - census-cbp
+  last_verified: 2026-12-19
+- slug: nonemployer-statistics
+  name: Nonemployer statistics
+  category: Statistics and classification
+  summary: Census Bureau data on businesses with no paid employees.
+  details:
+    definition: Nonemployer Statistics, derived mainly from administrative tax records, cover self-employed individuals
+      and other businesses without payroll. They complement County Business Patterns, which covers employer establishments.
+    plain_language: Nonemployer statistics count one-person businesses that have no employees.
+    see_also:
+    - /economy
+    - /workforce
+  sources:
+  - census-cbp
+  last_verified: 2026-12-19
+- slug: standard-occupational-classification
+  name: Standard Occupational Classification (SOC)
+  category: Statistics and classification
+  summary: The federal system for classifying workers into occupations.
+  details:
+    definition: The 2018 SOC groups occupations by work performed, using hierarchical codes. BLS uses it in Occupational
+      Employment and Wage Statistics. Occupations (what people do) differ from industries (what their employer does).
+    plain_language: SOC codes sort jobs by what workers do, not where they work.
+    see_also:
+    - /workforce
+  sources:
+  - bls-soc
+  last_verified: 2026-12-19
+- slug: critical-infrastructure
+  name: Critical infrastructure
+  category: Critical infrastructure
+  summary: Systems and assets so vital that their incapacity or destruction would have a debilitating impact on
+    security, economic security, public health or safety.
+  details:
+    definition: The definition, from the USA PATRIOT Act of 2001, emphasizes consequences. U.S. critical infrastructure
+      is organized into sixteen sectors, with most assets owned and operated by private entities and state, local,
+      tribal and territorial governments.
+    plain_language: Critical infrastructure is the set of systems a society cannot do without.
+    see_also:
+    - /overview
+    - /cross-sector
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: commercial-facilities-sector
+  name: Commercial Facilities Sector
+  category: Critical infrastructure
+  summary: The critical infrastructure sector comprising sites that draw large crowds for shopping, business, entertainment
+    or lodging.
+  details:
+    definition: 'The sector, for which CISA is the Sector Risk Management Agency, operates on the principle of open
+      public access and is organized into eight subsectors: Entertainment and Media, Gaming, Lodging, Outdoor Events,
+      Public Assembly, Real Estate, Retail and Sports Leagues.'
+    plain_language: The Commercial Facilities Sector covers places like malls, hotels, stadiums and office buildings
+      where the public gathers.
+    see_also:
+    - /overview
+    - /subsectors/retail
+  sources:
+  - cisa-commercial-facilities
+  last_verified: 2026-12-19
+- slug: sector-risk-management-agency
+  name: Sector Risk Management Agency (SRMA)
+  category: Critical infrastructure
+  summary: The federal department or agency designated to coordinate security and resilience activities with a critical
+    infrastructure sector.
+  details:
+    definition: The SRMA term was established by the National Defense Authorization Act for Fiscal Year 2021, replacing
+      Sector-Specific Agency. SRMAs share information, support risk assessment and planning, and coordinate during
+      incidents. CISA is the SRMA for the Commercial Facilities Sector.
+    plain_language: An SRMA is the federal agency that works with a sector to help keep it safe.
+    see_also:
+    - /organizations
+    - /cross-sector
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: sector-coordinating-council
+  name: Sector Coordinating Council (SCC)
+  category: Critical infrastructure
+  summary: A self-organized body of owners, operators and associations that represents a critical infrastructure
+    sector in partnership with government.
+  details:
+    definition: SCCs coordinate private-sector input on policy, planning and information sharing. They partner with
+      Government Coordinating Councils of federal, state, local, tribal and territorial agencies under the critical
+      infrastructure partnership framework.
+    plain_language: An SCC is a group of businesses in a sector that work together and with government on safety.
+    see_also:
+    - /organizations
+  sources:
+  - cisa-commercial-facilities
+  last_verified: 2026-12-19
+- slug: cipac
+  name: Critical Infrastructure Partnership Advisory Council (CIPAC)
+  category: Critical infrastructure
+  summary: A DHS-established framework allowing government and sector coordinating councils to hold protected planning
+    discussions.
+  details:
+    definition: CIPAC provides a legal framework, exempt from certain Federal Advisory Committee Act requirements,
+      for members of government and sector coordinating councils to engage in joint planning, information sharing
+      and policy development.
+    plain_language: CIPAC lets government and industry meet privately to plan how to protect infrastructure.
+    see_also:
+    - /organizations
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: interdependency
+  name: Interdependency
+  category: Critical infrastructure
+  summary: A bidirectional relationship in which the state of each infrastructure system influences the other.
+  details:
+    definition: Interdependencies are commonly described as physical, cyber, geographic or logical. Commercial facilities
+      depend on energy, water, communications and transportation, and in turn support workforce, commerce and community
+      functions.
+    plain_language: Interdependency means two systems rely on each other, so trouble in one can affect the other.
+    see_also:
+    - /cross-sector
+    - /graph
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: lifeline-functions
+  name: Lifeline functions
+  category: Critical infrastructure
+  summary: Energy, water, communications and transportation, on which most other critical functions depend.
+  details:
+    definition: Federal planning highlights these four lifeline functions because their disruption cascades widely.
+      Commercial facilities rely on all four for basic operation and habitability.
+    plain_language: Lifelines are power, water, communications and transportation, the basics everything else needs.
+    see_also:
+    - /cross-sector
+    - /resilience
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: resilience
+  name: Resilience
+  category: Critical infrastructure
+  summary: The ability to prepare for and adapt to changing conditions and to withstand and recover rapidly from
+    disruptions.
+  details:
+    definition: Resilience covers deliberate attacks, accidents and natural hazards. It encompasses robustness,
+      redundancy, resourcefulness and rapid recovery, and applies to organizations and communities as well as physical
+      systems.
+    plain_language: Resilience is the ability to take a hit and bounce back quickly.
+    see_also:
+    - /resilience
+    - /continuity
+  sources:
+  - cisa-sectors
+  - fema-preparedness
+  last_verified: 2026-12-19
+- slug: all-hazards-approach
+  name: All-hazards approach
+  category: Critical infrastructure
+  summary: Planning for capabilities that apply across natural, technological and human-caused events.
+  details:
+    definition: Rather than writing separate plans for each scenario, an all-hazards approach builds common capabilities
+      such as warning, evacuation, sheltering, communication and recovery, supplemented by hazard-specific annexes
+      where needed.
+    plain_language: All-hazards planning prepares for anything by building skills that work in many emergencies.
+    see_also:
+    - /emergency
+    - /resilience
+  sources:
+  - fema-preparedness
+  last_verified: 2026-12-19
+- slug: open-public-access
+  name: Open public access
+  category: Critical infrastructure
+  summary: The operating principle that the public can enter and move through a facility freely without highly visible
+    security barriers.
+  details:
+    definition: Open public access defines the Commercial Facilities Sector and shapes its protection approach,
+      which relies on layered, often unobtrusive measures, staff awareness, design and partnership rather than heavy
+      perimeter control.
+    plain_language: Open public access means anyone can walk in, as at a store or hotel lobby.
+    see_also:
+    - /overview
+    - /physical-security
+  sources:
+  - cisa-commercial-facilities
+  last_verified: 2026-12-19
+- slug: soft-target
+  name: Soft target
+  category: Critical infrastructure
+  summary: A location easily accessible to large numbers of people, with limited security protection by design.
+  details:
+    definition: CISA uses the term soft targets and crowded places for venues such as shopping areas, sports venues,
+      hotels and outdoor events. Its resources emphasize awareness, planning, exercises and coordination with partners.
+    plain_language: A soft target is a busy public place that is easy to get into.
+    see_also:
+    - /physical-security
+    - /public-safety
+  sources:
+  - cisa-crowded-places
+  last_verified: 2026-12-19
+- slug: public-private-partnership
+  name: Public-private partnership (infrastructure)
+  category: Critical infrastructure
+  summary: Voluntary collaboration between government and infrastructure owners and operators to manage risk.
+  details:
+    definition: Because most infrastructure is non-federally owned, the U.S. relies on partnership structures such
+      as sector and government coordinating councils, information sharing and joint exercises, alongside regulation
+      where it exists.
+    plain_language: Public-private partnership means government and businesses working together to protect infrastructure.
+    see_also:
+    - /organizations
+    - /cross-sector
+  sources:
+  - cisa-sectors
+  last_verified: 2026-12-19

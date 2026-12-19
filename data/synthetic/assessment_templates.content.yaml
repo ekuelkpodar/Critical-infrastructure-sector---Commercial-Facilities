@@ -1,0 +1,332 @@
+table: assessment_templates
+items:
+- slug: commercial-facilities-maturity-v1
+  name: Commercial Facilities Security and Resilience Maturity Self-Assessment
+  category: Self-assessment
+  summary: A voluntary, educational self-assessment across 16 domains. Results are private to your account and never published, indexed, shared
+    with the assistant or used in analytics.
+  classification: public_educational
+  details:
+    disclaimer: Educational self-assessment only. It is not an audit, certification, compliance determination or regulatory finding, and it asks
+      for no site-specific security details. Do not enter facility names, addresses, layouts, network details or vulnerabilities.
+    scale:
+    - '0 :: Not in place :: The practice is not performed.'
+    - '1 :: Initial :: Performed informally or inconsistently.'
+    - '2 :: Developing :: Partly documented and applied in some areas.'
+    - '3 :: Defined :: Documented, assigned and applied consistently.'
+    - '4 :: Managed :: Measured, reviewed and improved on a cycle.'
+    - '5 :: Optimized :: Continuously improved and integrated with business decisions.'
+    not_applicable: Choose N/A when the practice does not apply to your organisation. N/A and unanswered questions are excluded from scores.
+    framework_alignment: Domains draw on NIST CSF 2.0 functions, CISA Cross-Sector Cybersecurity Performance Goals, ISO 22301 concepts and NFPA/OSHA
+      safety program concepts; the mapping is educational, not a crosswalk of requirements.
+    domains:
+    - key: governance
+      name: Cybersecurity governance
+      description: Leadership ownership, policy and oversight of cybersecurity across business and building technology.
+      practices:
+      - key: governance-1
+        text: A named executive is accountable for cybersecurity, including building and guest-facing technology.
+        evidence: Written assignment of accountability; organisation chart
+      - key: governance-2
+        text: A cybersecurity policy set is approved, communicated and reviewed on a defined cycle.
+        evidence: Approved policies with review dates
+      - key: governance-3
+        text: Cyber risk is reported to leadership or the board in business terms at a regular interval.
+        evidence: Board or leadership reports
+      - key: governance-4
+        text: Roles and responsibilities for owners, operators, tenants and vendors are documented.
+        evidence: Responsibility matrix (RACI)
+      - key: governance-5
+        text: Applicable legal, regulatory and contractual obligations (for example PCI DSS, breach notification laws) are tracked.
+        evidence: Obligations register with owners
+    - key: risk-management
+      name: Risk management
+      description: How risks to people, operations and data are identified, assessed and treated.
+      practices:
+      - key: risk-management-1
+        text: An all-hazards risk assessment covering cyber, physical, natural and operational risks is performed periodically.
+        evidence: Dated risk assessment
+      - key: risk-management-2
+        text: Risks are recorded in a register with owners, treatment decisions and due dates.
+        evidence: Risk register
+      - key: risk-management-3
+        text: Risk appetite or tolerance is defined and used to prioritise treatment.
+        evidence: Approved risk appetite statement
+      - key: risk-management-4
+        text: Risk assessments are refreshed after significant changes (renovation, new systems, new tenants).
+        evidence: Change-triggered reassessment records
+      - key: risk-management-5
+        text: Interdependencies with other sectors (energy, water, communications, IT) are considered.
+        evidence: Dependency analysis
+    - key: asset-management
+      name: Asset and configuration management
+      description: Knowing what systems, devices and data exist and keeping them configured as intended.
+      practices:
+      - key: asset-management-1
+        text: An inventory of business IT assets is maintained and reconciled.
+        evidence: Current inventory with reconciliation date
+      - key: asset-management-2
+        text: Building technology (BMS, controllers, IoT, elevators, life-safety interfaces) is inventoried with owners.
+        evidence: Building technology inventory
+      - key: asset-management-3
+        text: Software and firmware versions are recorded and end-of-support dates are tracked.
+        evidence: Version and lifecycle records
+      - key: asset-management-4
+        text: Secure configuration baselines exist for common systems.
+        evidence: Approved baselines
+      - key: asset-management-5
+        text: Assets are securely decommissioned and data is sanitised at end of life.
+        evidence: Disposal records
+    - key: identity-access
+      name: Identity and access management
+      description: Controlling who and what can access systems and data.
+      practices:
+      - key: identity-access-1
+        text: Multifactor authentication protects remote access, email and administrative accounts.
+        evidence: MFA coverage report
+      - key: identity-access-2
+        text: Access follows least privilege and is reviewed periodically.
+        evidence: Access review records
+      - key: identity-access-3
+        text: Joiner, mover and leaver processes remove access promptly, including for contractors.
+        evidence: Process documentation and samples
+      - key: identity-access-4
+        text: Shared and default accounts on building and guest systems are eliminated or controlled.
+        evidence: Account audit results
+      - key: identity-access-5
+        text: Privileged access is separately managed and logged.
+        evidence: Privileged access procedure and logs
+    - key: data-protection
+      name: Data protection and privacy
+      description: Protecting guest, customer, employee and payment data.
+      practices:
+      - key: data-protection-1
+        text: Data is classified and handling rules are defined for each class.
+        evidence: Classification scheme
+      - key: data-protection-2
+        text: Payment card data scope is minimised (for example tokenisation or point-to-point encryption).
+        evidence: Scope documentation
+      - key: data-protection-3
+        text: Personal data collection is limited to defined purposes and retention periods.
+        evidence: Retention schedule; privacy notice
+      - key: data-protection-4
+        text: Sensitive data is encrypted in transit and at rest where appropriate.
+        evidence: Encryption standard
+      - key: data-protection-5
+        text: Privacy impact is assessed before deploying new guest-facing or sensing technology (for example cameras with analytics or biometrics).
+        evidence: Privacy assessments
+    - key: network-security
+      name: Network security
+      description: Separating and protecting networks for business, guests, payments and buildings.
+      practices:
+      - key: network-security-1
+        text: Guest Wi-Fi is separated from business and building networks.
+        evidence: Network diagram (internal, restricted)
+      - key: network-security-2
+        text: Payment systems are segmented from other networks.
+        evidence: Segmentation test results
+      - key: network-security-3
+        text: Building automation networks are separated from corporate IT with controlled conduits.
+        evidence: Architecture documentation
+      - key: network-security-4
+        text: Internet-facing services are minimised and reviewed.
+        evidence: External exposure review
+      - key: network-security-5
+        text: Network changes go through change management.
+        evidence: Change records
+    - key: building-technology
+      name: Building technology security
+      description: Governance of building automation, OT and smart-building systems with safety and availability in mind.
+      practices:
+      - key: building-technology-1
+        text: Vendor remote access to building systems is approved, time-limited, authenticated and logged.
+        evidence: Remote access procedure and logs
+      - key: building-technology-2
+        text: Building technology procurement includes cybersecurity requirements.
+        evidence: Contract clauses
+      - key: building-technology-3
+        text: Patches and updates for building systems are evaluated and applied through a controlled process that protects safety functions.
+        evidence: Patch governance records
+      - key: building-technology-4
+        text: Manual operation and safe fallback modes are documented for critical building systems.
+        evidence: Fallback procedures
+      - key: building-technology-5
+        text: Facility and IT teams share responsibility for building-system security through a joint forum or process.
+        evidence: Meeting records; charter
+    - key: monitoring-detection
+      name: Monitoring and detection
+      description: Seeing and recognising events that matter.
+      practices:
+      - key: monitoring-detection-1
+        text: Security-relevant logs are collected from key systems and retained for a defined period.
+        evidence: Logging standard
+      - key: monitoring-detection-2
+        text: Alerts are reviewed by a responsible team within defined times.
+        evidence: Alert handling records
+      - key: monitoring-detection-3
+        text: Endpoint protection is deployed on supported business devices.
+        evidence: Coverage report
+      - key: monitoring-detection-4
+        text: Anomalies in building system behaviour can be noticed by operators.
+        evidence: Operator procedures
+      - key: monitoring-detection-5
+        text: Threat information (for example CISA advisories) is reviewed and acted on.
+        evidence: Advisory review log
+    - key: incident-response
+      name: Incident response
+      description: Preparing for, handling and learning from cybersecurity incidents.
+      practices:
+      - key: incident-response-1
+        text: An incident response plan exists with roles, contacts and escalation paths.
+        evidence: Approved plan
+      - key: incident-response-2
+        text: The plan covers payment, guest data and building-system incidents.
+        evidence: Plan scenarios
+      - key: incident-response-3
+        text: Tabletop exercises are held at least annually with leadership.
+        evidence: Exercise reports
+      - key: incident-response-4
+        text: Notification obligations (law enforcement, regulators, card brands, customers) are mapped.
+        evidence: Notification matrix
+      - key: incident-response-5
+        text: Post-incident reviews produce tracked improvements.
+        evidence: Lessons-learned register
+    - key: business-continuity
+      name: Business continuity and recovery
+      description: Keeping critical operations going and restoring them after disruption.
+      practices:
+      - key: business-continuity-1
+        text: A business impact analysis identifies critical activities, recovery time objectives and dependencies.
+        evidence: BIA
+      - key: business-continuity-2
+        text: Backups of critical systems are isolated from the production network and restores are tested.
+        evidence: Restore test results
+      - key: business-continuity-3
+        text: Manual workarounds exist for reservations, ticketing, point of sale and access during outages.
+        evidence: Workaround procedures
+      - key: business-continuity-4
+        text: Continuity plans are exercised and updated.
+        evidence: Exercise records
+      - key: business-continuity-5
+        text: Alternate suppliers or sites are identified for critical inputs.
+        evidence: Alternate arrangements
+    - key: third-party-risk
+      name: Third-party and supply chain risk
+      description: Managing risk from vendors, service providers, franchisors and tenants.
+      practices:
+      - key: third-party-risk-1
+        text: Critical vendors and service providers are identified and tiered by risk.
+        evidence: Vendor inventory with tiers
+      - key: third-party-risk-2
+        text: Security expectations are written into contracts.
+        evidence: Contract templates
+      - key: third-party-risk-3
+        text: Vendor security assurance is reviewed before onboarding and periodically.
+        evidence: Assessment records
+      - key: third-party-risk-4
+        text: Concentration risk in shared platforms (payments, reservations, cloud) is understood.
+        evidence: Dependency analysis
+      - key: third-party-risk-5
+        text: Vendor offboarding removes access and recovers data.
+        evidence: Offboarding checklist
+    - key: physical-security
+      name: Physical security governance
+      description: Principles-based protection of people and property (no site-specific details are requested).
+      practices:
+      - key: physical-security-1
+        text: A physical security policy and risk-based security plan exist and are reviewed.
+        evidence: Approved policy and review date
+      - key: physical-security-2
+        text: Physical and cyber security functions coordinate on converged risks.
+        evidence: Coordination records
+      - key: physical-security-3
+        text: Security personnel and contractors receive role-appropriate training.
+        evidence: Training records
+      - key: physical-security-4
+        text: Relationships with local law enforcement and public safety agencies are established.
+        evidence: Liaison records
+      - key: physical-security-5
+        text: Suspicious activity reporting procedures are known to staff.
+        evidence: Procedure and awareness records
+    - key: public-safety
+      name: Public and occupant safety
+      description: Life safety, crowd and occupant protection.
+      practices:
+      - key: public-safety-1
+        text: Fire and life-safety systems are inspected, tested and maintained on required schedules.
+        evidence: ITM records
+      - key: public-safety-2
+        text: Occupant load and egress are managed for events and peak periods.
+        evidence: Event plans
+      - key: public-safety-3
+        text: Crowd management planning is done for large gatherings with relevant partners.
+        evidence: Crowd management plans
+      - key: public-safety-4
+        text: Accessibility needs are included in safety and evacuation planning.
+        evidence: Accessible evacuation procedures
+      - key: public-safety-5
+        text: Workplace safety programs address employee hazards and violence prevention.
+        evidence: Program documentation
+    - key: emergency-preparedness
+      name: Emergency preparedness
+      description: Planning for emergencies and coordinating response.
+      practices:
+      - key: emergency-preparedness-1
+        text: An emergency action plan covers relevant hazards, including severe weather.
+        evidence: Plan
+      - key: emergency-preparedness-2
+        text: Emergency communication can reach guests, tenants and staff quickly.
+        evidence: Communication tests
+      - key: emergency-preparedness-3
+        text: Drills and exercises are conducted and evaluated.
+        evidence: Drill records
+      - key: emergency-preparedness-4
+        text: Incident command roles align with NIMS concepts for coordination with responders.
+        evidence: Role assignments
+      - key: emergency-preparedness-5
+        text: Emergency supplies, backup power and critical contacts are maintained.
+        evidence: Checklists
+    - key: workforce-training
+      name: Workforce awareness and training
+      description: Equipping people to recognise and respond to risks.
+      practices:
+      - key: workforce-training-1
+        text: All staff complete security awareness training, including phishing and fraud recognition.
+        evidence: Completion reports
+      - key: workforce-training-2
+        text: Frontline staff are trained for payment-card and guest-data handling.
+        evidence: Training content
+      - key: workforce-training-3
+        text: Facility operators are trained on building-technology security and safe operation.
+        evidence: Training records
+      - key: workforce-training-4
+        text: Role-specific training covers emergency and evacuation duties.
+        evidence: Training matrix
+      - key: workforce-training-5
+        text: Training effectiveness is measured and improved.
+        evidence: Metrics
+    - key: sustainability-resilience
+      name: Sustainability and climate resilience
+      description: Energy, environmental performance and adaptation to changing hazards.
+      practices:
+      - key: sustainability-resilience-1
+        text: Energy and water use are benchmarked (for example ENERGY STAR Portfolio Manager).
+        evidence: Benchmarking reports
+      - key: sustainability-resilience-2
+        text: Applicable building performance or benchmarking requirements are tracked.
+        evidence: Compliance register
+      - key: sustainability-resilience-3
+        text: Climate-related hazards (heat, flood, wildfire smoke) are considered in capital planning.
+        evidence: Capital plan
+      - key: sustainability-resilience-4
+        text: Backup power and critical systems are sized and maintained for extended outages.
+        evidence: Maintenance records
+      - key: sustainability-resilience-5
+        text: Sustainability targets have owners and a monitored plan.
+        evidence: Plan and progress reports
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - iso-22301
+  - osha-eap
+  last_verified: '2026-12-19'

@@ -1,0 +1,962 @@
+table: guidance_topics
+items:
+  # ------------------------------------------------------------ physical-security (governance and principles only)
+  - slug: security-governance
+    name: Security governance
+    module: physical-security
+    category: Physical security
+    summary: Security governance sets who is accountable for protecting people, property and operations, how security decisions are made, and how performance is reviewed.
+    details:
+      plain_language: Security governance is about leadership and responsibility. It answers who decides security priorities, how money is allocated, which policies apply, and how leaders know whether security is working.
+      principles:
+        - Assign clear executive accountability for security across physical, cyber and personnel domains
+        - Base priorities on documented risk assessment rather than reaction to the latest event
+        - Balance protection with hospitality, accessibility, privacy and civil liberties
+        - Define policies, roles and escalation paths that apply consistently across sites and tenants
+        - Review security performance and incidents at leadership level on a regular cycle
+      checklist:
+        - Is there a named executive accountable for security, with authority and budget?
+        - Are security policies documented, approved and communicated to staff and tenants?
+        - Do security decisions reference a current risk assessment?
+        - Are privacy, accessibility and legal reviews part of security decision-making?
+        - Are contracted security services governed by clear agreements and performance reviews?
+        - Does leadership receive regular reports on incidents, trends and improvement actions?
+      training_points:
+        - How security responsibilities are divided between owners, operators, tenants and contractors
+        - Why governance decisions must weigh guest experience and rights alongside protection
+        - How to escalate a security concern through the proper channels
+    sources: [cisa-crowded-places, asis, applied-insight-editorial]
+    related: ["RELATED_TO guidance:security-risk-assessment", "RELATED_TO guidance:security-operations-governance", "RELATED_TO control:cybersecurity-governance", "RELATED_TO guidance:cyber-physical-convergence"]
+    last_verified: "2026-12-19"
+
+  - slug: security-risk-assessment
+    name: Security risk assessment
+    module: physical-security
+    category: Physical security
+    summary: A security risk assessment systematically considers threats, vulnerabilities and consequences so that an organization can prioritize protective investments.
+    details:
+      plain_language: A risk assessment asks three questions - what could happen, how exposed are we, and how bad would it be? The answers help leaders decide where to focus time and money.
+      principles:
+        - Consider the full range of hazards and threats relevant to the facility and its community
+        - Combine threat, vulnerability and consequence rather than focusing on one factor
+        - Involve operations, facilities, IT, legal and tenants to capture interdependencies
+        - Treat assessment results as sensitive information with controlled distribution
+        - Repeat assessments when operations, layouts, events or the threat environment change
+      checklist:
+        - When was the last documented security risk assessment completed?
+        - Did it cover all hazards, including natural hazards, technology failures and human threats?
+        - Were tenants, operators and key partners consulted?
+        - Are results protected as sensitive and shared on a need-to-know basis?
+        - Are identified risks linked to owners and a funded action plan?
+        - Is there a trigger for reassessment after significant change?
+      training_points:
+        - The difference between threats, vulnerabilities and consequences
+        - Why assessment findings are confidential and how to handle them
+        - How assessments feed budgets, policies and exercises
+    sources: [cisa-crowded-places, applied-insight-editorial]
+    related: ["RELATED_TO control:risk-assessment", "RELATED_TO safety:bow-tie-risk-analysis", "RELATED_TO guidance:all-hazards-planning", "RELATED_TO guidance:security-governance"]
+    last_verified: "2026-12-19"
+
+  - slug: layered-protection-principles
+    name: Layered protection principles
+    module: physical-security
+    category: Physical security
+    summary: Layered protection applies the defense-in-depth idea to security, combining policy, design, technology, people and partnerships so that no single measure carries the whole burden.
+    details:
+      plain_language: Good protection does not depend on one thing. It combines several kinds of measures - good design, trained people, sensible technology and strong relationships with responders - that support each other.
+      principles:
+        - Combine organizational, human, environmental and technical measures
+        - Aim for deterrence, detection, delay, response and recovery as complementary goals
+        - Integrate security with life safety so protective measures never compromise egress
+        - Design measures to be proportionate, accessible and respectful of visitors
+        - Review layers together, because a change to one can affect the others
+      checklist:
+        - Does the protection approach rely on more than a single measure or technology?
+        - Have life safety and egress implications of security measures been reviewed with the fire code official?
+        - Are protective measures proportionate to assessed risk?
+        - Are accessibility and customer experience considered in design choices?
+        - Is there a periodic review of how all layers work together?
+      training_points:
+        - The concept of defense in depth and why diversity of measures matters
+        - Why security must never block or lock required exits
+        - How everyday staff awareness forms an important layer
+    sources: [cisa-crowded-places, applied-insight-editorial]
+    related: ["RELATED_TO safety:defense-in-depth", "RELATED_TO safety:means-of-egress", "RELATED_TO guidance:cpted-principles", "RELATED_TO guidance:security-awareness"]
+    last_verified: "2026-12-19"
+
+  - slug: security-awareness
+    name: Security awareness
+    module: physical-security
+    category: Physical security
+    summary: Security awareness helps every employee recognize and report unusual situations, safety concerns and suspicious activity through the right channels.
+    details:
+      plain_language: Staff see what happens every day. Awareness training helps them notice things that seem out of place and report them, without guessing or confronting anyone.
+      principles:
+        - Encourage reporting of concerns based on behaviour and circumstances, never on appearance or identity
+        - Make reporting simple, quick and free of blame
+        - Connect physical and cyber awareness, such as tailgating and phishing, in one program
+        - Reinforce messages regularly through short, practical content
+        - Close the loop so staff know reports are taken seriously
+      checklist:
+        - Do all staff, including contractors and seasonal workers, receive awareness training?
+        - Is there a simple, well-known reporting channel available on every shift?
+        - Does training emphasize behaviour-based observation and avoid profiling?
+        - Are public awareness resources such as "If You See Something, Say Something" used appropriately?
+        - Is reporting volume and quality reviewed to improve the program?
+      training_points:
+        - What to report and how to report it
+        - Why staff should observe and report rather than intervene personally
+        - How physical and cyber security awareness overlap
+    sources: [cisa-crowded-places, dhs]
+    related: ["RELATED_TO control:security-awareness-training", "RELATED_TO control:user-reporting", "RELATED_TO guidance:insider-risk-governance", "RELATED_TO safety:workplace-violence-prevention"]
+    last_verified: "2026-12-19"
+
+  - slug: cyber-physical-convergence
+    name: Cyber-physical security convergence
+    module: physical-security
+    category: Physical security
+    summary: Convergence brings physical security, cybersecurity and building technology teams together because modern building and security systems are networked computers.
+    details:
+      plain_language: Door controllers, cameras, elevators and building controls now run on networks. That means a cyber problem can become a physical problem, so security and IT teams need to work as one.
+      principles:
+        - Treat networked building and security systems as IT assets with lifecycle management
+        - Establish joint governance between facilities, physical security and IT security
+        - Include building technology in risk assessment, incident response and vendor management
+        - Separate building networks from guest and corporate networks according to risk
+        - Share information and exercise jointly across disciplines
+      checklist:
+        - Is there a joint governance forum for physical security, facilities and cybersecurity?
+        - Are building and security systems in the asset inventory with named owners?
+        - Are vendors with remote access to building systems governed by security requirements?
+        - Do incident response plans cover building technology failures and compromises?
+        - Have exercises included a scenario combining cyber and physical impacts?
+      training_points:
+        - Why building systems are part of the cyberattack surface
+        - Who owns each building technology system and who to contact in an incident
+        - Basic hygiene for building system accounts and vendor access
+    sources: [cisa-ics, nist-sp-800-82r3, cisa-cpg]
+    related: ["RELATED_TO control:building-network-separation", "RELATED_TO control:building-technology-inventory", "RELATED_TO threat:building-technology-compromise", "RELATED_TO system:building-management-system", "RELATED_TO regulation:nist-sp-800-82"]
+    last_verified: "2026-12-19"
+
+  - slug: security-operations-governance
+    name: Security operations governance
+    module: physical-security
+    category: Physical security
+    summary: Security operations governance defines the policies, standards, oversight and performance measures for day-to-day security services, whether in-house or contracted.
+    details:
+      plain_language: Most facilities use security staff or contractors. Governance means setting expectations, checking that services meet them, and making sure staff are trained, licensed where required and treat people fairly.
+      principles:
+        - Define service expectations in written policies and contracts
+        - Require training, licensing where applicable and conduct standards
+        - Respect civil rights, privacy and accessibility in all interactions
+        - Measure performance with meaningful indicators and audits
+        - Coordinate security operations with life safety, emergency management and law enforcement liaison
+      checklist:
+        - Are security service expectations documented in policy and contracts?
+        - Do contracts require licensing and training consistent with state law?
+        - Are conduct, use-of-force and complaint policies documented and reviewed by counsel?
+        - Are performance indicators reviewed with providers on a regular schedule?
+        - Is security operations integrated with emergency action plans?
+        - Are records handled according to privacy and retention policies?
+      training_points:
+        - Expectations for professional, respectful and non-discriminatory conduct
+        - How security staff support emergency plans and responders
+        - How complaints and incidents are documented and reviewed
+    sources: [asis, applied-insight-editorial]
+    related: ["RELATED_TO guidance:security-governance", "RELATED_TO category:security-services", "EMPLOYS occupation:security-officers", "RELATED_TO control:vendor-assurance"]
+    last_verified: "2026-12-19"
+
+  - slug: cpted-principles
+    name: Crime Prevention Through Environmental Design (CPTED) principles
+    module: physical-security
+    category: Physical security
+    summary: CPTED uses thoughtful design of buildings, landscapes and public spaces to encourage legitimate use, a sense of ownership and well-maintained environments.
+    details:
+      plain_language: CPTED means designing places so they feel cared for and welcoming - good lighting, clear paths, visible activity and good maintenance - which supports safety for everyone.
+      principles:
+        - Natural surveillance through open sightlines, lighting and active uses
+        - Territorial reinforcement that signals ownership and care of a space
+        - Natural access guidance through clear wayfinding and layout
+        - Maintenance and management that keep spaces clean and in good repair
+        - Activity support that encourages legitimate community use
+      checklist:
+        - Are CPTED principles considered in design reviews for new projects and renovations?
+        - Is maintenance prompt for lighting, landscaping and damage?
+        - Do wayfinding and layout make intended routes intuitive and accessible?
+        - Are community and tenant perspectives considered in public space design?
+        - Are design choices checked against accessibility and fire code requirements?
+      training_points:
+        - The core CPTED concepts and their origins in urban design research
+        - How maintenance contributes to perceived and actual safety
+        - How to raise design concerns during project reviews
+    sources: [applied-insight-editorial]
+    related: ["RELATED_TO guidance:layered-protection-principles", "RELATED_TO process:design-and-construction", "RELATED_TO system:lighting-and-controls", "GOVERNED_BY regulation:ada-2010-standards"]
+    last_verified: "2026-12-19"
+
+  - slug: insider-risk-governance
+    name: Insider risk governance
+    module: physical-security
+    category: Physical security
+    summary: Insider risk governance addresses the possibility that people with legitimate access could cause harm, intentionally or accidentally, while protecting employee rights and trust.
+    details:
+      plain_language: Employees, contractors and partners need access to do their jobs. Insider risk programs reduce the chance that access is misused, through fair policies, good management and support for staff.
+      principles:
+        - Grant access based on need and review it regularly
+        - Build a multidisciplinary approach involving HR, legal, security and management
+        - Respect privacy, labour law and due process in all monitoring and investigations
+        - Emphasize a positive workplace culture and support for employees in difficulty
+        - Address both malicious and unintentional insider risks
+      checklist:
+        - Is there a documented insider risk policy reviewed by legal counsel?
+        - Are access rights reviewed when roles change and removed promptly on departure?
+        - Do HR, security and IT coordinate on concerns through a defined process?
+        - Are monitoring practices disclosed and proportionate under applicable law?
+        - Are employee assistance and reporting resources available and promoted?
+      training_points:
+        - Recognizing and reporting concerns through proper channels
+        - The importance of protecting credentials and sensitive information
+        - Rights and protections for employees in the process
+    sources: [cisa-crowded-places, applied-insight-editorial]
+    related: ["RELATED_TO threat:insider-misuse", "RELATED_TO control:least-privilege", "RELATED_TO guidance:employee-privacy", "RELATED_TO safety:workplace-violence-prevention"]
+    last_verified: "2026-12-19"
+
+  # ------------------------------------------------------------ emergency-preparedness
+  - slug: emergency-management-lifecycle
+    name: Emergency management lifecycle
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: The emergency management lifecycle organizes work into prevention and mitigation, preparedness, response and recovery, with lessons from each phase feeding the next.
+    details:
+      plain_language: Emergency management is a cycle. You reduce risks, prepare plans and people, respond when something happens, recover, and then use what you learned to do better next time.
+      principles:
+        - Treat emergency management as continuous rather than event-driven
+        - Integrate mitigation with capital planning and building upgrades
+        - Align with the National Preparedness System and NIMS terminology to work smoothly with public agencies
+        - Capture and act on lessons after every exercise and incident
+        - Include tenants, vendors and community partners across all phases
+      checklist:
+        - Does the organization have activities planned for each phase of the lifecycle?
+        - Are mitigation projects identified in capital plans?
+        - Are emergency plans aligned with local emergency management agencies?
+        - Is there an after-action process with tracked improvements?
+        - Are tenants and key vendors included in planning and exercises?
+      training_points:
+        - The four commonly used phases and how they connect
+        - The role of the facility within the wider community emergency system
+        - How after-action reviews drive improvement
+    sources: [fema-preparedness, fema-nims, fema]
+    related: ["GOVERNED_BY regulation:nims", "RELATED_TO guidance:all-hazards-planning", "RELATED_TO guidance:tabletop-exercises", "RELATED_TO process:emergency-planning-process"]
+    last_verified: "2026-12-19"
+
+  - slug: all-hazards-planning
+    name: All-hazards planning
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: All-hazards planning builds common response capabilities - warning, evacuation, sheltering, communication and accounting - that work across many kinds of emergencies.
+    details:
+      plain_language: Instead of writing a separate plan for every possible disaster, all-hazards planning creates core abilities that work for most events, then adds specific details for the biggest local risks.
+      principles:
+        - Build core functions that apply to many hazards
+        - Add hazard-specific annexes for the most significant local risks
+        - Use risk assessment to prioritize hazards
+        - Keep plans concise, usable and accessible to those who must use them
+        - Coordinate with local hazard mitigation and emergency operations plans
+      checklist:
+        - Does the plan include core functions such as warning, evacuation, shelter-in-place and accounting?
+        - Are hazard-specific annexes based on a current risk assessment?
+        - Is the plan accessible and usable on every shift?
+        - Has the plan been reviewed against the local emergency operations plan?
+        - Are plan owners and review dates assigned?
+        - Does the plan address guests, tenants and people with disabilities?
+      training_points:
+        - The difference between core functions and hazard annexes
+        - Where to find the plan and the actions for each role
+        - How the plan connects with community emergency plans
+    sources: [fema-preparedness, ready-business]
+    related: ["RELATED_TO guidance:emergency-management-lifecycle", "RELATED_TO safety:emergency-action-plans", "RELATED_TO guidance:security-risk-assessment", "RELATED_TO safety:public-health-preparedness"]
+    last_verified: "2026-12-19"
+
+  - slug: severe-weather-planning
+    name: Severe weather planning
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Severe weather planning prepares facilities for tornadoes, hurricanes, thunderstorms, winter storms and other weather hazards using forecasts, warnings and pre-planned actions.
+    details:
+      plain_language: Storms can damage buildings and put people in danger. Planning means watching forecasts, knowing where people will shelter, protecting the building and deciding ahead of time when to close or postpone.
+      principles:
+        - Monitor official forecasts and warnings from the National Weather Service
+        - Pre-define actions and decision triggers for each type of weather hazard
+        - Identify best available refuge areas and communicate them clearly
+        - Protect critical systems and equipment before storms arrive
+        - Plan for guests, including those unfamiliar with local hazards
+      checklist:
+        - Are weather monitoring responsibilities assigned on every shift?
+        - Are refuge areas identified for tornado or severe thunderstorm warnings?
+        - Are decisions to close, postpone or shelter tied to defined triggers?
+        - Are building preparation tasks listed, such as securing outdoor items and protecting equipment?
+        - Are guest communications prepared in advance?
+        - Is post-storm damage assessment and safe re-entry addressed?
+      training_points:
+        - Difference between watches and warnings
+        - Location of refuge areas and how to guide guests there
+        - Post-storm hazards such as downed lines and structural damage
+    sources: [nws-weather-ready, noaa, ready-business]
+    related: ["RELATED_TO safety:weather-monitoring-thresholds", "RELATED_TO guidance:flood-preparedness", "RELATED_TO guidance:power-outage-preparedness", "RELATED_TO guidance:climate-adaptation"]
+    last_verified: "2026-12-19"
+
+  - slug: flood-preparedness
+    name: Flood preparedness
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Flood preparedness helps facilities understand their flood exposure, protect critical equipment and people, and recover faster after riverine, coastal or flash flooding.
+    details:
+      plain_language: Flooding can happen from rivers, storms, the coast or heavy rain. Being prepared means knowing your flood risk, keeping key equipment above water levels, and having a plan to protect people and property.
+      principles:
+        - Understand flood exposure using FEMA flood maps and local information
+        - Locate or protect critical equipment such as electrical gear and generators above expected flood levels
+        - Plan for early action based on flood forecasts
+        - Consider flood insurance and risk financing
+        - Plan for clean-up, water damage and mold after flooding
+      checklist:
+        - Has the facility's flood zone and history been reviewed?
+        - Are critical systems located or protected considering flood risk?
+        - Are there triggers to protect assets, move inventory or close?
+        - Is flood insurance coverage understood?
+        - Are recovery contractors and clean-up procedures identified?
+      training_points:
+        - Never enter or drive through floodwater
+        - Steps for protecting equipment and records before flooding
+        - Hazards during clean-up, including electrical and contamination risks
+    sources: [fema, ready-business]
+    related: ["RELATED_TO guidance:severe-weather-planning", "RELATED_TO guidance:climate-adaptation", "RELATED_TO guidance:insurance-and-risk-financing", "RELATED_TO system:backup-power"]
+    last_verified: "2026-12-19"
+
+  - slug: earthquake-preparedness
+    name: Earthquake preparedness
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Earthquake preparedness reduces injuries and damage in seismic regions through structural and non-structural mitigation, protective action training and post-event inspection.
+    details:
+      plain_language: Earthquakes strike without warning. Preparedness means securing heavy objects, teaching people to "Drop, Cover, and Hold On", and checking buildings carefully before reopening.
+      principles:
+        - Understand seismic risk and the building's design basis
+        - Secure non-structural elements such as shelving, ceilings, equipment and signage
+        - Train occupants in recognized protective actions
+        - Plan for post-earthquake inspection before re-occupancy
+        - Plan for utility disruptions and aftershocks
+      checklist:
+        - Has the facility's seismic risk and building vulnerability been evaluated by qualified professionals?
+        - Are tall shelving, displays and equipment anchored?
+        - Do staff know protective actions and post-event procedures?
+        - Is there a plan for structural inspection before re-entry?
+        - Are utility shutoff procedures and emergency supplies in place?
+      training_points:
+        - Drop, Cover, and Hold On
+        - Avoiding hazards after shaking stops, such as damaged structures and gas leaks
+        - How to assist guests during and after an earthquake
+    sources: [fema, ready-business]
+    related: ["RELATED_TO guidance:all-hazards-planning", "RELATED_TO system:structural-systems", "GOVERNED_BY regulation:international-building-code", "RELATED_TO guidance:recovery-and-reopening"]
+    last_verified: "2026-12-19"
+
+  - slug: extreme-heat-preparedness
+    name: Extreme heat preparedness
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Extreme heat preparedness protects workers, guests and event attendees from heat illness and protects building systems from heat-related stress.
+    details:
+      plain_language: Very hot weather can make people seriously ill and strain air conditioning and power systems. Planning includes water, shade, rest breaks, cooling spaces and watching for signs of heat illness.
+      principles:
+        - Monitor heat forecasts and heat-related warnings
+        - Protect workers with water, rest, shade and acclimatization
+        - Provide cooling, hydration and medical support for outdoor event attendees
+        - Prepare cooling and electrical systems for peak demand
+        - Plan for vulnerable groups such as older adults and children
+      checklist:
+        - Are heat action triggers defined for outdoor work and events?
+        - Do workers have access to water, rest and shade?
+        - Are new and returning workers acclimatized?
+        - Are cooling and electrical systems checked before the hot season?
+        - Are medical and hydration resources scaled for hot-weather events?
+      training_points:
+        - Recognizing signs of heat exhaustion and heat stroke
+        - First steps for someone showing heat illness symptoms
+        - The importance of acclimatization for new workers
+    sources: [osha, nws-weather-ready]
+    related: ["RELATED_TO safety:weather-monitoring-thresholds", "RELATED_TO safety:medical-emergency-preparedness", "RELATED_TO system:cooling-plant", "RELATED_TO guidance:climate-adaptation"]
+    last_verified: "2026-12-19"
+
+  - slug: power-outage-preparedness
+    name: Power outage preparedness
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Power outage preparedness keeps life safety systems working, protects people and inventory, and maintains or safely suspends operations when utility power fails.
+    details:
+      plain_language: When the power goes out, lights, elevators, refrigerators, card readers and payment systems may stop. Preparedness means knowing what backup power covers, what does not, and what to do for guests and staff.
+      principles:
+        - Know which loads are on emergency, standby and normal power
+        - Maintain and test backup power systems as required by adopted codes
+        - Plan for elevator entrapments, lighting, communications and payment interruptions
+        - Protect temperature-sensitive inventory such as food and medicine
+        - Coordinate with the utility and plan for extended outages
+      checklist:
+        - Is there a current list of loads served by backup power?
+        - Are generators and battery systems tested and maintained, with fuel plans?
+        - Are procedures in place for elevator entrapments during outages?
+        - Can the business operate or close safely without payment and IT systems?
+        - Are refrigeration and food safety procedures defined for outages?
+        - Are utility contacts and restoration information readily available?
+      training_points:
+        - What continues to work during an outage and what does not
+        - How to guide guests safely in reduced lighting
+        - Manual procedures for key business processes
+    sources: [ready-business, doe-bto]
+    related: ["RELATED_TO system:backup-power", "RELATED_TO control:manual-fallback-operations", "RELATED_TO safety:elevator-escalator-safety", "RELATED_TO guidance:continuity-strategies"]
+    last_verified: "2026-12-19"
+
+  - slug: emergency-communications
+    name: Emergency communications
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Emergency communications deliver timely, accurate and accessible information to staff, guests, tenants, responders and the public before, during and after an emergency.
+    details:
+      plain_language: In an emergency, people need clear instructions quickly. Good communication uses several channels, simple language and accessible formats, and comes from trusted sources.
+      principles:
+        - Use multiple redundant channels, including voice systems, text, signage and staff
+        - Pre-script messages for common scenarios and keep them plain and actionable
+        - Make messages accessible to people with disabilities and speakers of other languages
+        - Coordinate messaging with public agencies to avoid conflicting information
+        - Keep communication going through recovery and reopening
+      checklist:
+        - Are communication channels redundant and tested?
+        - Are pre-scripted messages available for key scenarios?
+        - Are messages accessible in visual, audible and multilingual formats?
+        - Is there an agreed process to coordinate public messaging with authorities?
+        - Is a spokesperson and approval process defined?
+        - Are tenant and staff contact lists current?
+      training_points:
+        - Who is authorized to issue emergency messages
+        - How to use the facility's notification tools
+        - Keeping messages clear, calm and specific
+    sources: [fema-preparedness, nfpa]
+    related: ["USES system:emergency-communication-systems", "RELATED_TO control:incident-communications", "RELATED_TO guidance:coordination-with-responders", "GOVERNED_BY regulation:nfpa-72"]
+    last_verified: "2026-12-19"
+
+  - slug: coordination-with-responders
+    name: Coordination with responders
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Coordinating with fire, EMS, law enforcement and emergency management before an incident helps responders work effectively with facility staff when it matters.
+    details:
+      plain_language: Building relationships with firefighters, paramedics, police and emergency managers before an emergency makes everything smoother during one. They learn about the facility, and staff learn how to support them.
+      principles:
+        - Establish relationships with local agencies before emergencies occur
+        - Share appropriate facility information with responders through secure, agreed channels
+        - Use NIMS and Incident Command System terminology for compatibility
+        - Invite responders to plan reviews, walkthroughs and exercises
+        - Define how facility staff will integrate with a unified command
+      checklist:
+        - Have local fire, EMS, law enforcement and emergency management contacts been established?
+        - Have responders been offered pre-incident familiarization?
+        - Is there a designated facility liaison to meet and support responders?
+        - Are facility plans and information shared through secure, agreed channels?
+        - Have responders participated in a recent exercise?
+      training_points:
+        - Basics of the Incident Command System
+        - The role of the facility liaison during an incident
+        - What information responders typically need on arrival
+    sources: [fema-nims, cisa-crowded-places]
+    related: ["GOVERNED_BY regulation:nims", "RELATED_TO guidance:tabletop-exercises", "RELATED_TO safety:event-safety-planning", "RELATED_TO org:fema"]
+    last_verified: "2026-12-19"
+
+  - slug: tabletop-exercises
+    name: Tabletop exercises
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Tabletop exercises are discussion-based sessions in which teams talk through a realistic scenario to test plans, roles and decisions without disrupting operations.
+    details:
+      plain_language: A tabletop exercise is like a practice game played around a table. A facilitator describes an emergency step by step, and participants explain what they would do, revealing gaps in plans.
+      principles:
+        - Set clear objectives linked to plans and known risks
+        - Use realistic, plausible scenarios appropriate to participants
+        - Encourage open discussion without blame
+        - Document observations and convert them into an improvement plan
+        - Progress over time toward more complex exercises, as in the HSEEP approach
+      checklist:
+        - Are exercise objectives defined and linked to specific plans?
+        - Do participants include the people who would actually make decisions?
+        - Are partners such as tenants, vendors or responders invited when relevant?
+        - Is an after-action report produced with assigned improvements?
+        - Are improvements tracked to completion?
+        - Are cyber and building technology scenarios included periodically?
+      training_points:
+        - The purpose of discussion-based exercises
+        - How to participate constructively
+        - How after-action findings lead to plan changes
+    sources: [fema-preparedness, cisa-crowded-places]
+    related: ["RELATED_TO control:incident-response-exercises", "RELATED_TO safety:safety-training-and-drills", "RELATED_TO guidance:emergency-management-lifecycle", "RELATED_TO guidance:coordination-with-responders"]
+    last_verified: "2026-12-19"
+
+  - slug: family-reunification-planning
+    name: Family reunification planning
+    module: emergency-preparedness
+    category: Emergency preparedness
+    summary: Family reunification planning prepares organizations to help separated guests, children and families reconnect safely and to share accurate information after an emergency.
+    details:
+      plain_language: After an emergency at a venue, hotel or theme park, families may be separated. A reunification plan helps people find each other in an orderly, compassionate way, with accurate information.
+      principles:
+        - Coordinate reunification planning with local emergency management and public safety agencies
+        - Plan for children and other people who need assistance
+        - Protect privacy and verify relationships before releasing minors
+        - Provide clear, compassionate communication and support services
+        - Identify suitable locations and resources in advance
+      checklist:
+        - Has reunification been discussed with local emergency management?
+        - Are procedures for lost or separated children defined and practised?
+        - Are information hotlines or communication methods planned with authorities?
+        - Are privacy and verification steps included?
+        - Are support services such as counselling identified?
+      training_points:
+        - Procedures for a lost or separated child
+        - Communicating with distressed families with empathy
+        - The importance of verified, consistent information
+    sources: [fema-preparedness, ready-business]
+    related: ["RELATED_TO guidance:emergency-communications", "RELATED_TO guidance:coordination-with-responders", "RELATED_TO archetype:theme-park", "RELATED_TO guidance:community-resilience"]
+    last_verified: "2026-12-19"
+
+  # ------------------------------------------------------------ business-continuity
+  - slug: business-continuity-lifecycle
+    name: Business continuity lifecycle
+    module: business-continuity
+    category: Business continuity
+    summary: The business continuity lifecycle is the repeating process of understanding the organization, choosing strategies, documenting plans, exercising them and improving.
+    details:
+      plain_language: Business continuity keeps important activities running, or restarts them quickly, after a disruption. It is a cycle - analyze, plan, practise, improve - rather than a one-time document.
+      principles:
+        - Secure leadership commitment and define the program's scope
+        - Base strategies on business impact analysis and risk assessment
+        - Document plans that people can use under pressure
+        - Exercise plans and review them after changes and incidents
+        - Align with recognized management system standards such as ISO 22301 where useful
+      checklist:
+        - Is the continuity program scope defined and approved by leadership?
+        - Has a business impact analysis been completed recently?
+        - Are continuity strategies documented for priority activities?
+        - Are plans exercised on a defined schedule?
+        - Is there a review after incidents and significant changes?
+      training_points:
+        - The purpose and stages of the continuity lifecycle
+        - Each team's role in continuity plans
+        - How continuity connects to emergency response and IT recovery
+    sources: [iso-22301, ready-business, nist-sp-800-34]
+    related: ["GOVERNED_BY regulation:iso-22301", "RELATED_TO process:business-continuity-planning", "RELATED_TO guidance:bia-practice", "SIMULATED_BY simulation:business-continuity"]
+    last_verified: "2026-12-19"
+
+  - slug: bia-practice
+    name: Business impact analysis practice
+    module: business-continuity
+    category: Business continuity
+    summary: A business impact analysis identifies which activities matter most, how quickly they must be restored and what resources they depend on.
+    details:
+      plain_language: A business impact analysis (BIA) asks what would hurt most if it stopped, and how fast it needs to come back. For a hotel that might be reservations and check-in; for a store, payments and stock.
+      principles:
+        - Identify products, services and activities that are most time-sensitive
+        - Estimate impacts over time, including financial, safety, legal and reputational impacts
+        - Set recovery time and recovery point objectives with business owners
+        - Map dependencies on people, sites, technology, suppliers and data
+        - Refresh the analysis when the business changes
+      checklist:
+        - Have priority activities been identified with business owners?
+        - Are recovery time objectives agreed and documented?
+        - Are dependencies on suppliers, building systems and IT mapped?
+        - Are single points of failure identified?
+        - Is the BIA reviewed at least periodically and after major change?
+      training_points:
+        - Key terms such as recovery time objective and maximum tolerable downtime
+        - Why dependency mapping includes building systems and vendors
+        - How BIA results drive investment decisions
+    sources: [iso-22301, nist-sp-800-34]
+    related: ["RELATED_TO control:business-impact-analysis", "RELATED_TO guidance:continuity-strategies", "RELATED_TO guidance:business-continuity-lifecycle", "RELATED_TO control:data-flow-mapping"]
+    last_verified: "2026-12-19"
+
+  - slug: continuity-strategies
+    name: Continuity strategies
+    module: business-continuity
+    category: Business continuity
+    summary: Continuity strategies are the pre-planned options - alternate sites, manual workarounds, redundant suppliers, backups - that keep priority activities going during disruption.
+    details:
+      plain_language: Once you know what matters most, you choose how to keep it running. That might mean a backup location, paper-based procedures, a second supplier or cloud backups.
+      principles:
+        - Match strategies to recovery objectives from the business impact analysis
+        - Consider people, premises, technology, information and suppliers
+        - Prefer simple, tested workarounds over complex untested ones
+        - Account for cost and the organization's risk appetite
+        - Verify that strategies do not share the same point of failure
+      checklist:
+        - Does each priority activity have at least one continuity strategy?
+        - Are manual workarounds documented and practised?
+        - Are alternate suppliers or sites identified for critical needs?
+        - Have IT recovery capabilities been tested against objectives?
+        - Do strategies avoid hidden shared dependencies?
+      training_points:
+        - The workarounds relevant to each team
+        - How to switch to manual procedures safely
+        - When and how strategies are activated
+    sources: [iso-22301, ready-business]
+    related: ["RELATED_TO control:manual-fallback-operations", "RELATED_TO control:backup-management", "RELATED_TO guidance:supply-chain-resilience", "RELATED_TO guidance:bia-practice"]
+    last_verified: "2026-12-19"
+
+  - slug: recovery-and-reopening
+    name: Recovery and reopening
+    module: business-continuity
+    category: Business continuity
+    summary: Recovery and reopening planning restores facilities and services safely after a disruption, including inspections, approvals, system restoration and communication.
+    details:
+      plain_language: After a fire, flood, storm or cyber incident, reopening takes careful steps - checking the building is safe, getting approvals, restoring systems and letting customers and staff know.
+      principles:
+        - Prioritize life safety and structural and system integrity before reopening
+        - Obtain required approvals from authorities having jurisdiction
+        - Restore services in a priority order based on the business impact analysis
+        - Communicate clearly with staff, tenants, guests and partners
+        - Capture lessons and opportunities to build back better
+      checklist:
+        - Are criteria for safe re-occupancy defined?
+        - Is there a list of required inspections and approvals?
+        - Are restoration priorities documented?
+        - Are contractors and suppliers for restoration pre-identified?
+        - Is there a communication plan for reopening?
+        - Is a post-incident review scheduled?
+      training_points:
+        - Why life safety systems are verified before reopening
+        - Each team's role in the restoration sequence
+        - How to communicate reopening information accurately
+    sources: [ready-business, fema]
+    related: ["RELATED_TO control:service-restoration-priorities", "RELATED_TO control:recovery-planning", "RELATED_TO safety:fire-protection-inspection-testing", "RELATED_TO guidance:business-continuity-lifecycle"]
+    last_verified: "2026-12-19"
+
+  - slug: responsibility-matrices
+    name: Responsibility matrices
+    module: business-continuity
+    category: Business continuity
+    summary: Responsibility matrices clarify who is responsible, accountable, consulted and informed for each continuity and emergency task across owners, operators, tenants and vendors.
+    details:
+      plain_language: In multi-tenant buildings, hotels and venues, many organizations share responsibilities. A responsibility matrix makes it clear who does what, so nothing falls between the cracks.
+      principles:
+        - Make responsibilities explicit for owners, managers, operators, tenants and contractors
+        - Align matrices with leases, management agreements and service contracts
+        - Assign a single accountable party for each task
+        - Include backups for key roles
+        - Review matrices when contracts or organizations change
+      checklist:
+        - Is there a documented responsibility matrix for emergency and continuity tasks?
+        - Is it consistent with leases and contracts?
+        - Does each task have a single accountable party?
+        - Are deputies identified for key roles?
+        - Is the matrix reviewed after organizational or contractual changes?
+      training_points:
+        - How to read and use a responsibility (RACI) matrix
+        - Your own responsibilities and backups
+        - Where shared responsibilities between parties are documented
+    sources: [applied-insight-editorial]
+    related: ["RELATED_TO control:roles-and-responsibilities", "RELATED_TO process:lease-administration", "RELATED_TO guidance:business-continuity-lifecycle", "RELATED_TO process:property-management-operations"]
+    last_verified: "2026-12-19"
+
+  - slug: insurance-and-risk-financing
+    name: Insurance and risk financing
+    module: business-continuity
+    category: Business continuity
+    summary: Insurance and risk financing decide how the financial costs of property damage, business interruption, liability and cyber events will be absorbed or transferred.
+    details:
+      plain_language: Some losses are too big to pay for from normal budgets. Insurance and other financing arrangements help a business pay for repairs, lost income and claims after a disruption.
+      principles:
+        - Understand exposures through risk assessment and business impact analysis
+        - Combine retention, transfer and mitigation in a deliberate strategy
+        - Review policy terms, exclusions and conditions with qualified advisers
+        - Maintain documentation that supports claims
+        - Coordinate insurance requirements in leases and contracts
+      checklist:
+        - Are property, business interruption, liability and cyber exposures reviewed regularly?
+        - Are coverage limits and exclusions understood by leadership?
+        - Are insurer requirements, such as impairment notification, built into operations?
+        - Is claims documentation, such as asset inventories and records, maintained?
+        - Are contractual insurance requirements for tenants and vendors tracked?
+      training_points:
+        - How insurance relates to mitigation and continuity planning
+        - Insurer notification requirements relevant to operations
+        - Documentation that supports a claim
+    sources: [ready-business, applied-insight-editorial]
+    related: ["RELATED_TO process:insurance-and-risk-transfer", "RELATED_TO control:cyber-insurance-governance", "RELATED_TO safety:sprinkler-impairment-management", "RELATED_TO guidance:flood-preparedness"]
+    last_verified: "2026-12-19"
+
+  # ------------------------------------------------------------ resilience
+  - slug: organizational-resilience
+    name: Organizational resilience
+    module: resilience
+    category: Resilience
+    summary: Organizational resilience is the ability to anticipate, absorb, adapt to and recover from disruptions while continuing to pursue core objectives.
+    details:
+      plain_language: A resilient organization can take a hit and keep going. It plans ahead, adapts when things change and learns from every disruption.
+      principles:
+        - Integrate risk, continuity, emergency management, security and safety
+        - Build adaptive capacity through cross-training, flexibility and decentralized decision-making
+        - Understand dependencies across infrastructure sectors such as energy, water and communications
+        - Learn continuously from incidents, near misses and exercises
+        - Foster a culture of shared responsibility and trust
+      checklist:
+        - Are resilience-related functions coordinated rather than siloed?
+        - Are critical dependencies on other infrastructure sectors understood?
+        - Are staff cross-trained for critical roles?
+        - Is there a structured process for learning from disruptions?
+        - Does leadership review resilience indicators?
+      training_points:
+        - What resilience means beyond recovery
+        - How everyday decisions contribute to resilience
+        - Examples of cross-sector dependencies affecting facilities
+    sources: [cisa-sectors, applied-insight-editorial]
+    related: ["RELATED_TO guidance:supply-chain-resilience", "RELATED_TO guidance:business-continuity-lifecycle", "RELATED_TO guidance:community-resilience", "SIMULATED_BY simulation:network-resilience"]
+    last_verified: "2026-12-19"
+
+  - slug: supply-chain-resilience
+    name: Supply chain resilience
+    module: resilience
+    category: Resilience
+    summary: Supply chain resilience reduces the impact of supplier failures, logistics disruptions and shortages on retail, hospitality and venue operations.
+    details:
+      plain_language: Stores, hotels and venues rely on suppliers for food, products, equipment and services. Resilience means knowing where the weak links are and having options if a supplier fails.
+      principles:
+        - Map critical suppliers and their own dependencies where practical
+        - Diversify sources and avoid unnecessary single points of failure
+        - Balance inventory buffers against cost
+        - Include cybersecurity and continuity requirements in supplier contracts
+        - Monitor supplier risk and share information with key partners
+      checklist:
+        - Are critical suppliers and single-source dependencies identified?
+        - Are alternate suppliers or substitutes identified?
+        - Do contracts include continuity and security expectations?
+        - Is supplier risk reviewed periodically?
+        - Have supply disruptions been exercised?
+      training_points:
+        - How supply disruptions affect daily operations
+        - Procedures for switching to alternate suppliers
+        - Reporting supplier issues early
+    sources: [nist-sp-800-161, applied-insight-editorial]
+    related: ["RELATED_TO control:cyber-supply-chain-risk-management", "RELATED_TO process:inventory-replenishment", "SIMULATED_BY simulation:supply-chain-resilience", "RELATED_TO threat:third-party-compromise"]
+    last_verified: "2026-12-19"
+
+  - slug: climate-adaptation
+    name: Climate adaptation
+    module: resilience
+    category: Resilience
+    summary: Climate adaptation prepares commercial facilities for changing hazards such as more intense heat, heavy precipitation, flooding and wildfire smoke.
+    details:
+      plain_language: The climate is changing, and buildings built for past weather may face new risks. Adaptation means planning upgrades and operations for the conditions buildings will face in the future.
+      principles:
+        - Use credible climate and hazard information in long-term planning
+        - Integrate adaptation into capital planning and design decisions
+        - Prioritize protection of critical systems and vulnerable occupants
+        - Seek co-benefits with energy efficiency and sustainability goals
+        - Monitor changing requirements such as building performance standards and disclosure rules
+      checklist:
+        - Has the facility's exposure to future climate hazards been assessed?
+        - Are adaptation measures included in capital plans?
+        - Are critical systems protected against heat, flooding and smoke?
+        - Are adaptation and decarbonization planned together?
+        - Are evolving local requirements monitored?
+      training_points:
+        - How climate hazards affect building operations
+        - Operational responses to heat and smoke events
+        - Connections between adaptation and energy management
+    sources: [noaa, doe-bto, applied-insight-editorial]
+    related: ["RELATED_TO guidance:extreme-heat-preparedness", "RELATED_TO guidance:flood-preparedness", "RELATED_TO regulation:building-performance-standards", "SIMULATED_BY simulation:sustainability-transition"]
+    last_verified: "2026-12-19"
+
+  - slug: community-resilience
+    name: Community resilience
+    module: resilience
+    category: Resilience
+    summary: Commercial facilities are part of their communities and can support community resilience as employers, gathering places and partners in emergencies.
+    details:
+      plain_language: Malls, hotels, arenas and stores are part of community life. In emergencies they may help house responders, distribute supplies or share information, and they recover faster when the community does.
+      principles:
+        - Engage with local emergency management, business associations and community groups
+        - Understand how the facility may support or depend on the community during disruptions
+        - Formalize any support roles through agreements rather than assumptions
+        - Support employees and their families in emergencies
+        - Share information through public-private partnerships
+      checklist:
+        - Is the facility engaged with local emergency management and business groups?
+        - Are any community support roles documented in agreements?
+        - Are employee support measures included in emergency plans?
+        - Does the facility participate in information-sharing partnerships?
+        - Have community partners been included in exercises?
+      training_points:
+        - The facility's role in local emergency plans
+        - How public-private partnerships work
+        - Resources available to employees after a disaster
+    sources: [fema-preparedness, cisa-commercial-facilities]
+    related: ["RELATED_TO guidance:organizational-resilience", "RELATED_TO guidance:coordination-with-responders", "RELATED_TO org:cisa", "RELATED_TO org:fema"]
+    last_verified: "2026-12-19"
+
+  # ------------------------------------------------------------ privacy
+  - slug: privacy-program-governance
+    name: Privacy program governance
+    module: privacy
+    category: Privacy
+    summary: Privacy program governance establishes accountability, policies and processes for collecting, using, sharing and protecting personal information lawfully and respectfully.
+    details:
+      plain_language: Businesses collect a lot of information about people - guests, shoppers, employees. A privacy program sets the rules for what is collected, why, how long it is kept and who can see it.
+      principles:
+        - Assign accountability for privacy at a senior level
+        - Know what personal data is collected, where it flows and why
+        - Collect only what is needed and keep it only as long as necessary
+        - Provide notice and honor individual rights required by applicable laws
+        - Use frameworks such as the NIST Privacy Framework to structure the program
+      checklist:
+        - Is there a named privacy lead with defined responsibilities?
+        - Is there a current inventory and map of personal data?
+        - Are retention schedules defined and enforced?
+        - Are privacy notices accurate and accessible?
+        - Is there a process for consumer rights requests where laws require it?
+        - Are vendors handling personal data covered by contracts and assessments?
+      training_points:
+        - Basic privacy principles and why they matter to customers
+        - How to recognize and route privacy requests
+        - Data minimization in everyday work
+    sources: [nist-privacy-framework, ftc]
+    related: ["GOVERNED_BY regulation:nist-privacy-framework", "GOVERNED_BY regulation:ccpa-cpra", "RELATED_TO control:data-minimization-retention", "RELATED_TO control:privacy-by-design", "RELATED_TO process:customer-data-management"]
+    last_verified: "2026-12-19"
+
+  - slug: guest-and-customer-privacy
+    name: Guest and customer privacy
+    module: privacy
+    category: Privacy
+    summary: Guest and customer privacy covers how hotels, retailers, venues and casinos handle reservation, loyalty, payment, Wi-Fi and marketing data about the people they serve.
+    details:
+      plain_language: Customers share names, contact details, payment cards, preferences and locations. Protecting that information - and being honest about how it is used - builds trust and is required by law in many cases.
+      principles:
+        - Be transparent about collection and use, including loyalty and marketing programs
+        - Respect choices, such as opting out of sale or sharing where laws provide that right
+        - Protect payment card data in line with PCI DSS obligations
+        - Limit access to guest data to staff who need it
+        - Avoid surprising uses such as undisclosed tracking
+      checklist:
+        - Do privacy notices describe loyalty, Wi-Fi, marketing and analytics uses?
+        - Are opt-out and other rights processes in place where required?
+        - Is payment data handled according to PCI DSS?
+        - Is staff access to guest records limited and logged?
+        - Are third-party marketing and analytics tools reviewed for privacy?
+      training_points:
+        - Never disclosing guest information, such as room numbers, without verification
+        - Handling payment information securely
+        - Recognizing and escalating privacy concerns
+    sources: [ftc, pci-ssc, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:ccpa-cpra", "GOVERNED_BY regulation:pci-dss", "GOVERNED_BY regulation:ftc-act-section-5", "RELATED_TO threat:privacy-exposure", "RELATED_TO technology:loyalty-platforms"]
+    last_verified: "2026-12-19"
+
+  - slug: employee-privacy
+    name: Employee privacy
+    module: privacy
+    category: Privacy
+    summary: Employee privacy governs how employers collect and use workforce data such as HR records, scheduling, timekeeping, monitoring and biometric information.
+    details:
+      plain_language: Employers hold a lot of information about their staff. Employee privacy means using that information fairly, explaining monitoring, keeping records secure and following employment and privacy laws.
+      principles:
+        - Collect employee data only for legitimate, defined purposes
+        - Disclose monitoring practices and keep them proportionate
+        - Secure HR, payroll and health-related records with strict access controls
+        - Follow applicable employment, privacy and biometric laws
+        - Involve legal counsel when introducing new monitoring technologies
+      checklist:
+        - Are employee data uses documented and communicated?
+        - Are monitoring practices disclosed and reviewed by counsel?
+        - Is access to HR and payroll data restricted?
+        - Are biometric timekeeping systems assessed against state biometric laws?
+        - Are retention schedules defined for employee records?
+      training_points:
+        - Handling coworkers' personal information appropriately
+        - Understanding workplace monitoring policies
+        - Reporting suspected misuse of employee data
+    sources: [nist-privacy-framework, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:illinois-bipa", "GOVERNED_BY regulation:ccpa-cpra", "RELATED_TO guidance:biometric-data-governance", "RELATED_TO technology:workforce-management-systems"]
+    last_verified: "2026-12-19"
+
+  - slug: biometric-data-governance
+    name: Biometric data governance
+    module: privacy
+    category: Privacy
+    summary: Biometric data governance sets strict rules for collecting, using, storing and destroying fingerprints, face geometry and other biometric identifiers, which some states specifically regulate.
+    details:
+      plain_language: Biometrics are body measurements like fingerprints or face scans. They cannot be changed if stolen, so some states require notice, consent and careful handling before a business can collect them.
+      principles:
+        - Determine whether biometrics are necessary or whether alternatives exist
+        - Obtain notice and consent where laws such as Illinois BIPA require it
+        - Publish retention and destruction policies where required
+        - Protect biometric data with strong security and limit sharing
+        - Assess vendors and technologies for accuracy, bias and security
+      checklist:
+        - Has legal counsel reviewed biometric uses against applicable state laws?
+        - Are notice and written consent obtained where required?
+        - Is there a publicly available retention and destruction policy where required?
+        - Are vendors contractually bound to protect and not sell biometric data?
+        - Have accuracy and fairness of biometric systems been evaluated?
+      training_points:
+        - What counts as biometric data
+        - Why consent and notice are legally significant
+        - How to respond to questions from customers and employees
+    sources: [reg-illinois-bipa, nist-privacy-framework]
+    related: ["GOVERNED_BY regulation:illinois-bipa", "GOVERNED_BY regulation:ccpa-cpra", "RELATED_TO technology:computer-vision-analytics", "RELATED_TO guidance:video-data-governance"]
+    last_verified: "2026-12-19"
+
+  - slug: video-data-governance
+    name: Video data governance
+    module: privacy
+    category: Privacy
+    summary: Video data governance defines why video is recorded, who may view it, how long it is kept, when it is shared and how analytics such as facial recognition are controlled.
+    details:
+      plain_language: Many facilities record video. Rules are needed for who can watch footage, how long it is stored, when it can be shared with others and whether software analyzes faces or behaviour.
+      principles:
+        - Define legitimate purposes for video recording and analytics
+        - Restrict viewing and export to authorized roles with logging
+        - Set retention periods and delete footage when no longer needed
+        - Establish a process for responding to legal requests for footage
+        - Review advanced analytics for legal, privacy and fairness implications before deployment
+      checklist:
+        - Are purposes for recording documented?
+        - Is access to footage role-based and logged?
+        - Are retention periods defined and enforced?
+        - Is there a documented process for law enforcement and legal requests?
+        - Have analytics features such as facial recognition been reviewed by counsel?
+        - Are video systems secured as networked IT assets?
+      training_points:
+        - Who may view or export footage and how
+        - Handling requests for footage properly
+        - Protecting video systems from unauthorized access
+    sources: [ftc, applied-insight-editorial]
+    related: ["USES system:video-surveillance-systems", "GOVERNED_BY regulation:illinois-bipa", "RELATED_TO control:data-minimization-retention", "RELATED_TO guidance:biometric-data-governance"]
+    last_verified: "2026-12-19"
+
+  - slug: data-breach-preparedness
+    name: Data breach preparedness
+    module: privacy
+    category: Privacy
+    summary: Data breach preparedness readies an organization to detect, investigate, contain and lawfully notify affected people and regulators when personal data is compromised.
+    details:
+      plain_language: Even well-protected businesses can suffer data breaches. Being prepared means knowing who leads the response, how to investigate, and which laws require notifying customers or regulators and how fast.
+      principles:
+        - Maintain an incident response plan that covers privacy and legal obligations
+        - Know applicable notification requirements across states and contracts
+        - Pre-arrange forensic, legal and communications support
+        - Preserve evidence and document decisions
+        - Communicate honestly and promptly with affected people
+      checklist:
+        - Does the incident response plan include breach notification steps?
+        - Have applicable state notification laws and contractual obligations been mapped?
+        - Are external forensic and legal advisers pre-arranged?
+        - Are notification templates prepared?
+        - Has a breach scenario been exercised recently?
+      training_points:
+        - Recognizing and reporting a potential data incident immediately
+        - Why not to delete evidence or contact attackers
+        - Who speaks for the organization during a breach
+    sources: [ftc-data-security, nist-sp-800-61]
+    related: ["GOVERNED_BY regulation:state-breach-notification-laws", "RELATED_TO control:breach-notification-process", "RELATED_TO control:incident-response-plan", "GOVERNED_BY regulation:pci-dss"]
+    last_verified: "2026-12-19"

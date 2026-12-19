@@ -1,0 +1,891 @@
+table: safety_controls
+items:
+  - slug: safety-management-system
+    name: Safety management system
+    category: Safety management
+    summary: A safety management system is the organized way a business plans, runs, checks and improves safety, instead of handling hazards one at a time.
+    details:
+      plain_language: A safety management system (SMS) is a repeatable routine for keeping people safe. Leaders set goals, people find hazards, the organization puts fixes in place, and then it checks whether the fixes worked and improves them.
+      what_it_is: A management-system approach to occupational and public safety built on the plan-do-check-act cycle. It typically combines leadership commitment, worker participation, hazard identification and risk assessment, controls, training, performance monitoring, incident learning and management review. OSHA's Recommended Practices for Safety and Health Programs describe a comparable structure for workplaces.
+      why_it_matters: Commercial facilities host employees, contractors, tenants and large numbers of visitors at once. A system ties fire safety, occupational safety, event safety and public health into one accountable structure, so that responsibilities are clear and lessons from one area reach the others.
+      key_elements:
+        - Written safety policy signed by senior leadership with named accountability
+        - Worker and tenant participation in finding hazards and proposing fixes
+        - Hazard identification and risk assessment repeated when operations change
+        - Selection of controls using the hierarchy of controls
+        - Training, competence records and communication channels
+        - Performance indicators, inspections, audits and management review
+      common_pitfalls:
+        - Treating the system as paperwork rather than daily practice
+        - Measuring only lagging indicators such as injury counts
+        - Leaving contractors, tenants and event promoters outside the system
+        - No follow-through on corrective actions from audits and incidents
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSH Act General Duty Clause (federal workplace safety obligation)
+        - OSHA Recommended Practices for Safety and Health Programs (voluntary guidance)
+        - State OSHA plan requirements where a state program applies
+    sources: [osha, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:osh-act-general-duty", "RELATED_TO safety:hierarchy-of-controls", "RELATED_TO safety:incident-reporting-and-learning", "RELATED_TO safety:occupational-safety-program", "RELATED_TO process:emergency-planning-process"]
+    last_verified: "2026-12-19"
+
+  - slug: hierarchy-of-controls
+    name: Hierarchy of controls
+    category: Safety management
+    summary: The hierarchy of controls ranks ways to reduce a hazard, from removing it entirely (most effective) to relying on protective equipment (least effective).
+    details:
+      plain_language: When something could hurt people, the best fix is to get rid of the danger. If you cannot, swap it for something safer, then separate people from it with equipment or design, then use rules and training, and only last rely on gear people wear.
+      what_it_is: A widely used risk-reduction model, promoted by NIOSH and OSHA, that orders control measures by reliability. The five levels are elimination, substitution, engineering controls, administrative controls and personal protective equipment (PPE). Higher levels act on the hazard itself and depend less on human behaviour; lower levels depend on people following procedures correctly every time.
+      why_it_matters: Facilities often default to signs, rules and training because they are cheap and quick. The hierarchy pushes decision-makers to first consider design changes such as relocating equipment, guarding, ventilation or redesigned workflows that protect everyone without relying on constant vigilance.
+      key_elements:
+        - "Elimination: remove the hazard or the task that creates it"
+        - "Substitution: replace a hazardous material, tool or process with a less hazardous one"
+        - "Engineering controls: isolate people from the hazard through design, guarding or ventilation"
+        - "Administrative controls: procedures, scheduling, permits, signage and training"
+        - "Personal protective equipment: gloves, eye protection, hearing protection and similar gear as the last layer"
+        - Combining levels where a single control is not sufficient
+      common_pitfalls:
+        - Jumping straight to PPE or warning signs without considering design options
+        - Choosing a control that introduces a new hazard
+        - Assuming administrative controls work without checking real behaviour
+        - Not revisiting control choices when equipment or layouts change
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSHA and NIOSH guidance on controlling workplace hazards (guidance)
+        - Hazard-specific OSHA standards that require engineering or administrative controls
+    sources: [osha, applied-insight-editorial]
+    related: ["RELATED_TO safety:safety-management-system", "RELATED_TO safety:defense-in-depth", "RELATED_TO safety:occupational-safety-program", "GOVERNED_BY regulation:osh-act-general-duty"]
+    last_verified: "2026-12-19"
+
+  - slug: bow-tie-risk-analysis
+    name: Bow-tie risk analysis
+    category: Safety management
+    summary: A bow-tie diagram shows the causes that can lead to an unwanted event on the left, the consequences on the right, and the barriers that prevent or limit each path.
+    details:
+      plain_language: Picture a bow tie. The knot in the middle is the moment things go wrong. Lines on the left are the ways it could start; lines on the right are what could happen next. Barriers drawn across the lines show what stops each cause or softens each result.
+      what_it_is: A qualitative risk-analysis method that combines a cause analysis (similar to a fault tree) and a consequence analysis (similar to an event tree) around a central "top event". Preventive barriers sit between threats and the top event; mitigating or recovery barriers sit between the top event and its consequences. Escalation factors describe what could make a barrier fail, and escalation controls protect the barriers themselves.
+      why_it_matters: The format makes it easy for managers, staff and non-specialists to see which barriers protect against a hazard, who owns each barrier, and where a single failure would leave a path unprotected. It is useful for complex facility risks such as fire, power loss or a building-technology failure that span several departments.
+      key_elements:
+        - A clearly defined hazard and top event (the loss of control)
+        - Threats or causes that could trigger the top event
+        - Consequences that could follow if the top event occurs
+        - Preventive barriers on the cause side and mitigating barriers on the consequence side
+        - Escalation factors and the controls that keep barriers effective
+        - A named owner and verification activity for each barrier
+      common_pitfalls:
+        - Listing intentions or policies as barriers when they cannot actually stop a sequence
+        - Drawing the diagram once and never checking whether barriers are working
+        - Making the top event so broad that the diagram loses meaning
+        - Ignoring shared dependencies such as one power supply behind several barriers
+      relevant_subsectors: [real-estate, lodging, public-assembly, gaming, sports-leagues, entertainment-and-media, retail, outdoor-events]
+      related_requirements:
+        - Supports risk assessment expected by safety and business continuity management systems
+        - Can document barriers that model codes and standards require, such as alarms and sprinklers
+    sources: [applied-insight-editorial]
+    related: ["RELATED_TO safety:defense-in-depth", "RELATED_TO safety:hierarchy-of-controls", "RELATED_TO safety:safety-management-system", "RELATED_TO control:risk-assessment", "RELATED_TO guidance:security-risk-assessment"]
+    last_verified: "2026-12-19"
+
+  - slug: defense-in-depth
+    name: Defense in depth
+    category: Safety management
+    summary: Defense in depth means relying on several independent layers of protection so that if one fails, others still prevent or limit harm.
+    details:
+      plain_language: No single safety measure is perfect. Defense in depth stacks several different protections, so a gap in one layer is covered by the next. It is often pictured as slices of Swiss cheese where the holes rarely line up.
+      what_it_is: A design and management principle, used in fire protection, engineering safety and cybersecurity, in which multiple independent and diverse layers are arranged so that no single failure causes serious harm. In fire and life safety, for example, layers include fire prevention, detection and alarm, automatic suppression, compartmentation, protected egress and emergency response. The "Swiss cheese" model associated with James Reason describes how accidents happen when weaknesses in several layers align.
+      why_it_matters: Commercial facilities depend on equipment, people and procedures that each fail occasionally. Layering diverse protections, and keeping them independent of one another, keeps occupants safe during impairments, maintenance, human error or unusual events.
+      key_elements:
+        - Multiple layers covering prevention, detection, control, mitigation and recovery
+        - Diversity, so layers do not share the same weakness
+        - Independence, so one failure (such as loss of power) does not disable several layers
+        - Monitoring of each layer's condition and compensating measures during impairments
+        - Periodic review of whether layers still align with current operations
+      common_pitfalls:
+        - Counting layers that share a single point of failure as independent
+        - Allowing layers to erode gradually because others are assumed to cover the gap
+        - Adding complexity that makes systems harder to maintain or understand
+        - Neglecting the human and organizational layers such as training and supervision
+      relevant_subsectors: [real-estate, lodging, public-assembly, gaming, sports-leagues, entertainment-and-media, retail, outdoor-events]
+      related_requirements:
+        - Reflected in the layered approach of model fire and life safety codes (fire prevention, detection, suppression, egress)
+        - Comparable layered principle in cybersecurity frameworks such as NIST SP 800-53
+    sources: [nfpa, applied-insight-editorial]
+    related: ["RELATED_TO safety:bow-tie-risk-analysis", "RELATED_TO safety:hierarchy-of-controls", "RELATED_TO guidance:layered-protection-principles", "RELATED_TO regulation:nfpa-101", "RELATED_TO control:network-segmentation"]
+    last_verified: "2026-12-19"
+
+  - slug: fire-prevention-program
+    name: Fire prevention program
+    category: Fire and life safety
+    summary: A fire prevention program controls ignition sources and combustible materials and keeps fire protection features in working order so fires are less likely to start or spread.
+    details:
+      plain_language: Fire prevention is about stopping fires before they begin. That means good housekeeping, safe storage, careful use of heat and electrical equipment, and making sure fire doors, alarms and sprinklers stay ready.
+      what_it_is: An ongoing program that identifies fire hazards, assigns responsibilities, controls fuel and ignition sources, and maintains fire protection systems. OSHA's fire prevention plan standard (29 CFR 1910.39) applies when another OSHA standard requires such a plan, and model fire codes adopted by local jurisdictions set many operational requirements.
+      why_it_matters: Kitchens, retail stockrooms, back-of-house storage, stage areas, electrical rooms and temporary event decorations all concentrate fuel and ignition sources near large numbers of occupants. Prevention reduces both life-safety risk and business interruption.
+      key_elements:
+        - Inventory of major fire hazards and their storage and handling practices
+        - Housekeeping rules that limit accumulation of combustible waste and packaging
+        - Control of ignition sources including electrical equipment, cooking and hot work
+        - Maintenance of fire doors, compartmentation and fire protection systems
+        - Named people responsible for fuel-source and equipment control
+        - Coordination with the fire marshal or fire code official on inspections
+      common_pitfalls:
+        - Storage creeping into exit paths, electrical rooms or under sprinkler deflectors
+        - Propped-open or damaged fire doors
+        - Decorations and temporary displays installed without review
+        - Tenant spaces not covered by the landlord's program
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSHA fire prevention plans (29 CFR 1910.39) where required by an OSHA standard
+        - International Fire Code or NFPA 1 as adopted by the local jurisdiction
+    sources: [osha, nfpa, usfa]
+    related: ["GOVERNED_BY regulation:osha-fire-prevention-plans", "GOVERNED_BY regulation:international-fire-code", "RELATED_TO safety:hot-work-permits", "RELATED_TO safety:fire-protection-inspection-testing", "RELATED_TO system:fire-detection-alarm"]
+    last_verified: "2026-12-19"
+
+  - slug: fire-protection-inspection-testing
+    name: Fire protection inspection, testing and maintenance
+    category: Fire and life safety
+    summary: Fire alarms, sprinklers, fire pumps and related systems only protect people if they are regularly inspected, tested and maintained by qualified people and the results are recorded.
+    details:
+      plain_language: Fire safety equipment can sit unused for years. Regular checks make sure it will actually work on the day of a fire. Inspections look, tests operate the equipment, and maintenance fixes problems.
+      what_it_is: A scheduled program of inspection, testing and maintenance (ITM) for fire protection and life safety systems. Frequencies and methods are set by standards such as NFPA 25 for water-based systems and NFPA 72 for fire alarm systems, as adopted and enforced by the authority having jurisdiction (AHJ).
+      why_it_matters: Undetected impairments such as closed valves, failed detectors or obstructed sprinklers can defeat protection designed into a building. Documented ITM also supports insurance requirements and demonstrates compliance to fire officials.
+      key_elements:
+        - Inventory of every fire protection and life safety system and its components
+        - ITM schedule aligned with the standards adopted locally
+        - Use of qualified contractors or trained staff
+        - Records of results, deficiencies and corrections retained for review
+        - Prompt correction of deficiencies with prioritization by severity
+        - Coordination with impairment management when systems are taken out of service
+      common_pitfalls:
+        - Deficiencies documented in reports but never corrected
+        - Records scattered between multiple vendors and tenants
+        - Assuming monitoring alone means systems are maintained
+        - Tests skipped during busy operating seasons
+      relevant_subsectors: [real-estate, lodging, retail, public-assembly, gaming, sports-leagues, entertainment-and-media]
+      related_requirements:
+        - NFPA 25 for water-based fire protection systems (as adopted)
+        - NFPA 72 for fire alarm and signaling systems (as adopted)
+        - International Fire Code or local fire code maintenance provisions
+    sources: [nfpa, usfa]
+    related: ["GOVERNED_BY regulation:nfpa-25", "GOVERNED_BY regulation:nfpa-72", "RELATED_TO safety:sprinkler-impairment-management", "PROTECTED_BY system:fire-suppression-sprinklers", "RELATED_TO process:preventive-maintenance"]
+    last_verified: "2026-12-19"
+
+  - slug: means-of-egress
+    name: Means of egress
+    category: Fire and life safety
+    summary: A means of egress is the continuous, unobstructed path that lets everyone leave a building and reach a safe place during an emergency.
+    details:
+      plain_language: Egress means "the way out". Every part of a building needs a clear path to safety, with enough exits, wide enough corridors and doors, good lighting and signs, so people can get out quickly.
+      what_it_is: In building and life safety codes, a means of egress consists of three parts - the exit access (the path to an exit), the exit (a protected portion such as a stair or exterior door) and the exit discharge (the route from the exit to a public way). Model codes such as NFPA 101 and the International Building Code define capacity, number, arrangement, lighting and marking of egress components; the locally adopted code governs.
+      why_it_matters: Commercial facilities often hold many people who are unfamiliar with the building. Blocked, locked or poorly marked exits have been a recurring factor in historical fire disasters in assembly occupancies, which is why egress is central to life safety codes.
+      key_elements:
+        - Sufficient number, capacity and separation of exits for the occupant load
+        - Exit routes kept free of storage, displays, furniture and locks that impede use
+        - Emergency lighting and exit signage maintained and tested
+        - Door hardware that allows egress without special knowledge or effort, as the code requires
+        - Accessible means of egress for people with disabilities
+        - Routine walk-through inspections, especially after layout changes or events
+      common_pitfalls:
+        - Temporary event layouts, merchandise or queues reducing egress width
+        - Exits locked or chained for loss-prevention reasons
+        - Reliance on a main entrance that people instinctively use, without planning for it
+        - Changes to layouts made without review by the code official
+      relevant_subsectors: [public-assembly, retail, lodging, entertainment-and-media, gaming, sports-leagues, real-estate, outdoor-events]
+      related_requirements:
+        - NFPA 101 Life Safety Code or the International Building Code and International Fire Code, as adopted
+        - OSHA exit route requirements for workplaces (29 CFR 1910 Subpart E)
+        - 2010 ADA Standards for accessible routes
+    sources: [nfpa, icc-codes, osha]
+    related: ["GOVERNED_BY regulation:nfpa-101", "GOVERNED_BY regulation:international-building-code", "RELATED_TO safety:occupant-load-management", "RELATED_TO safety:accessible-evacuation-planning", "USES system:emergency-lighting-egress"]
+    last_verified: "2026-12-19"
+
+  - slug: occupant-load-management
+    name: Occupant load management
+    category: Fire and life safety
+    summary: Occupant load management keeps the number of people in a space within the limit the egress system and the authority having jurisdiction allow.
+    details:
+      plain_language: Every room or venue has a maximum number of people it can safely hold, based on its size and how many exits it has. Managing occupant load means knowing that number and making sure it is not exceeded.
+      what_it_is: Codes calculate an occupant load from floor area and use, and egress capacity must accommodate it. Assembly spaces are commonly required to post the permitted occupant load. Operationally, management means counting or estimating attendance, controlling admissions, and adjusting when layouts change.
+      why_it_matters: Overcrowding reduces the ability of people to move and evacuate, and it can overwhelm egress, ventilation and staffing plans. Clear capacity governance is a foundation of safe events, retail promotions and nightlife.
+      key_elements:
+        - Posted occupant load for assembly spaces as required by the adopted code
+        - Admissions and ticketing aligned with approved capacity for each layout
+        - Reliable counting method and a named person accountable for capacity decisions
+        - Revised capacity calculations when seating or floor plans change
+        - Clear authority to pause admissions when limits are approached
+      common_pitfalls:
+        - Using a single capacity figure for very different event configurations
+        - Selling tickets or allowing entry beyond what egress supports
+        - Ignoring staff, performers and vendors in headcounts
+        - Not coordinating capacity across connected spaces that share exits
+      relevant_subsectors: [public-assembly, entertainment-and-media, sports-leagues, retail, gaming, lodging, outdoor-events]
+      related_requirements:
+        - Occupant load and posting provisions of NFPA 101 or the International Fire Code, as adopted
+        - Local assembly permits and event approvals
+    sources: [nfpa, icc-codes, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:nfpa-101", "GOVERNED_BY regulation:international-fire-code", "RELATED_TO safety:means-of-egress", "RELATED_TO safety:crowd-management-principles", "RELATED_TO process:occupancy-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: emergency-action-plans
+    name: Emergency action plans
+    category: Fire and life safety
+    summary: An emergency action plan explains how people are warned, how they evacuate or shelter, who does what, and how everyone is accounted for.
+    details:
+      plain_language: An emergency action plan is a written "what we do if" guide. It tells staff how they will hear about an emergency, where to go, who helps others, and how managers check that everyone is safe.
+      what_it_is: OSHA's emergency action plan standard (29 CFR 1910.38) sets minimum elements when another OSHA standard requires a plan, including procedures for reporting emergencies, evacuation, employees who remain to operate critical operations, accounting for employees, rescue or medical duties, and contacts. Many facilities extend the plan to visitors, tenants and multiple hazards such as severe weather.
+      why_it_matters: In commercial facilities staff must guide guests and visitors who do not know the building. A practised plan reduces confusion and delay and coordinates with fire alarm systems, mass notification and responding agencies.
+      key_elements:
+        - Methods for reporting fires and other emergencies
+        - Evacuation and shelter procedures with route assignments
+        - Roles for staff who assist guests and people with disabilities
+        - Accounting procedures after evacuation
+        - An alarm or notification method that all occupants can perceive
+        - Training on adoption, on assignment and when the plan changes
+      common_pitfalls:
+        - Plans written for employees only and silent on visitors
+        - Outdated contact lists and assembly areas
+        - No coordination with neighbouring tenants that share exits
+        - Plans never exercised, so staff do not know their roles
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSHA emergency action plans (29 CFR 1910.38) where required
+        - Emergency planning provisions of the adopted fire code
+    sources: [osha-eap, osha, ready-business]
+    related: ["GOVERNED_BY regulation:osha-emergency-action-plans", "RELATED_TO safety:fire-alarm-response", "RELATED_TO safety:accessible-evacuation-planning", "RELATED_TO safety:safety-training-and-drills", "RELATED_TO process:emergency-planning-process"]
+    last_verified: "2026-12-19"
+
+  - slug: fire-alarm-response
+    name: Fire alarm response procedures
+    category: Fire and life safety
+    summary: Fire alarm response procedures make sure every alarm is treated seriously, occupants are moved to safety, and the fire department is notified and supported.
+    details:
+      plain_language: When the fire alarm sounds, staff need to know exactly what to do - help people leave, call or confirm the fire department is called, and never silence or ignore the alarm without authority.
+      what_it_is: Documented procedures that link the fire alarm system to human response - notification of the fire department or monitoring station, staff duties during evacuation or relocation, communication with occupants, meeting responders and restoration only with fire department approval. Some high-rise and large assembly buildings use staged or partial evacuation approved under the adopted code.
+      why_it_matters: Frequent false or nuisance alarms can teach occupants to ignore alarms. Clear procedures, good system maintenance and investigation of each alarm preserve trust in the alarm and prevent delays when there is a real fire.
+      key_elements:
+        - Immediate notification of the fire department, directly or via a monitoring service
+        - Staff assignments for guiding occupants and checking areas
+        - Rules on who may silence or reset the system and when
+        - Clear, consistent occupant messaging, including through voice systems where present
+        - Investigation and recording of every alarm, including nuisance alarms
+      common_pitfalls:
+        - Staff "investigating" first and delaying evacuation or fire department notification
+        - Resetting alarms before the cause is known
+        - Unaddressed nuisance alarms leading to alarm fatigue
+        - Event production audio not linked to alarm activation where required
+      relevant_subsectors: [lodging, real-estate, public-assembly, retail, entertainment-and-media, gaming, sports-leagues]
+      related_requirements:
+        - NFPA 72 for alarm and emergency communication systems (as adopted)
+        - Emergency planning provisions of NFPA 101 or the International Fire Code
+    sources: [nfpa, usfa]
+    related: ["GOVERNED_BY regulation:nfpa-72", "RELATED_TO safety:emergency-action-plans", "USES system:fire-detection-alarm", "USES system:emergency-communication-systems"]
+    last_verified: "2026-12-19"
+
+  - slug: sprinkler-impairment-management
+    name: Sprinkler and fire protection impairment management
+    category: Fire and life safety
+    summary: Impairment management controls the periods when sprinklers or other fire protection systems are out of service, so that risk is limited and protection is restored quickly.
+    details:
+      plain_language: Sometimes sprinklers or alarms must be shut off for repairs. Impairment management means planning those shutdowns, warning the right people, adding temporary safeguards, and turning protection back on as soon as possible.
+      what_it_is: A formal procedure, described in NFPA 25 for water-based systems, in which an impairment coordinator authorizes planned impairments, notifies the fire department, insurer and occupants as required, applies compensating measures such as a fire watch, and verifies restoration. Emergency impairments follow the same notification and restoration steps.
+      why_it_matters: Many serious fire losses have occurred while protection was impaired. Because sprinklers are a primary layer of defense in depth, uncontrolled impairments remove a critical barrier without anyone noticing.
+      key_elements:
+        - A named impairment coordinator with authority over shutdowns
+        - Tagging of impaired systems and notification of required parties
+        - Compensating measures such as fire watch, hot-work prohibition or reduced operations
+        - Limiting the area and duration of the impairment
+        - Verification and documentation when service is restored
+      common_pitfalls:
+        - Contractors closing valves without notifying the facility
+        - Fire watches not staffed or not documented
+        - Valves left closed after work is complete
+        - Insurer and fire department notification forgotten
+      relevant_subsectors: [real-estate, lodging, retail, public-assembly, gaming, sports-leagues, entertainment-and-media]
+      related_requirements:
+        - Impairment provisions of NFPA 25 (as adopted)
+        - Fire watch requirements of the adopted fire code
+        - Property insurer requirements (contractual)
+    sources: [nfpa]
+    related: ["GOVERNED_BY regulation:nfpa-25", "GOVERNED_BY regulation:nfpa-13", "RELATED_TO safety:fire-protection-inspection-testing", "RELATED_TO safety:hot-work-permits", "PROTECTED_BY system:fire-suppression-sprinklers"]
+    last_verified: "2026-12-19"
+
+  - slug: hot-work-permits
+    name: Hot work permits
+    category: Fire and life safety
+    summary: A hot work permit system controls welding, cutting, torch work and other spark-producing tasks so they do not start fires.
+    details:
+      plain_language: Hot work is any job that makes flames, sparks or high heat, like welding or soldering. A permit is a checklist and sign-off that makes sure the area is safe before, during and after the work.
+      what_it_is: An administrative control in which a permit-authorizing individual reviews the hazard, requires precautions (removing or shielding combustibles, keeping fire protection in service, providing extinguishers) and assigns a fire watch during and after the work. Model fire codes and NFPA 51B address hot work, and OSHA's welding standards (29 CFR 1910 Subpart Q) apply to workplaces.
+      why_it_matters: Renovations, roofing, kitchen hood repairs and tenant fit-outs bring hot work into occupied buildings. Fires from hot work can smoulder unseen in concealed spaces and ignite after workers leave.
+      key_elements:
+        - A permit issued before work begins, specific to location and time
+        - Removal or protection of combustibles within a defined area
+        - Fire protection kept in service, or impairment procedures followed
+        - Fire watch during work and for a defined period afterward
+        - Final inspection and permit close-out
+        - Contractor briefing and verification of competence
+      common_pitfalls:
+        - Permits issued without visiting the work site
+        - Fire watch ending when the work crew leaves
+        - Contractors working outside the permitted area or time
+        - Hot work above suspended ceilings or in concealed spaces without inspection
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, sports-leagues, gaming]
+      related_requirements:
+        - Hot work provisions of the International Fire Code or NFPA codes as adopted
+        - OSHA welding, cutting and brazing standards (29 CFR 1910 Subpart Q)
+    sources: [nfpa, osha]
+    related: ["GOVERNED_BY regulation:international-fire-code", "RELATED_TO safety:contractor-safety-management", "RELATED_TO safety:fire-prevention-program", "RELATED_TO safety:sprinkler-impairment-management", "RELATED_TO process:contractor-management"]
+    last_verified: "2026-12-19"
+
+  - slug: crowd-management-principles
+    name: Crowd management principles
+    category: Event safety
+    summary: Crowd management is the planning and coordination that keeps large gatherings comfortable and safe through capacity governance, clear communication and well-trained staff.
+    details:
+      plain_language: When many people gather, small problems can grow quickly. Good crowd management plans ahead - how many people can fit, how they will arrive and leave, how staff will talk to them, and who makes decisions if conditions change.
+      what_it_is: A set of planning and operating principles for facilitating the safe movement and experience of crowds. It is distinct from crowd control, which refers to responding once behaviour or density has become problematic. Model codes require trained crowd managers for many assembly occupancies, and OSHA has published crowd management guidelines for retailers holding large sales events.
+      why_it_matters: Retail promotions, concerts, sporting events, festivals and conventions bring dense crowds into defined spaces. Planning, communication and coordinated decision-making help prevent dangerous crowding and support orderly evacuation if needed.
+      key_elements:
+        - Capacity governance based on approved occupant loads and space configuration
+        - Arrival, circulation and departure planning, including queues and transport links
+        - Clear, consistent public communication before and during the event
+        - Trained crowd management staff with defined roles and authority
+        - Coordination with public safety agencies and an agreed decision-making structure
+        - Monitoring of conditions and pre-agreed triggers for pausing or adjusting operations
+      common_pitfalls:
+        - Planning only for normal conditions and not for delays, weather or cancellations
+        - Unclear authority to stop an event or pause entry
+        - Communication methods that cannot reach everyone, including people with disabilities
+        - Staff deployed without briefing on the plan
+      relevant_subsectors: [public-assembly, sports-leagues, entertainment-and-media, outdoor-events, retail, gaming]
+      related_requirements:
+        - Crowd manager provisions of NFPA 101 or the International Fire Code, as adopted
+        - OSHA Crowd Management Safety Guidelines for Retailers (guidance)
+        - Local event and assembly permits
+    sources: [osha-crowd-management, nfpa, cisa-crowded-places]
+    related: ["RELATED_TO safety:occupant-load-management", "RELATED_TO safety:event-safety-planning", "GOVERNED_BY regulation:nfpa-101", "RELATED_TO guidance:coordination-with-responders", "RELATED_TO process:event-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: event-safety-planning
+    name: Event safety planning
+    category: Event safety
+    summary: Event safety planning brings together organizers, venues, vendors and public agencies to prepare a documented plan for the hazards of a specific event.
+    details:
+      plain_language: Every event is different - a concert, a fair, a parade. An event safety plan explains the risks for that event, who is in charge of what, how people will be kept safe, and what happens if something goes wrong.
+      what_it_is: A documented, event-specific plan developed through a structured risk assessment. It typically covers site layout and capacity, egress, medical provision, weather, temporary structures, food and fire safety, communications, roles and responsibilities, and coordination with local authorities. Incident Command System principles are often used to organize roles.
+      why_it_matters: Events frequently use temporary sites, temporary staff and short setup periods, and they involve many organizations. A shared written plan helps reduce gaps in responsibility and supports permitting and insurance.
+      key_elements:
+        - Event-specific risk assessment reviewed with stakeholders
+        - Defined command structure, roles and decision authority
+        - Medical, fire safety and weather provisions scaled to the event
+        - Communication plan for staff, attendees and partner agencies
+        - Contingency plans for delay, suspension, cancellation and evacuation
+        - Post-event debrief and documented lessons
+      common_pitfalls:
+        - Reusing a previous plan without reassessing the new site or audience
+        - Responsibilities split between promoter and venue without written agreement
+        - Late changes to site layout not reflected in the plan
+        - Plans not shared with the people expected to carry them out
+      relevant_subsectors: [outdoor-events, public-assembly, sports-leagues, entertainment-and-media]
+      related_requirements:
+        - Local special event permits and fire code operational permits
+        - NIMS and Incident Command System principles (program guidance)
+    sources: [fema-nims, cisa-crowded-places, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:nims", "RELATED_TO safety:crowd-management-principles", "RELATED_TO safety:weather-monitoring-thresholds", "RELATED_TO safety:temporary-structure-safety", "RELATED_TO process:event-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: weather-monitoring-thresholds
+    name: Weather monitoring and action thresholds
+    category: Event safety
+    summary: Weather monitoring with pre-agreed thresholds lets operators make timely decisions, such as pausing an outdoor event, before lightning, high winds or heat put people at risk.
+    details:
+      plain_language: Outdoor venues watch the weather closely and decide in advance what conditions will trigger action, such as moving people indoors when lightning is close. Deciding ahead of time avoids hesitation when the weather turns.
+      what_it_is: A procedure that assigns responsibility for monitoring official forecasts, warnings and on-site conditions, defines thresholds for actions (for example, suspend, shelter, evacuate, resume), and identifies shelter locations and communication methods. National Weather Service products and Weather-Ready Nation resources support these decisions.
+      why_it_matters: Lightning, high wind and extreme heat are significant hazards for outdoor events, stadiums and temporary structures. Clear thresholds and a named decision-maker reduce delay and pressure to continue for commercial reasons.
+      key_elements:
+        - A designated weather monitor using official forecasts and warnings
+        - Written thresholds for lightning, wind, heat and other local hazards
+        - Identified shelter options with realistic capacity and travel time
+        - Pre-scripted messages for attendees and staff
+        - Criteria and authority for resuming operations
+      common_pitfalls:
+        - No single person with authority to stop the event
+        - Shelter areas that cannot hold the expected crowd
+        - Thresholds set without considering time needed to clear the site
+        - Wind limits for temporary structures not known to operations staff
+      relevant_subsectors: [outdoor-events, sports-leagues, public-assembly, entertainment-and-media, lodging]
+      related_requirements:
+        - Manufacturer and engineer limits for temporary structures
+        - Local event permit conditions
+    sources: [nws-weather-ready, noaa]
+    related: ["RELATED_TO safety:event-safety-planning", "RELATED_TO safety:temporary-structure-safety", "RELATED_TO guidance:severe-weather-planning", "RELATED_TO guidance:extreme-heat-preparedness"]
+    last_verified: "2026-12-19"
+
+  - slug: temporary-structure-safety
+    name: Temporary structure safety
+    category: Event safety
+    summary: Temporary stages, tents, grandstands and rigging must be designed, installed, inspected and operated within their engineered limits.
+    details:
+      plain_language: Temporary structures like tents and stages are put up quickly and taken down again. They need proper design, careful assembly, inspections and clear rules about when weather makes them unsafe.
+      what_it_is: Controls covering the engineering, permitting, installation, inspection and operation of temporary structures. Model building and fire codes include provisions for tents and membrane structures and temporary structures, and industry standards address entertainment rigging and stage structures. Local permits and the authority having jurisdiction govern approval.
+      why_it_matters: Temporary structures can be vulnerable to wind, overloading and installation errors, and they often hold large audiences or heavy equipment. Failures can cause serious harm and disrupt events.
+      key_elements:
+        - Engineered design documents and manufacturer instructions
+        - Permits and inspections required by the local jurisdiction
+        - Qualified installers and documented sign-off before use
+        - Operating limits, including wind speeds, communicated to decision-makers
+        - Separation from fire hazards and maintenance of egress around structures
+      common_pitfalls:
+        - Structures installed differently from approved drawings
+        - Additional loads such as banners or equipment added without review
+        - Operating limits unknown to the people making weather decisions
+        - Inspections skipped because of tight setup schedules
+      relevant_subsectors: [outdoor-events, public-assembly, entertainment-and-media, sports-leagues, retail]
+      related_requirements:
+        - Temporary structure and tent provisions of the International Building Code and International Fire Code, as adopted
+        - Local building and event permits
+    sources: [icc-codes, nfpa]
+    related: ["GOVERNED_BY regulation:international-building-code", "GOVERNED_BY regulation:international-fire-code", "RELATED_TO safety:weather-monitoring-thresholds", "RELATED_TO safety:event-safety-planning"]
+    last_verified: "2026-12-19"
+
+  - slug: medical-emergency-preparedness
+    name: Medical emergency preparedness
+    category: Health
+    summary: Medical emergency preparedness ensures that ill or injured guests and staff get timely help, from first responders on site to coordinated handoff with emergency medical services.
+    details:
+      plain_language: In any busy place, someone may collapse, get hurt or become ill. Being prepared means having trained people, equipment and a plan to call for help and guide paramedics to the patient quickly.
+      what_it_is: A plan scaled to the facility and its occupancy that defines how medical emergencies are reported, who responds, what equipment is available, how emergency medical services (EMS) are called and met, and how incidents are documented. Large events often arrange dedicated medical services in coordination with local EMS.
+      why_it_matters: Commercial facilities may host many people, including older adults and people with medical conditions, and events can involve heat, alcohol and physical activity. Fast recognition and response can significantly influence outcomes in emergencies such as cardiac arrest.
+      key_elements:
+        - A clear reporting method and a single point that coordinates response
+        - Trained responders and appropriate first aid and AED equipment
+        - Procedures for calling, meeting and guiding EMS
+        - Medical provision for events scaled through risk assessment
+        - Documentation and follow-up of incidents
+      common_pitfalls:
+        - Delays because staff are unsure who calls 911
+        - EMS crews unable to find the patient in a large venue
+        - Medical provision not scaled for weather or event type
+        - No support for staff after distressing incidents
+      relevant_subsectors: [public-assembly, sports-leagues, outdoor-events, lodging, gaming, retail, entertainment-and-media]
+      related_requirements:
+        - OSHA medical services and first aid standard (29 CFR 1910.151)
+        - State and local event medical requirements where applicable
+    sources: [osha, ready-business]
+    related: ["RELATED_TO safety:aed-and-first-aid", "RELATED_TO safety:event-safety-planning", "RELATED_TO guidance:coordination-with-responders", "GOVERNED_BY regulation:osh-act-general-duty"]
+    last_verified: "2026-12-19"
+
+  - slug: aed-and-first-aid
+    name: AED and first aid program
+    category: Health
+    summary: An AED and first aid program places automated external defibrillators and first aid supplies where they can be reached quickly and trains people to use them.
+    details:
+      plain_language: An AED is a device that can restart a heart in some types of cardiac arrest. With supplies and trained staff nearby, people can start helping right away while waiting for an ambulance.
+      what_it_is: A program covering the placement, maintenance, signage and inspection of AEDs and first aid kits, training in CPR and first aid, coordination with local EMS, and post-use review. Many states have laws on AED programs and Good Samaritan protections; requirements vary by state and facility type.
+      why_it_matters: Sudden cardiac arrest can happen anywhere, including in hotels, malls, arenas and offices. Early CPR and defibrillation are widely recognized as critical links in the chain of survival.
+      key_elements:
+        - AED locations chosen so a device can be reached quickly from occupied areas
+        - Routine checks of batteries, pads and device readiness indicators
+        - CPR, AED and first aid training for selected staff with refresher cycles
+        - Clear signage and inclusion of AED locations in emergency plans
+        - Post-incident device service and debrief
+      common_pitfalls:
+        - Devices locked away or in areas closed during operating hours
+        - Expired pads or batteries
+        - Too few trained staff on night or weekend shifts
+        - Not knowing state-specific program requirements
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, gaming, sports-leagues, entertainment-and-media, outdoor-events]
+      related_requirements:
+        - OSHA medical services and first aid standard (29 CFR 1910.151)
+        - State AED and Good Samaritan laws (vary by state)
+    sources: [osha]
+    related: ["RELATED_TO safety:medical-emergency-preparedness", "RELATED_TO safety:safety-training-and-drills", "RELATED_TO safety:emergency-action-plans"]
+    last_verified: "2026-12-19"
+
+  - slug: workplace-violence-prevention
+    name: Workplace violence prevention program
+    category: Occupational safety
+    summary: A workplace violence prevention program reduces the risk of threats, harassment and violence against employees through policy, assessment, training and support.
+    details:
+      plain_language: Workers in stores, hotels, casinos and venues sometimes face angry or threatening customers. A prevention program sets clear rules, helps staff recognize and report warning signs, and supports people who are affected.
+      what_it_is: A management program built on leadership commitment and employee involvement, worksite analysis, hazard prevention and control, training, and recordkeeping and evaluation - the elements OSHA describes in its workplace violence guidance. There is no general federal OSHA workplace violence standard; the General Duty Clause and some state laws, such as California's workplace violence prevention law for most employers, may apply.
+      why_it_matters: Customer-facing work, cash handling, late-night hours and working alone are recognized risk factors common in retail, lodging and entertainment. A program protects employees and supports a culture where concerns are reported early.
+      key_elements:
+        - Written zero-tolerance policy covering employees, customers, contractors and visitors
+        - Worksite risk analysis with employee input
+        - Reporting channels with protection from retaliation
+        - De-escalation and situational awareness training
+        - Coordination with human resources, management and law enforcement
+        - Support for affected employees and review of incidents
+      common_pitfalls:
+        - Policies that exist but are unknown to front-line staff
+        - Under-reporting because staff believe nothing will change
+        - Focusing only on physical incidents and ignoring threats and harassment
+        - Not evaluating the effect of controls over time
+      relevant_subsectors: [retail, lodging, gaming, public-assembly, entertainment-and-media, sports-leagues, real-estate]
+      related_requirements:
+        - OSH Act General Duty Clause (federal)
+        - State-specific laws, for example California's workplace violence prevention requirements
+    sources: [osha-workplace-violence, osha]
+    related: ["GOVERNED_BY regulation:osh-act-general-duty", "RELATED_TO guidance:insider-risk-governance", "RELATED_TO guidance:security-awareness", "RELATED_TO safety:incident-reporting-and-learning"]
+    last_verified: "2026-12-19"
+
+  - slug: visitor-management
+    name: Visitor management governance
+    category: Public safety
+    summary: Visitor management governance sets the policies for how a facility welcomes, identifies and records guests and contractors in non-public areas, balancing safety, privacy and hospitality.
+    details:
+      plain_language: Some parts of a building are open to everyone and others are for staff or invited guests only. Visitor management is the set of rules for knowing who is in non-public areas, why they are there and who is responsible for them.
+      what_it_is: A governance approach that defines public, semi-public and restricted zones, assigns host responsibilities, establishes registration and record-keeping policies, and addresses privacy for any visitor data collected. This entry covers governance and principles only, not specific screening or access procedures.
+      why_it_matters: Office towers, hotels, venues and casinos receive many contractors, vendors and guests every day. Knowing who is on site supports emergency accounting, contractor safety and accountability while respecting visitors' privacy.
+      key_elements:
+        - Clearly defined zones and the policies that apply to each
+        - Host responsibility for escorting or supporting visitors where needed
+        - Visitor records with defined retention and privacy notices
+        - Inclusion of visitors in emergency accounting and communication
+        - Periodic review of policy with tenants and stakeholders
+      common_pitfalls:
+        - Collecting more personal data than needed, or keeping it too long
+        - Policies applied inconsistently between shifts or tenants
+        - Visitors left out of emergency procedures
+        - Hospitality pressure overriding agreed policy without escalation
+      relevant_subsectors: [real-estate, lodging, gaming, public-assembly, entertainment-and-media, sports-leagues]
+      related_requirements:
+        - State privacy laws governing collection of personal or biometric data
+        - Emergency action plan accounting procedures
+    sources: [cisa-crowded-places, applied-insight-editorial]
+    related: ["RELATED_TO guidance:security-governance", "RELATED_TO guidance:guest-and-customer-privacy", "RELATED_TO safety:contractor-safety-management", "GOVERNED_BY regulation:illinois-bipa"]
+    last_verified: "2026-12-19"
+
+  - slug: contractor-safety-management
+    name: Contractor safety management
+    category: Occupational safety
+    summary: Contractor safety management makes sure outside companies working in a facility are qualified, briefed on site hazards and supervised so their work does not endanger themselves or occupants.
+    details:
+      plain_language: Facilities hire many outside workers - electricians, cleaners, elevator technicians, event crews. The facility and the contractor share responsibility for safety, so both need to agree on the risks and rules before work starts.
+      what_it_is: A lifecycle covering prequalification (safety records, insurance, licensing), contracts that define safety responsibilities, site orientation, permits for high-risk work, supervision and coordination, performance evaluation and close-out. OSHA's multi-employer citation policy illustrates that host and contractor employers can each hold responsibilities at a shared worksite.
+      why_it_matters: High-hazard tasks in commercial buildings - electrical work, roof work, hot work, elevator maintenance and rigging - are often performed by contractors in occupied spaces, sometimes alongside the public.
+      key_elements:
+        - Prequalification of safety performance, licensing and insurance
+        - Written safety responsibilities in contracts and scopes of work
+        - Site orientation covering hazards, emergency procedures and permits
+        - Permit systems for hot work, electrical work, work at height and impairments
+        - Supervision, coordination between trades and periodic audits
+        - Post-job evaluation that informs future selection
+      common_pitfalls:
+        - Selecting contractors on price alone
+        - Subcontractors arriving without orientation
+        - Unclear coordination between tenant and landlord contractors
+        - Not stopping unsafe work for fear of schedule delays
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, sports-leagues, gaming, outdoor-events]
+      related_requirements:
+        - OSH Act General Duty Clause and applicable OSHA standards
+        - Fire code permit requirements for hot work and other operations
+    sources: [osha, applied-insight-editorial]
+    related: ["RELATED_TO safety:hot-work-permits", "RELATED_TO safety:electrical-safety", "RELATED_TO process:contractor-management", "GOVERNED_BY regulation:osh-act-general-duty", "RELATED_TO control:vendor-assurance"]
+    last_verified: "2026-12-19"
+
+  - slug: occupational-safety-program
+    name: Occupational safety and health program
+    category: Occupational safety
+    summary: An occupational safety and health program protects employees from workplace injuries and illnesses through hazard identification, controls, training and recordkeeping.
+    details:
+      plain_language: This program is about keeping workers safe on the job - from lifting heavy boxes and using ladders to handling cleaning chemicals. It finds the risks, fixes them and trains people.
+      what_it_is: A structured program covering applicable OSHA standards (such as hazard communication, walking-working surfaces, personal protective equipment, lockout/tagout and emergency plans), injury and illness recordkeeping, and continuous improvement. Federal OSHA or an approved state plan has jurisdiction depending on the state.
+      why_it_matters: Commercial facility work includes manual handling, ladders, cleaning chemicals, kitchens, warehouses and maintenance tasks. Injuries harm workers, affect morale and create costs and legal exposure.
+      key_elements:
+        - Identification of applicable OSHA standards for each job
+        - Job hazard analyses for key tasks
+        - Hazard communication for cleaning and maintenance chemicals
+        - Training documented by role and language
+        - Injury and illness recordkeeping where required
+        - Employee involvement and anti-retaliation protections
+      common_pitfalls:
+        - Seasonal and temporary workers missing training
+        - Programs written for one site but not adapted to others
+        - Treating recordkeeping as the goal rather than prevention
+        - Overlooking ergonomic hazards in housekeeping and stocking
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSH Act and applicable 29 CFR 1910 general industry standards
+        - OSHA injury and illness recordkeeping (29 CFR 1904)
+    sources: [osha]
+    related: ["GOVERNED_BY regulation:osh-act-general-duty", "GOVERNED_BY regulation:osha-recordkeeping", "RELATED_TO safety:safety-management-system", "RELATED_TO safety:slip-trip-fall-prevention", "EMPLOYS occupation:maintenance-workers"]
+    last_verified: "2026-12-19"
+
+  - slug: slip-trip-fall-prevention
+    name: Slip, trip and fall prevention
+    category: Occupational safety
+    summary: Slip, trip and fall prevention keeps floors, stairs, entrances and walkways in safe condition for both workers and the public.
+    details:
+      plain_language: Wet floors, loose mats, cluttered aisles, poor lighting and broken steps cause many injuries. Prevention means designing safer surfaces, cleaning up quickly and checking walkways often.
+      what_it_is: A program addressing flooring selection, entrance matting, spill response, housekeeping, lighting, stair and handrail condition, weather-related hazards such as ice and snow, and fall protection for work at height. OSHA's walking-working surfaces rule (29 CFR 1910 Subpart D) covers workplace surfaces, ladders and fall protection for general industry.
+      why_it_matters: Slips, trips and falls are a common cause of workplace injuries and of visitor injury claims in retail, hospitality and venues. Many hazards are simple to control once identified.
+      key_elements:
+        - Flooring and matting appropriate to use and weather
+        - Spill response procedures with clear ownership
+        - Routine walkway and stair inspections
+        - Adequate lighting and visible changes in level
+        - Snow and ice management for entrances and parking areas
+        - Fall protection and ladder safety for maintenance work
+      common_pitfalls:
+        - Warning signs left in place as a substitute for cleaning up
+        - Cords and displays creating trip hazards in aisles
+        - Inconsistent inspection during peak hours
+        - Ignoring footwear policies for kitchen and housekeeping staff
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, gaming, sports-leagues, entertainment-and-media, outdoor-events]
+      related_requirements:
+        - OSHA walking-working surfaces (29 CFR 1910 Subpart D)
+        - Accessible route requirements of the 2010 ADA Standards
+    sources: [osha]
+    related: ["GOVERNED_BY regulation:osha-walking-working-surfaces", "RELATED_TO safety:occupational-safety-program", "RELATED_TO safety:hierarchy-of-controls", "RELATED_TO process:janitorial-services"]
+    last_verified: "2026-12-19"
+
+  - slug: food-safety-management
+    name: Food safety management
+    category: Health
+    summary: Food safety management prevents foodborne illness in restaurants, hotels, venues and grocery stores through safe handling, temperature control, hygiene and trained staff.
+    details:
+      plain_language: Food can make people sick if it is stored, cooked or handled badly. Food safety management keeps food at safe temperatures, keeps workers' hands and surfaces clean, and makes sure staff know the rules.
+      what_it_is: A system based on hazard analysis and risk-based controls - such as active managerial control, person-in-charge duties, employee health policies, time and temperature control, cross-contamination prevention, cleaning and sanitizing, and allergen awareness. The FDA Food Code is a model that state, local, tribal and territorial agencies use as the basis for their retail and food service rules.
+      why_it_matters: Commercial facilities serve large volumes of food, often through concessions, banquets and temporary stands. Outbreaks harm guests and can close operations and damage reputations.
+      key_elements:
+        - A knowledgeable person in charge during all hours of operation
+        - Employee health and hygiene policies
+        - Time and temperature control with monitoring records
+        - Prevention of cross-contamination and allergen controls
+        - Cleaning and sanitizing schedules for equipment and surfaces
+        - Training and inspection readiness, including for temporary food stands
+      common_pitfalls:
+        - Temporary event stands without adequate handwashing or refrigeration
+        - Monitoring logs completed without real checks
+        - Staff working while ill
+        - Allergen information not communicated to guests
+      relevant_subsectors: [lodging, retail, public-assembly, sports-leagues, entertainment-and-media, gaming, outdoor-events]
+      related_requirements:
+        - State or local food code based on the FDA Food Code (as adopted)
+        - Local health department permits and inspections
+    sources: [reg-fda-food-code]
+    related: ["GOVERNED_BY regulation:fda-food-code", "RELATED_TO safety:public-health-preparedness", "RELATED_TO process:food-and-beverage-operations", "USES system:commercial-refrigeration"]
+    last_verified: "2026-12-19"
+
+  - slug: aquatic-safety
+    name: Aquatic safety
+    category: Public safety
+    summary: Aquatic safety protects swimmers at hotel pools, water parks and resorts through supervision, water quality, safe design and emergency readiness.
+    details:
+      plain_language: Pools and water attractions are fun but can be dangerous. Safety means good supervision, clean water, safe drains and barriers, clear rules and staff who can respond quickly in an emergency.
+      what_it_is: A program covering lifeguard staffing or posted unsupervised-pool rules as required, water chemistry and disinfection, circulation and entrapment-prevention features, barriers and signage, chemical storage, and emergency response. State and local health codes regulate public pools; the federal Virginia Graeme Baker Pool and Spa Safety Act addresses drain entrapment, and the CDC's Model Aquatic Health Code is a voluntary model.
+      why_it_matters: Drowning, entrapment, recreational water illness and pool chemical injuries are recognized hazards at lodging and amusement facilities serving families and children.
+      key_elements:
+        - Supervision approach consistent with local code and risk assessment
+        - Water quality testing and disinfection records
+        - Compliant drain covers and entrapment prevention
+        - Barriers, gates and signage to prevent unsupervised access
+        - Safe storage and handling of pool chemicals
+        - Emergency equipment and rescue training
+      common_pitfalls:
+        - Gates propped open or alarms disabled
+        - Chemical handling by untrained staff
+        - Testing records not reviewed by a supervisor
+        - Lifeguard attention divided by other duties
+      relevant_subsectors: [lodging, entertainment-and-media, public-assembly]
+      related_requirements:
+        - State and local public pool codes
+        - Virginia Graeme Baker Pool and Spa Safety Act (federal)
+        - CDC Model Aquatic Health Code (voluntary model)
+    sources: [applied-insight-editorial]
+    related: ["RELATED_TO safety:medical-emergency-preparedness", "RELATED_TO safety:aed-and-first-aid", "RELATED_TO archetype:water-park", "RELATED_TO archetype:resort-hotel"]
+    last_verified: "2026-12-19"
+
+  - slug: elevator-escalator-safety
+    name: Elevator and escalator safety
+    category: Public safety
+    summary: Elevator and escalator safety depends on qualified maintenance, required inspections, safe use and clear procedures for entrapments and outages.
+    details:
+      plain_language: Elevators and escalators move huge numbers of people. They need regular professional maintenance and inspections, and staff need to know what to do if someone is stuck or the equipment stops.
+      what_it_is: A program covering maintenance contracts and maintenance control programs, periodic inspections and tests required by the state or local authority, firefighters' emergency operation, entrapment response, and escalator safety features and signage. ASME A17.1/CSA B44 is the model safety code for elevators and escalators adopted in many U.S. jurisdictions.
+      why_it_matters: Vertical transportation is essential to accessible and functional high-rise buildings, malls and venues. Outages affect people with disabilities most, and improper rescue attempts by untrained people can cause injuries.
+      key_elements:
+        - Qualified, licensed maintenance providers where licensing applies
+        - Current inspection certificates as required by the jurisdiction
+        - Entrapment procedures that rely on trained elevator personnel and emergency services
+        - Communication from cars to a staffed location
+        - Planning for accessible alternatives during outages
+      common_pitfalls:
+        - Untrained staff attempting to free trapped passengers
+        - Expired inspection certificates
+        - Escalator safety signage missing or ignored
+        - No plan for extended outages that affect accessible routes
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming, entertainment-and-media]
+      related_requirements:
+        - State or local elevator codes, commonly based on ASME A17.1/CSA B44
+        - Firefighters' emergency operation provisions of the adopted building code
+        - ADA requirements for accessible routes
+    sources: [applied-insight-editorial]
+    related: ["USES system:elevators", "USES system:escalators-moving-walkways", "RELATED_TO safety:accessible-evacuation-planning", "GOVERNED_BY regulation:ada-2010-standards"]
+    last_verified: "2026-12-19"
+
+  - slug: electrical-safety
+    name: Electrical safety program
+    category: Occupational safety
+    summary: An electrical safety program protects workers and occupants from shock, arc flash and electrical fires through safe installation, maintenance and work practices.
+    details:
+      plain_language: Electricity can cause shocks, burns and fires. An electrical safety program makes sure equipment is installed and maintained properly and that only trained people work on it, using safe procedures.
+      what_it_is: A program that includes code-compliant installation (NFPA 70, the National Electrical Code, as adopted), equipment maintenance, de-energizing and lockout/tagout before work, qualified-person rules, arc flash risk assessment and PPE, and control of temporary power at events. OSHA's electrical standards (29 CFR 1910 Subpart S) and lockout/tagout standard apply in workplaces; NFPA 70E is the consensus standard for electrical safety in the workplace.
+      why_it_matters: Commercial buildings contain switchgear, panels, kitchens, signage, stage lighting and EV chargers. Electrical faults are a source of fires and serious injuries, and outages disrupt operations.
+      key_elements:
+        - Installation and modifications that meet the adopted electrical code
+        - Clear access to electrical rooms and panels with no storage
+        - Lockout/tagout and energized-work controls
+        - Qualified-person training and appropriate PPE
+        - Temporary power controls for events and construction
+        - Preventive maintenance and thermography where appropriate
+      common_pitfalls:
+        - Extension cords used as permanent wiring
+        - Electrical rooms used for storage
+        - Energized work performed for convenience
+        - Undocumented changes by tenants or event vendors
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, sports-leagues, gaming, outdoor-events]
+      related_requirements:
+        - NFPA 70 National Electrical Code (as adopted)
+        - OSHA electrical (29 CFR 1910 Subpart S) and lockout/tagout (29 CFR 1910.147) standards
+        - NFPA 70E (consensus standard)
+    sources: [nfpa, osha]
+    related: ["GOVERNED_BY regulation:nfpa-70", "RELATED_TO safety:contractor-safety-management", "RELATED_TO safety:fire-prevention-program", "USES system:electrical-distribution", "EMPLOYS occupation:electricians"]
+    last_verified: "2026-12-19"
+
+  - slug: indoor-air-quality-management
+    name: Indoor air quality management
+    category: Health
+    summary: Indoor air quality management keeps air in commercial buildings healthy and comfortable through ventilation, filtration, source control and monitoring.
+    details:
+      plain_language: The air inside buildings can carry dust, odors, chemicals and germs. Good management brings in enough fresh air, filters it, controls pollution sources and responds to complaints.
+      what_it_is: A program that maintains ventilation consistent with design and code (often based on ASHRAE Standard 62.1), maintains filtration, controls sources such as cleaning chemicals, renovation dust and moisture, monitors indicators such as CO2, temperature and humidity, and investigates occupant concerns. EPA guidance supports building IAQ programs.
+      why_it_matters: Indoor air affects occupant health, comfort and productivity, and moisture problems can lead to mold and building damage. Public concern about airborne infection has increased attention to ventilation and filtration.
+      key_elements:
+        - Ventilation rates verified against design and the adopted mechanical code
+        - Scheduled filter maintenance and HVAC inspection
+        - Source control for chemicals, renovation and moisture
+        - Monitoring with sensors where useful
+        - A process for occupant complaints and investigation
+      common_pitfalls:
+        - Outdoor air dampers closed to save energy without review
+        - Renovation dust spreading to occupied areas
+        - Ignoring water leaks until mold appears
+        - Sensors installed but data never reviewed
+      relevant_subsectors: [real-estate, lodging, retail, public-assembly, gaming, entertainment-and-media, sports-leagues]
+      related_requirements:
+        - ASHRAE Standard 62.1 (voluntary standard, often referenced by mechanical codes)
+        - Locally adopted mechanical code
+    sources: [epa-iaq, ashrae-standards]
+    related: ["GOVERNED_BY regulation:ashrae-62-1", "USES system:ventilation", "USES system:indoor-air-quality-monitoring", "RELATED_TO safety:public-health-preparedness"]
+    last_verified: "2026-12-19"
+
+  - slug: public-health-preparedness
+    name: Public health preparedness
+    category: Health
+    summary: Public health preparedness helps facilities respond to disease outbreaks, contamination and other health emergencies in coordination with public health authorities.
+    details:
+      plain_language: Sometimes health threats like a flu outbreak or contaminated water affect a building. Being prepared means having a plan, staying in touch with health officials and adjusting operations to keep people safe.
+      what_it_is: Planning that covers monitoring public health guidance, cleaning and disinfection, ventilation measures, employee illness policies, communication with guests and staff, cooperation with health department investigations, and continuity of operations when staffing or demand is affected.
+      why_it_matters: Hotels, venues, malls and casinos bring together people from many places. The COVID-19 pandemic showed how health emergencies can transform operations, staffing and revenue across the sector.
+      key_elements:
+        - Designated liaison with state and local public health agencies
+        - Illness and sick-leave policies that discourage working while ill
+        - Cleaning, disinfection and ventilation measures scaled to the threat
+        - Communication templates for staff and guests
+        - Integration with business continuity plans
+      common_pitfalls:
+        - Plans written for a single disease scenario
+        - Inconsistent messaging between corporate and site levels
+        - Not maintaining water systems in partially closed buildings
+        - Losing lessons learned once an emergency ends
+      relevant_subsectors: [lodging, gaming, public-assembly, retail, entertainment-and-media, sports-leagues, real-estate, outdoor-events]
+      related_requirements:
+        - State and local public health orders when issued
+        - Food codes and pool codes as adopted
+    sources: [fema-preparedness, ready-business]
+    related: ["RELATED_TO safety:indoor-air-quality-management", "RELATED_TO safety:food-safety-management", "RELATED_TO guidance:all-hazards-planning", "RELATED_TO guidance:business-continuity-lifecycle"]
+    last_verified: "2026-12-19"
+
+  - slug: accessible-evacuation-planning
+    name: Accessible evacuation planning
+    category: Fire and life safety
+    summary: Accessible evacuation planning ensures that people with disabilities can be warned, can move to safety and are supported during emergencies.
+    details:
+      plain_language: Emergency plans must work for everyone, including people who use wheelchairs, are deaf or blind, or have other disabilities. Planning includes visual and audible alarms, accessible routes, safe waiting areas and trained staff.
+      what_it_is: Planning that integrates accessible means of egress, areas of refuge or other approved features, visual and audible notification, assistance procedures, communication accessible to people with sensory or cognitive disabilities, and coordination with responders. The ADA's Title III and the 2010 ADA Standards apply to public accommodations, and model building and fire codes include accessible egress provisions.
+      why_it_matters: Commercial facilities serve the public, including many people with disabilities who are unfamiliar with the building. Plans that assume everyone can use stairs or hear alarms leave people at risk.
+      key_elements:
+        - Accessible means of egress and areas of refuge where provided
+        - Visual and audible alarm notification
+        - Staff roles for assisting guests who request help
+        - Options for guests to share assistance needs voluntarily
+        - Coordination with the fire department on rescue assistance
+        - Inclusion of people with disabilities in planning and drills
+      common_pitfalls:
+        - Assuming elevators are unavailable without planning alternatives
+        - Areas of refuge used for storage or lacking communication devices
+        - No method for guests in hotel rooms to communicate needs
+        - Training that omits service animals and communication aids
+      relevant_subsectors: [lodging, public-assembly, retail, real-estate, sports-leagues, gaming, entertainment-and-media, outdoor-events]
+      related_requirements:
+        - ADA Title III and the 2010 ADA Standards for Accessible Design
+        - Accessible means of egress provisions of the adopted building and fire codes
+    sources: [ada-gov, us-access-board, nfpa]
+    related: ["GOVERNED_BY regulation:ada-title-iii", "GOVERNED_BY regulation:ada-2010-standards", "RELATED_TO safety:means-of-egress", "RELATED_TO safety:emergency-action-plans", "RELATED_TO process:accessibility-management"]
+    last_verified: "2026-12-19"
+
+  - slug: safety-training-and-drills
+    name: Safety training and drills
+    category: Safety management
+    summary: Safety training and drills build the knowledge and practised skills staff need to act correctly during emergencies and everyday hazards.
+    details:
+      plain_language: People remember what they practise. Training teaches the rules and drills let staff rehearse them, so that in a real emergency they act quickly and calmly.
+      what_it_is: A program that defines training needs by role, delivers initial and refresher training, conducts evacuation and other drills as required by the adopted fire code and organizational policy, evaluates performance and records participation. Drills range from simple walkthroughs to full-scale exercises coordinated with responders.
+      why_it_matters: High staff turnover, seasonal workers and contractors are common in commercial facilities. Without regular training and drills, emergency plans exist only on paper.
+      key_elements:
+        - Role-based training matrix covering all shifts and languages
+        - Drills at the frequency required by the adopted code and policy
+        - Realistic scenarios, including guests and people with disabilities
+        - Evaluation and debrief after every drill
+        - Records of attendance and corrective actions
+      common_pitfalls:
+        - Drills always scheduled at the same quiet time
+        - New and temporary staff missing orientation
+        - No follow-up on problems identified in drills
+        - Training content not updated when plans change
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - Training provisions of OSHA emergency action plan and fire prevention plan standards
+        - Drill requirements of the adopted fire code
+    sources: [osha-eap, fema-preparedness]
+    related: ["RELATED_TO safety:emergency-action-plans", "RELATED_TO guidance:tabletop-exercises", "GOVERNED_BY regulation:osha-emergency-action-plans", "RELATED_TO safety:incident-reporting-and-learning"]
+    last_verified: "2026-12-19"
+
+  - slug: incident-reporting-and-learning
+    name: Incident reporting and learning
+    category: Safety management
+    summary: Incident reporting and learning turns injuries, near misses and emergencies into improvements by encouraging reporting, investigating causes and sharing lessons.
+    details:
+      plain_language: Every accident or close call is a chance to learn. When people feel safe to report problems, the organization can find out why they happened and fix the causes before someone is hurt.
+      what_it_is: A process for capturing incidents and near misses, classifying severity, investigating root and contributing causes, implementing corrective actions and sharing lessons across sites. OSHA recordkeeping rules (29 CFR 1904) set what certain employers must record and report, while learning programs go further by including near misses and visitor incidents.
+      why_it_matters: Near misses are far more frequent than serious incidents and reveal weaknesses early. A just culture that focuses on system causes rather than blame produces more reporting and better prevention.
+      key_elements:
+        - Simple reporting channels available to staff, contractors and tenants
+        - Non-retaliation policy and a just-culture approach
+        - Investigation methods that look beyond individual error
+        - Tracked corrective actions with owners and due dates
+        - Sharing lessons across sites and with relevant partners
+      common_pitfalls:
+        - Investigations that end with "worker carelessness"
+        - Incentives that discourage reporting
+        - Corrective actions closed without verifying effect
+        - Not distinguishing recordable cases from wider learning data
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media, gaming, sports-leagues, outdoor-events]
+      related_requirements:
+        - OSHA injury and illness recordkeeping and reporting (29 CFR 1904)
+        - Anti-retaliation protections under the OSH Act
+    sources: [osha, applied-insight-editorial]
+    related: ["GOVERNED_BY regulation:osha-recordkeeping", "RELATED_TO safety:safety-management-system", "RELATED_TO control:post-incident-review", "RELATED_TO control:improvement-tracking"]
+    last_verified: "2026-12-19"

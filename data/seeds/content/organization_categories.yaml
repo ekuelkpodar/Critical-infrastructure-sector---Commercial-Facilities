@@ -1,0 +1,91 @@
+table: organization_categories
+items:
+  - slug: government-agencies
+    name: Government agencies
+    category: Organization category
+    summary: Federal departments, agencies and offices whose programs, regulations, enforcement or guidance shape how commercial facilities are built, operated, secured and supported.
+    details:
+      description: >-
+        Executive-branch departments, independent agencies and their components. In the Commercial Facilities
+        Sector this includes the Sector Risk Management Agency (CISA, within DHS), emergency-management and fire
+        agencies, enforcement agencies for accessibility, workplace safety, consumer protection and anti-money
+        laundering rules, financial regulators whose policies affect commercial real estate finance, and science
+        agencies that publish frameworks, forecasts and research. Most of their output is public, free to use and
+        in the public domain as U.S. Government work. Agencies that mainly produce statistics are grouped
+        separately as statistical agencies.
+    sources: [cisa-sectors, cisa-cf-ssp]
+    related: ["org:cisa", "org:dhs", "org:fema", "org:osha", "org:nigc"]
+    last_verified: 2026-12-19
+  - slug: standards-bodies
+    name: Standards bodies
+    category: Organization category
+    summary: Organizations that develop consensus codes, standards and rating systems that are adopted into law, written into contracts or used voluntarily by commercial facilities.
+    details:
+      description: >-
+        Codes and standards developers such as the fire and life-safety, model building code, HVAC and energy,
+        product safety, payment security and green building organizations. Their documents become legally
+        binding only when a jurisdiction adopts them (for example a state or city adopting a model building or
+        fire code) or when a contract requires them (for example payment card security requirements imposed by
+        card brands and acquirers). Many publish free read-only access to some documents, while full texts are
+        usually copyrighted and sold; the Atlas therefore summarises rather than reproduces them.
+    sources: [nfpa, icc-codes, ashrae-standards, pci-ssc]
+    related: ["org:nfpa", "org:icc", "org:ashrae", "org:pci-ssc", "org:ul-standards", "org:usgbc"]
+    last_verified: 2026-12-19
+  - slug: trade-associations
+    name: Trade associations
+    category: Organization category
+    summary: Industry associations whose members are companies in a Commercial Facilities subsector; they convene the industry, publish research and represent members' interests.
+    details:
+      description: >-
+        Membership organizations for businesses such as retailers, hotel owners and operators, gaming companies,
+        shopping center and real estate owners, REITs and attractions operators. They publish industry research,
+        operational guidance and voluntary codes of practice, run conferences and training, and advocate on
+        policy. Their statistics and survey results are useful context but are produced for members and the
+        public by the association itself, so the Atlas cites them as association publications rather than as
+        official statistics and does not redistribute member-only content.
+    sources: [nrf, ahla, aga-gaming, icsc, nareit, iaapa, boma]
+    related: ["org:nrf", "org:ahla", "org:aga", "org:icsc", "org:nareit", "org:iaapa", "org:boma"]
+    last_verified: 2026-12-19
+  - slug: professional-associations
+    name: Professional associations
+    category: Organization category
+    summary: Associations whose members are individual practitioners, such as facility managers, venue managers, security professionals and land-use professionals; they offer credentials, education and peer networks.
+    details:
+      description: >-
+        Organizations built around a profession rather than a type of company. They maintain bodies of knowledge,
+        award professional certifications, run education programs and conferences, and publish practice guidance.
+        Examples relevant to the sector include facility management, public assembly venue management, security
+        management and real estate and land-use associations.
+    sources: [ifma, iavm, asis, uli]
+    related: ["org:ifma", "org:iavm", "org:asis-international", "org:uli"]
+    last_verified: 2026-12-19
+  - slug: statistical-agencies
+    name: Statistical agencies
+    category: Organization category
+    summary: Federal agencies whose main mission is producing official statistics, the primary sources for the Atlas's economic, workforce, energy and transportation measures.
+    details:
+      description: >-
+        Principal federal statistical agencies and units such as the Census Bureau, the Bureau of Labor
+        Statistics, the Bureau of Economic Analysis, the Energy Information Administration and the Bureau of
+        Transportation Statistics. They publish data under documented methodologies, classification systems
+        (NAICS for industries, SOC for occupations) and disclosure-avoidance rules. Because their programs are
+        organised by industry or building activity rather than by CISA subsector, their figures approximate the
+        Commercial Facilities Sector and must be interpreted with the scope notes shown alongside each metric.
+    sources: [census-naics, bls-soc, bea-gdp-industry, eia-cbecs, bts]
+    related: ["org:census-bureau", "org:bls", "org:bea", "org:eia", "org:bts"]
+    last_verified: 2026-12-19
+  - slug: sector-partnerships
+    name: Sector partnerships
+    category: Organization category
+    summary: Public-private coordinating bodies through which sector owners and operators and government partners plan and share information on security and resilience.
+    details:
+      description: >-
+        Under the U.S. critical infrastructure partnership model each sector has a private-sector Sector
+        Coordinating Council (SCC) of owners, operators and their associations and a Government Coordinating
+        Council (GCC) of government partners, working with the Sector Risk Management Agency. These bodies help
+        develop sector plans, exchange information and coordinate voluntary initiatives. The specific
+        mechanisms that convene them have changed over time, so current arrangements should be confirmed with
+        CISA.
+    sources: [cisa-cf-ssp, cisa-commercial-facilities]
+    related: ["org:cf-scc", "org:cisa"]
+    last_verified: 2026-12-19

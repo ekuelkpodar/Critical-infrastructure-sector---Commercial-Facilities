@@ -1,0 +1,2634 @@
+table: learning_courses
+items:
+- slug: introduction-to-critical-infrastructure
+  name: Introduction to Critical Infrastructure
+  category: Foundations
+  level: beginner
+  summary: What critical infrastructure is, how the United States organizes it into sixteen sectors, and how government and
+    private owners share responsibility for its security and resilience.
+  details:
+    objectives:
+    - Define critical infrastructure and explain why its disruption matters beyond the owner of a single asset.
+    - Name the sixteen U.S. critical infrastructure sectors and the role of a Sector Risk Management Agency.
+    - Describe the public-private partnership model, including sector coordinating councils.
+    - Distinguish security from resilience and explain the all-hazards approach.
+    prerequisites: []
+    estimated_minutes: '45'
+    further_reading:
+    - cisa-sectors
+    - cisa-commercial-facilities
+    - dhs
+    - fema-preparedness
+    diagram: network
+  modules:
+  - slug: what-is-critical-infrastructure
+    title: What makes infrastructure critical
+    body:
+    - 'U.S. law describes critical infrastructure as systems and assets, physical or virtual, so vital to the United States
+      that their incapacity or destruction would have a debilitating impact on security, national economic security, national
+      public health or safety, or any combination of those matters. The definition comes from the USA PATRIOT Act of 2001
+      and is still the anchor used by federal agencies. The key idea is consequence: infrastructure is critical because of
+      what happens to society when it stops working, not because of its size or cost.'
+    - 'Critical infrastructure includes obvious lifelines such as electricity, water and communications, but it also includes
+      places where large numbers of people gather and economic activity happens: shopping centers, hotels, stadiums, office
+      towers and convention centers. These places matter because they concentrate people, employment, commerce and community
+      life, and because they depend on the lifeline sectors to operate.'
+    - 'Most U.S. critical infrastructure is owned and operated by the private sector, by state and local governments, or by
+      tribal and territorial governments rather than by the federal government. That ownership pattern shapes everything about
+      how infrastructure is protected: the federal role is largely to share information, convene partners, set voluntary frameworks
+      and support preparedness, while owners and operators make most day-to-day decisions.'
+    - 'Thinking about criticality therefore requires looking at systems rather than single buildings. A single hotel closing
+      for a day is a business problem; many hotels in a region losing power during an evacuation is a public safety problem.
+      Learners should get used to asking: who depends on this asset, what does it depend on, and how quickly would the loss
+      be felt?'
+    key_terms:
+    - term: Critical infrastructure
+      definition: Systems and assets whose incapacity or destruction would have a debilitating effect on security, economic
+        security, public health or safety.
+    - term: Consequence
+      definition: The effect on people, the economy and government functions if an asset or system is disrupted; the primary
+        driver of criticality.
+    - term: Owner and operator
+      definition: The organization that owns or runs an asset and carries primary responsibility for managing its risks.
+    see_also:
+    - /overview
+    - /cross-sector
+    - /glossary
+  - slug: sixteen-sectors
+    title: The sixteen sectors and Sector Risk Management Agencies
+    body:
+    - 'Presidential Policy Directive 21 (2013) organized U.S. critical infrastructure into sixteen sectors: Chemical; Commercial
+      Facilities; Communications; Critical Manufacturing; Dams; Defense Industrial Base; Emergency Services; Energy; Financial
+      Services; Food and Agriculture; Government Services and Facilities; Healthcare and Public Health; Information Technology;
+      Nuclear Reactors, Materials, and Waste; Transportation Systems; and Water and Wastewater Systems. National Security
+      Memorandum 22 (2024) replaced PPD-21 and retained the sixteen-sector structure; learners should check CISA for the current
+      policy framework because national policy documents are revised over time.'
+    - Each sector has a designated Sector Risk Management Agency (SRMA), a federal department or agency that coordinates with
+      that sector's owners and operators. The term was introduced by the William M. (Mac) Thornberry National Defense Authorization
+      Act for Fiscal Year 2021, replacing the earlier term Sector-Specific Agency. The Cybersecurity and Infrastructure Security
+      Agency (CISA), part of the Department of Homeland Security, is the SRMA for the Commercial Facilities Sector, as well
+      as for several other sectors.
+    - An SRMA does not run the sector. It helps owners understand risk, shares threat and hazard information, supports planning
+      and exercises, and helps coordinate during incidents. Regulatory authority, where it exists, often sits with other agencies
+      or with state and local governments; for example, building and fire codes are adopted locally, and casino gaming is
+      regulated by state commissions and, for tribal gaming, by tribes and the National Indian Gaming Commission.
+    - Sectors are a planning convenience, not watertight boxes. A casino resort touches Commercial Facilities, Financial Services
+      through its cash handling, and Food and Agriculture through its kitchens. Understanding the sector list is the starting
+      point for understanding how risks and responsibilities overlap.
+    key_terms:
+    - term: Sector Risk Management Agency
+      definition: The federal agency designated to coordinate security and resilience activities with a critical infrastructure
+        sector; CISA for Commercial Facilities.
+    - term: PPD-21
+      definition: Presidential Policy Directive 21 (2013), which established the sixteen critical infrastructure sectors;
+        later replaced by NSM-22.
+    - term: CISA
+      definition: The Cybersecurity and Infrastructure Security Agency within DHS, the national coordinator for critical infrastructure
+        security and resilience.
+    see_also:
+    - /cross-sector
+    - /organizations
+    - /regulations
+  - slug: partnership-and-resilience
+    title: Partnership, security and resilience
+    body:
+    - The National Infrastructure Protection Plan framework relies on voluntary partnership. Each sector has a Sector Coordinating
+      Council (SCC) made up of owners, operators and trade associations, and a Government Coordinating Council (GCC) made
+      up of federal, state, local, tribal and territorial agencies. The Critical Infrastructure Partnership Advisory Council
+      framework allows these groups to meet and share sensitive planning information.
+    - 'Security means reducing the risk of harm from deliberate acts such as theft, vandalism, cyberattack or violence. Resilience
+      is broader: the ability to prepare for and adapt to changing conditions and to withstand and recover rapidly from disruptions,
+      whether they come from people, technology failures or natural hazards. A building can be secure yet fragile if it has
+      no plan for a week-long power outage.'
+    - The all-hazards approach asks organizations to plan for capabilities rather than for one scenario at a time. Evacuating
+      a building, communicating with occupants, restoring critical systems and reopening safely are needed whether the cause
+      is a hurricane, a fire, a cyber incident or a public health emergency. This reduces duplicated planning and prepares
+      teams for surprises.
+    - Risk is commonly described as a function of threat or hazard, vulnerability and consequence. Owners rarely control threats,
+      but they can reduce vulnerability through design, procedures and training, and they can reduce consequence through redundancy,
+      insurance, continuity planning and community relationships. This course's later modules apply this logic to commercial
+      facilities.
+    key_terms:
+    - term: Resilience
+      definition: The ability to prepare for and adapt to changing conditions and to withstand and recover rapidly from disruptions.
+    - term: Sector Coordinating Council
+      definition: A self-organized body of owners, operators and associations that represents a sector in partnership with
+        government.
+    - term: All-hazards approach
+      definition: Planning for capabilities that apply across natural, technological and human-caused events rather than one
+        scenario at a time.
+    see_also:
+    - /resilience
+    - /emergency
+    - /continuity
+  quiz:
+  - q: According to the federal definition, what primarily makes an asset 'critical infrastructure'?
+    options:
+    - Its replacement cost exceeds a federal threshold
+    - It is registered with CISA
+    - It is owned by a federal agency
+    - Its incapacity would have a debilitating impact on security, economic security, or public health and safety
+    answer: 3
+    explain: Criticality is defined by the consequences of disruption, not cost, ownership or registration.
+  - q: Which agency is the Sector Risk Management Agency for the Commercial Facilities Sector?
+    options:
+    - The Department of Commerce
+    - The Federal Emergency Management Agency
+    - The Department of Housing and Urban Development
+    - The Cybersecurity and Infrastructure Security Agency
+    answer: 3
+    explain: CISA, within DHS, serves as SRMA for Commercial Facilities and several other sectors.
+  - q: Why does the federal government rely heavily on voluntary partnership for infrastructure protection?
+    options:
+    - Most critical infrastructure is owned and operated by private companies and non-federal governments
+    - Federal law forbids regulating private buildings
+    - Partnership is cheaper than any regulation
+    - Only the military may regulate infrastructure
+    answer: 0
+    explain: Because owners and operators control most assets, partnership and information sharing are the main federal tools,
+      alongside sector-specific regulation where it exists.
+  - q: A shopping center has strong guard coverage and access controls but no plan for a multi-day power outage. Which statement
+      best describes it?
+    options:
+    - It is resilient but not secure
+    - It is both secure and resilient
+    - It may be relatively secure but lacks resilience
+    - It is neither, because power is a utility responsibility
+    answer: 2
+    explain: Security addresses deliberate harm; resilience addresses the ability to withstand and recover from any disruption,
+      including outages.
+  - q: What is the main advantage of an all-hazards planning approach?
+    options:
+    - It builds capabilities such as evacuation and communication that apply across many types of events
+    - It removes the need for risk assessment
+    - It focuses all resources on the single most likely threat
+    - It is required for every building by federal law
+    answer: 0
+    explain: All-hazards planning builds shared capabilities and reduces duplicated, scenario-by-scenario plans.
+  - q: In the common risk formulation, which factor can a facility owner most directly reduce through design and procedures?
+    options:
+    - Vulnerability
+    - The existence of natural hazards
+    - The intent of potential adversaries
+    - National threat levels
+    answer: 0
+    explain: Owners rarely control threats or hazards, but they can reduce vulnerability, and they can reduce consequences
+      through continuity planning.
+  sources:
+  - cisa-sectors
+  - cisa-commercial-facilities
+  - dhs
+  - fema-preparedness
+  related:
+  - RELATED_TO sector:commercial-facilities
+  - RELATED_TO org:cisa
+  - RELATED_TO course:introduction-to-commercial-facilities
+  - RELATED_TO course:infrastructure-interdependencies
+  last_verified: 2026-12-19
+- slug: introduction-to-commercial-facilities
+  name: Introduction to the Commercial Facilities Sector
+  category: Foundations
+  level: beginner
+  summary: 'An orientation to the Commercial Facilities Sector: what it includes, why open public access shapes its risk profile,
+    how it is organized for partnership, and how it differs from broader statistical definitions of commercial buildings.'
+  details:
+    objectives:
+    - Describe the scope of the Commercial Facilities Sector and its eight subsectors.
+    - Explain why open public access is the defining operating characteristic of the sector.
+    - Distinguish the DHS sector definition from the EIA CBECS definition of commercial buildings.
+    - Identify the main partnership bodies and planning documents for the sector.
+    prerequisites:
+    - introduction-to-critical-infrastructure
+    estimated_minutes: '50'
+    further_reading:
+    - cisa-commercial-facilities
+    - cisa-cf-ssp
+    - eia-cbecs
+    - cisa-crowded-places
+    diagram: layers
+  modules:
+  - slug: sector-scope
+    title: What the sector includes
+    body:
+    - CISA describes the Commercial Facilities Sector as a diverse range of sites that draw large crowds of people for shopping,
+      business, entertainment or lodging. Facilities in the sector operate on the principle of open public access, meaning
+      the general public can move freely without the deterrent of highly visible security barriers. That openness is central
+      to their economic purpose and is also what makes their protection distinctive.
+    - 'The sector is organized into eight subsectors: Entertainment and Media, Gaming, Lodging, Outdoor Events, Public Assembly,
+      Real Estate, Retail, and Sports Leagues. Together they span movie theaters and studios, casinos and card rooms, hotels
+      and resorts, festivals and parades, convention centers and museums, office buildings and apartment communities, malls
+      and stores, and professional sports leagues and their venues.'
+    - Most facilities are privately owned and operated, but many are owned by local governments or public authorities, such
+      as convention centers and many stadiums, and then operated by private management companies or nonprofits. Ownership,
+      operation, tenancy and event production are often split among different organizations, which means responsibility for
+      any one risk may be shared across several parties.
+    - The sector is highly interdependent with others. Its facilities rely on Energy, Water and Wastewater, Communications,
+      Information Technology and Transportation Systems to function, and they host activities that belong to other sectors,
+      such as restaurants, banks, clinics and government offices located in mixed-use buildings.
+    key_terms:
+    - term: Open public access
+      definition: The operating principle that members of the public can enter and move through a facility freely, without
+        highly visible security barriers.
+    - term: Subsector
+      definition: A grouping within a sector used for partnership and planning; Commercial Facilities has eight.
+    - term: Mixed-use
+      definition: A property combining several functions, such as retail, office, lodging and residential, on one site.
+    see_also:
+    - /overview
+    - /subsectors/retail
+    - /ecosystem
+  - slug: open-access-and-risk
+    title: Open access and the sector risk profile
+    body:
+    - 'Because people expect to walk into a store, hotel lobby or arena concourse without friction, commercial facilities
+      cannot rely on the heavy perimeter controls used at a power plant or military base. Protection depends more on layered,
+      often unobtrusive measures: trained staff, good design, clear procedures, communication with occupants, and partnership
+      with local responders.'
+    - Crowds create their own safety considerations independent of any threat. High occupant loads require adequate means
+      of egress, crowd management, medical readiness and weather monitoring. Many of the most consequential lessons in this
+      sector come from fires, structural failures, crowd crushes and severe weather rather than from deliberate attacks.
+    - 'Commercial facilities also run large digital estates: point-of-sale and payment systems, reservation and ticketing
+      platforms, guest Wi-Fi, building automation and video systems. These systems handle payment card and personal data and
+      increasingly control physical building functions, so cybersecurity governance and privacy are part of the sector''s
+      core risk picture.'
+    - CISA's work on soft targets and crowded places reflects this profile. Its public resources emphasize awareness, planning,
+      exercises and coordination for places that are, by design, easily accessible. This atlas presents that material at the
+      level of principles and governance and does not describe the arrangements of any real site.
+    key_terms:
+    - term: Soft target
+      definition: A location that is easily accessible to large numbers of people and has limited security protection by design.
+    - term: Occupant load
+      definition: The number of people a space is designed or permitted to hold, used to size exits and plan crowd management.
+    - term: Layered protection
+      definition: Combining multiple independent measures so that no single failure leaves people or assets unprotected.
+    see_also:
+    - /physical-security
+    - /public-safety
+    - /cyber
+  - slug: statistical-scope
+    title: Sector definitions versus statistical definitions
+    body:
+    - Different organizations count 'commercial' activity in different ways, and comparing their numbers without care leads
+      to errors. The DHS Commercial Facilities Sector is a partnership and planning construct defined by function and public
+      access. It is not a statistical universe, and no federal survey counts 'Commercial Facilities Sector buildings' directly.
+    - The U.S. Energy Information Administration's Commercial Buildings Energy Consumption Survey (CBECS) counts commercial
+      buildings, defined broadly as buildings where at least half of the floorspace is used for something other than residential,
+      industrial or agricultural purposes. That population includes schools, hospitals, warehouses, police stations and houses
+      of worship, many of which belong to other critical infrastructure sectors. CBECS is therefore broader than the DHS sector
+      in some respects, while it excludes residential buildings such as apartment communities that the Real Estate subsector
+      includes.
+    - Economic statistics use other units again. The Census Bureau's County Business Patterns counts establishments (single
+      physical locations where business is conducted), Statistics of U.S. Businesses reports firms (all establishments under
+      common ownership), and the Bureau of Labor Statistics reports employment by industry using NAICS codes. A hotel company
+      is one firm, may operate many establishments, and each establishment may occupy all or part of one or more buildings.
+    - This atlas labels every figure with its source and statistical unit. When you compare a building count from CBECS with
+      an establishment count from County Business Patterns, you are comparing different things, and the difference is not
+      an error to be reconciled.
+    key_terms:
+    - term: CBECS
+      definition: EIA's Commercial Buildings Energy Consumption Survey, a national sample survey of commercial buildings and
+        their energy use.
+    - term: Establishment
+      definition: A single physical location where business is conducted, the unit counted by County Business Patterns.
+    - term: Firm
+      definition: A business organization consisting of one or more establishments under common ownership or control, the
+        unit used by SUSB.
+    see_also:
+    - /data
+    - /economy
+    - /building-types
+  quiz:
+  - q: What operating principle most distinguishes Commercial Facilities from sectors such as Nuclear or Dams?
+    options:
+    - Federal ownership of most sites
+    - Mandatory federal security regulation
+    - Open public access without highly visible security barriers
+    - Location in remote areas
+    answer: 2
+    explain: The sector's facilities are designed for the public to move freely, which shapes how they are protected.
+  - q: A researcher divides CBECS's total number of commercial buildings by the number of retail establishments from County
+      Business Patterns. What is wrong with this?
+    options:
+    - Nothing; both count the same thing
+    - The two sources count different statistical units, buildings versus establishments
+    - CBECS only counts federal buildings
+    - County Business Patterns only counts firms with over 500 employees
+    answer: 1
+    explain: CBECS counts buildings; CBP counts establishments. Mixing units produces meaningless ratios.
+  - q: Why is the CBECS commercial building population broader than the Commercial Facilities Sector in some respects?
+    options:
+    - CBECS includes schools, hospitals and warehouses that belong to other sectors
+    - CBECS includes every factory in the United States
+    - CBECS includes all single-family homes
+    - CBECS counts buildings outside the United States
+    answer: 0
+    explain: CBECS defines commercial buildings by excluding residential, industrial and agricultural uses, so it includes
+      education, health care and other building types outside this sector.
+  - q: A city owns a convention center, a private firm manages it, and outside promoters stage events there. What does this
+      illustrate?
+    options:
+    - Such arrangements are prohibited
+    - The federal government becomes responsible for the venue
+    - Responsibility for risks is often shared among owners, operators and event producers
+    - Only the owner carries any safety obligations
+    answer: 2
+    explain: Split ownership and operation is common in the sector, so roles and responsibilities must be explicitly defined.
+  - q: Which statement about risk in the Commercial Facilities Sector is most accurate?
+    options:
+    - Deliberate attacks are the only meaningful risk
+    - Crowds create no risks when no threat is present
+    - Cybersecurity is irrelevant because buildings are physical
+    - Fires, crowd dynamics, severe weather, technology outages and cyber incidents all shape the sector's risk picture
+    answer: 3
+    explain: An all-hazards view is essential; many consequential lessons come from non-malicious events.
+  sources:
+  - cisa-commercial-facilities
+  - cisa-cf-ssp
+  - eia-cbecs
+  - census-cbp
+  related:
+  - RELATED_TO sector:commercial-facilities
+  - RELATED_TO org:cisa
+  - RELATED_TO course:eight-commercial-facilities-subsectors
+  - RELATED_TO course:introduction-to-critical-infrastructure
+  last_verified: 2026-12-19
+- slug: eight-commercial-facilities-subsectors
+  name: The Eight Commercial Facilities Subsectors
+  category: Foundations
+  level: beginner
+  summary: A guided tour of the sector's eight subsectors, what kinds of facilities and organizations each contains, how each
+    earns revenue, and how the subsectors overlap in real properties.
+  details:
+    objectives:
+    - Name and describe each of the eight Commercial Facilities subsectors.
+    - Identify the main revenue models and operating patterns of each subsector.
+    - Map subsectors to representative NAICS industries with appropriate caveats.
+    - Recognize facilities that belong to more than one subsector.
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '60'
+    further_reading:
+    - cisa-commercial-facilities
+    - census-naics
+    - ahla
+    - icsc
+    diagram: matrix
+  modules:
+  - slug: hospitality-gaming-and-real-estate
+    title: Lodging, Gaming, Real Estate and Retail
+    body:
+    - 'The Lodging subsector includes hotels, motels, resorts, extended-stay properties, inns and similar accommodations.
+      Lodging revenue comes primarily from renting rooms by the night, supplemented by food and beverage, meetings and events,
+      parking and other fees. Ownership and operation are often separate: a property owner may hold a franchise agreement
+      with a brand and a management agreement with a third-party operator.'
+    - The Gaming subsector includes commercial casinos regulated by state gaming commissions, tribal gaming operations conducted
+      under the Indian Gaming Regulatory Act, card rooms, racinos and pari-mutuel facilities. Gaming venues are cash-intensive,
+      run around the clock in many cases, and operate under detailed regulatory controls covering games, surveillance, cash
+      handling and anti-money-laundering obligations.
+    - The Real Estate subsector covers office buildings, mixed-use developments, apartment communities, self-storage, parking
+      structures and other income-producing property, along with the companies that own, lease and manage them. Revenue is
+      primarily rent under leases, and value is closely tied to net operating income and capital market conditions.
+    - The Retail subsector spans shopping centers, malls, department stores, supermarkets, convenience stores and specialty
+      retailers. Retailers earn gross margin on merchandise, while shopping center owners earn rent and recover shared costs
+      from tenants. Retail increasingly blends physical stores with online ordering, pickup and delivery.
+    key_terms:
+    - term: Franchise agreement
+      definition: A contract allowing an owner to operate under a brand's name and systems in exchange for fees and compliance
+        with brand standards.
+    - term: Tribal gaming
+      definition: Gaming conducted by federally recognized tribes on Indian lands under the Indian Gaming Regulatory Act.
+    - term: Gross margin
+      definition: Net sales minus the cost of goods sold, the core earnings measure for a retailer.
+    see_also:
+    - /subsectors/lodging
+    - /subsectors/gaming
+    - /subsectors/real-estate
+    - /subsectors/retail
+  - slug: events-assembly-sports-media
+    title: Public Assembly, Sports Leagues, Outdoor Events and Entertainment and Media
+    body:
+    - 'The Public Assembly subsector includes convention centers, arenas, auditoriums, museums, performing arts centers, zoos,
+      aquariums and community centers: indoor or enclosed venues where people gather for events, exhibits and performances.
+      Many are publicly owned and operated by authorities, nonprofits or private venue management firms, and they rely on
+      event booking, ticketing, rentals, concessions and public funding.'
+    - The Sports Leagues subsector covers professional sports leagues and their teams and the stadiums, arenas and ballparks
+      associated with them. League economics center on media rights, ticket sales, sponsorship, merchandise and concessions.
+      Venues can host tens of thousands of spectators, which creates intensive crowd, transportation and event-day operations.
+    - The Outdoor Events subsector includes festivals, parades, fairs, road races, holiday markets and other events held in
+      open or temporary spaces. These events frequently use temporary structures, temporary power and multiple contractors,
+      and they are especially exposed to weather. Because a site may exist only for days, planning and permitting cycles matter
+      as much as the physical site.
+    - The Entertainment and Media subsector includes motion picture and television production, broadcasting facilities, recording
+      studios, movie theaters, theme parks and other entertainment venues. It combines production workplaces that are not
+      open to the public with consumer-facing venues that are, and it depends heavily on digital content systems and intellectual
+      property.
+    key_terms:
+    - term: Media rights
+      definition: Contractual rights to broadcast or stream events or content, a major revenue source for leagues and teams.
+    - term: Venue management firm
+      definition: A company contracted to operate a venue on behalf of its owner, often a public authority.
+    - term: Temporary structure
+      definition: A tent, stage, grandstand or similar structure erected for a limited period, typically subject to permits
+        and inspection.
+    see_also:
+    - /subsectors/public-assembly
+    - /subsectors/sports-leagues
+    - /subsectors/outdoor-events
+    - /subsectors/entertainment-and-media
+  - slug: overlaps-and-classification
+    title: Overlaps and industry classification
+    body:
+    - Real properties often belong to several subsectors at once. A casino resort combines Gaming, Lodging, Retail, Public
+      Assembly and Entertainment functions; a mixed-use development combines Real Estate and Retail; a racino combines Gaming
+      with horse racing. This atlas records a primary subsector for each facility archetype and lists secondary subsectors
+      where they apply.
+    - The North American Industry Classification System (NAICS) classifies establishments by their primary activity, so it
+      does not map one-to-one onto subsectors. For example, NAICS 721110 covers hotels (except casino hotels) and motels,
+      721120 covers casino hotels, 713210 covers casinos (except casino hotels), 711211 covers sports teams and clubs, and
+      531120 covers lessors of nonresidential buildings. Publicly owned venues may appear in government statistics instead
+      of private-industry tables.
+    - Because NAICS codes describe activities and the sector describes facilities and functions, crosswalks between them are
+      approximations. An office tower is a building; the lessor that owns it, the property manager that runs it and the tenants
+      that occupy it may each fall under different NAICS codes. Always ask what the code is classifying before using it as
+      a proxy for the sector.
+    - Understanding overlaps helps with planning. A disruption to a resort affects guests, gaming patrons, employees, convention
+      attendees and retail tenants simultaneously, and each group may have a different responsible organization. Mapping which
+      subsectors and organizations meet in one property is a useful first step in any continuity or emergency plan.
+    key_terms:
+    - term: NAICS
+      definition: The North American Industry Classification System used by federal statistical agencies to classify establishments
+        by primary business activity.
+    - term: Crosswalk
+      definition: A table mapping categories in one classification system to approximately equivalent categories in another.
+    - term: Primary activity
+      definition: The activity generating the most value at an establishment, which determines its NAICS code.
+    see_also:
+    - /industries
+    - /compare
+    - /facilities
+  quiz:
+  - q: A property contains a hotel tower, a casino floor, a shopping arcade and a ballroom. How should it be classified across
+      subsectors?
+    options:
+    - Only as Gaming, because one subsector must be chosen
+    - Only as Lodging, because it has hotel rooms
+    - With a primary subsector plus secondary subsectors such as Lodging, Retail and Public Assembly
+    - It falls outside the sector because it is mixed-use
+    answer: 2
+    explain: Facilities commonly span several subsectors; recording a primary plus secondary subsectors captures this.
+  - q: Which revenue source is generally most central to professional sports league economics?
+    options:
+    - Media rights, alongside tickets, sponsorship and merchandise
+    - Room rentals
+    - Base rent from tenants
+    - Gaming win
+    answer: 0
+    explain: Media rights are a major revenue pillar for leagues, combined with ticketing, sponsorship, merchandise and concessions.
+  - q: Why does NAICS not map one-to-one onto the Commercial Facilities subsectors?
+    options:
+    - NAICS classifies establishments by primary activity, while subsectors group facilities by function and public access
+    - NAICS only covers manufacturing
+    - NAICS was discontinued in 2017
+    - Subsectors are defined by NAICS codes by law
+    answer: 0
+    explain: NAICS describes business activities; the sector describes places and functions, so crosswalks are approximate.
+  - q: What characteristic most distinguishes Outdoor Events from Public Assembly?
+    options:
+    - Outdoor Events never sell tickets
+    - Outdoor Events cannot involve crowds
+    - Public Assembly venues are always privately owned
+    - Outdoor Events often use temporary sites and structures and are highly weather-exposed
+    answer: 3
+    explain: Temporary sites, temporary structures and weather exposure are defining features of outdoor events.
+  - q: Which statement about the Entertainment and Media subsector is accurate?
+    options:
+    - It includes both non-public production workplaces and consumer-facing venues
+    - It includes only movie theaters
+    - It has no dependence on digital systems
+    - It is regulated by the National Indian Gaming Commission
+    answer: 0
+    explain: The subsector combines studios and broadcast facilities with theaters and parks, and relies heavily on digital
+      content systems.
+  sources:
+  - cisa-commercial-facilities
+  - census-naics
+  - ahla
+  - icsc
+  related:
+  - RELATED_TO subsector:lodging
+  - RELATED_TO subsector:gaming
+  - RELATED_TO subsector:retail
+  - RELATED_TO course:introduction-to-commercial-facilities
+  last_verified: 2026-12-19
+- slug: commercial-facilities-economics
+  name: Commercial Facilities Economics and Statistics
+  category: Foundations
+  level: intermediate
+  summary: How to measure the economic footprint of commercial facilities using federal statistics, what each data source
+    counts, and how to interpret employment, output and concentration measures responsibly.
+  details:
+    objectives:
+    - Distinguish buildings, establishments, firms and enterprises as statistical units.
+    - Describe what County Business Patterns, SUSB, QCEW, the Economic Census and BEA GDP by Industry measure.
+    - Calculate and interpret a location quotient.
+    - Recognize disclosure suppression, coverage gaps and other limits of public data.
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '60'
+    further_reading:
+    - census-cbp
+    - census-susb
+    - bls-qcew
+    - bea-gdp-industry
+    - census-ecn
+    diagram: flow
+  modules:
+  - slug: statistical-units
+    title: Statistical units and the main data sources
+    body:
+    - Federal statistics describe the economy using different units. A building is a physical structure, the unit used by
+      EIA's CBECS. An establishment is a single physical location where business is conducted, the unit used by County Business
+      Patterns (CBP) and the Bureau of Labor Statistics' Quarterly Census of Employment and Wages (QCEW). A firm is all establishments
+      under common ownership or control, the unit used by Statistics of U.S. Businesses (SUSB).
+    - County Business Patterns, published annually by the Census Bureau, reports the number of establishments, employment
+      during the pay period including March 12, and annual payroll by NAICS industry for the nation, states, counties and
+      metropolitan areas. It covers most private employer establishments but excludes self-employed individuals without employees,
+      most government employees and certain industries such as crop and animal production.
+    - QCEW is built from unemployment insurance records and reports employment and wages by industry and geography quarterly,
+      covering the large majority of U.S. jobs, including government. The Economic Census, conducted every five years for
+      years ending in 2 and 7, provides deeper detail such as revenue by industry. BEA's GDP by Industry reports value added,
+      the industry's contribution to gross domestic product.
+    - Each source has a different purpose, timing and coverage. CBP is good for counting establishments in a county; QCEW
+      is timelier for employment; SUSB shows the size distribution of firms; BEA shows contribution to GDP. A careful analyst
+      chooses the source that matches the question and states its unit and vintage.
+    key_terms:
+    - term: County Business Patterns
+      definition: Annual Census Bureau series reporting establishments, employment and payroll by industry and geography.
+    - term: QCEW
+      definition: BLS Quarterly Census of Employment and Wages, based on unemployment insurance records.
+    - term: Value added
+      definition: An industry's gross output minus its intermediate inputs; its contribution to GDP.
+    see_also:
+    - /economy
+    - /data
+    - /industries
+  - slug: concentration-and-comparison
+    title: Concentration, comparison and location quotients
+    body:
+    - A location quotient (LQ) compares the share of an industry in a local economy with that industry's share nationally.
+      For employment, LQ equals the local industry's share of local employment divided by the national industry's share of
+      national employment. An LQ of 1.0 means the area matches the national pattern; above 1.0 means the industry is more
+      concentrated locally than nationally.
+    - 'Location quotients help explain regional specialization, such as a high concentration of casino employment in a gaming
+      destination or of accommodation employment in a resort area. They do not measure size: a small county with a single
+      large hotel can have a very high accommodation LQ while having few jobs in absolute terms.'
+    - When comparing places or years, normalize appropriately. Payroll per employee, establishments per capita and employment
+      shares are more comparable than raw totals. Adjust dollar figures for inflation when comparing across years, and make
+      sure NAICS definitions did not change between vintages; NAICS 2022, for example, substantially reorganized retail trade
+      codes.
+    - Firm size distributions from SUSB show how an industry is structured. Accommodation and retail include both very large
+      multi-establishment firms and many single-location small businesses. Interpreting averages without looking at the distribution
+      can hide that structure.
+    key_terms:
+    - term: Location quotient
+      definition: A ratio comparing an industry's local share of employment or output with its national share.
+    - term: Normalization
+      definition: Expressing figures relative to a base such as population or total employment so that places of different
+        sizes can be compared.
+    - term: Vintage
+      definition: The edition or reference year of a dataset, which determines its definitions and coverage.
+    see_also:
+    - /economy
+    - /markets
+    - /calculators
+  - slug: data-limits
+    title: Reading public data responsibly
+    body:
+    - Federal statistical agencies protect respondent confidentiality. When a cell in a table would reveal information about
+      an individual business, values are suppressed or reported as ranges or noise-infused values. Suppression is common for
+      small counties and narrow industries, so blank cells usually mean 'withheld', not 'zero'.
+    - Sample surveys such as CBECS produce estimates with sampling error, published with relative standard errors. Treat small
+      differences between estimates with caution, and avoid presenting estimates with more precision than the source supports.
+      Administrative data such as QCEW have different issues, including revisions and classification changes.
+    - Public statistics lag the present. CBP and SUSB typically describe conditions a year or two earlier, and the Economic
+      Census describes a single reference year. Fast-moving changes, such as shifts in office occupancy or e-commerce, may
+      require timelier sources like Census monthly retail trade reports or Federal Reserve data available through FRED.
+    - Finally, the sector itself is not a statistical category. Any aggregate labelled 'Commercial Facilities' is constructed
+      by choosing NAICS codes, and that choice is an analytical judgment. This atlas documents its crosswalk choices so readers
+      can reproduce or challenge them.
+    key_terms:
+    - term: Disclosure suppression
+      definition: Withholding table values that could reveal information about an individual respondent.
+    - term: Relative standard error
+      definition: A survey estimate's standard error divided by the estimate, indicating its reliability.
+    - term: Data lag
+      definition: The time between the reference period of a statistic and its publication.
+    see_also:
+    - /data
+    - /research
+    - /reports
+  quiz:
+  - q: A hotel company operates 40 hotels in 12 states. In County Business Patterns and SUSB respectively, how would it typically
+      appear?
+    options:
+    - As 1 establishment and 40 firms
+    - As 40 buildings and 1 establishment
+    - As up to 40 establishments and as 1 firm
+    - It would not appear in either source
+    answer: 2
+    explain: CBP counts each physical location as an establishment; SUSB aggregates them under one firm.
+  - q: County X has 4 percent of its employment in accommodation; nationally the share is 2 percent. What is the location
+      quotient and what does it mean?
+    options:
+    - 0.5; accommodation is under-represented
+    - 2.0; accommodation is twice as concentrated locally as nationally
+    - 2.0; County X has twice as many hotel jobs as the nation
+    - 6.0; the shares should be added
+    answer: 1
+    explain: LQ = 4% / 2% = 2.0, a measure of relative concentration, not absolute size.
+  - q: A county's table cell for casino employment is blank. What is the most appropriate interpretation?
+    options:
+    - The value is likely suppressed to protect confidentiality
+    - There are definitely no casino jobs
+    - The data are an error and should be set to zero
+    - Casinos are excluded from all federal statistics
+    answer: 0
+    explain: Blank or flagged cells usually indicate disclosure suppression, not zero.
+  - q: Which source best answers 'What is the accommodation industry's contribution to GDP?'
+    options:
+    - EIA CBECS
+    - SUSB firm size tables
+    - County Business Patterns establishment counts
+    - BEA GDP by Industry
+    answer: 3
+    explain: BEA reports value added by industry, which is the contribution to GDP.
+  - q: Why must an analyst check NAICS vintages when comparing retail data across years?
+    options:
+    - NAICS 2022 reorganized retail trade codes, so categories may not match across vintages
+    - NAICS codes never change
+    - Retail is not classified by NAICS
+    - Older vintages exclude all large retailers
+    answer: 0
+    explain: NAICS 2022 substantially restructured the retail sector, so series may break across vintages.
+  - q: Why is any 'Commercial Facilities Sector employment' total an analytical construct?
+    options:
+    - Because the sector is defined by function and public access, and totals require choosing NAICS codes
+    - Because BLS publishes a sector total that is confidential
+    - Because employment cannot be measured
+    - Because the sector has no employees
+    answer: 0
+    explain: No federal statistic directly measures the sector; totals depend on a documented NAICS crosswalk.
+  sources:
+  - census-cbp
+  - census-susb
+  - bls-qcew
+  - bea-gdp-industry
+  related:
+  - RELATED_TO course:introduction-to-commercial-facilities
+  - RELATED_TO course:commercial-real-estate
+  - RELATED_TO org:census-bureau
+  - RELATED_TO org:bls
+  last_verified: 2026-12-19
+- slug: building-science-fundamentals
+  name: Building Science Fundamentals
+  category: Foundations
+  level: beginner
+  summary: 'How commercial buildings work as physical systems: heat, air and moisture movement through the envelope, the major
+    building systems, and how energy use is measured and compared.'
+  details:
+    objectives:
+    - Explain conduction, convection and radiation and their role in building heat flow.
+    - 'Describe the functions of the building envelope: controlling heat, air, moisture and light.'
+    - Identify the major building systems in a commercial facility and how they interact.
+    - Calculate energy use intensity and distinguish site energy from source energy.
+    prerequisites: []
+    estimated_minutes: '55'
+    further_reading:
+    - doe-bto
+    - eia-cbecs
+    - ashrae-standards
+    - epa-energy-star-pm
+    diagram: layers
+  modules:
+  - slug: heat-air-moisture
+    title: Heat, air and moisture
+    body:
+    - Heat moves through buildings in three ways. Conduction is heat flow through solid materials, such as through a wall
+      or window frame; convection is heat carried by moving air or fluids; and radiation is heat transferred by electromagnetic
+      waves, such as sunlight through glass. Insulation slows conduction, air sealing controls convective losses, and glazing
+      coatings and shading manage solar radiation.
+    - Air moves through buildings because of pressure differences created by wind, the stack effect and mechanical systems.
+      The stack effect occurs when warm indoor air rises and escapes near the top of a tall building, drawing outdoor air
+      in near the bottom. In high-rise towers and atriums this affects comfort, energy use, door operation and smoke movement
+      during fires.
+    - Moisture is a leading cause of building damage. Water enters as rain, rises from the ground, and travels as water vapor
+      carried by air leaks or diffusion. When warm, moist air reaches a cold surface below its dew point, condensation forms,
+      which can lead to mold, corrosion and decay. Good design manages bulk water first, then air leakage, then vapor.
+    - Commercial buildings also generate large internal heat loads from people, lighting, computers, kitchen equipment and
+      refrigeration. As a result, many large commercial buildings need cooling for much of the year even in cool climates,
+      which is a key difference from houses.
+    key_terms:
+    - term: Stack effect
+      definition: Air movement driven by temperature-induced pressure differences, strongest in tall buildings.
+    - term: Dew point
+      definition: The temperature at which air becomes saturated and water vapor condenses.
+    - term: Internal load
+      definition: Heat generated inside a building by occupants, lighting and equipment.
+    see_also:
+    - /building-systems/building-envelope
+    - /building-systems/hvac
+    - /energy
+  - slug: building-systems-overview
+    title: The major building systems
+    body:
+    - A commercial building is a set of interacting systems. The structure carries loads; the envelope separates inside from
+      outside; mechanical systems heat, cool and ventilate; electrical systems distribute power and lighting; plumbing supplies
+      water and removes waste; vertical transportation moves people and goods; and life-safety systems detect fire, alert
+      occupants, suppress fires and keep exits usable.
+    - Heating, ventilation and air conditioning (HVAC) systems in large buildings commonly use central plants with chillers,
+      boilers or heat pumps, air-handling units that condition and distribute air, and terminal units that control conditions
+      in each zone. Ventilation brings in outdoor air to dilute indoor contaminants, guided by standards such as ASHRAE 62.1.
+    - 'Building automation systems connect sensors, controllers and actuators so that equipment runs on schedules and responds
+      to conditions. These systems save energy and labor, but they also create digital dependencies: if the controls network
+      fails or is compromised, physical functions such as air handling and lighting can be affected.'
+    - Systems interact in ways that matter for operations and safety. Smoke control relies on fans and dampers that are also
+      part of the HVAC system; backup generators must be sized for life-safety loads; and elevators recall to designated floors
+      when fire alarms activate. Understanding these interactions is the foundation of facility management.
+    key_terms:
+    - term: HVAC
+      definition: Heating, ventilation and air conditioning systems that control temperature, humidity and air quality.
+    - term: Air-handling unit
+      definition: Equipment that filters, heats or cools, and distributes air through ductwork.
+    - term: Building automation system
+      definition: A network of controllers and sensors that monitors and controls building equipment.
+    see_also:
+    - /building-systems
+    - /building-systems/building-management-system
+    - /fire-life-safety
+  - slug: measuring-energy
+    title: Measuring and comparing energy use
+    body:
+    - 'Energy use intensity (EUI) is annual energy use divided by gross floor area, commonly reported in thousand British
+      thermal units per square foot per year in the United States. EUI allows buildings of different sizes to be compared,
+      but only within similar building types and climates: a supermarket with refrigeration will naturally have a higher EUI
+      than a warehouse.'
+    - Site energy is the energy consumed at the building as shown on utility bills. Source energy includes the energy lost
+      in generating and delivering that energy, such as power plant and transmission losses. ENERGY STAR Portfolio Manager
+      uses source energy for its comparisons so that buildings using different fuel mixes can be evaluated more fairly.
+    - ENERGY STAR scores for eligible property types compare a building's energy performance with similar buildings nationwide
+      on a 1 to 100 scale, using statistical models derived largely from CBECS data. A score of 50 represents median performance,
+      and buildings scoring 75 or higher may be eligible for ENERGY STAR certification.
+    - Many cities and some states require large buildings to benchmark energy use annually, and some have adopted building
+      performance standards that set limits on energy use or emissions. Accurate metering, consistent floor area measurement
+      and good data management are prerequisites for meaningful benchmarking.
+    key_terms:
+    - term: Energy use intensity
+      definition: Annual energy use divided by gross floor area; a size-normalized measure of building energy performance.
+    - term: Source energy
+      definition: Total primary energy needed to deliver energy to a building, including generation and delivery losses.
+    - term: Benchmarking
+      definition: Measuring and comparing a building's energy performance against itself over time or against peers.
+    see_also:
+    - /energy
+    - /environment
+    - /building-types
+  quiz:
+  - q: Warm air escapes from upper floors of a tall office tower in winter while cold air enters at the lobby doors. What
+      explains this?
+    options:
+    - Solar radiation
+    - The stack effect
+    - Conduction through the roof
+    - Refrigerant leakage
+    answer: 1
+    explain: Temperature-driven pressure differences cause the stack effect, strongest in tall buildings.
+  - q: Two office buildings use the same total energy, but Building A has twice the floor area of Building B. Which statement
+      is correct?
+    options:
+    - Building A has half the EUI of Building B
+    - They have the same EUI
+    - Building A has twice the EUI of Building B
+    - EUI cannot be compared for offices
+    answer: 0
+    explain: EUI = energy / floor area, so doubling floor area with the same energy halves EUI.
+  - q: Why does ENERGY STAR Portfolio Manager use source energy for comparisons?
+    options:
+    - Source energy is always lower than site energy
+    - Site energy cannot be measured
+    - Utility bills report source energy directly
+    - It accounts for generation and delivery losses so that buildings with different fuel mixes are compared more fairly
+    answer: 3
+    explain: Source energy normalizes for losses upstream of the meter, which differ by fuel.
+  - q: Why do many large commercial buildings need cooling even during cool seasons?
+    options:
+    - Large internal heat loads from people, lighting and equipment
+    - Building codes forbid heating
+    - Insulation is never used in commercial buildings
+    - Ventilation air is always hot
+    answer: 0
+    explain: Internal loads in deep floor plates often exceed envelope losses, driving cooling demand.
+  - q: What is the generally recommended priority order for managing moisture in buildings?
+    options:
+    - Vapor first, then air leakage, then bulk water
+    - Air leakage only
+    - Bulk water first, then air leakage, then vapor
+    - Condensation can be ignored in commercial buildings
+    answer: 2
+    explain: Bulk water carries the most moisture; air leakage carries far more vapor than diffusion.
+  - q: Why does a building automation system create a new kind of dependency?
+    options:
+    - It eliminates the need for HVAC equipment
+    - Physical functions such as air handling may be affected if the controls network fails or is compromised
+    - It requires manual operation of all equipment
+    - It is not connected to any equipment
+    answer: 1
+    explain: Connecting physical equipment to a controls network makes building operations dependent on that network's reliability
+      and security.
+  sources:
+  - doe-bto
+  - eia-cbecs
+  - epa-energy-star-pm
+  - ashrae-standards
+  related:
+  - RELATED_TO course:commercial-building-energy
+  - RELATED_TO course:building-automation-systems
+  - RELATED_TO course:introduction-to-facility-management
+  - RELATED_TO process:energy-management-process
+  last_verified: 2026-12-19
+- slug: commercial-property-management
+  name: Commercial Property Management
+  category: Foundations
+  level: intermediate
+  summary: 'How income-producing commercial properties are operated on behalf of owners: leasing and tenant relations, operating
+    budgets and expense recovery, building operations and reporting.'
+  details:
+    objectives:
+    - Describe the role of a property manager relative to owners, asset managers and facility managers.
+    - Compare gross, modified gross and triple net lease structures and explain CAM reconciliation.
+    - Build a simple operating budget and calculate net operating income.
+    - Explain how tenant service, maintenance and capital planning protect asset value.
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '55'
+    further_reading:
+    - boma
+    - icsc
+    - ifma
+    - nareit
+    diagram: lifecycle
+  modules:
+  - slug: roles-and-structure
+    title: Owners, asset managers and property managers
+    body:
+    - Commercial property is typically owned by investors such as REITs, pension funds, private equity funds, insurance companies,
+      family offices or individuals. The owner sets investment objectives. An asset manager acts on the owner's behalf to
+      make strategic decisions about leasing, capital investment, financing and eventual sale. A property manager runs the
+      property day to day under a management agreement.
+    - Property management responsibilities usually include leasing support, tenant relations, rent collection, vendor contracting,
+      maintenance oversight, budgeting, financial reporting and compliance with lease and regulatory obligations. Property
+      managers are agents of the owner, so their decisions are constrained by the management agreement and by approved budgets.
+    - Facility management overlaps with property management but has a different focus. Facility managers typically serve the
+      occupant organization and its workplace needs, while property managers serve the owner's investment. In a single-tenant
+      corporate headquarters these roles may be combined; in a multi-tenant office tower they are usually distinct.
+    - Property managers are often licensed real estate professionals, depending on state law and the activities performed.
+      Professional organizations such as BOMA International and IREM offer education and credentials, but completion of a
+      course is not equivalent to licensure or professional certification.
+    key_terms:
+    - term: Asset manager
+      definition: The party responsible for strategic investment decisions about a property on behalf of the owner.
+    - term: Management agreement
+      definition: A contract defining the property manager's authority, duties, fees and reporting obligations.
+    - term: Fiduciary duty
+      definition: An agent's obligation to act in the principal's interest with loyalty and care.
+    see_also:
+    - /real-estate
+    - /facility-management
+    - /organizations
+  - slug: leases-and-cam
+    title: Leases and expense recovery
+    body:
+    - Commercial leases allocate operating costs between landlord and tenant in different ways. In a gross or full-service
+      lease, the tenant pays one rent and the landlord pays operating expenses, often with an expense stop or base year above
+      which increases are passed through. In a modified gross lease, some expenses are passed through. In a triple net (NNN)
+      lease, the tenant pays base rent plus its share of property taxes, insurance and maintenance.
+    - Common area maintenance (CAM) charges cover the cost of operating shared areas such as lobbies, parking lots, landscaping,
+      security and common utilities. Tenants usually pay estimated CAM monthly, and after year end the landlord performs a
+      CAM reconciliation, comparing actual costs with estimates and billing or crediting each tenant its pro rata share.
+    - Lease terms define what is recoverable, how pro rata shares are calculated, whether there are caps on controllable expenses,
+      whether management fees and capital expenditures can be included, and what audit rights tenants have. Errors in reconciliation
+      are a common source of disputes, so clear lease abstraction and documentation are essential.
+    - 'Leases also contain operational obligations: hours of operation, use restrictions, maintenance responsibilities, insurance
+      requirements, alterations approval and casualty and condemnation clauses. Lease administration systems track critical
+      dates such as expirations, renewal options and rent escalations.'
+    key_terms:
+    - term: Triple net lease
+      definition: A lease where the tenant pays base rent plus its share of taxes, insurance and maintenance.
+    - term: CAM reconciliation
+      definition: The annual true-up of estimated common area charges against actual costs.
+    - term: Pro rata share
+      definition: A tenant's proportional share of costs, typically its leased area divided by the property's leasable area.
+    see_also:
+    - /real-estate
+    - /markets
+    - /calculators
+  - slug: budgets-operations-value
+    title: Budgets, operations and asset value
+    body:
+    - The property operating budget forecasts revenue (base rent, expense recoveries, parking and other income, less vacancy
+      and credit loss) and operating expenses (utilities, repairs and maintenance, janitorial, security, insurance, property
+      taxes and management fees). Net operating income (NOI) equals effective gross income minus operating expenses, and excludes
+      debt service, depreciation, income taxes and, under most conventions, capital expenditures.
+    - Because property value is commonly estimated by dividing NOI by a capitalization rate, operational decisions directly
+      affect value. If a property trades at a 7 percent cap rate, each additional dollar of sustainable annual NOI adds roughly
+      fourteen dollars of value. This is why owners pay close attention to expense control and tenant retention.
+    - Preventive maintenance and capital planning protect value over time. A capital plan forecasts major replacements such
+      as roofs, chillers, elevators and parking surfaces, so that reserves can be set aside and replacements scheduled before
+      failures disrupt tenants. Deferred maintenance shifts costs into the future and often increases them.
+    - Tenant experience matters because retaining an existing tenant is usually less costly than replacing one, given downtime,
+      leasing commissions and tenant improvement costs. Responsive service requests, clear communication during outages and
+      well-run emergency procedures all contribute to retention.
+    key_terms:
+    - term: Net operating income
+      definition: Effective gross income minus operating expenses, before debt service, depreciation and income taxes.
+    - term: Capital plan
+      definition: A multi-year forecast of major repairs and replacements and the reserves needed to fund them.
+    - term: Deferred maintenance
+      definition: Maintenance or replacement postponed beyond its optimal time, creating a backlog of risk and cost.
+    see_also:
+    - /lifecycle
+    - /facility-management
+    - /calculators
+  quiz:
+  - q: A property has effective gross income of $2,000,000, operating expenses of $800,000 and annual debt service of $700,000.
+      What is its NOI?
+    options:
+    - $500,000
+    - $2,700,000
+    - $1,300,000
+    - $1,200,000
+    answer: 3
+    explain: NOI = $2,000,000 - $800,000 = $1,200,000. Debt service is excluded from NOI.
+  - q: Under a triple net lease, who typically pays the property's real estate taxes?
+    options:
+    - The landlord, with no recovery
+    - The property manager personally
+    - The tenant, through its share of taxes, insurance and maintenance
+    - The lender
+    answer: 2
+    explain: NNN leases pass taxes, insurance and maintenance through to tenants.
+  - q: A shopping center collected $300,000 in estimated CAM from tenants but actual CAM costs were $330,000. What happens
+      at reconciliation, assuming the lease allows full recovery?
+    options:
+    - Tenants are billed their pro rata shares of the $30,000 shortfall
+    - The landlord refunds $30,000
+    - Nothing; estimates are final
+    - The property manager pays the difference
+    answer: 0
+    explain: Reconciliation trues up estimates to actuals according to the lease terms.
+  - q: At a 6 percent cap rate, roughly how much value does a sustainable $60,000 increase in annual NOI create?
+    options:
+    - $3,600
+    - $60,000
+    - $360,000
+    - $1,000,000
+    answer: 3
+    explain: Value = NOI / cap rate, so $60,000 / 0.06 = $1,000,000.
+  - q: How does a property manager's focus typically differ from a facility manager's?
+    options:
+    - Property managers serve the owner's investment; facility managers typically serve the occupant organization's workplace
+      needs
+    - They are always the same role
+    - Facility managers only handle leasing
+    - Property managers never deal with maintenance
+    answer: 0
+    explain: The roles overlap, but their principals and objectives differ.
+  - q: Why does deferred maintenance usually increase long-term costs?
+    options:
+    - It is tax deductible
+    - Postponed work often leads to larger failures, emergency repairs and tenant disruption
+    - It reduces insurance premiums
+    - Equipment improves with age
+    answer: 1
+    explain: Postponing maintenance shifts and often amplifies costs and risk.
+  sources:
+  - boma
+  - icsc
+  - nareit
+  - ifma
+  related:
+  - RELATED_TO subsector:real-estate
+  - RELATED_TO process:cam-reconciliation
+  - RELATED_TO process:lease-administration
+  - RELATED_TO course:commercial-real-estate
+  last_verified: 2026-12-19
+- slug: infrastructure-interdependencies
+  name: Infrastructure Interdependencies
+  category: Foundations
+  level: intermediate
+  summary: How commercial facilities depend on energy, water, communications, transportation and other sectors, how failures
+    cascade between systems, and how planners map and reduce dependency risk.
+  details:
+    objectives:
+    - Distinguish dependency from interdependency and describe physical, cyber, geographic and logical interdependencies.
+    - Explain cascading, escalating and common-cause failures with commercial facility examples.
+    - Identify the lifeline functions on which commercial facilities rely.
+    - Apply simple dependency mapping to a facility and identify mitigation options.
+    prerequisites:
+    - introduction-to-critical-infrastructure
+    estimated_minutes: '60'
+    further_reading:
+    - cisa-sectors
+    - cisa-cf-ssp
+    - fema-preparedness
+    - ready-business
+    diagram: network
+  modules:
+  - slug: types-of-interdependency
+    title: Dependency and interdependency
+    body:
+    - 'A dependency is a one-way relationship: a hotel depends on the electric grid, but the grid does not depend on the hotel.
+      An interdependency is a two-way relationship in which each system''s state influences the other. Interdependencies often
+      emerge at larger scales, for example when a region''s economy, workforce and transportation network all depend on one
+      another.'
+    - A widely cited framework by Rinaldi, Peerenboom and Kelly (2001) describes four types of interdependency. Physical interdependency
+      involves material flows such as electricity or water. Cyber interdependency involves information flows. Geographic interdependency
+      arises when systems are co-located and can be affected by the same local event. Logical interdependency covers other
+      links such as financial markets, policy or human behavior.
+    - Commercial facilities show all four. A shopping center needs power and water (physical), payment networks and cloud
+      services (cyber), shares a flood zone with nearby substations and roads (geographic), and depends on consumer confidence
+      and employee availability (logical).
+    - 'Federal planning commonly highlights four lifeline functions: energy, water, communications and transportation. Nearly
+      every other critical function, including commercial operations, depends on these. Disruptions to lifelines often affect
+      many facilities simultaneously, which complicates mutual support.'
+    key_terms:
+    - term: Interdependency
+      definition: A bidirectional relationship in which the state of each system influences the other.
+    - term: Geographic interdependency
+      definition: Linkage arising because systems are physically close and exposed to the same local events.
+    - term: Lifeline functions
+      definition: Energy, water, communications and transportation, on which most other critical functions depend.
+    see_also:
+    - /cross-sector
+    - /network-dynamics
+    - /graph
+  - slug: cascading-failures
+    title: How failures cascade
+    body:
+    - A cascading failure occurs when a disruption in one system causes a disruption in a second. A regional power outage
+      can stop elevators, refrigeration, point-of-sale systems and water pressure pumps in high-rise buildings; when backup
+      power runs out, those failures propagate further to tenants and guests.
+    - An escalating failure occurs when a disruption in one system makes an independent disruption in another worse or slows
+      its recovery. For example, a communications outage can delay restoration crews working on a separate power failure.
+      A common-cause failure occurs when a single event, such as a hurricane, directly affects many systems at once.
+    - Hidden dependencies are a major source of surprise. A building may have a generator but rely on a fuel supplier that
+      cannot deliver during a regional emergency, or on cloud-hosted access control that fails when internet service is lost.
+      Payment processing may depend on a single telecommunications provider whose lines share a conduit with others.
+    - Time matters in dependency analysis. Some functions can tolerate short interruptions, such as a few minutes of power
+      loss with uninterruptible power supplies, while others degrade quickly, such as frozen food storage or the habitability
+      of a hotel in extreme heat. Recording the maximum tolerable outage for each dependency helps prioritize mitigation.
+    key_terms:
+    - term: Cascading failure
+      definition: A disruption in one system that causes disruption in another.
+    - term: Common-cause failure
+      definition: A single event that directly disrupts multiple systems at the same time.
+    - term: Maximum tolerable outage
+      definition: The longest a function can be unavailable before impacts become unacceptable.
+    see_also:
+    - /scenarios
+    - /simulation
+    - /continuity
+  - slug: mapping-and-mitigation
+    title: Mapping dependencies and reducing risk
+    body:
+    - 'Dependency mapping starts by listing a facility''s critical functions, then the resources each requires: electricity,
+      fuel, water, sewer, telecommunications, internet, payment networks, suppliers, staff and transportation access. For
+      each, note the provider, any redundancy, how long backup lasts and who is responsible for restoration.'
+    - Network representations, in which facilities and services are nodes and dependencies are links, make it easier to see
+      single points of failure and highly connected hubs. This atlas uses a knowledge graph and simple network simulations
+      to illustrate how removing a node propagates through connected systems; these are educational models, not predictions
+      for real sites.
+    - Mitigation options include redundancy (second utility feeds, diverse telecommunications paths), on-site storage (fuel,
+      water), manual fallback procedures (offline payment, paper check-in), contracts and priority agreements with suppliers,
+      and coordination with utilities and local emergency managers. Each option has costs, and choices should follow from
+      the business impact analysis.
+    - Because many facilities share the same lifelines, community-level coordination matters. Business emergency operations
+      centers, mutual aid among nearby properties and participation in local preparedness planning can reduce the impact of
+      regional events in ways no single property can achieve.
+    key_terms:
+    - term: Single point of failure
+      definition: A component whose failure alone stops a function, with no backup or alternative.
+    - term: Redundancy
+      definition: Duplicate or alternative resources that allow a function to continue when one fails.
+    - term: Dependency map
+      definition: A structured record of the resources each critical function needs, their providers and their backups.
+    see_also:
+    - /graph
+    - /resilience
+    - /supply-chain
+  quiz:
+  - q: A resort and a nearby electrical substation are both in the same coastal flood zone. Which type of interdependency
+      does this illustrate?
+    options:
+    - Logical
+    - Financial
+    - Cyber
+    - Geographic
+    answer: 3
+    explain: Co-location that exposes systems to the same local event is geographic interdependency.
+  - q: A hurricane simultaneously damages roads, power lines and a hotel roof. What type of failure pattern is this?
+    options:
+    - Escalating failure
+    - Cascading failure
+    - Common-cause failure
+    - Logical interdependency
+    answer: 2
+    explain: A single event directly affecting many systems at once is a common-cause failure.
+  - q: A building's generator works, but its fuel contract cannot be fulfilled during a regional emergency. What does this
+      reveal?
+    options:
+    - A hidden dependency in the backup arrangement
+    - That generators are unnecessary
+    - A cyber interdependency
+    - That the grid is not a dependency
+    answer: 0
+    explain: Backup systems have dependencies of their own, such as fuel delivery, that must be mapped.
+  - q: Why is recording the maximum tolerable outage for each dependency useful?
+    options:
+    - It is required by NAICS
+    - It removes the need for backup power
+    - It identifies which systems can be ignored entirely
+    - It helps prioritize mitigation based on how quickly impacts become unacceptable
+    answer: 3
+    explain: Tolerances vary widely by function; knowing them directs resources to the most time-sensitive dependencies.
+  - q: A telecommunications outage slows crews restoring a separate power failure. Which pattern is this?
+    options:
+    - Escalating failure
+    - Common-cause failure
+    - Geographic dependency
+    - No interdependency
+    answer: 0
+    explain: When one disruption worsens or delays recovery from another independent disruption, the failure is escalating.
+  sources:
+  - cisa-sectors
+  - cisa-cf-ssp
+  - fema-preparedness
+  - ready-business
+  related:
+  - RELATED_TO sector:energy
+  - RELATED_TO sector:water-and-wastewater
+  - RELATED_TO course:network-science-and-infrastructure-resilience
+  - RELATED_TO process:business-continuity-planning
+  last_verified: 2026-12-19
+- slug: introduction-to-facility-management
+  name: Introduction to Facility Management
+  category: Foundations
+  level: beginner
+  summary: 'The discipline of keeping buildings safe, functional and efficient for the people who use them: scope of facility
+    management, maintenance strategies, service delivery models and the systems that support them.'
+  details:
+    objectives:
+    - Define facility management and describe its scope across hard and soft services.
+    - Compare reactive, preventive, predictive and condition-based maintenance strategies.
+    - Describe in-house, outsourced and integrated facility management delivery models.
+    - Explain the role of CMMS, CAFM and IWMS tools and key performance indicators.
+    prerequisites: []
+    estimated_minutes: '50'
+    further_reading:
+    - ifma
+    - iso-41001
+    - boma
+    - doe-better-buildings
+    diagram: lifecycle
+  modules:
+  - slug: scope-of-fm
+    title: What facility management covers
+    body:
+    - ISO 41001 describes facility management as an organizational function that integrates people, place and process within
+      the built environment with the purpose of improving the quality of life of people and the productivity of the core business.
+      In practice, facility managers keep buildings safe, comfortable, compliant and cost-effective so that the organization's
+      main activity, whether selling goods, hosting guests or staging events, can proceed.
+    - Facility services are often grouped into hard services, which relate to the building fabric and systems, such as HVAC,
+      electrical, plumbing, fire protection and elevators, and soft services, which support occupants, such as cleaning, security
+      staffing, reception, waste management, grounds and catering. Many organizations also include space planning, moves,
+      workplace strategy, sustainability and emergency preparedness.
+    - Facility management spans the building lifecycle. Buildings typically cost far more to operate and maintain over their
+      lifetimes than to construct, so decisions made by facility teams about maintenance, energy and renewal have large long-term
+      effects. Facility managers increasingly participate in design and commissioning so that buildings are easier to operate.
+    - The profession is supported by organizations such as IFMA, which offers education and credentials. As with any course,
+      completing educational modules in this atlas is not a professional certification.
+    key_terms:
+    - term: Hard services
+      definition: Facility services related to building structure and systems, such as HVAC, electrical and fire protection
+        maintenance.
+    - term: Soft services
+      definition: Facility services that support occupants, such as cleaning, security staffing, reception and waste management.
+    - term: ISO 41001
+      definition: An international standard specifying requirements for a facility management system.
+    see_also:
+    - /facility-management
+    - /lifecycle
+    - /building-systems
+  - slug: maintenance-strategies
+    title: Maintenance strategies
+    body:
+    - Reactive or run-to-failure maintenance repairs equipment only after it breaks. It can be appropriate for inexpensive,
+      non-critical items, but for critical systems it leads to unplanned downtime, emergency costs and safety risks. Preventive
+      maintenance performs scheduled tasks, such as filter changes, lubrication and inspections, at fixed intervals based
+      on time or usage.
+    - Predictive and condition-based maintenance use measurements, such as vibration, temperature, oil analysis or electrical
+      signatures, to estimate equipment condition and perform work when indicators show it is needed. This can reduce unnecessary
+      work and catch failures early, but requires sensors, data quality and skilled interpretation.
+    - Reliability-centered maintenance is a structured method for choosing the right strategy for each asset based on its
+      function, failure modes and the consequences of failure. A sprinkler system, whose inspection and testing are governed
+      by standards such as NFPA 25, warrants a very different approach from a decorative fountain.
+    - Regardless of strategy, good maintenance requires an accurate asset inventory, documented procedures, trained technicians,
+      spare parts planning and a record of work performed. Life-safety systems have code-required inspection, testing and
+      maintenance that must be documented for authorities having jurisdiction.
+    key_terms:
+    - term: Preventive maintenance
+      definition: Scheduled maintenance performed at fixed intervals to reduce the likelihood of failure.
+    - term: Predictive maintenance
+      definition: Maintenance timed using condition data and analysis to anticipate failure.
+    - term: Reliability-centered maintenance
+      definition: A method for selecting maintenance strategies based on asset function, failure modes and consequences.
+    see_also:
+    - /facility-management
+    - /building-systems/fire-suppression-sprinklers
+    - /technology/cmms
+  - slug: delivery-models-and-tools
+    title: Delivery models, tools and performance
+    body:
+    - Organizations deliver facility services in-house, through outsourcing individual services to specialist contractors,
+      or through integrated facility management (IFM) contracts in which one provider manages most services under a single
+      agreement. Each model trades control, cost, flexibility and expertise differently, and every model requires the owner
+      to retain enough knowledge to oversee providers.
+    - Software supports facility work. A computerized maintenance management system (CMMS) manages assets, work orders and
+      preventive maintenance schedules. Computer-aided facility management (CAFM) adds space and occupancy data. Integrated
+      workplace management systems (IWMS) combine maintenance, space, real estate, projects and sustainability. These systems
+      increasingly integrate with building automation and sensors.
+    - Key performance indicators commonly tracked include work order response and completion times, the ratio of planned to
+      reactive maintenance, maintenance backlog, energy use intensity, occupant satisfaction and cost per square foot. KPIs
+      should be chosen to drive desired behavior; a narrow focus on cost alone can increase deferred maintenance.
+    - Facility teams are also first responders to building emergencies such as water leaks, power failures and alarm activations.
+      Clear escalation procedures, contact lists, system documentation and drills connect daily facility management to business
+      continuity and emergency planning.
+    key_terms:
+    - term: CMMS
+      definition: Computerized maintenance management system for managing assets, work orders and maintenance schedules.
+    - term: Integrated facility management
+      definition: A delivery model where one provider manages most facility services under a single contract.
+    - term: Maintenance backlog
+      definition: The volume of identified maintenance work not yet completed.
+    see_also:
+    - /technology/cmms
+    - /technology/iwms
+    - /continuity
+  quiz:
+  - q: Which of the following is a soft service?
+    options:
+    - Chiller overhaul
+    - Fire alarm testing
+    - Janitorial cleaning
+    - Elevator maintenance
+    answer: 2
+    explain: Cleaning supports occupants and is a soft service; the others concern building systems.
+  - q: A facility monitors vibration on a critical pump and schedules repair when readings trend upward. Which strategy is
+      this?
+    options:
+    - Run-to-failure
+    - Condition-based or predictive maintenance
+    - Fixed-interval preventive maintenance
+    - Deferred maintenance
+    answer: 1
+    explain: Work timed by condition data is predictive or condition-based maintenance.
+  - q: For which asset is run-to-failure most likely to be acceptable?
+    options:
+    - Fire sprinkler system
+    - Emergency generator
+    - A low-cost desk lamp in a back office
+    - Main electrical switchgear
+    answer: 2
+    explain: Run-to-failure suits inexpensive, non-critical items whose failure has minor consequences.
+  - q: Why should an organization that outsources all facility services still retain internal expertise?
+    options:
+    - Outsourcing is illegal without it
+    - Internal staff must perform all maintenance anyway
+    - Because providers cannot use CMMS
+    - To oversee providers, verify performance and make informed decisions
+    answer: 3
+    explain: Effective oversight of contracts requires knowledgeable owners.
+  - q: What is a risk of evaluating a facility team solely on reducing cost per square foot?
+    options:
+    - Energy use will always rise
+    - It may encourage deferred maintenance that increases long-term risk and cost
+    - It improves occupant satisfaction automatically
+    - It eliminates reactive maintenance
+    answer: 1
+    explain: KPIs shape behavior; balanced indicators prevent short-term savings that create long-term problems.
+  sources:
+  - ifma
+  - iso-41001
+  - boma
+  - nfpa
+  related:
+  - RELATED_TO process:preventive-maintenance
+  - RELATED_TO process:work-order-management
+  - RELATED_TO course:predictive-maintenance
+  - RELATED_TO course:building-science-fundamentals
+  last_verified: 2026-12-19
+- slug: hospitality-operations
+  name: Hospitality and Lodging Operations
+  category: Industry
+  level: intermediate
+  summary: 'How hotels and other lodging properties operate and make money: ownership and brand structures, departments, revenue
+    management and the core performance metrics occupancy, ADR and RevPAR.'
+  details:
+    objectives:
+    - Explain the separation of ownership, brand and management in the lodging industry.
+    - Calculate and interpret occupancy, ADR and RevPAR and explain how they relate.
+    - Describe the main operating departments and the guest cycle.
+    - Explain revenue management and distribution channels at a conceptual level.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - ahla
+    - census-cbp
+    - bls-qcew
+    - nareit
+    diagram: flow
+  modules:
+  - slug: ownership-brand-management
+    title: Ownership, brands and management
+    body:
+    - Many hotels involve three distinct parties. The owner holds the real estate and bears most of the investment risk. The
+      brand, or franchisor, licenses its name, reservation system, loyalty program and standards in exchange for franchise
+      fees. The operator manages day-to-day operations, either as the owner itself, as the brand under a management agreement,
+      or as an independent third-party management company.
+    - A franchise agreement typically requires the owner to meet brand standards covering design, amenities, service and technology,
+      and to pay fees such as royalties and marketing or reservation fees, often calculated as percentages of room revenue.
+      A management agreement gives the operator authority to run the hotel in exchange for a base fee, usually a percentage
+      of revenue, and often an incentive fee tied to profitability.
+    - Lodging properties range from limited-service hotels with few amenities, to select-service, full-service, resort, extended-stay,
+      boutique and independent properties. Service level affects staffing, the importance of food and beverage operations
+      and the share of revenue from meetings and events.
+    - Because owners, brands and operators have different incentives, decisions about renovations, staffing and pricing often
+      require negotiation. Understanding who decides what is essential for anyone working on hotel operations, capital planning
+      or emergency preparedness.
+    key_terms:
+    - term: Franchisor
+      definition: A company that licenses a brand and operating system to independent owners in exchange for fees.
+    - term: Management agreement
+      definition: A contract under which an operator runs a hotel on the owner's behalf for base and incentive fees.
+    - term: Brand standards
+      definition: Required specifications for design, amenities, service and systems that franchised hotels must meet.
+    see_also:
+    - /subsectors/lodging
+    - /facilities/full-service-hotel
+    - /ecosystem
+  - slug: lodging-metrics
+    title: Occupancy, ADR and RevPAR
+    body:
+    - Occupancy is rooms sold divided by rooms available for a period. Average daily rate (ADR) is room revenue divided by
+      rooms sold. Revenue per available room (RevPAR) is room revenue divided by rooms available, which also equals occupancy
+      multiplied by ADR. These three measures are the standard vocabulary of hotel performance.
+    - Consider a 200-room hotel that sells 150 rooms in one night for total room revenue of $22,500. Occupancy is 150 / 200
+      = 75 percent, ADR is $22,500 / 150 = $150, and RevPAR is $22,500 / 200 = $112.50, which equals 0.75 x $150. RevPAR is
+      useful because it combines how full the hotel is with how much it charges.
+    - RevPAR captures only room revenue. Total revenue per available room (TRevPAR) includes food and beverage, meeting space
+      and other income, and gross operating profit per available room (GOPPAR) captures profitability after departmental and
+      undistributed operating expenses. Hotels often report following the Uniform System of Accounts for the Lodging Industry
+      so results are comparable.
+    - Metrics are typically compared with a competitive set of similar nearby hotels using index measures. A hotel whose RevPAR
+      grows 3 percent while its competitive set grows 6 percent is losing market share, even though its own results improved.
+      Comparing performance against peers and seasonality is essential for interpretation.
+    key_terms:
+    - term: Occupancy rate
+      definition: Rooms sold divided by rooms available for a period.
+    - term: ADR
+      definition: 'Average daily rate: room revenue divided by rooms sold.'
+    - term: RevPAR
+      definition: 'Revenue per available room: room revenue divided by rooms available, equal to occupancy times ADR.'
+    see_also:
+    - /calculators
+    - /simulation
+    - /markets
+  - slug: departments-and-revenue-management
+    title: Departments, the guest cycle and revenue management
+    body:
+    - Full-service hotels are organized into departments. Rooms includes front office, reservations, housekeeping and guest
+      services. Food and beverage includes restaurants, bars, room service and banquets. Engineering maintains building systems;
+      sales and marketing generate group and transient business; security and safety protect guests and staff; and finance,
+      human resources and IT support the property.
+    - The guest cycle runs from pre-arrival (search, booking, confirmation), through arrival (check-in, room assignment, key
+      issuance), occupancy (housekeeping, services, billing) and departure (check-out, settlement), to post-departure follow-up
+      and loyalty engagement. Each stage relies on systems such as the property management system, reservation and channel
+      management tools, point-of-sale and payment processing, and keycard systems.
+    - Revenue management adjusts prices and inventory controls based on forecast demand, booking pace and competitor rates,
+      aiming to sell the right room to the right guest at the right price through the right channel. Typical levers include
+      rate changes, length-of-stay restrictions and allocations to channels such as brand websites, online travel agencies,
+      global distribution systems and group blocks.
+    - 'Because hotels operate around the clock and house sleeping guests, they carry distinctive safety and continuity responsibilities:
+      fire alarm response and evacuation, accommodation of guests with disabilities, guest privacy, protection of payment
+      data and readiness to shelter guests during severe weather. Manual fallback procedures for check-in and keys are important
+      when systems fail.'
+    key_terms:
+    - term: Property management system
+      definition: The core hotel application managing reservations, room inventory, check-in, check-out and guest folios.
+    - term: Revenue management
+      definition: The practice of setting prices and inventory controls based on forecast demand to maximize revenue.
+    - term: Online travel agency
+      definition: A third-party website that sells hotel rooms and travel products, usually for a commission or margin.
+    see_also:
+    - /technology/property-management-system
+    - /technology/reservation-systems
+    - /continuity
+  quiz:
+  - q: A 300-room hotel sells 240 rooms for $36,000 in room revenue. What is its RevPAR?
+    options:
+    - $150
+    - $120
+    - $80
+    - $100
+    answer: 1
+    explain: RevPAR = $36,000 / 300 = $120. Equivalently, occupancy 80% x ADR $150 = $120.
+  - q: Hotel A has 90 percent occupancy at $100 ADR; Hotel B has 60 percent occupancy at $160 ADR. Which has higher RevPAR?
+    options:
+    - Hotel A, at $90 versus $96
+    - They are equal
+    - Hotel B, at $96 versus $90
+    - RevPAR cannot be computed without total revenue
+    answer: 2
+    explain: 'RevPAR = occupancy x ADR: A = $90, B = $96. High occupancy alone does not guarantee higher RevPAR.'
+  - q: Under a typical franchise arrangement, who usually bears most of the real estate investment risk?
+    options:
+    - The franchisor
+    - The guest
+    - The online travel agency
+    - The property owner
+    answer: 3
+    explain: Owners hold the real estate; brands license names and systems for fees.
+  - q: A hotel's RevPAR rose 4 percent, but its competitive set's RevPAR rose 8 percent. What is the best interpretation?
+    options:
+    - The hotel likely lost market share relative to its peers
+    - The hotel outperformed its market
+    - The competitive set is irrelevant
+    - The hotel's ADR must have fallen
+    answer: 0
+    explain: Performance should be compared with peers; growing slower than the market indicates lost share.
+  - q: Why might a hotel restrict discounted rates on a night when forecast demand is very high?
+    options:
+    - Brand standards forbid discounts
+    - Online travel agencies require it
+    - Discounts increase occupancy above 100 percent
+    - Revenue management aims to sell limited inventory at the best achievable price
+    answer: 3
+    explain: When demand exceeds capacity, revenue management reserves inventory for higher-rated demand.
+  - q: Which metric would best show whether a resort's food, beverage and meeting business is growing alongside room revenue?
+    options:
+    - ADR
+    - Occupancy
+    - TRevPAR
+    - Length of stay
+    answer: 2
+    explain: TRevPAR includes all revenue streams per available room, not just rooms.
+  sources:
+  - ahla
+  - bls-qcew
+  - census-cbp
+  - nareit
+  related:
+  - RELATED_TO subsector:lodging
+  - RELATED_TO process:revenue-management
+  - RELATED_TO process:hotel-reservations
+  - RELATED_TO simulation:hotel-revenue
+  last_verified: 2026-12-19
+- slug: retail-operations
+  name: Retail Operations
+  category: Industry
+  level: intermediate
+  summary: 'How physical and omnichannel retailers operate: store formats, merchandising and assortment, inventory management
+    and its metrics, loss prevention governance, payments and the role of stores in fulfillment.'
+  details:
+    objectives:
+    - Describe major retail formats and how retail is classified under NAICS 2022.
+    - Calculate inventory turnover, sell-through and GMROI and explain what each reveals.
+    - Explain omnichannel fulfillment models and their operational effects on stores.
+    - Describe shrink, loss prevention governance and payment security at a conceptual level.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - census-retail
+    - nrf
+    - icsc
+    - pci-ssc
+    diagram: flow
+  modules:
+  - slug: formats-and-classification
+    title: Retail formats and classification
+    body:
+    - 'Retail formats include department stores, supermarkets, warehouse clubs, convenience stores, specialty stores, home
+      improvement centers, consumer electronics stores, outlets and luxury flagships. Each format has distinct economics:
+      supermarkets operate on thin margins with high inventory turnover, while luxury retailers carry high margins with lower
+      volume and intensive customer service.'
+    - Stores operate within different property types. Enclosed regional malls, open-air strip centers, power centers anchored
+      by big-box retailers, lifestyle centers and mixed-use developments each attract different tenants and shopping trips.
+      Shopping center owners earn rent from retailers, and some leases include percentage rent based on tenant sales above
+      a breakpoint.
+    - The Census Bureau classifies retailers under NAICS sectors 44-45. NAICS 2022 reorganized retail categories, for example
+      creating subsector 455 for general merchandise retailers and 445 for food and beverage retailers. The Census Bureau's
+      Monthly Retail Trade Survey and Quarterly E-Commerce Report provide timely national sales estimates.
+    - Retail is a large employer of frontline workers, including salespersons, cashiers and stockers, and operations depend
+      heavily on labor scheduling. Workforce management systems forecast customer traffic and tasks to schedule staff, an
+      area where demand forecasting and operations meet.
+    key_terms:
+    - term: Anchor tenant
+      definition: A large retailer that draws customer traffic to a shopping center, benefiting smaller tenants.
+    - term: Percentage rent
+      definition: Additional rent calculated as a percentage of a tenant's sales above a defined breakpoint.
+    - term: Retail format
+      definition: A type of store defined by its size, assortment, pricing and service model.
+    see_also:
+    - /subsectors/retail
+    - /facilities/regional-enclosed-mall
+    - /industries
+  - slug: merchandising-and-inventory
+    title: Merchandising and inventory metrics
+    body:
+    - Merchandising decides what to sell, in what quantities, at what price and where it appears in the store. Assortment
+      planning balances breadth (number of categories) and depth (number of items within each). Planograms are diagrams specifying
+      where each product goes on a shelf or fixture, ensuring consistency across stores and supporting replenishment.
+    - Inventory turnover equals cost of goods sold divided by average inventory at cost, indicating how many times inventory
+      is sold and replaced in a period. Sell-through rate equals units sold divided by units received (or available) over
+      a period, indicating how well a product or season's buy performed. Gross margin return on inventory investment (GMROI)
+      equals gross margin divided by average inventory at cost.
+    - These metrics reveal trade-offs. A category with high margins but low turnover may produce a lower GMROI than a thin-margin,
+      fast-moving category. Low sell-through late in a season usually leads to markdowns, which reduce margin. Excess inventory
+      ties up cash and space; too little leads to stockouts and lost sales.
+    - Demand forecasting and replenishment systems use sales history, seasonality, promotions and local factors to order inventory.
+      Supply chain disruptions, such as port congestion or supplier failures, propagate into stores as stockouts, which is
+      one reason retailers invest in supplier diversification and inventory visibility.
+    key_terms:
+    - term: Planogram
+      definition: A diagram specifying the placement of products on shelves and fixtures.
+    - term: Sell-through rate
+      definition: Units sold divided by units received or available over a period.
+    - term: GMROI
+      definition: Gross margin divided by average inventory at cost; return earned on inventory investment.
+    see_also:
+    - /supply-chain
+    - /simulation
+    - /calculators
+  - slug: omnichannel-shrink-payments
+    title: Omnichannel, shrink and payments
+    body:
+    - Omnichannel retail integrates stores, websites, mobile apps and other channels so customers can browse, buy, pick up
+      and return across them. Common fulfillment options include buy online, pick up in store (BOPIS), curbside pickup, ship-from-store
+      and same-day delivery. These models turn stores into small fulfillment centers, changing staffing, backroom layout and
+      inventory accuracy requirements.
+    - Shrink is the loss of inventory between purchase from suppliers and sale to customers, recorded when physical counts
+      fall short of book inventory. Causes include external theft, employee theft, administrative and process errors, and
+      vendor fraud. Loss prevention governance combines store design, inventory controls, data analysis, training and coordination
+      with law enforcement, while respecting customer rights and employee safety.
+    - Retailers accept payment cards and digital wallets through point-of-sale terminals and payment processors. Organizations
+      that store, process or transmit cardholder data are expected to comply with the Payment Card Industry Data Security
+      Standard (PCI DSS), which is enforced contractually through card brands and acquiring banks rather than by federal statute.
+    - Store operations must continue through disruptions. Payment network outages, point-of-sale failures, power losses and
+      severe weather call for documented fallback procedures, such as offline payment authorization limits, manual price lookup
+      and safe store closure, as well as communication with customers and employees.
+    key_terms:
+    - term: Omnichannel
+      definition: A retail model that integrates physical and digital channels into a single customer experience.
+    - term: Shrink
+      definition: Inventory loss from theft, error or fraud, measured as the gap between book and physical inventory.
+    - term: PCI DSS
+      definition: The Payment Card Industry Data Security Standard for protecting cardholder data, enforced contractually.
+    see_also:
+    - /cyber
+    - /technology/point-of-sale
+    - /continuity
+  quiz:
+  - q: A category has cost of goods sold of $1,200,000 and average inventory at cost of $300,000. What is its inventory turnover?
+    options:
+    - '0.25'
+    - '4.0'
+    - '3.0'
+    - '12.0'
+    answer: 1
+    explain: Turnover = COGS / average inventory at cost = $1,200,000 / $300,000 = 4.0.
+  - q: A store received 1,000 units of a seasonal jacket and sold 350 by mid-season. What does a 35 percent sell-through most
+      likely signal?
+    options:
+    - Possible markdowns may be needed to clear inventory
+    - The item must be reordered immediately
+    - Shrink is high
+    - GMROI is necessarily high
+    answer: 0
+    explain: Low sell-through relative to plan suggests the item is selling slowly and may require markdowns.
+  - q: Why can a high-margin category have a lower GMROI than a low-margin category?
+    options:
+    - GMROI ignores margin
+    - Low turnover means more inventory investment per dollar of margin
+    - High-margin items cannot be tracked
+    - GMROI only applies to groceries
+    answer: 1
+    explain: GMROI relates margin to inventory investment; slow-moving inventory reduces the return.
+  - q: How is PCI DSS primarily enforced?
+    options:
+    - By federal criminal statute
+    - By local building codes
+    - Contractually through card brands and acquiring banks
+    - By the Census Bureau
+    answer: 2
+    explain: PCI DSS is an industry standard enforced through contracts in the payment ecosystem.
+  - q: Which of the following is NOT typically a cause of shrink?
+    options:
+    - Administrative errors
+    - Employee theft
+    - Vendor fraud
+    - Planned markdowns recorded in the system
+    answer: 3
+    explain: Recorded markdowns reduce price, not unaccounted inventory; shrink is unexplained inventory loss.
+  - q: What operational effect does ship-from-store fulfillment typically have?
+    options:
+    - It eliminates the need for inventory accuracy
+    - It only affects warehouses
+    - It removes stores from the supply chain
+    - It turns stores into small fulfillment centers, increasing the importance of inventory accuracy and staffing
+    answer: 3
+    explain: Stores take on picking and shipping tasks, which depend on accurate inventory and labor planning.
+  sources:
+  - census-retail
+  - nrf
+  - pci-ssc
+  - icsc
+  related:
+  - RELATED_TO subsector:retail
+  - RELATED_TO process:omnichannel-fulfillment
+  - RELATED_TO process:loss-prevention-governance
+  - RELATED_TO simulation:retail-inventory
+  last_verified: 2026-12-19
+- slug: commercial-real-estate
+  name: Commercial Real Estate Fundamentals
+  category: Industry
+  level: intermediate
+  summary: 'How commercial real estate markets, valuation and finance work: property types, market fundamentals, the income
+    approach and capitalization rates, debt metrics, REITs and the development and investment lifecycle.'
+  details:
+    objectives:
+    - Describe major commercial property types and the indicators used to track their markets.
+    - Apply the income approach using NOI and capitalization rates.
+    - Calculate debt service coverage and loan-to-value ratios and explain their role in lending.
+    - Explain how REITs and other investors participate in commercial real estate.
+    prerequisites:
+    - commercial-property-management
+    estimated_minutes: '60'
+    further_reading:
+    - nareit
+    - uli
+    - federal-reserve
+    - fred
+    diagram: lifecycle
+  modules:
+  - slug: property-types-and-markets
+    title: Property types and market fundamentals
+    body:
+    - 'Commercial real estate is commonly divided into office, retail, industrial, multifamily and hospitality, along with
+      specialized types such as self-storage, medical office, data centers and parking. Each responds to different demand
+      drivers: office to employment in office-using industries and workplace practices, retail to consumer spending and shopping
+      patterns, hospitality to travel demand and multifamily to household formation.'
+    - Market fundamentals are tracked with a few core indicators. Vacancy rate is the share of space not occupied. Net absorption
+      is the change in occupied space over a period; positive absorption means more space was leased than vacated. Asking
+      and effective rents describe pricing, with effective rent reflecting concessions such as free rent and tenant improvement
+      allowances.
+    - Supply responds to demand with long lags because development takes years. When demand rises, rents and values increase,
+      encouraging construction; new supply often arrives after demand has cooled, pushing vacancy up. This creates real estate
+      cycles that vary by property type and metropolitan area.
+    - Buildings within a property type differ by quality and location. Office buildings are often described as Class A, B
+      or C, a market convention rather than a formal standard, reflecting age, amenities, systems and location. Older buildings
+      may face obsolescence if they cannot meet tenant expectations for systems, energy performance or layout.
+    key_terms:
+    - term: Vacancy rate
+      definition: The share of rentable space that is unoccupied at a point in time.
+    - term: Net absorption
+      definition: The change in occupied space over a period, accounting for both move-ins and move-outs.
+    - term: Tenant improvement allowance
+      definition: Funds a landlord provides to a tenant to build out or improve leased space.
+    see_also:
+    - /real-estate
+    - /markets
+    - /subsectors/real-estate
+  - slug: valuation
+    title: Valuation and capitalization rates
+    body:
+    - 'Appraisers use three approaches to value: the sales comparison approach, based on prices of similar properties; the
+      cost approach, based on land value plus the depreciated cost to build; and the income approach, based on the income
+      the property produces. For income-producing commercial property, the income approach usually carries the most weight.'
+    - 'Direct capitalization estimates value by dividing a stabilized year''s net operating income by a capitalization rate:
+      value = NOI / cap rate. A property with $1,000,000 of NOI and a 6.5 percent cap rate is valued at about $15.4 million.
+      Equivalently, the cap rate equals NOI divided by value or price.'
+    - Cap rates reflect investors' required returns, expected growth and perceived risk. Lower cap rates mean higher prices
+      for the same income and usually indicate lower perceived risk or higher expected growth. Cap rates tend to move with
+      interest rates and capital availability, though not in lockstep.
+    - Discounted cash flow analysis projects income and expenses over a holding period, adds a sale value at the end, and
+      discounts these to present value at a chosen rate. DCF can capture lease rollover, capital spending and changing markets
+      that a single-year cap rate cannot, but its results depend heavily on assumptions.
+    key_terms:
+    - term: Capitalization rate
+      definition: NOI divided by property value; used to convert income into an estimate of value.
+    - term: Income approach
+      definition: A valuation method based on the income a property is expected to produce.
+    - term: Discounted cash flow
+      definition: A valuation method that discounts projected future cash flows to present value.
+    see_also:
+    - /calculators
+    - /simulation
+    - /real-estate
+  - slug: finance-and-investors
+    title: Finance, investors and REITs
+    body:
+    - Most commercial real estate is financed with a mix of debt and equity known as the capital stack. Lenders evaluate loans
+      using the loan-to-value ratio (loan amount divided by property value) and the debt service coverage ratio (NOI divided
+      by annual debt service). A DSCR of 1.25 means NOI is 25 percent greater than the required loan payments.
+    - Lenders include banks, life insurance companies, commercial mortgage-backed securities and debt funds. Bank exposure
+      to commercial real estate is monitored by regulators such as the Federal Reserve and FDIC because declines in property
+      values or income can affect lender health, which links real estate to the Financial Services sector.
+    - A real estate investment trust (REIT) is a company that owns, operates or finances income-producing real estate and
+      meets tax requirements, including distributing at least 90 percent of its taxable income to shareholders as dividends.
+      Publicly traded REITs file reports with the Securities and Exchange Commission, making them a useful public data source
+      on property portfolios.
+    - The investment lifecycle runs from site selection and acquisition or development, through financing, leasing and operations,
+      to repositioning or disposition. At each stage, physical resilience, building performance and regulatory requirements
+      such as energy benchmarking or building performance standards increasingly affect financing terms, insurance and value.
+    key_terms:
+    - term: Debt service coverage ratio
+      definition: NOI divided by annual debt service; a measure of a property's ability to pay its loan.
+    - term: Loan-to-value ratio
+      definition: Loan amount divided by property value.
+    - term: REIT
+      definition: A real estate investment trust that owns, operates or finances income-producing real estate and distributes
+        most taxable income to shareholders.
+    see_also:
+    - /markets
+    - /economy
+    - /organizations
+  quiz:
+  - q: An office building generates $2,400,000 of NOI. Comparable buildings trade at an 8 percent cap rate. What is its estimated
+      value?
+    options:
+    - $19.2 million
+    - $30.0 million
+    - $24.0 million
+    - $3.0 million
+    answer: 1
+    explain: Value = NOI / cap rate = $2,400,000 / 0.08 = $30,000,000.
+  - q: If cap rates rise from 5 percent to 6 percent while NOI stays the same, what happens to value?
+    options:
+    - It rises by about 20 percent
+    - It stays the same
+    - It falls by about 17 percent
+    - It falls by exactly 1 percent
+    answer: 2
+    explain: 'Value is inversely proportional to cap rate: 5/6 = 0.833, a drop of about 17 percent.'
+  - q: A property has NOI of $1,500,000 and annual debt service of $1,200,000. What is its DSCR?
+    options:
+    - '1.25'
+    - '0.80'
+    - '1.50'
+    - '2.70'
+    answer: 0
+    explain: DSCR = NOI / debt service = 1,500,000 / 1,200,000 = 1.25.
+  - q: A metro area had 500,000 square feet of move-ins and 700,000 square feet of move-outs in a quarter. What is net absorption?
+    options:
+    - Positive 1,200,000 sq ft
+    - Positive 200,000 sq ft
+    - Zero
+    - Negative 200,000 sq ft
+    answer: 3
+    explain: Net absorption = occupied space gained minus lost = 500,000 - 700,000 = -200,000 sq ft.
+  - q: Why do new office buildings often open when vacancy is already rising?
+    options:
+    - Developers prefer vacant markets
+    - Long development lags mean supply often arrives after demand has cooled
+    - Vacancy has no effect on development
+    - Building codes require it
+    answer: 1
+    explain: Lags between decision and delivery contribute to real estate cycles.
+  - q: What tax-related requirement distinguishes a REIT?
+    options:
+    - It must own only office buildings
+    - It must be privately held
+    - It may not use debt
+    - It must distribute at least 90 percent of taxable income to shareholders
+    answer: 3
+    explain: REITs must meet distribution and other requirements to qualify for REIT tax treatment.
+  sources:
+  - nareit
+  - uli
+  - federal-reserve
+  - sec-edgar
+  related:
+  - RELATED_TO subsector:real-estate
+  - RELATED_TO process:property-valuation
+  - RELATED_TO simulation:cre-market
+  - RELATED_TO course:commercial-property-management
+  last_verified: 2026-12-19
+- slug: entertainment-and-media
+  name: Entertainment and Media Facilities
+  category: Industry
+  level: intermediate
+  summary: How the entertainment and media subsector produces, distributes and exhibits content and experiences, from studios
+    and broadcast centers to movie theaters and theme parks, and the digital systems that underpin it.
+  details:
+    objectives:
+    - Describe the content production lifecycle and the facilities that support each stage.
+    - Explain how theatrical exhibition and distribution windows work at a conceptual level.
+    - Describe the operating model of theme parks and other attractions.
+    - Identify the digital dependencies and intellectual property considerations of the subsector.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '50'
+    further_reading:
+    - cisa-commercial-facilities
+    - census-naics
+    - iaapa
+    - census-cbp
+    diagram: flow
+  modules:
+  - slug: production-lifecycle
+    title: The content production lifecycle
+    body:
+    - Film, television and other content typically moves through development (concept, rights, scripts, financing), pre-production
+      (casting, scheduling, location and set planning), production (filming or recording), post-production (editing, visual
+      effects, sound, color) and distribution. Each stage uses different people, facilities and technologies.
+    - Production facilities include sound stages, backlots, production offices, mills and workshops for set construction,
+      and post-production suites. Studios are workplaces rather than public venues, with controlled access, heavy electrical
+      loads, specialized rigging and lighting, and significant fire safety considerations related to sets, pyrotechnics and
+      temporary construction.
+    - Broadcast production centers and recording studios depend on continuous power, acoustic isolation, climate control for
+      equipment and highly reliable networks. Live broadcasts are especially time-critical; a power or network failure during
+      a live event cannot be recovered later, so redundancy is a core design principle.
+    - Under NAICS 2022, subsector 512 covers motion picture and sound recording industries, and subsector 516 covers broadcasting
+      and content providers. Workers include producers and directors, audio and video technicians and many freelance and union
+      crew members, which makes the workforce highly project-based.
+    key_terms:
+    - term: Sound stage
+      definition: A large, acoustically controlled building used for filming on constructed sets.
+    - term: Post-production
+      definition: The editing, effects, sound and finishing work performed after filming or recording.
+    - term: Live production
+      definition: Content produced and transmitted in real time, which cannot be re-created if interrupted.
+    see_also:
+    - /subsectors/entertainment-and-media
+    - /facilities/film-production-studio
+    - /technology/broadcast-production-systems
+  - slug: exhibition-and-attractions
+    title: Exhibition, theaters and attractions
+    body:
+    - Movie theaters, classified as motion picture theaters in NAICS, earn revenue from ticket sales, concessions and on-screen
+      advertising. Ticket revenue is shared with film distributors under negotiated terms, while concessions typically carry
+      much higher margins, which is why concession operations are central to theater economics.
+    - Distribution windows describe the sequence and timing in which content is released through theaters, digital purchase
+      or rental, subscription streaming and broadcast. Windows have shortened and become more variable, which affects theater
+      attendance patterns and the financial case for theater investment.
+    - Theme parks, amusement parks and water parks combine rides, live entertainment, food, retail and sometimes lodging.
+      They manage large daily crowds, ride safety programs, aquatic safety, seasonal workforces and weather-related closures.
+      Industry associations such as IAAPA support education and safety practice, while ride safety oversight varies by state.
+    - Entertainment venues share public assembly safety requirements such as occupant load limits, egress, emergency lighting
+      and fire alarm systems. Darkened auditoriums, loud environments and immersive attractions require particular attention
+      to emergency communication and wayfinding.
+    key_terms:
+    - term: Distribution window
+      definition: A period during which content is available exclusively or primarily through one release channel.
+    - term: Concessions
+      definition: Food, beverage and merchandise sold at a venue, often a high-margin revenue source.
+    - term: Ride safety program
+      definition: The inspections, maintenance, operator training and procedures that keep amusement rides safe.
+    see_also:
+    - /facilities/movie-theater
+    - /facilities/theme-park
+    - /public-safety
+  - slug: digital-dependencies
+    title: Digital systems and intellectual property
+    body:
+    - Entertainment and media organizations increasingly work with fully digital content pipelines. Media asset management
+      systems store and track footage and finished works; cloud-based editing and rendering link teams across locations; and
+      digital cinema servers and projection systems deliver films to screens.
+    - Because content is the core asset, protecting unreleased material from theft, leaks and tampering is a central concern.
+      Practices include access controls, watermarking, secure transfer, vendor assurance for post-production contractors and
+      careful governance of who can access what and when.
+    - Ticketing platforms, guest apps, cashless payment and loyalty systems collect large amounts of personal data at theaters
+      and parks. Privacy-respecting data practices, payment security and transparency with guests are both legal and reputational
+      necessities.
+    - Dependence on networks and cloud services means outages can halt production, cancel screenings or close attractions.
+      Continuity planning for this subsector should map digital dependencies alongside physical ones and define how operations
+      degrade gracefully when systems fail.
+    key_terms:
+    - term: Media asset management
+      definition: Systems for storing, cataloging and controlling access to digital media files.
+    - term: Watermarking
+      definition: Embedding identifying marks in content to trace its source if leaked.
+    - term: Vendor assurance
+      definition: Verifying that contractors handling sensitive assets meet security expectations.
+    see_also:
+    - /technology/media-asset-management
+    - /cyber
+    - /privacy
+  quiz:
+  - q: Why are concessions so important to movie theater economics?
+    options:
+    - Concessions are taxed less than tickets
+    - Ticket revenue is shared with distributors, while concessions typically earn much higher margins
+    - Theaters may not sell tickets
+    - Concessions revenue is shared with studios
+    answer: 1
+    explain: Theaters share ticket revenue with distributors; concessions margins largely stay with the exhibitor.
+  - q: Why is redundancy especially critical for live broadcast production?
+    options:
+    - Live content cannot be re-created if transmission is interrupted
+    - Live broadcasts use no electricity
+    - Regulations forbid recorded content
+    - Live events have no audience
+    answer: 0
+    explain: Interrupting a live event loses that moment permanently, so redundant power and networks are core design choices.
+  - q: What is the main reason film studios differ from theaters in their access model?
+    options:
+    - Studios are always outdoors
+    - Studios are classified under gaming
+    - Studios are workplaces with controlled access, while theaters are open to the public
+    - Theaters have no safety requirements
+    answer: 2
+    explain: Production facilities are not open-access public venues, unlike exhibition venues.
+  - q: How have shorter and more variable distribution windows affected theaters?
+    options:
+    - They have no effect
+    - They eliminated concession sales
+    - They require theaters to become broadcasters
+    - They affect attendance patterns and the financial case for theater investment
+    answer: 3
+    explain: Windows shape when audiences can access content elsewhere, influencing theater demand.
+  - q: Which practice most directly helps trace the source of leaked unreleased content?
+    options:
+    - Watermarking
+    - Increasing ticket prices
+    - Adding more screens
+    - Shortening distribution windows
+    answer: 0
+    explain: Watermarks embed identifying information that can trace leaks back to their source.
+  sources:
+  - census-naics
+  - iaapa
+  - cisa-commercial-facilities
+  - census-cbp
+  related:
+  - RELATED_TO subsector:entertainment-and-media
+  - RELATED_TO process:content-production-workflow
+  - RELATED_TO process:media-rights-management
+  - RELATED_TO course:public-assembly-management
+  last_verified: 2026-12-19
+- slug: gaming-industry-fundamentals
+  name: Gaming Industry Fundamentals
+  category: Industry
+  level: intermediate
+  summary: 'How the U.S. gaming industry is structured and regulated: commercial gaming under state law, tribal gaming under
+    the Indian Gaming Regulatory Act, casino economics, operations and the compliance programs that govern them.'
+  details:
+    objectives:
+    - Distinguish commercial gaming regulated by states from tribal gaming regulated under IGRA.
+    - Describe IGRA's three classes of gaming and the role of the National Indian Gaming Commission.
+    - Explain house edge, hold and gross gaming revenue.
+    - Describe casino operating areas and core compliance obligations, including Bank Secrecy Act requirements and responsible
+      gaming.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - nigc
+    - aga-gaming
+    - fincen
+    - census-naics
+    diagram: matrix
+  modules:
+  - slug: regulatory-structure
+    title: Commercial and tribal gaming
+    body:
+    - U.S. gaming has two main regulatory tracks. Commercial gaming, conducted by private companies, is authorized and regulated
+      by state law, usually through a state gaming commission or control board that licenses operators, suppliers and key
+      employees, approves games and equipment, and enforces internal control requirements. The types of gaming allowed vary
+      greatly from state to state.
+    - Tribal gaming is conducted by federally recognized tribes on Indian lands under the Indian Gaming Regulatory Act of
+      1988 (IGRA). IGRA established the National Indian Gaming Commission (NIGC), a federal agency, and recognizes tribes
+      as primary regulators of their own gaming through tribal gaming regulatory authorities. Net revenues from tribal gaming
+      must be used for purposes such as funding tribal government operations, general welfare and economic development.
+    - IGRA defines three classes of gaming. Class I covers social games for minimal prizes and traditional ceremonial gaming,
+      regulated solely by tribes. Class II covers bingo and similar games and non-banked card games, regulated by tribes with
+      NIGC oversight. Class III covers all other forms, including slot machines and house-banked table games, and requires
+      a tribal-state compact approved by the Secretary of the Interior.
+    - Other forms of gaming include card rooms, pari-mutuel wagering on horse racing, racinos that combine racetracks with
+      gaming machines, lotteries and sports wagering. After the Supreme Court's 2018 decision in Murphy v. NCAA struck down
+      the federal Professional and Amateur Sports Protection Act, states gained the ability to authorize sports betting, and
+      many have done so under varying models.
+    key_terms:
+    - term: IGRA
+      definition: The Indian Gaming Regulatory Act of 1988, which governs gaming on Indian lands and created the NIGC.
+    - term: Tribal-state compact
+      definition: An agreement between a tribe and a state required for Class III gaming under IGRA.
+    - term: Gaming commission
+      definition: A state regulatory body that licenses and oversees commercial gaming.
+    see_also:
+    - /subsectors/gaming
+    - /regulations
+    - /organizations
+  - slug: casino-economics
+    title: House edge, hold and gaming revenue
+    body:
+    - Casino games are designed so that, over many wagers, the house retains a predictable share. The house edge is the average
+      percentage of each wager the casino expects to keep based on the game's mathematics. For example, in American roulette
+      with 38 pockets, a single-number bet pays 35 to 1, giving a house edge of about 5.26 percent.
+    - Hold is the share of money wagered or exchanged for chips that the casino actually retains over a period. For table
+      games, hold is often measured against the 'drop' (cash and markers exchanged for chips), so it differs from the theoretical
+      house edge and varies with player behavior and short-term luck. Slot machine payback percentages are set within ranges
+      allowed by regulators.
+    - Gross gaming revenue (GGR) is the amount wagered minus winnings paid to players, before operating expenses. It is the
+      common measure used by regulators and industry to report gaming market size, and gaming taxes in many states are levied
+      on GGR. Integrated resorts also earn substantial non-gaming revenue from hotel rooms, food and beverage, entertainment
+      and retail.
+    - NAICS distinguishes casinos (except casino hotels), casino hotels and other gambling industries, so statistical data
+      on the subsector may be split across codes. State gaming commissions publish revenue reports, and the American Gaming
+      Association compiles industry research.
+    key_terms:
+    - term: House edge
+      definition: The average share of each wager a casino expects to retain, based on game mathematics.
+    - term: Hold
+      definition: The share of money wagered or dropped that the casino actually retains over a period.
+    - term: Gross gaming revenue
+      definition: Total wagers minus winnings paid to players, before operating expenses.
+    see_also:
+    - /calculators
+    - /economy
+    - /facilities/commercial-casino
+  - slug: operations-and-compliance
+    title: Casino operations and compliance
+    body:
+    - Casino operations include the gaming floor (slots and table games), the cage (the casino's bank, handling cash, chips
+      and credit), the count rooms (where drop is counted under dual control), surveillance, security, marketing and player
+      development, and often hotel, food and entertainment operations. Casino management systems track slot activity, player
+      loyalty and accounting.
+    - Gaming regulators require detailed internal controls over cash handling, game integrity, surveillance coverage and recordkeeping.
+      For tribal gaming, the NIGC's Minimum Internal Control Standards set baselines, and tribal regulators adopt their own
+      standards. Commercial jurisdictions specify their own internal control requirements.
+    - Casinos and card clubs with gross annual gaming revenue over $1 million are financial institutions under the Bank Secrecy
+      Act. They must maintain anti-money-laundering compliance programs, file currency transaction reports for cash transactions
+      over $10,000 in a gaming day, file suspicious activity reports and keep required records, under rules administered by
+      FinCEN.
+    - Responsible gaming programs aim to reduce gambling-related harm through employee training, self-exclusion programs,
+      information about odds and help resources, age verification and advertising standards. Requirements vary by jurisdiction,
+      and many operators adopt voluntary industry codes in addition to legal mandates.
+    key_terms:
+    - term: Cage
+      definition: The casino's central cash and chip operation, functioning like a bank.
+    - term: Currency transaction report
+      definition: A report casinos file with FinCEN for cash transactions over $10,000 in a gaming day.
+    - term: Self-exclusion
+      definition: A program allowing individuals to ban themselves from gaming venues or platforms.
+    see_also:
+    - /technology/casino-management-systems
+    - /regulations
+    - /cyber-defense
+  quiz:
+  - q: Under IGRA, what is required before a tribe may offer slot machines and house-banked table games?
+    options:
+    - Only a local business license
+    - A tribal-state compact approved by the Secretary of the Interior
+    - Approval from the American Gaming Association
+    - Nothing; tribes may offer any game
+    answer: 1
+    explain: These are Class III games, which require a tribal-state compact approved by the Secretary of the Interior.
+  - q: Who is the primary regulator of a privately owned commercial casino?
+    options:
+    - The National Indian Gaming Commission
+    - The Securities and Exchange Commission
+    - The state gaming commission or control board
+    - CISA
+    answer: 2
+    explain: Commercial gaming is authorized and regulated under state law.
+  - q: Players wager $10 million at a casino and receive $9.1 million in winnings. What is gross gaming revenue?
+    options:
+    - $900,000
+    - $9.1 million
+    - $10 million
+    - $19.1 million
+    answer: 0
+    explain: GGR = wagers - winnings = $10,000,000 - $9,100,000 = $900,000.
+  - q: Why can a table game's actual hold in a month differ from its theoretical house edge?
+    options:
+    - House edge changes daily by law
+    - They are always identical
+    - Hold is set by the regulator
+    - Hold reflects short-term outcomes and how drop relates to wagers, not just game mathematics
+    answer: 3
+    explain: Short-term variance and measurement against drop make actual hold differ from theoretical edge.
+  - q: Which statement about the Bank Secrecy Act and casinos is accurate?
+    options:
+    - Only tribal casinos are covered
+    - Casinos are exempt because they are not banks
+    - Casinos and card clubs above a revenue threshold must maintain AML programs and file reports such as CTRs and SARs
+    - Only sports betting is covered
+    answer: 2
+    explain: Casinos and card clubs with gross annual gaming revenue over $1 million are BSA financial institutions.
+  - q: Which IGRA class covers bingo and non-banked card games?
+    options:
+    - Class I
+    - Class III
+    - Class IV
+    - Class II
+    answer: 3
+    explain: Class II covers bingo and similar games and non-banked card games, regulated by tribes with NIGC oversight.
+  sources:
+  - nigc
+  - aga-gaming
+  - fincen
+  - census-naics
+  related:
+  - RELATED_TO subsector:gaming
+  - RELATED_TO process:gaming-floor-operations
+  - RELATED_TO process:cage-and-cash-governance
+  - RELATED_TO process:responsible-gaming-programs
+  last_verified: 2026-12-19
+- slug: sports-business-and-venue-management
+  name: Sports Business and Venue Management
+  category: Industry
+  level: intermediate
+  summary: How professional sports leagues and teams generate revenue and how stadiums and arenas are owned, financed and
+    operated on event days and between events.
+  details:
+    objectives:
+    - Describe the structure of professional sports leagues and their main revenue streams.
+    - Explain common stadium and arena ownership and financing arrangements.
+    - Describe event-day operations, from ingress to egress, at a conceptual level.
+    - Identify how venues coordinate with transportation, public safety and neighboring communities.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - iavm
+    - cisa-crowded-places
+    - census-naics
+    - bls-qcew
+    diagram: flow
+  modules:
+  - slug: league-economics
+    title: League structure and revenue
+    body:
+    - 'Major U.S. professional leagues are typically organized as closed leagues: a fixed set of franchises, with new teams
+      added through expansion rather than promotion and relegation. Leagues set rules, schedules and labor agreements with
+      players'' unions, often including mechanisms such as player drafts and salary caps or luxury taxes intended to support
+      competitive balance.'
+    - Revenue comes from media rights, ticket sales and premium seating, sponsorship, merchandise and licensing, concessions
+      and parking. National media rights are often negotiated by the league and shared among teams, while local media, ticketing
+      and venue revenue may be retained by individual teams, with revenue-sharing rules varying by league.
+    - Sponsorship includes naming rights for venues, jersey patches, signage and digital content partnerships. Sponsorship
+      activation, the programs that bring a sponsorship to life for fans, often relies on venue technology, data and on-site
+      experiences.
+    - Statistically, sports teams and clubs fall under NAICS 711211, while racetracks fall under 711212 and promoters of events
+      with or without facilities fall under 7113. Many venues are publicly owned and may not appear in private-industry statistics.
+    key_terms:
+    - term: Closed league
+      definition: A league with a fixed membership of franchises, without promotion and relegation.
+    - term: Naming rights
+      definition: A sponsorship in which a company pays to have its name on a venue or event.
+    - term: Sponsorship activation
+      definition: Programs and experiences that deliver a sponsorship's value to fans and the sponsor.
+    see_also:
+    - /subsectors/sports-leagues
+    - /economy
+    - /industries
+  - slug: venue-ownership-and-finance
+    title: Venue ownership and financing
+    body:
+    - 'Stadiums and arenas are owned in several ways: by teams or their owners, by state or local governments, by public authorities
+      created for the purpose, or by universities. Many publicly owned venues are leased to teams and operated by teams or
+      private venue management firms under agreements specifying rent, revenue shares, maintenance duties and capital repair
+      obligations.'
+    - Public financing has been common, using mechanisms such as bonds backed by hotel or rental car taxes, sales taxes or
+      general funds. Economists have extensively studied whether such subsidies produce net local economic benefits, and much
+      of the research literature finds that projected benefits are often smaller than claimed. Learners should evaluate venue
+      proposals using independent evidence.
+    - Modern venues are designed as year-round destinations, hosting concerts, conventions, community events and other sports
+      to increase utilization. Some are anchors of mixed-use districts with hotels, retail, offices and housing, linking sports
+      venues to the Real Estate and Retail subsectors.
+    - Long-lived venues require capital planning for seating, roofs, scoreboards, systems and accessibility upgrades. Lease
+      agreements often specify who pays for which capital improvements, which can become contentious as venues age.
+    key_terms:
+    - term: Public authority
+      definition: A government-created entity that owns or operates public facilities such as stadiums or convention centers.
+    - term: Venue lease
+      definition: An agreement setting the terms under which a team or operator uses a venue owned by another party.
+    - term: Utilization
+      definition: The share of available days or time a venue is used for events.
+    see_also:
+    - /facilities/multipurpose-arena
+    - /real-estate
+    - /research
+  - slug: event-day-operations
+    title: Event-day operations
+    body:
+    - 'Event-day operations at a large venue begin long before doors open: planning meetings, staffing assignments, vendor
+      deliveries, system checks of life-safety, communications and ticketing systems, and coordination with transportation
+      agencies and public safety partners. Many venues use incident command principles so that roles and communications are
+      clear.'
+    - Ingress involves moving large numbers of fans through gates, ticket scanning and screening in a limited time. Venue
+      staff manage queues, communicate with arriving fans and adjust staffing as arrival patterns change. During the event,
+      operations cover concessions, guest services, medical response, cleaning and crowd monitoring.
+    - Egress can be even more demanding, because most of the crowd leaves at once. Exit routes, transportation connections,
+      traffic control and pedestrian flow outside the venue must be planned together. Weather events, medical emergencies
+      or delays may require holding, sheltering or evacuating spectators, which should be planned and exercised.
+    - Venues rely on technology for mobile ticketing, cashless concessions, Wi-Fi, digital signage and video boards. These
+      systems support operations and fan experience but also create dependencies; manual fallbacks for ticket validation and
+      payment help maintain safe operations when systems fail.
+    key_terms:
+    - term: Ingress
+      definition: The process of admitting attendees into a venue.
+    - term: Egress
+      definition: The process of attendees leaving a venue, including the means of egress used in emergencies.
+    - term: Incident command
+      definition: A standardized structure for organizing roles and communication during events and emergencies.
+    see_also:
+    - /public-safety
+    - /emergency
+    - /technology/ticketing-platforms
+  quiz:
+  - q: Which revenue stream is often negotiated at the league level and shared among teams?
+    options:
+    - Local parking revenue
+    - National media rights
+    - Individual concession stand sales
+    - Venue property taxes
+    answer: 1
+    explain: National media rights are commonly negotiated by leagues and shared among member teams.
+  - q: Why do many modern stadiums host concerts, conventions and community events?
+    options:
+    - To increase utilization and revenue on non-game days
+    - Because leagues forbid more than ten games per year
+    - To avoid paying rent
+    - Because they cannot host sports
+    answer: 0
+    explain: Additional events improve the venue's economics and community role.
+  - q: What does much of the economic research on publicly subsidized stadiums suggest?
+    options:
+    - Subsidies always generate large net local benefits
+    - Projected local economic benefits are often smaller than claimed
+    - Stadiums have no economic effects at all
+    - Public financing is prohibited
+    answer: 1
+    explain: A substantial literature finds that claimed benefits often exceed measured net benefits; independent evidence
+      is important.
+  - q: Why can egress be more demanding than ingress at a large venue?
+    options:
+    - Fans arrive all at once but leave gradually
+    - Egress does not involve transportation
+    - Most of the crowd leaves at the same time, stressing exits and transportation
+    - Ingress requires no planning
+    answer: 2
+    explain: Arrivals spread over time, while departures concentrate when an event ends.
+  - q: A venue's mobile ticketing platform fails at gate opening. What is the best preparedness measure?
+    options:
+    - Close the venue permanently
+    - Disable all other systems
+    - Admit no one until the vendor responds
+    - Have documented manual fallback procedures for ticket validation
+    answer: 3
+    explain: Manual fallbacks keep ingress safe and orderly during technology failures.
+  sources:
+  - iavm
+  - cisa-crowded-places
+  - census-naics
+  - fema-nims
+  related:
+  - RELATED_TO subsector:sports-leagues
+  - RELATED_TO process:sponsorship-management
+  - RELATED_TO process:ticket-sales-and-distribution
+  - RELATED_TO course:public-assembly-management
+  last_verified: 2026-12-19
+- slug: public-assembly-management
+  name: Public Assembly Venue Management
+  category: Industry
+  level: intermediate
+  summary: How convention centers, arenas, theaters, museums and other public assembly venues are booked, staffed and operated,
+    and how occupancy classification, egress, crowd management and accessibility shape their operations.
+  details:
+    objectives:
+    - Describe the types of public assembly venues and their governance and operating models.
+    - Explain the event booking, scheduling and changeover cycle.
+    - Describe how building codes classify assembly occupancies and why occupant load and egress matter.
+    - Explain crowd management and accessibility responsibilities at a conceptual level.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - iavm
+    - icc-codes
+    - nfpa
+    - ada-gov
+    diagram: lifecycle
+  modules:
+  - slug: venue-types-and-governance
+    title: Venue types and governance
+    body:
+    - Public assembly venues include convention and exhibition centers, conference centers, arenas, auditoriums, performing
+      arts centers, museums, galleries, zoos, aquariums, community centers and banquet halls. They exist to host gatherings,
+      and their success depends on attracting events, exhibitors, performers and audiences.
+    - Many large venues are owned by cities, counties, states or public authorities, reflecting their role in tourism, culture
+      and economic development. Operation may be by a government department, a nonprofit, a public authority or a private
+      venue management company under contract. Museums and performing arts centers are frequently nonprofit organizations
+      governed by boards.
+    - Governance affects legal obligations. Publicly operated venues are generally subject to Title II of the Americans with
+      Disabilities Act, which covers state and local governments, while privately operated places of public accommodation
+      are covered by Title III. Public ownership may also bring open records, procurement and budgeting requirements.
+    - Professional associations such as the International Association of Venue Managers (IAVM) support venue managers with
+      education and good practice resources. Destination marketing organizations and convention and visitors bureaus often
+      help convention centers attract events.
+    key_terms:
+    - term: Public assembly venue
+      definition: A facility designed for people to gather for events, exhibits, performances or meetings.
+    - term: ADA Title II
+      definition: The part of the Americans with Disabilities Act covering state and local government services and facilities.
+    - term: Destination marketing organization
+      definition: An organization that promotes a destination to attract visitors, meetings and events.
+    see_also:
+    - /subsectors/public-assembly
+    - /facilities/convention-center
+    - /organizations
+  - slug: booking-and-changeover
+    title: Booking, scheduling and changeover
+    body:
+    - Venue booking balances revenue, community commitments and logistics. Convention centers often book major conventions
+      years in advance, while arenas and theaters schedule tours, sports and community events with shorter lead times. Booking
+      policies set priorities, deposit requirements and rules for holds and options on dates.
+    - Event contracts define rent, services, insurance, security and staffing responsibilities, technical requirements and
+      cancellation terms. Exclusive service providers, such as food service, electrical and rigging contractors, are common,
+      and their roles must be clearly defined.
+    - 'Changeover, or turnover, is the process of converting a venue from one event to the next: removing staging, reconfiguring
+      seating, changing floors and rigging, cleaning and inspecting. Tight changeovers require careful sequencing, contractor
+      safety management and attention to fatigue, since much work happens overnight.'
+    - Event management systems and space scheduling software help coordinate bookings, room diagrams, services and billing.
+      For large shows, move-in and move-out involve heavy freight, forklifts and temporary electrical work, which create occupational
+      safety considerations distinct from the public event itself.
+    key_terms:
+    - term: Changeover
+      definition: Converting a venue's configuration from one event to the next.
+    - term: Exclusive service provider
+      definition: A contractor with sole rights to provide a service, such as catering or electrical, at a venue.
+    - term: Hold
+      definition: A tentative reservation of dates pending a contract.
+    see_also:
+    - /facilities/exhibition-hall
+    - /lifecycle
+    - /workforce
+  - slug: occupancy-egress-access
+    title: Occupancy, egress, crowds and accessibility
+    body:
+    - 'Model building codes such as the International Building Code classify assembly occupancies into Group A subcategories
+      based on use: A-1 for spaces with fixed seating for viewing performances, A-2 for food and drink consumption such as
+      banquet halls and nightclubs, A-3 for worship, recreation, museums and similar uses, A-4 for indoor sporting events
+      with spectator seating, and A-5 for outdoor viewing such as stadium grandstands. NFPA 101, the Life Safety Code, treats
+      spaces used for gatherings of 50 or more people as assembly occupancies.'
+    - Occupant load, calculated from floor area and use, determines required exit capacity, number of exits and many fire
+      protection features. Venues must keep posted occupant loads, maintain clear exit paths, ensure emergency lighting and
+      signage work, and control configurations so that temporary layouts do not reduce egress below what the code and the
+      local authority having jurisdiction approved.
+    - Crowd management is a planned, trained function. NFPA 101 requires trained crowd managers for many assembly occupancies,
+      with numbers based on occupant load, and many venues also use crowd management plans, communications protocols and coordination
+      with public safety agencies. Fire and life safety requirements are adopted and enforced locally, so local codes govern.
+    - Accessibility includes accessible routes, wheelchair and companion seating, assistive listening systems, accessible
+      ticketing practices and accessible emergency evacuation planning. The 2010 ADA Standards for Accessible Design set technical
+      requirements, and good venue management also involves staff training and accessible communication.
+    key_terms:
+    - term: Assembly occupancy
+      definition: A building or space used for gathering people for purposes such as entertainment, worship or dining.
+    - term: Authority having jurisdiction
+      definition: The organization or official responsible for enforcing codes and approving installations and layouts.
+    - term: Crowd manager
+      definition: A trained staff member responsible for monitoring crowds and assisting in emergencies.
+    see_also:
+    - /fire-life-safety
+    - /public-safety
+    - /regulations
+  quiz:
+  - q: A city-owned convention center is operated by a city department. Which part of the ADA most directly applies?
+    options:
+    - Title I only
+    - Title II, covering state and local governments
+    - Title IV
+    - The ADA does not apply to convention centers
+    answer: 1
+    explain: Venues operated by state and local governments are covered by ADA Title II; private public accommodations by
+      Title III.
+  - q: Under the International Building Code, which Group A subcategory applies to an indoor arena with spectator seating
+      for sporting events?
+    options:
+    - A-1
+    - A-2
+    - A-4
+    - A-5
+    answer: 2
+    explain: A-4 covers indoor sporting events and activities with spectator seating.
+  - q: An event producer wants to add a temporary stage that narrows an exit corridor. What is the appropriate response?
+    options:
+    - Approve it if the event is short
+    - Ensure the layout maintains required egress capacity and is approved by the authority having jurisdiction
+    - Allow it because temporary structures are exempt
+    - Remove exit signs to reduce confusion
+    answer: 1
+    explain: Temporary layouts must not reduce egress below approved requirements.
+  - q: Why does tight overnight changeover call for particular safety attention?
+    options:
+    - It involves heavy equipment, rigging and contractors working under time pressure and fatigue
+    - No one works during changeover
+    - It only involves cleaning
+    - Building codes do not apply at night
+    answer: 0
+    explain: Changeovers combine contractor activity, heavy equipment and time pressure, creating occupational risks.
+  - q: What primarily determines the number and capacity of exits required in an assembly space?
+    options:
+    - The ticket price
+    - The venue's NAICS code
+    - The number of employees
+    - The occupant load calculated from area and use
+    answer: 3
+    explain: Occupant load drives egress requirements under building and life safety codes.
+  sources:
+  - iavm
+  - icc-codes
+  - nfpa
+  - ada-gov
+  related:
+  - RELATED_TO subsector:public-assembly
+  - RELATED_TO process:event-booking-and-scheduling
+  - RELATED_TO process:venue-changeover
+  - RELATED_TO course:outdoor-event-management
+  last_verified: 2026-12-19
+- slug: outdoor-event-management
+  name: Outdoor Event Management
+  category: Industry
+  level: intermediate
+  summary: How festivals, parades, fairs, road races and other outdoor events are planned, permitted, built and operated,
+    with emphasis on site planning, temporary infrastructure, weather readiness and crowd safety principles.
+  details:
+    objectives:
+    - Describe the outdoor event lifecycle from concept through demobilization.
+    - Explain the role of permits, multi-agency coordination and incident command at events.
+    - Describe considerations for temporary structures, power, sanitation and site layout.
+    - Explain weather monitoring thresholds and crowd safety principles at a conceptual level.
+    prerequisites:
+    - eight-commercial-facilities-subsectors
+    estimated_minutes: '55'
+    further_reading:
+    - nws-weather-ready
+    - fema-nims
+    - cisa-crowded-places
+    - osha-crowd-management
+    diagram: lifecycle
+  modules:
+  - slug: event-lifecycle-and-permits
+    title: The event lifecycle and permitting
+    body:
+    - 'Outdoor events move through a lifecycle: concept and feasibility, planning and permitting, site design, contracting,
+      build (load-in), operation, breakdown (load-out) and post-event review. Because the venue may exist only for days, much
+      of the risk is determined in planning, long before attendees arrive.'
+    - Events on public land or streets typically require permits from local governments, which may involve fire, police, health,
+      transportation, building and parks departments. Permits address crowd size, site plans, temporary structures, food vendors,
+      alcohol service, noise, road closures, medical coverage and insurance. Requirements vary widely by jurisdiction.
+    - 'Outdoor events involve many organizations: the event owner, promoter or producer, site owner, production companies,
+      vendors, security and medical contractors, volunteers and public agencies. Clear written roles, contact lists and decision
+      authority, especially for weather holds and evacuations, are essential.'
+    - Many large events organize operations using the Incident Command System, part of the National Incident Management System,
+      so that event staff and public agencies share common terminology, an incident action plan and a unified command structure.
+      This makes it easier to scale up if an incident occurs.
+    key_terms:
+    - term: Load-in
+      definition: The build phase in which staging, structures and equipment are installed on site.
+    - term: Incident Command System
+      definition: A standardized NIMS structure for command, control and coordination of incidents and planned events.
+    - term: Event permit
+      definition: Local government authorization specifying conditions under which an event may be held.
+    see_also:
+    - /subsectors/outdoor-events
+    - /emergency
+    - /facilities/music-festival-site
+  - slug: site-and-temporary-infrastructure
+    title: Site design and temporary infrastructure
+    body:
+    - Site design places stages, vendor areas, sanitation, first aid, entrances, exits, emergency vehicle access and back-of-house
+      areas to support safe circulation. Designers consider sight lines, natural crowd attractors, queuing space at entrances
+      and bars, and routes for emergency response that remain clear when the site is full.
+    - Temporary structures such as stages, tents, grandstands, towers and video walls must be designed, installed and inspected
+      according to manufacturer specifications, engineering documentation and local permit conditions. Wind and lightning
+      limits for each structure should be known in advance and built into operating procedures.
+    - Temporary power from generators and distribution equipment requires qualified installation, grounding, protection of
+      cables from damage and tripping, and fuel safety. Water, sanitation, waste management, lighting and communications must
+      all be provided where no permanent infrastructure exists.
+    - Load-in and load-out are periods of high occupational risk, involving heavy equipment, work at height and many contractors
+      working at once. Contractor safety management, site inductions and supervision apply to the event workforce as much
+      as to the audience.
+    key_terms:
+    - term: Back-of-house
+      definition: Areas of an event or venue not open to the public, used for operations, deliveries and staff.
+    - term: Wind limit
+      definition: The wind speed at which a temporary structure must be modified, cleared or evacuated per its engineering
+        documentation.
+    - term: Temporary power
+      definition: Generators and distribution equipment providing electricity at sites without permanent service.
+    see_also:
+    - /facilities/temporary-event-venue
+    - /building-systems/backup-power
+    - /public-safety
+  - slug: weather-and-crowds
+    title: Weather readiness and crowd safety
+    body:
+    - Weather is one of the most significant risks for outdoor events. Organizers monitor forecasts and real-time conditions,
+      often with a designated weather monitor, and establish action thresholds in advance for lightning, wind, heat, flooding
+      and other hazards. National Weather Service guidance emphasizes that when thunder roars, people should go indoors, and
+      that outdoor activities should not resume until 30 minutes after the last thunder.
+    - Effective weather plans define who decides, what triggers each action (advisory, hold, shelter, evacuate), where people
+      will go, how long it takes to move them, and how messages reach attendees through public address, screens, apps and
+      staff. Because clearing a large site takes time, triggers must account for that lead time.
+    - Crowd safety depends on the relationship between people, space and time. As crowd density rises, people lose the ability
+      to move freely, and at very high densities dangerous pressures can develop. Risk factors include bottlenecks, counter-flows,
+      sudden attractions or exits, and poor information. Crowd science frameworks such as Keith Still's design, information,
+      management model emphasize considering crowds across ingress, circulation and egress.
+    - Crowd management combines design (adequate space and routes), information (clear signage and messaging), and management
+      (trained staff, monitoring and escalation). Heat illness, intoxication and medical emergencies also require medical
+      planning, water access and shade. Post-event reviews capture lessons for future editions.
+    key_terms:
+    - term: Action threshold
+      definition: A predefined condition, such as lightning within a set distance, that triggers a specific protective action.
+    - term: Crowd density
+      definition: The number of people per unit of area, a key factor in crowd movement and safety.
+    - term: Shelter plan
+      definition: Arrangements for moving attendees to protective locations during hazardous weather.
+    see_also:
+    - /public-safety
+    - /emergency
+    - /scenarios
+  quiz:
+  - q: Why must weather action thresholds account for evacuation time?
+    options:
+    - Thresholds are only for record-keeping
+    - Evacuation is never necessary at outdoor events
+    - Weather cannot be forecast
+    - Clearing a large outdoor site takes time, so actions must start before conditions become dangerous
+    answer: 3
+    explain: Lead time to move people means triggers must be set early enough to complete protective actions.
+  - q: Under NWS lightning safety guidance, when may outdoor activities resume after a thunderstorm?
+    options:
+    - Immediately after the rain stops
+    - Five minutes after the last lightning flash
+    - 30 minutes after the last thunder
+    - When the sun is visible
+    answer: 2
+    explain: NWS guidance is to wait 30 minutes after the last thunder before resuming outdoor activities.
+  - q: What is the main benefit of using the Incident Command System at a large festival?
+    options:
+    - It eliminates the need for permits
+    - It gives event staff and agencies a common structure, terminology and plan that can scale
+    - It replaces weather monitoring
+    - It is required by NAICS
+    answer: 1
+    explain: ICS provides shared structure and terminology for planned events and incidents.
+  - q: Which situation most increases crowd safety risk?
+    options:
+    - A bottleneck where counter-flowing crowds meet near an exit
+    - Wide, clearly signed exit routes
+    - Staggered set times that spread arrivals
+    - Trained staff monitoring density
+    answer: 0
+    explain: Bottlenecks and counter-flows are classic risk factors for dangerous crowd conditions.
+  - q: Why are load-in and load-out considered periods of high occupational risk?
+    options:
+    - Attendees are present in large numbers
+    - Weather never affects these phases
+    - Heavy equipment, work at height and many contractors operate simultaneously
+    - No safety rules apply to temporary sites
+    answer: 2
+    explain: Build and breakdown phases concentrate hazardous construction-type activity.
+  - q: Who should know a temporary stage's wind limit?
+    options:
+    - Only the manufacturer
+    - No one; wind limits are optional
+    - Only attendees
+    - The event's operations and safety decision-makers, so it can be built into procedures
+    answer: 3
+    explain: Structural limits must be known in advance by decision-makers and tied to action thresholds.
+  sources:
+  - nws-weather-ready
+  - fema-nims
+  - cisa-crowded-places
+  - osha-crowd-management
+  related:
+  - RELATED_TO subsector:outdoor-events
+  - RELATED_TO process:event-planning
+  - RELATED_TO process:emergency-planning-process
+  - RELATED_TO course:public-assembly-management
+  last_verified: 2026-12-19

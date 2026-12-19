@@ -1,0 +1,1052 @@
+table: subsectors
+# The eight Commercial Facilities subsectors as defined by CISA (cisa-commercial-facilities, cisa-cf-ssp).
+# naics lists the NAICS 2022 codes used as the main statistical footprint; see statistical_scope_note for limits.
+items:
+  # ====================================================================== Entertainment and Media
+  - slug: entertainment-and-media
+    name: Entertainment and Media
+    category: Commercial Facilities subsector
+    naics: ["512", "5121", "516", "7111", "7131", "713110"]
+    summary: Facilities where films, television, music, broadcasts and live entertainment are produced, distributed or enjoyed, from production studios and broadcast centers to movie theaters, performing arts venues and amusement and theme parks.
+    details:
+      plain_language: >-
+        This subsector covers the places where entertainment is made and where people go to enjoy it. It
+        includes film and TV studios, recording studios and broadcast centers, as well as movie theaters,
+        live music venues, theaters and amusement and theme parks. Many of these places hold large crowds
+        and rely heavily on technology to create and deliver content.
+      technical: >-
+        Entertainment and Media spans two different facility populations. Production and distribution
+        facilities (studios, sound stages, post-production, broadcast and media operations centers) are
+        technology-intensive workplaces whose critical assets are production systems, media asset libraries,
+        rights-managed content and high-bandwidth connectivity. Consumer-facing facilities (cinemas, live
+        venues, performing arts theaters, amusement and theme parks, family entertainment centers) are
+        high-occupancy public accommodations with seasonal and event-driven demand, ticketing and point-of-sale
+        dependencies, complex life-safety requirements under assembly occupancy rules, and, for parks, ride
+        and aquatic safety regimes regulated largely by states. The two populations share dependence on
+        content pipelines, digital distribution, payments and energy.
+      what_it_includes:
+        - Motion picture and television production studios and sound stages
+        - Post-production, visual effects and recording studios
+        - Broadcast and media operations centers
+        - Movie theaters and drive-ins
+        - Live music venues and performing arts theaters (with overlap into Public Assembly)
+        - Amusement parks, theme parks, water parks and family entertainment centers
+        - Esports and gaming entertainment venues
+      industry_structure: >-
+        A mix of large integrated media and entertainment groups, national cinema and attraction operators, and
+        a long tail of independent theaters, studios and venues. Production is concentrated in a few regional
+        clusters, while consumer venues are distributed nationwide. Facilities are often owned by real estate
+        investors and leased to operators, and production stages are frequently rented to productions by the
+        day or week.
+      revenue_models:
+        - Admissions and ticket sales
+        - Concessions, food and beverage and merchandise
+        - Content licensing, distribution and advertising
+        - Season passes, memberships and subscriptions
+        - Stage and studio rental
+        - Sponsorships and naming rights
+      operations:
+        - Content development, production and post-production workflows
+        - Programming and scheduling of screenings, shows and events
+        - Ticketing, admissions and guest services
+        - Ride, attraction and aquatic operations with daily inspections
+        - Concessions and retail operations
+        - Venue changeover between performances
+      key_technologies:
+        - Digital cinema projection and audio systems
+        - Broadcast production and playout systems
+        - Media asset management and high-capacity storage
+        - Ticketing, access and point-of-sale platforms
+        - Ride control systems and attraction show control
+        - Building automation for large, variable-occupancy spaces
+      digital_systems:
+        - Ticketing platforms and mobile apps
+        - Point-of-sale and payment processing
+        - Production networks, cloud rendering and content delivery
+        - Loyalty and CRM platforms
+        - Digital signage and venue Wi-Fi
+      safety_overview:
+        - Assembly occupancy life-safety requirements for egress, occupant load, fire alarm and sprinklers under adopted codes
+        - Crowd management at high-attendance events and attractions
+        - Ride and attraction safety, with design standards from ASTM International Committee F24 and state inspection programs
+        - Aquatic safety at water parks
+        - Production safety on stages, including rigging, pyrotechnics and special effects governed by fire codes and permits
+      resilience_overview:
+        - Event and production schedules make outages costly in a short window
+        - Dependence on content delivery, cloud services and connectivity
+        - Weather exposure for outdoor parks and seasonal operations
+        - Demand sensitivity to public health events and consumer spending
+      cybersecurity_governance:
+        - Protection of unreleased content and intellectual property
+        - Securing ticketing, payment and guest data
+        - Governance of production and broadcast networks and third-party post-production vendors
+        - Separation of guest, business and building or ride control networks
+        - Incident response and recovery for time-critical broadcasts and events
+      privacy_considerations: >-
+        Ticketing, loyalty programs, mobile apps and season pass systems collect personal and payment data;
+        some venues consider biometric entry or analytics, which triggers state biometric privacy laws such as
+        Illinois BIPA. Data minimisation, notice and vendor oversight are central.
+      accessibility: >-
+        Theaters, venues and parks are public accommodations under ADA Title III, with requirements for
+        accessible routes, wheelchair and companion seating dispersed across price levels and sightlines,
+        assistive listening systems, and effective communication, including captioning and audio description
+        services in movie theaters under DOJ regulations.
+      regulatory_overview:
+        - Fire and life-safety codes for assembly occupancies (NFPA 101, International Building and Fire Codes as adopted)
+        - ADA Title III and the 2010 ADA Standards for Accessible Design
+        - State and local amusement ride safety laws and inspection programs
+        - OSHA general industry standards for workers
+        - Federal Communications Commission rules for broadcasters
+        - State and local health codes for concessions based on the FDA Food Code
+        - PCI DSS for card payments (contractual)
+      workforce:
+        - Producers, directors, camera, sound and post-production crews
+        - Audio and video technicians and stagehands
+        - Ushers, ticket takers and guest services staff
+        - Ride operators and amusement attendants
+        - Concessions workers and cashiers
+        - Facilities, maintenance and security staff
+      trends:
+        - Shifts between theatrical, streaming and live-event consumption
+        - Virtual production and cloud-based post-production
+        - Experiential and immersive entertainment formats
+        - Dynamic pricing and mobile-only ticketing
+        - Energy efficiency retrofits for large-volume buildings
+      statistical_scope_note: >-
+        The footprint uses NAICS 512 (Motion Picture and Sound Recording Industries), 516 (Broadcasting and
+        Content Providers), 7111 (Performing Arts Companies) and 7131 (Amusement Parks and Arcades). These codes
+        measure industries, not facilities: 512 and 516 include distribution, licensing and online content
+        activity with no public-facing facility, and 7111 counts performing companies rather than the venues
+        they use. Conversely, venues operated by promoters with facilities (711310), museums (712) and
+        restaurants or hotels with entertainment are classified elsewhere. Performing arts overlaps Public
+        Assembly, so figures must not be summed across subsectors without removing overlap.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, iaapa, iavm]
+    related:
+      - "CLASSIFIED_AS industry:512"
+      - "CLASSIFIED_AS industry:7131"
+      - "CONTAINS archetype:movie-theater"
+      - "CONTAINS archetype:film-production-studio"
+      - "CONTAINS archetype:theme-park"
+      - "CONTAINS archetype:broadcast-production-center"
+      - "USES technology:broadcast-production-systems"
+      - "USES technology:ticketing-platforms"
+      - "USES technology:media-asset-management"
+      - "GOVERNED_BY regulation:ada-title-iii"
+      - "DEPENDS_ON_CATEGORY sector:communications"
+      - "DEPENDS_ON_CATEGORY sector:energy"
+    last_verified: 2026-12-19
+  # ====================================================================== Gaming
+  - slug: gaming
+    name: Gaming
+    category: Commercial Facilities subsector
+    naics: ["7132", "713210", "713290", "721120"]
+    summary: Casinos, casino resorts, tribal gaming facilities, card rooms, racinos and pari-mutuel racetracks, operating under two distinct regulatory systems, commercial gaming regulated by states and tribal gaming regulated under the Indian Gaming Regulatory Act.
+    details:
+      plain_language: >-
+        The Gaming subsector includes casinos and other places where people gamble, such as card rooms,
+        racetracks with betting and racinos. Some casinos are owned by private companies and licensed by
+        state gaming regulators. Others are owned by Native American tribes and operate on tribal lands
+        under a federal law called the Indian Gaming Regulatory Act. Casinos handle large amounts of cash,
+        run around the clock and are closely regulated.
+      technical: >-
+        Commercial gaming is authorised by state law and regulated by state gaming commissions or control
+        boards, which license operators, key employees and suppliers, approve games and equipment, set
+        internal control requirements and audit operations. Tribal gaming is an exercise of tribal
+        sovereignty structured by the Indian Gaming Regulatory Act of 1988 (IGRA): tribes are the primary
+        regulators through tribal gaming regulatory authorities; the National Indian Gaming Commission (NIGC)
+        approves tribal gaming ordinances and management contracts, regulates Class II gaming (such as bingo,
+        including electronic aids) and issues minimum internal control standards for Class II; and Class III
+        (casino-style) gaming requires a tribal-state compact approved by the Department of the Interior.
+        Both commercial and tribal casinos and card clubs above a revenue threshold are financial institutions
+        under the Bank Secrecy Act, with anti-money laundering programs, currency transaction reports and
+        suspicious activity reports administered by FinCEN. Operations depend on casino management systems,
+        slot accounting networks, cage and count operations, extensive surveillance required by regulation,
+        and, increasingly, mobile and online wagering platforms where state law allows.
+      what_it_includes:
+        - Commercial land-based casinos and casino resorts (with overlap into Lodging)
+        - Tribal gaming facilities operated by or for federally recognised tribes
+        - Riverboat and dockside casinos
+        - Card rooms and card clubs
+        - Racinos and pari-mutuel racetracks (with overlap into Sports Leagues)
+        - Distributed gaming locations such as licensed video gaming terminals in bars and truck stops where state law allows
+        - Sportsbooks located in gaming facilities
+      industry_structure: >-
+        Commercial gaming ranges from large publicly traded multi-state operators to single-property owners,
+        with casino real estate frequently owned by gaming-focused REITs and leased to operators. Tribal
+        gaming enterprises are owned by tribal governments, which direct revenues to governmental programs as
+        required by IGRA; some contract with management companies under NIGC-approved agreements. Equipment
+        and systems come from a concentrated group of licensed gaming suppliers.
+      revenue_models:
+        - Gross gaming revenue from slots and table games
+        - Sports wagering and, where legal, online gaming
+        - Pari-mutuel wagering
+        - Hotel rooms, food and beverage, entertainment and retail at resorts
+        - Loyalty program-driven play and marketing
+      operations:
+        - Gaming floor operations, 24 hours a day in many jurisdictions
+        - Cage, count room and cash governance under internal control standards
+        - Regulatory compliance, licensing and reporting
+        - Surveillance operations required by regulation
+        - Responsible gaming programs, including self-exclusion
+        - Anti-money laundering compliance
+      key_technologies:
+        - Casino management and slot accounting systems
+        - Electronic gaming machines and table game systems
+        - Cashless gaming and digital wallets where approved
+        - Sports wagering platforms
+        - Video surveillance and analytics (described conceptually)
+        - Hotel and resort systems at integrated properties
+      digital_systems:
+        - Casino management and player tracking systems
+        - Loyalty and CRM platforms
+        - Payment, kiosk and cage systems
+        - Property management and reservation systems at resorts
+        - Online and mobile wagering platforms
+      safety_overview:
+        - Life safety for large, continuously occupied floors and attached hotels and entertainment venues
+        - Crowd management for entertainment events and peak periods
+        - Food safety in restaurants and buffets
+        - Workplace safety and workplace violence prevention for 24-hour operations
+        - Medical emergency preparedness, including AEDs, on gaming floors
+      resilience_overview:
+        - Continuous operations make outages directly revenue-affecting
+        - Dependence on gaming systems, payment networks and connectivity
+        - Regulatory requirements can prevent operation when required controls are unavailable
+        - Exposure to regional hazards and tourism demand
+        - Tribal enterprises often support essential tribal government services, raising the community importance of continuity
+      cybersecurity_governance:
+        - Regulatory technical standards for gaming systems set by state regulators and, for tribal operations, by tribal regulators and NIGC guidance
+        - Protection of player, loyalty and financial data
+        - Segmentation of gaming, hotel, guest and building networks
+        - Vendor and supplier oversight for licensed gaming systems
+        - Incident response coordinated with regulators and, where relevant, tribal governments
+      privacy_considerations: >-
+        Player tracking, loyalty, know-your-customer and anti-money laundering processes collect detailed
+        personal and financial data, and surveillance is extensive by regulation. Privacy governance must
+        balance regulatory record-keeping obligations with minimisation, retention limits and security, and
+        consider state privacy and biometric laws where applicable; tribal sovereignty affects which laws apply
+        to tribal operations.
+      accessibility: >-
+        Commercial casinos and resorts are public accommodations under ADA Title III. The applicability of
+        Title III to tribal enterprises is shaped by tribal sovereign immunity and tribal law; many tribal
+        operations adopt accessibility policies of their own.
+      regulatory_overview:
+        - State gaming laws, commissions and control boards for commercial gaming
+        - Indian Gaming Regulatory Act (IGRA), NIGC regulations and tribal gaming ordinances
+        - Tribal-state compacts for Class III gaming
+        - NIGC Minimum Internal Control Standards for Class II gaming
+        - Bank Secrecy Act requirements for casinos and card clubs (FinCEN)
+        - State sports wagering and online gaming laws where enacted
+        - Fire and building codes, ADA Title III (commercial properties) and OSHA
+        - PCI DSS for card payments (contractual)
+      workforce:
+        - Gaming dealers, supervisors and pit bosses
+        - Cage cashiers and count team members
+        - Slot technicians
+        - Surveillance and security staff
+        - Compliance and AML professionals
+        - Hotel, food and beverage and entertainment staff at resorts
+      trends:
+        - Expansion of legal sports betting and, in some states, online casino gaming
+        - Cashless and digital payment options on gaming floors
+        - Integrated resort development combining gaming, lodging and entertainment
+        - Heightened regulatory focus on cybersecurity and AML
+        - Sale-leaseback of casino real estate to REITs
+      statistical_scope_note: >-
+        NAICS 7132 (Gambling Industries; 713210 Casinos (except Casino Hotels) and 713290 Other Gambling
+        Industries) and 721120 (Casino Hotels) approximate the subsector. Many tribal gaming operations are
+        government-owned enterprises, and Census business programs may cover them differently from private
+        businesses, so official establishment and employment counts can understate tribal gaming. 713290
+        includes lottery and other gambling activity without a gaming facility, pari-mutuel racetracks with
+        live racing are classified in 711212 (racetracks), and casino hotels overlap Lodging. Commercial gaming
+        revenue reported by state regulators (compiled by AGA) and tribal gaming revenue reported by NIGC use
+        different definitions and should not be added to Census receipts.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, aga-gaming, nigc, fincen]
+    related:
+      - "CLASSIFIED_AS industry:7132"
+      - "CLASSIFIED_AS industry:721120"
+      - "CONTAINS archetype:commercial-casino"
+      - "CONTAINS archetype:tribal-gaming-facility"
+      - "CONTAINS archetype:casino-resort"
+      - "CONTAINS archetype:card-room"
+      - "USES technology:casino-management-systems"
+      - "GOVERNED_BY regulation:igra"
+      - "GOVERNED_BY regulation:nigc-mics"
+      - "GOVERNED_BY regulation:bank-secrecy-act-casinos"
+      - "REGULATED_BY org:nigc"
+      - "DEPENDS_ON_CATEGORY sector:financial-services"
+    last_verified: 2026-12-19
+  # ====================================================================== Lodging
+  - slug: lodging
+    name: Lodging
+    category: Commercial Facilities subsector
+    naics: ["721", "7211", "721110", "721191", "721199", "7212", "7213"]
+    summary: Hotels, motels, resorts, conference hotels, extended-stay properties, inns and other establishments that provide overnight accommodation, often with food service, meeting space and recreation.
+    details:
+      plain_language: >-
+        Lodging means places where people stay overnight, such as hotels, motels, resorts and inns. A hotel
+        is like a small town that never closes: it has bedrooms, kitchens, laundries, meeting rooms, pools
+        and many staff, and guests sleep there, which makes fire safety and emergency planning especially
+        important.
+      technical: >-
+        Lodging properties are residential-type occupancies under building and fire codes, with sleeping
+        guests unfamiliar with the building, which drives requirements for detection, alarm, sprinklers,
+        compartmentation and egress. The business separates ownership, brand and operation: owners (often
+        private investors or REITs) hold the real estate, brand companies franchise names, standards and
+        distribution, and management companies operate properties under contract. Revenue is managed
+        through occupancy, average daily rate and revenue per available room, using reservation, channel
+        management and revenue management systems. Operations depend on a property management system
+        integrated with point-of-sale, door locks, guest Wi-Fi, telephony and building systems, many supplied
+        by third parties and shared across brand portfolios.
+      what_it_includes:
+        - Full-service, select-service and limited-service hotels
+        - Motels and roadside inns
+        - Resorts and destination properties
+        - Conference and convention hotels (with overlap into Public Assembly)
+        - Extended-stay hotels
+        - Boutique hotels, bed-and-breakfast inns and hostels
+        - Vacation rental and timeshare properties
+        - Casino hotels (with overlap into Gaming)
+      industry_structure: >-
+        Many properties are owned by individuals, partnerships, private equity funds or lodging REITs, operate
+        under franchise agreements with brand companies, and are run by third-party management companies.
+        Independent hotels remain common, particularly among smaller properties. Online travel agencies and
+        brand websites are major distribution channels.
+      revenue_models:
+        - Room revenue
+        - Food and beverage, catering and banquets
+        - Meeting and event space rental
+        - Resort, parking and amenity fees
+        - Spa, recreation and retail
+      operations:
+        - Reservations, distribution and revenue management
+        - Front desk check-in and check-out
+        - Housekeeping and laundry
+        - Engineering and maintenance
+        - Food and beverage and group sales
+        - Brand standards compliance and quality assurance
+      key_technologies:
+        - Property management systems
+        - Central reservation and channel management systems
+        - Electronic door locks and mobile keys
+        - Guest Wi-Fi and in-room entertainment
+        - Energy management and guest room controls
+        - Point-of-sale for outlets
+      digital_systems:
+        - Property management and reservation systems, often cloud-hosted
+        - Loyalty and CRM platforms operated by brands
+        - Payment processing
+        - Revenue management systems
+        - Guest-facing mobile apps
+      safety_overview:
+        - Fire protection for sleeping occupancies, including smoke detection, alarm and sprinklers as required by adopted codes and the federal Hotel and Motel Fire Safety Act for federally funded travel
+        - Means of egress and evacuation guidance for guests
+        - Pool and spa safety
+        - Food safety in restaurants and banquets
+        - Worker safety in housekeeping, laundry and kitchens, and workplace violence prevention
+        - Human trafficking awareness and response training promoted by industry and many states
+      resilience_overview:
+        - Hotels may house displaced residents, response workers and utility crews after disasters
+        - Dependence on power, water and connectivity for guest life safety and operations
+        - Exposure to coastal and weather hazards at resort destinations
+        - Demand sensitivity to travel disruptions and public health events
+      cybersecurity_governance:
+        - Protection of guest personal and payment data in property, reservation and loyalty systems
+        - Governance of shared brand systems and franchisee responsibilities
+        - Guest network isolation from business and building networks
+        - Vendor management for cloud property management systems and integrations
+        - Incident response across owner, brand and management company roles
+      privacy_considerations: >-
+        Hotels collect identity, payment, stay history and preference data, and may be subject to state privacy
+        laws, data breach notification laws and, for international guests, foreign privacy regimes. Clear
+        allocation of data controller roles among owners, brands and managers is important.
+      accessibility: >-
+        Hotels are public accommodations under ADA Title III. The 2010 ADA Standards set requirements for
+        accessible guest rooms, including rooms with roll-in showers and communication features, dispersed
+        across room types, and DOJ rules require reservations systems to allow booking of accessible rooms and
+        to describe accessibility features.
+      regulatory_overview:
+        - Building and fire codes for residential occupancies, as adopted locally
+        - Hotel and Motel Fire Safety Act of 1990 (federal travel lodging lists)
+        - ADA Title III and 2010 ADA Standards, including reservation requirements
+        - State and local health codes for food service and pools
+        - FTC Franchise Rule and state franchise laws
+        - State data breach notification and privacy laws
+        - PCI DSS for card payments (contractual)
+      workforce:
+        - Lodging managers
+        - Front desk clerks
+        - Housekeepers and laundry workers
+        - Maintenance and engineering staff
+        - Cooks, servers and banquet staff
+        - Sales and revenue management professionals
+      trends:
+        - Mobile check-in and digital keys
+        - Consolidation of brands and loyalty programs
+        - Cloud migration of property management systems
+        - Energy and water efficiency and building performance standards
+        - Competition and convergence with short-term rentals
+      statistical_scope_note: >-
+        NAICS 721 (Accommodation) is the main footprint. It includes RV parks and recreational camps (7212) and
+        rooming and boarding houses (7213), which are lodging but not hotels, and it includes casino hotels
+        (721120), which this Atlas also counts under Gaming. Vacation rentals offered by individuals through
+        online platforms are largely outside establishment-based statistics, and hotels operated as part of
+        mixed-use developments may be reported under the owner's real estate classification. Figures must be
+        de-duplicated before combining with Gaming.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, ahla, ada-gov]
+    related:
+      - "CLASSIFIED_AS industry:721"
+      - "CONTAINS archetype:full-service-hotel"
+      - "CONTAINS archetype:limited-service-hotel"
+      - "CONTAINS archetype:resort-hotel"
+      - "CONTAINS archetype:extended-stay-hotel"
+      - "USES technology:property-management-system"
+      - "USES technology:reservation-systems"
+      - "USES technology:guest-wifi"
+      - "GOVERNED_BY regulation:ada-title-iii"
+      - "GOVERNED_BY regulation:pci-dss"
+      - "DEPENDS_ON_CATEGORY sector:energy"
+      - "DEPENDS_ON_CATEGORY sector:water-and-wastewater"
+    last_verified: 2026-12-19
+  # ====================================================================== Outdoor Events
+  - slug: outdoor-events
+    name: Outdoor Events
+    category: Commercial Facilities subsector
+    naics: ["7113"]
+    summary: Temporary and recurring events held outdoors, such as music and cultural festivals, fairs, parades, road races, holiday markets and outdoor trade fairs, often on sites that are not permanent venues.
+    details:
+      plain_language: >-
+        Outdoor events are gatherings held in the open air, such as music festivals, county fairs, parades,
+        marathons and holiday markets. Many happen in parks, streets or fields that are turned into an event
+        site for a few days and then returned to normal use. Organisers must bring in power, water, toilets,
+        stages and communications, and plan carefully for weather and crowds.
+      technical: >-
+        Outdoor events are defined by temporariness and exposure. Sites are often public land or private
+        property permitted for a limited period, with temporary structures (stages, tents, grandstands),
+        temporary power from generators or temporary service, temporary sanitation and water, and temporary
+        or surged communications. Risk management centres on event safety planning, weather monitoring with
+        pre-defined action thresholds (lightning, wind, heat), crowd management and density, medical
+        coverage, and close coordination with local authorities through permits and unified command
+        structures consistent with NIMS. Many events are produced by promoters, nonprofit organisations or
+        municipalities rather than by a facility owner, and depend on vendors for most infrastructure.
+      what_it_includes:
+        - Music and arts festivals
+        - Cultural and community celebrations
+        - County and state fairs and fairgrounds (with overlap into Public Assembly)
+        - Parades and street events
+        - Marathons, road races and cycling events (with overlap into Sports Leagues)
+        - Holiday and seasonal markets (with overlap into Retail)
+        - Outdoor amphitheaters (with overlap into Entertainment and Media)
+        - Outdoor trade fairs and shows
+      industry_structure: >-
+        Highly fragmented. Organisers include commercial promoters, nonprofits, civic groups and local
+        governments. Specialist vendors supply staging, tents, power, sanitation, fencing, security, medical
+        and ticketing services. Many events recur annually at the same site under multi-year permits.
+      revenue_models:
+        - Ticket sales and admission wristbands
+        - Sponsorship
+        - Vendor and concession fees
+        - Food, beverage and merchandise sales
+        - Public funding and in-kind municipal support for civic events
+      operations:
+        - Site selection, permitting and site design
+        - Build-up, live operations and tear-down
+        - Weather monitoring and decision-making
+        - Crowd management, entry operations and medical services
+        - Vendor and concession management
+        - Waste, sanitation and environmental management
+      key_technologies:
+        - Temporary power generation and distribution
+        - Temporary networks, cellular capacity augmentation and radio communications
+        - Cashless payment and RFID wristbands
+        - Weather monitoring and lightning detection services
+        - Mobile apps for schedules and safety messages
+      digital_systems:
+        - Ticketing platforms
+        - Mobile point-of-sale
+        - Event management and staff scheduling software
+        - Public messaging and alerting tools
+      safety_overview:
+        - Event safety planning and documented operating procedures
+        - Weather monitoring with action thresholds and shelter or evacuation plans
+        - Temporary structure safety, including stages, tents and grandstands
+        - Crowd management and density monitoring
+        - Medical emergency preparedness and heat illness prevention
+        - Fire safety for tents, cooking and generators under fire code permits
+      resilience_overview:
+        - Highly weather-dependent, with cancellation and delay decisions central to resilience
+        - Reliance on temporary utilities and vendor-supplied infrastructure
+        - Limited time to recover from failures during a short event window
+        - Event insurance and contractual risk allocation are key continuity tools
+      cybersecurity_governance:
+        - Security of ticketing and cashless payment systems, often supplied by vendors
+        - Protection of attendee data
+        - Reliance on temporary networks requiring secure configuration
+        - Social media and messaging account security for safety communications
+        - Vendor and third-party risk management
+      privacy_considerations: >-
+        RFID wristbands, cashless payments and event apps can generate location and purchase data about
+        attendees. Organisers should limit collection, disclose data uses and govern vendor access.
+      accessibility: >-
+        Events open to the public must provide accessible routes, viewing areas, restrooms and information.
+        Temporary sites on grass, sand or streets present particular challenges for accessible routes and
+        evacuation of people with disabilities.
+      regulatory_overview:
+        - Local special event, assembly and street-closure permits
+        - Fire code permits for tents, temporary structures, cooking and pyrotechnics
+        - Building code provisions for temporary structures and grandstands
+        - Health permits for temporary food establishments
+        - ADA Title III for private organisers and Title II for public entities
+        - OSHA standards for event workers
+        - NIMS principles for coordinating with public agencies
+      workforce:
+        - Event producers and planners
+        - Production, staging and rigging crews
+        - Security and crowd management staff
+        - Medical and first aid teams
+        - Concessions workers
+        - Volunteers
+      trends:
+        - Greater attention to extreme heat and severe weather decision frameworks
+        - Cashless and RFID-based event operations
+        - Battery and hybrid power to reduce generator use
+        - Expansion of sustainability and waste-reduction practices
+      statistical_scope_note: >-
+        No NAICS code describes outdoor events as such. NAICS 7113 (Promoters of Performing Arts, Sports, and
+        Similar Events) is the closest footprint, but it includes promoters of indoor events and operators of
+        permanent arenas and stadiums with facilities (711310), and excludes events run by governments,
+        nonprofits classified elsewhere, fairground operators and agricultural fair associations classified
+        in other codes, and the many vendors that build event sites. Figures for 7113 therefore neither fully
+        capture nor exclusively represent the subsector.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, nws-weather-ready, fema-nims]
+    related:
+      - "CLASSIFIED_AS industry:7113"
+      - "CONTAINS archetype:music-festival-site"
+      - "CONTAINS archetype:fairgrounds"
+      - "CONTAINS archetype:parade-route"
+      - "CONTAINS archetype:temporary-event-venue"
+      - "USES technology:ticketing-platforms"
+      - "USES system:backup-power"
+      - "GOVERNED_BY regulation:international-fire-code"
+      - "GOVERNED_BY regulation:nims"
+      - "safety:weather-monitoring-thresholds"
+      - "safety:temporary-structure-safety"
+      - "DEPENDS_ON_CATEGORY sector:emergency-services"
+    last_verified: 2026-12-19
+  # ====================================================================== Public Assembly
+  - slug: public-assembly
+    name: Public Assembly
+    category: Commercial Facilities subsector
+    naics: ["712", "712110", "712130", "7111", "561920"]
+    summary: Facilities where large numbers of people gather for conventions, exhibitions, performances, cultural visits and community events, such as convention centers, arenas, auditoriums, museums, zoos and performing arts centers.
+    details:
+      plain_language: >-
+        Public assembly facilities are buildings made for crowds: convention centers, arenas, concert halls,
+        auditoriums, museums, zoos and community centers. They may be empty one day and hold thousands of
+        people the next, so they need strong plans for getting people in and out safely.
+      technical: >-
+        Public assembly facilities are characterised by assembly occupancy classification, very large and
+        highly variable occupant loads, and frequent reconfiguration between events. Many are publicly owned
+        (by cities, counties, states or authorities) and operated by public agencies, nonprofit organisations
+        or private venue management companies under contract, which creates layered governance. Key
+        disciplines include event booking and changeover, occupant load management, crowd dynamics, life-safety
+        system integration with event production, and coordination with promoters, organisers, contractors and
+        public safety agencies. Cultural institutions such as museums and zoos add collection care and animal
+        welfare requirements and environmental control needs.
+      what_it_includes:
+        - Convention centers, conference centers and exhibition halls
+        - Multipurpose arenas (with overlap into Sports Leagues)
+        - Auditoriums and civic centers
+        - Performing arts centers (with overlap into Entertainment and Media)
+        - Museums, art galleries and cultural centers
+        - Zoos, aquariums and botanical gardens
+        - Community centers and banquet and event halls
+      industry_structure: >-
+        Ownership is frequently public or nonprofit, with operation by public agencies, nonprofit boards or
+        private venue management firms. Convention centers are often financed through hotel occupancy taxes
+        and operated to generate visitor spending in the surrounding economy. Cultural institutions rely on a
+        mix of admissions, memberships, philanthropy and public support.
+      revenue_models:
+        - Space rental to event organisers
+        - Food and beverage and catering commissions
+        - Admissions and memberships at cultural institutions
+        - Parking and service fees
+        - Public subsidies, dedicated taxes and philanthropy
+      operations:
+        - Event booking and scheduling
+        - Venue changeover and exhibitor services
+        - Crowd management and guest services
+        - Collections care and exhibit operations
+        - Animal care at zoos and aquariums
+        - Coordination with promoters, organisers and public safety agencies
+      key_technologies:
+        - Building automation for large-volume spaces
+        - Event management and booking systems
+        - Ticketing and access platforms
+        - Wi-Fi and distributed antenna systems for large crowds
+        - Emergency communication and mass notification systems
+      digital_systems:
+        - Event booking and CRM systems
+        - Ticketing, membership and donor databases
+        - Point-of-sale for food, beverage and retail
+        - Digital signage and wayfinding
+      safety_overview:
+        - Occupant load management and means of egress for assembly occupancies
+        - Crowd management, including trained crowd managers where required by adopted codes
+        - Fire protection, smoke control and emergency voice communication in large spaces
+        - Medical emergency preparedness for large audiences
+        - Safety of exhibition booth construction and rigging
+      resilience_overview:
+        - Convention and civic centers may serve as shelters, staging areas or points of distribution in emergencies
+        - Event calendars mean disruptions can cascade to hotels, restaurants and transportation
+        - Dependence on power, cooling and communications for very large occupant loads
+        - Public ownership links resilience planning to local government emergency management
+      cybersecurity_governance:
+        - Governance across public owners and private operators
+        - Protection of event, exhibitor, donor and member data
+        - Security of building automation and life-safety integrations
+        - Guest and exhibitor network isolation
+        - Coordinated incident response with local government IT where publicly owned
+      privacy_considerations: >-
+        Registration, badge scanning, membership and donor systems collect personal data. Lead retrieval and
+        attendee tracking at exhibitions require clear notice, consent and vendor controls.
+      accessibility: >-
+        Publicly owned facilities are covered by ADA Title II and private operators by Title III. Requirements
+        include accessible seating, assistive listening, accessible exhibits and effective communication.
+      regulatory_overview:
+        - Assembly occupancy requirements under NFPA 101 and the International Building and Fire Codes as adopted
+        - ADA Titles II and III and the 2010 ADA Standards
+        - OSHA standards for workers
+        - Local permits for events, food service and special effects
+        - Animal welfare regulation for zoos and aquariums
+        - NIMS for coordination when serving emergency functions
+      workforce:
+        - Venue and general managers
+        - Event planners and coordinators
+        - Ushers, ticket takers and guest services staff
+        - Stagehands and audio-visual technicians
+        - Curators, educators and animal care staff
+        - Facilities, maintenance and security staff
+      trends:
+        - Hybrid events and expanded digital infrastructure
+        - Expansion and renovation of convention centers
+        - Mobile and contactless entry
+        - Use of venues in community emergency response
+        - Energy and decarbonisation upgrades for large buildings
+      statistical_scope_note: >-
+        The footprint combines NAICS 712 (Museums, Historical Sites, and Similar Institutions), 7111 (Performing
+        Arts Companies) and 561920 (Convention and Trade Show Organizers). These codes count organisations, not
+        venues: 561920 measures event organisers rather than convention centers; 7111 measures performing
+        companies and overlaps Entertainment and Media; and government-owned convention centers, civic arenas
+        and community centers are frequently counted as government activity rather than in any of these
+        codes. Many facilities are operated by venue management firms classified in other industries.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, iavm, cisa-crowded-places]
+    related:
+      - "CLASSIFIED_AS industry:712"
+      - "CLASSIFIED_AS industry:561920"
+      - "CONTAINS archetype:convention-center"
+      - "CONTAINS archetype:multipurpose-arena"
+      - "CONTAINS archetype:museum"
+      - "CONTAINS archetype:zoo-or-aquarium"
+      - "USES technology:ticketing-platforms"
+      - "USES system:emergency-communication-systems"
+      - "GOVERNED_BY regulation:nfpa-101"
+      - "safety:occupant-load-management"
+      - "safety:crowd-management-principles"
+      - "DEPENDS_ON_CATEGORY sector:emergency-services"
+    last_verified: 2026-12-19
+  # ====================================================================== Real Estate
+  - slug: real-estate
+    name: Real Estate
+    category: Commercial Facilities subsector
+    naics: ["531", "5311", "531120", "531130", "5312", "5313", "531312"]
+    summary: Office buildings, mixed-use developments, business parks, multifamily communities, parking structures, self-storage and other income-producing property, together with the owners, managers and service providers that develop, finance, lease and operate them.
+    details:
+      plain_language: >-
+        The Real Estate subsector is about buildings that are owned to be rented out, such as office towers,
+        business parks, apartment communities, parking garages and self-storage. Owners finance and build
+        the property, lease space to tenants, and hire managers to keep it running. Real estate is also the
+        "landlord" for much of the rest of the sector, because many stores, hotels and venues lease their
+        buildings.
+      technical: >-
+        Commercial real estate follows a lifecycle of site selection, acquisition, entitlement, financing,
+        design and construction, commissioning, leasing and operations, capital reinvestment and
+        repositioning, and eventual disposition or redevelopment. Capital comes from equity (private
+        investors, funds, publicly traded REITs) and debt (banks, life insurers, commercial mortgage-backed
+        securities and other lenders), making the subsector sensitive to interest rates and credit conditions.
+        Leases allocate operating costs and responsibilities between landlord and tenant (gross, modified gross
+        and net structures, with common area maintenance reconciliation) and shape who controls building
+        systems. Smart building platforms integrate building automation, access control, metering, IoT sensors
+        and tenant applications on converged IP networks, raising both efficiency opportunities and
+        cyber-physical governance needs. Sustainability is increasingly driven by energy benchmarking and
+        building performance standards adopted by jurisdictions, green building certification and investor
+        disclosure expectations.
+      what_it_includes:
+        - High-rise and mid-rise office buildings and suburban office parks
+        - Corporate campuses and coworking centers
+        - Mixed-use developments (with overlap into Retail)
+        - Flex and business parks
+        - Medical office buildings
+        - Multifamily apartment communities
+        - Commercial parking structures
+        - Self-storage facilities
+        - Shopping centers as real estate assets (with overlap into Retail)
+      industry_structure: >-
+        Ownership spans institutional investors, pension funds, insurers, private equity real estate funds,
+        publicly traded and non-traded REITs, developers, family offices and owner-occupiers. Third-party
+        property managers, leasing brokers, facility service contractors and asset managers perform much of
+        the work. REITs, created by Congress in 1960, allow investors to own income-producing real estate and
+        must meet requirements on asset composition and distributions.
+      revenue_models:
+        - Base rent from leases
+        - Expense recoveries and common area maintenance charges
+        - Parking and ancillary income
+        - Property appreciation realised on sale
+        - Fees for management, leasing and development services
+      operations:
+        - Leasing and lease administration
+        - Property management and tenant services
+        - Preventive maintenance and work order management
+        - Energy management and sustainability reporting
+        - Capital planning and renovation
+        - Valuation, financing and asset management
+      key_technologies:
+        - Building management and automation systems
+        - Smart building and IoT platforms
+        - Access control and visitor management systems (described conceptually)
+        - Energy and submetering systems
+        - Tenant experience applications
+        - Digital twins and predictive maintenance analytics
+      digital_systems:
+        - Property and lease management systems
+        - Computerized maintenance management (CMMS) and integrated workplace management (IWMS) systems
+        - Accounting and ERP systems
+        - Tenant portals and payment platforms
+        - Energy benchmarking platforms such as ENERGY STAR Portfolio Manager
+      safety_overview:
+        - Fire and life-safety system inspection, testing and maintenance
+        - Elevator and escalator safety
+        - Emergency action plans and occupant drills for multi-tenant buildings
+        - Contractor safety management and hot work permits
+        - Indoor air quality management
+      resilience_overview:
+        - Dependence on utilities, vertical transportation and building systems for occupancy
+        - Exposure to flood, wind, wildfire, heat and seismic hazards affecting value and insurability
+        - Market resilience tied to tenant demand, remote work patterns and credit conditions
+        - Climate adaptation and resilience investment integrated into capital planning
+      cybersecurity_governance:
+        - Inventory and lifecycle management of building technology
+        - Separation of building networks from tenant and corporate networks
+        - Secure remote access for building system vendors and contractors
+        - Clear landlord-tenant allocation of cyber responsibilities in leases and service agreements
+        - Governance of tenant and visitor data
+      privacy_considerations: >-
+        Access control logs, visitor management, occupancy sensors, video and tenant apps generate data about
+        people's movements. Biometric access systems may be subject to state biometric privacy laws, and
+        tenant and resident data require protection and retention limits.
+      accessibility: >-
+        Commercial facilities and places of public accommodation within real estate are subject to ADA
+        Title III; multifamily housing is also subject to the Fair Housing Act's design and construction
+        requirements. Alterations trigger accessibility obligations for the altered areas and paths of travel.
+      regulatory_overview:
+        - Zoning, land use and permitting
+        - Building, fire, energy and existing-building codes as adopted locally
+        - Energy benchmarking and building performance standards in a growing number of jurisdictions
+        - ADA Title III and, for housing, the Fair Housing Act
+        - Elevator safety codes as adopted by states
+        - EPA refrigerant management rules
+        - Securities and REIT tax rules for public real estate companies
+      workforce:
+        - Property and facilities managers
+        - Building engineers and stationary engineers
+        - HVAC, electrical and maintenance technicians
+        - Leasing agents and brokers
+        - Janitorial and security staff
+        - Asset managers, analysts and appraisers
+      trends:
+        - Office demand changes associated with hybrid work and conversion of obsolete space
+        - Smart building and analytics adoption
+        - Building performance standards and decarbonisation retrofits
+        - Electrification and on-site energy resources
+        - Higher insurance costs and climate risk assessment
+        - Refinancing pressure in periods of higher interest rates
+      statistical_scope_note: >-
+        NAICS 531 (Real Estate) is the footprint. It includes residential lessors, residential property
+        managers and agents that serve home buyers, which go beyond the commercial focus of the subsector,
+        and it overlaps Retail (shopping center lessors) and Lodging (hotels owned by REITs). REITs are
+        classified by their primary activity, and owner-occupied commercial buildings are counted under the
+        occupant's industry rather than real estate. Building stock measures from EIA's CBECS describe
+        buildings by activity, not by owner industry, and are not directly comparable with NAICS 531 counts.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, nareit, boma, eia-cbecs, uli]
+    related:
+      - "CLASSIFIED_AS industry:531"
+      - "CONTAINS archetype:high-rise-office-tower"
+      - "CONTAINS archetype:mixed-use-development"
+      - "CONTAINS archetype:multifamily-apartment-community"
+      - "CONTAINS archetype:self-storage-facility"
+      - "USES system:building-management-system"
+      - "USES technology:smart-building-platforms"
+      - "USES technology:iwms"
+      - "GOVERNED_BY regulation:building-performance-standards"
+      - "GOVERNED_BY regulation:international-building-code"
+      - "DEPENDS_ON_CATEGORY sector:financial-services"
+      - "DEPENDS_ON_CATEGORY sector:energy"
+    last_verified: 2026-12-19
+  # ====================================================================== Retail
+  - slug: retail
+    name: Retail
+    category: Commercial Facilities subsector
+    naics: ["44-45", "445", "449", "455", "456", "458", "459"]
+    summary: Stores and shopping destinations where consumers buy goods, including enclosed malls, shopping centers, outlet centers, department stores, supermarkets, convenience stores, specialty and big-box stores, and the fulfillment facilities that support omnichannel retail.
+    details:
+      plain_language: >-
+        Retail is about shops and shopping centers: supermarkets, malls, department stores, convenience
+        stores and big-box stores. They buy goods from suppliers, keep them in stock and sell them to
+        customers in person and online. Stores rely on deliveries, payment systems, refrigeration and
+        power to stay open.
+      technical: >-
+        Retail facilities range from small storefronts to large enclosed malls, and are mostly mercantile
+        occupancies under building and fire codes. Operations integrate merchandising, demand forecasting,
+        inventory replenishment from distribution networks, store operations and omnichannel fulfillment
+        (buy online pick up in store, ship from store, micro-fulfillment). Critical dependencies include
+        point-of-sale and payment processing, inventory and e-commerce platforms, cold chain refrigeration
+        for grocery, transportation and logistics, and electricity. Shopping centers add a landlord-tenant
+        layer in which common areas, life-safety systems and some building systems are controlled by the
+        owner while stores operate their own systems. Payment card security obligations (PCI DSS) and loss
+        prevention programs are core governance functions.
+      what_it_includes:
+        - Regional enclosed malls, lifestyle centers, outlet centers and power centers (with overlap into Real Estate)
+        - Strip and neighbourhood shopping centers
+        - Department stores and general merchandise stores
+        - Supermarkets, grocery and convenience stores
+        - Specialty, luxury and consumer electronics stores
+        - Home improvement stores and warehouse clubs
+        - Micro-fulfillment centers and dark stores supporting online orders
+        - Seasonal and holiday markets (with overlap into Outdoor Events)
+      industry_structure: >-
+        Large national chains coexist with regional chains, franchisees and independent stores. Many retailers
+        lease their stores from shopping center owners and other landlords, while some own their real estate.
+        E-commerce operates alongside stores, with physical stores increasingly serving as fulfillment points.
+      revenue_models:
+        - Merchandise sales margins
+        - Private label and exclusive brands
+        - Membership fees at warehouse clubs
+        - Retail media and advertising
+        - Services, financing and extended warranties
+      operations:
+        - Merchandising and assortment planning
+        - Demand forecasting and inventory replenishment
+        - Store operations and staffing
+        - Omnichannel order fulfillment and returns processing
+        - Pricing and promotions
+        - Loss prevention governance and payment acceptance
+      key_technologies:
+        - Point-of-sale and self-checkout
+        - Inventory and supply chain management systems
+        - E-commerce and mobile commerce platforms
+        - Commercial refrigeration and energy management
+        - Electronic shelf labels and digital signage
+        - Computer vision and analytics (where used, subject to privacy governance)
+      digital_systems:
+        - Point-of-sale and payment processing
+        - Enterprise resource planning and merchandising systems
+        - E-commerce, order management and loyalty platforms
+        - Workforce management
+        - Supplier portals and electronic data interchange
+      safety_overview:
+        - Means of egress and occupant load for mercantile occupancies
+        - Crowd management for sales events, following OSHA guidance for retailers
+        - Slip, trip and fall prevention for workers and customers
+        - Food safety in grocery and prepared food areas
+        - Workplace violence prevention
+        - Safe storage of merchandise and hazardous consumer products
+      resilience_overview:
+        - Grocery, pharmacy and home improvement stores are vital to communities before and after disasters
+        - Dependence on transportation, distribution networks and supplier continuity
+        - Power loss threatens refrigerated inventory and payment systems
+        - Payment and connectivity outages may halt sales without manual fallback procedures
+      cybersecurity_governance:
+        - Payment card data protection under PCI DSS
+        - E-commerce and web skimming defence
+        - Third-party risk for payment, logistics and software vendors
+        - Ransomware preparedness for store and supply chain systems
+        - Segmentation of store networks, guest Wi-Fi and building systems
+      privacy_considerations: >-
+        Loyalty programs, e-commerce accounts, payment data, video and in-store analytics create significant
+        privacy responsibilities. State comprehensive privacy laws such as the CCPA/CPRA, state breach
+        notification laws, FTC Act Section 5 and, for biometric technologies, laws such as Illinois BIPA apply.
+      accessibility: >-
+        Stores and shopping centers are public accommodations under ADA Title III, covering accessible
+        parking, routes, checkout counters and effective communication. Accessibility of websites and
+        self-service kiosks is a growing area of attention.
+      regulatory_overview:
+        - Building and fire codes for mercantile occupancies as adopted locally
+        - ADA Title III and 2010 ADA Standards
+        - OSHA standards and crowd management guidance
+        - FDA Food Code as adopted by states for food retail
+        - FTC Act Section 5, state privacy and breach notification laws
+        - PCI DSS for payment cards (contractual)
+        - EPA refrigerant management rules for commercial refrigeration
+      workforce:
+        - Retail salespersons and cashiers
+        - First-line supervisors and store managers
+        - Stock and order fillers
+        - Loss prevention and security staff
+        - Maintenance and refrigeration technicians
+        - E-commerce and supply chain professionals
+      trends:
+        - Omnichannel fulfillment and stores as distribution nodes
+        - Self-checkout, mobile payments and automation
+        - Retail media networks
+        - Repurposing of underperforming malls into mixed-use development
+        - Organised retail crime and workplace violence as industry concerns
+        - Refrigerant transition and energy efficiency in grocery
+      statistical_scope_note: >-
+        NAICS 44-45 (Retail Trade) measures retail businesses, including nonstore retailers and motor vehicle
+        and fuel dealers that the Atlas does not treat as core commercial facilities, so totals overstate the
+        facility-based subsector. Shopping center ownership is classified in real estate (531120), restaurants
+        in food services (722) and fulfillment centers operated by retailers may be classified in warehousing.
+        Census retail sales include e-commerce sales by store-based retailers. Use subsector detail
+        (for example 445, 455) for facility-oriented analysis and avoid adding shopping center real estate.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, census-retail, nrf, icsc, pci-ssc]
+    related:
+      - "CLASSIFIED_AS industry:44-45"
+      - "CONTAINS archetype:regional-enclosed-mall"
+      - "CONTAINS archetype:supermarket"
+      - "CONTAINS archetype:department-store"
+      - "CONTAINS archetype:convenience-store"
+      - "USES technology:point-of-sale"
+      - "USES technology:ecommerce-platforms"
+      - "USES system:commercial-refrigeration"
+      - "GOVERNED_BY regulation:pci-dss"
+      - "GOVERNED_BY regulation:ada-title-iii"
+      - "DEPENDS_ON_CATEGORY sector:transportation-systems"
+      - "DEPENDS_ON_CATEGORY sector:food-and-agriculture"
+    last_verified: 2026-12-19
+  # ====================================================================== Sports Leagues
+  - slug: sports-leagues
+    name: Sports Leagues
+    category: Commercial Facilities subsector
+    naics: ["7112", "711211", "711212"]
+    summary: Professional and collegiate sports organisations and the stadiums, arenas, ballparks, speedways and training facilities where teams play and fans gather.
+    details:
+      plain_language: >-
+        The Sports Leagues subsector covers sports teams and leagues and the places where they play, such as
+        football stadiums, baseball parks, basketball and hockey arenas and racetracks. On game days tens of
+        thousands of fans arrive in a few hours, so planning for crowds, weather, transportation and
+        emergencies is essential.
+      technical: >-
+        Major venues host very large, time-concentrated crowds and integrate complex systems: life safety and
+        mass notification, building automation, broadcast infrastructure, distributed antenna systems and
+        high-density Wi-Fi, ticketing and access control, point-of-sale and large-format video. Venues are
+        commonly publicly financed and owned, with teams or venue operators holding leases or operating
+        agreements, and they host non-sports events between seasons. League and collegiate governing bodies set
+        operating requirements, and media rights make broadcast continuity a central business dependency.
+        Event-day operations are coordinated through venue command centers with public safety agencies.
+      what_it_includes:
+        - Open-air and domed stadiums
+        - Indoor sports arenas (with overlap into Public Assembly)
+        - Ballparks and soccer-specific stadiums
+        - Collegiate athletic complexes
+        - Team training facilities
+        - Motorsports speedways (with overlap into Outdoor Events)
+        - Esports venues (with overlap into Entertainment and Media)
+      industry_structure: >-
+        Major professional leagues organise franchised teams; collegiate athletics are governed by
+        associations and conferences; minor leagues and independent events form a broad second tier. Venues
+        may be owned by public authorities, teams, universities or private developers, and are often operated
+        by teams or venue management companies.
+      revenue_models:
+        - Media rights
+        - Ticketing, premium seating and season tickets
+        - Sponsorships and naming rights
+        - Concessions and merchandise
+        - Non-sports events at venues
+        - Real estate development around venues
+      operations:
+        - Event-day operations and command center coordination
+        - Ticketing and entry operations
+        - Concessions and hospitality
+        - Field, ice and court maintenance and changeovers
+        - Broadcast and media operations
+        - Team operations and athlete facilities
+      key_technologies:
+        - Large-scale video boards and audio systems
+        - Distributed antenna systems and high-density Wi-Fi
+        - Mobile ticketing and access platforms
+        - Building management systems for large venues
+        - Broadcast production infrastructure
+        - Performance analytics and athlete tracking
+      digital_systems:
+        - Ticketing and fan engagement apps
+        - Point-of-sale and cashless payments
+        - CRM and loyalty platforms
+        - Media asset management and broadcast systems
+        - Sports analytics platforms
+      safety_overview:
+        - Egress and occupant load management for very large crowds
+        - Crowd management, inbound and outbound flow and pedestrian safety
+        - Weather monitoring, including lightning and heat, for open-air venues
+        - Medical emergency preparedness and AED access
+        - Fire protection and smoke control in enclosed venues
+      resilience_overview:
+        - Fixed event schedules and broadcast commitments limit flexibility
+        - Dependence on transportation networks for fan arrival and departure
+        - Power, connectivity and broadcast continuity are critical on event days
+        - Venues may support community response, for example as shelters or distribution sites
+      cybersecurity_governance:
+        - Protection of ticketing, fan and payment data
+        - Security of venue networks, building systems and broadcast infrastructure
+        - Governance of numerous vendors and temporary event systems
+        - Social media and communications account security
+        - Incident response coordinated across team, venue operator and league
+      privacy_considerations: >-
+        Mobile ticketing, fan apps, loyalty programs and venue analytics collect personal and location data; some
+        venues use or consider biometric entry, which raises state biometric privacy obligations and requires
+        clear consent and retention practices.
+      accessibility: >-
+        Stadiums and arenas are subject to ADA requirements for wheelchair and companion seating with
+        comparable lines of sight and dispersion, assistive listening, accessible routes and effective
+        communication, including captioning of public address announcements where required.
+      regulatory_overview:
+        - Building and fire codes for assembly occupancies, as adopted locally
+        - ADA Title III (and Title II for publicly operated venues)
+        - SAFETY Act designations and certifications that some venues and technologies have sought
+        - OSHA standards for workers
+        - Local permits for events, alcohol and food service
+        - League and collegiate governing body requirements
+      workforce:
+        - Athletes, coaches and scouts
+        - Venue operations and event managers
+        - Ushers, ticket takers and guest services staff
+        - Security and crowd management staff
+        - Concessions workers
+        - Broadcast and audio-video technicians
+      trends:
+        - Mixed-use districts developed around venues
+        - Mobile-only and digital ticketing
+        - Legal sports betting partnerships and venue sportsbooks
+        - Renovation and replacement of aging venues
+        - Advanced connectivity and data-driven fan experience
+      statistical_scope_note: >-
+        NAICS 7112 (Spectator Sports; 711211 Sports Teams and Clubs and 711212 Racetracks) is the footprint.
+        It measures teams and racetracks, not venues: stadiums and arenas operated by promoters with
+        facilities are in 711310, publicly owned venues may be counted as government activity, and collegiate
+        athletics are generally counted within educational institutions. 711212 includes horse and dog
+        racetracks, which overlap Gaming through pari-mutuel wagering. Venue attendance and league revenue
+        are not published as official statistics.
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, census-naics, iavm]
+    related:
+      - "CLASSIFIED_AS industry:7112"
+      - "CLASSIFIED_AS industry:711211"
+      - "CONTAINS archetype:open-air-stadium"
+      - "CONTAINS archetype:domed-stadium"
+      - "CONTAINS archetype:indoor-sports-arena"
+      - "CONTAINS archetype:ballpark"
+      - "USES technology:ticketing-platforms"
+      - "USES technology:broadcast-production-systems"
+      - "RELATED_TO regulation:safety-act"
+      - "GOVERNED_BY regulation:ada-title-iii"
+      - "safety:crowd-management-principles"
+      - "DEPENDS_ON_CATEGORY sector:transportation-systems"
+    last_verified: 2026-12-19

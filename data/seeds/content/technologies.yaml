@@ -1,0 +1,1238 @@
+table: technologies
+items:
+  # ---------------------------------------------------------------- Business applications
+  - slug: property-management-system
+    name: Property Management System (PMS)
+    category: Business applications
+    summary: The core hotel operating system that manages room inventory, reservations, check-in and check-out, folios and housekeeping status.
+    details:
+      layer: business-application
+      plain_language: A hotel PMS is the main software a front desk uses. It knows which rooms are booked, who is staying, what they owe and which rooms are clean and ready.
+      what_it_does: Maintains room inventory and rates, stores reservations and guest profiles, posts charges to folios, manages check-in and check-out, tracks housekeeping status, and integrates with channel managers, point-of-sale, door locks, payment and accounting.
+      why_it_matters: The PMS sits at the center of hotel operations and revenue; an outage disrupts arrivals and billing, and it holds significant guest personal data.
+      use_cases:
+        - Front desk check-in and check-out
+        - Housekeeping room-status updates
+        - Group block and event billing at conference hotels
+        - Integration with key encoding and guestroom controls
+      associated_subsectors: [lodging, gaming]
+      lifecycle: Selected with integration and security requirements, configured and migrated, operated with role-based access, updated by vendors (increasingly as cloud services), and retired with secure data migration and deletion.
+      maintenance_responsibilities:
+        - User provisioning and periodic access reviews
+        - Interface monitoring with connected systems
+        - Data retention and purge according to policy
+        - Downtime procedures and report printing for outages
+      reliability_considerations: Hotels need documented manual check-in procedures and regularly generated downtime reports so operations continue during outages.
+      defensive_security_principles:
+        - Inventory PMS instances, interfaces and third-party integrations
+        - Enforce unique accounts, least privilege and multifactor authentication
+        - Keep payment card handling tokenized and scoped under PCI DSS
+        - Govern vendor and integrator remote access
+        - Apply data minimization and retention limits to guest profiles
+      standards:
+        - PCI DSS
+        - NIST Cybersecurity Framework 2.0
+        - HTNG (Hospitality Technology Next Generation) integration specifications
+      emerging_innovations:
+        - Cloud-native, API-first PMS platforms
+        - Mobile check-in and digital keys
+        - AI-assisted upselling and service recovery
+    sources: [ahla, pci-ssc, nist-csf-2]
+    related: ["SUPPORTS process:guest-check-in-out", "SUPPORTS process:housekeeping-operations", "GOVERNED_BY regulation:pci-dss", "PROTECTED_BY control:manual-fallback-operations", "RELATED_TO technology:reservation-systems"]
+    last_verified: 2026-12-19
+
+  - slug: reservation-systems
+    name: Reservation and Booking Systems
+    category: Business applications
+    summary: Central reservation systems, channel managers and booking engines that distribute inventory and capture bookings for rooms, tables, tee times and experiences.
+    details:
+      layer: business-application
+      plain_language: Reservation systems let customers book a hotel room, restaurant table or experience online or by phone, and keep every sales channel showing the same availability.
+      what_it_does: Publishes availability and rates to direct and third-party channels, captures and confirms bookings, synchronizes inventory with property systems, and stores guest contact and preference data.
+      why_it_matters: Reservations are the front door of hospitality revenue; errors cause overbooking or lost sales, and booking data is attractive to fraudsters.
+      use_cases:
+        - Hotel central reservation and channel management
+        - Restaurant table booking at resorts and casinos
+        - Attraction time-slot reservations
+        - Meeting space booking
+      associated_subsectors: [lodging, gaming, entertainment-and-media, public-assembly]
+      lifecycle: Selected for distribution reach and integration, configured with rate and inventory rules, monitored for channel parity and errors, updated as a service, and replaced through planned migrations.
+      maintenance_responsibilities:
+        - Rate and inventory rule maintenance
+        - Channel connection monitoring
+        - Account and API key governance
+      reliability_considerations: Synchronization failures create overbooking; monitoring and reconciliation routines detect them.
+      defensive_security_principles:
+        - Inventory booking channels, APIs and partner connections
+        - Protect API credentials and rotate them
+        - Monitor for fraudulent bookings and account takeover
+        - Minimize stored guest data
+      standards:
+        - PCI DSS
+        - OpenTravel Alliance specifications
+        - NIST Privacy Framework
+      emerging_innovations:
+        - Dynamic packaging and attribute-based selling
+        - Conversational booking assistants
+    sources: [ahla, pci-ssc, nist-privacy-framework]
+    related: ["SUPPORTS process:hotel-reservations", "SUPPORTS process:revenue-management", "RELATED_TO technology:property-management-system", "PROTECTED_BY control:fraud-monitoring"]
+    last_verified: 2026-12-19
+
+  - slug: ticketing-platforms
+    name: Ticketing Platforms
+    category: Business applications
+    summary: Systems that sell, distribute, transfer and validate tickets for sports, concerts, theater, attractions and events.
+    details:
+      layer: business-application
+      plain_language: Ticketing platforms sell tickets online and at the box office and check them at the gate, often using mobile tickets on phones.
+      what_it_does: Manages seat maps and inventory, pricing, sales channels, digital ticket delivery and transfer, entry validation and attendance data.
+      why_it_matters: Ticketing drives revenue and admission flow; high-demand on-sales stress systems, and ticket fraud and account takeover affect fans and venues.
+      use_cases:
+        - Season and single-game tickets for sports teams
+        - Concert and theater on-sales
+        - Timed-entry tickets at museums and attractions
+        - Festival wristbands and credentials
+      associated_subsectors: [sports-leagues, entertainment-and-media, public-assembly, outdoor-events]
+      lifecycle: Contracted (often long-term with venues), configured for venue manifests, load tested before major on-sales, operated during events with entry monitoring, and transitioned at contract end with data portability.
+      maintenance_responsibilities:
+        - Venue manifest and pricing configuration
+        - Pre-event load and entry testing
+        - Account security and fraud monitoring
+      reliability_considerations: Entry scanning should have offline modes and manual fallback procedures to keep gates moving during connectivity problems.
+      defensive_security_principles:
+        - Protect customer accounts with multifactor authentication options and takeover monitoring
+        - Plan capacity and denial-of-service resilience for on-sales
+        - Govern data shared with promoters and partners
+        - Secure payment flows under PCI DSS
+      standards:
+        - PCI DSS
+        - NIST Cybersecurity Framework 2.0
+        - Web Content Accessibility Guidelines (WCAG)
+      emerging_innovations:
+        - Rotating-barcode mobile tickets
+        - Dynamic pricing
+        - Accessible seating and booking improvements
+    sources: [iavm, pci-ssc, nist-csf-2]
+    related: ["SUPPORTS process:ticket-sales-and-distribution", "MITIGATED_BY control:fraud-monitoring", "PROTECTED_BY control:multifactor-authentication", "GOVERNED_BY regulation:pci-dss"]
+    last_verified: 2026-12-19
+
+  - slug: crm
+    name: Customer Relationship Management (CRM)
+    category: Business applications
+    summary: Platforms that store customer, tenant, fan and guest interactions to support sales, service and marketing.
+    details:
+      layer: business-application
+      plain_language: A CRM keeps track of customers and conversations so staff can sell, serve and communicate consistently.
+      what_it_does: Centralizes contacts, accounts, opportunities, service cases and communication preferences, and supports segmentation, campaigns and reporting.
+      why_it_matters: CRM data underpins leasing pipelines, group sales, sponsorships and loyalty, and it concentrates personal data subject to privacy laws.
+      use_cases:
+        - Leasing pipeline management for property owners
+        - Group and event sales in hotels and convention centers
+        - Fan engagement for sports teams
+        - Sponsorship account management
+      associated_subsectors: [real-estate, lodging, sports-leagues, public-assembly, retail, entertainment-and-media, gaming]
+      lifecycle: Selected and configured with data models, integrated with marketing and transaction systems, governed with data quality and consent management, and archived or migrated at retirement.
+      maintenance_responsibilities:
+        - Data quality and deduplication
+        - Consent and preference management
+        - Access reviews and integration governance
+      reliability_considerations: CRM outages slow sales but rarely stop operations; data integrity and backup matter more than real-time availability.
+      defensive_security_principles:
+        - Classify CRM data and restrict exports
+        - Use single sign-on, multifactor authentication and least privilege
+        - Govern connected apps and API tokens
+        - Honor consent, minimization and retention requirements
+      standards:
+        - NIST Privacy Framework
+        - ISO/IEC 27001
+        - State consumer privacy laws such as CCPA/CPRA
+      emerging_innovations:
+        - AI-assisted lead scoring
+        - Customer data platforms unifying profiles
+    sources: [nist-privacy-framework, iso-27001, ftc-data-security]
+    related: ["SUPPORTS process:customer-data-management", "SUPPORTS process:group-sales-and-events", "GOVERNED_BY regulation:ccpa-cpra", "PROTECTED_BY control:data-classification"]
+    last_verified: 2026-12-19
+
+  - slug: point-of-sale
+    name: Point-of-Sale (POS) Systems
+    category: Business applications
+    summary: Terminals, software and peripherals that record sales, accept payments and manage transactions in stores, restaurants, concessions and hotels.
+    details:
+      layer: business-application
+      plain_language: POS is the checkout system. It rings up purchases, takes card or mobile payments and records what was sold.
+      what_it_does: Records items and prices, applies promotions and taxes, interfaces with payment terminals, prints or sends receipts, and updates inventory and sales reporting.
+      why_it_matters: POS systems are central to retail and hospitality revenue and have historically been targeted for payment card data theft, so they require careful segmentation and payment security.
+      use_cases:
+        - Retail checkout lanes and mobile checkout
+        - Restaurant and bar ordering in hotels and casinos
+        - Stadium concessions and merchandise stands
+        - Pop-up sales at festivals
+      associated_subsectors: [retail, lodging, gaming, sports-leagues, entertainment-and-media, outdoor-events, public-assembly]
+      lifecycle: Selected with payment security requirements, deployed with hardened configurations, patched and monitored, operated with offline modes, and retired with secure device disposal.
+      maintenance_responsibilities:
+        - Patch and configuration management
+        - Terminal inspection for tampering per payment security guidance
+        - Offline mode testing before major events
+      reliability_considerations: Offline transaction modes and manual procedures keep sales going during network outages, within defined risk limits.
+      defensive_security_principles:
+        - Segment POS and payment environments from guest, corporate and building networks
+        - Use point-to-point encryption and tokenization to reduce card data exposure
+        - Govern vendor and reseller remote access with multifactor authentication and logging
+        - Maintain secure configurations, patching and endpoint protection
+      standards:
+        - PCI DSS
+        - PCI PTS (PIN Transaction Security) and P2PE standards
+        - NIST Cybersecurity Framework 2.0
+      emerging_innovations:
+        - Mobile and self-checkout
+        - Cloud POS
+        - Computer-vision-assisted checkout
+    sources: [pci-ssc, nrf, nist-csf-2]
+    related: ["GOVERNED_BY regulation:pci-dss", "PROTECTED_BY control:payment-data-protection", "PROTECTED_BY control:network-segmentation", "SUPPORTS process:payment-acceptance", "RELATED_TO technology:payment-processing"]
+    last_verified: 2026-12-19
+
+  - slug: payment-processing
+    name: Payment Processing
+    category: Business applications
+    summary: Gateways, processors, terminals and tokenization services that authorize and settle card and digital payments.
+    details:
+      layer: business-application
+      plain_language: Payment processing moves money from the customer's card or wallet to the business, checking that the payment is valid along the way.
+      what_it_does: Captures payment credentials, encrypts and tokenizes them, routes authorization requests to networks and issuers, settles funds and supports chargebacks and reconciliation.
+      why_it_matters: Every commercial facility that sells goods or services depends on payments; compromise or outage directly affects revenue and customer trust.
+      use_cases:
+        - Card-present payments at retail and concessions
+        - E-commerce and mobile app payments
+        - Hotel pre-authorizations and incidental holds
+        - Cashless venues and festivals
+      associated_subsectors: [retail, lodging, gaming, sports-leagues, entertainment-and-media, outdoor-events, public-assembly, real-estate]
+      lifecycle: Provider selection and contracting, integration and scoping, annual compliance validation, monitoring for fraud, and provider transitions with careful token migration.
+      maintenance_responsibilities:
+        - Annual PCI DSS validation
+        - Reconciliation and chargeback management
+        - Third-party service provider oversight
+      reliability_considerations: Backup processors or offline authorization limits help maintain sales during provider outages.
+      defensive_security_principles:
+        - Reduce scope through tokenization and point-to-point encryption
+        - Maintain a third-party inventory of payment service providers
+        - Monitor for fraud and anomalous transactions
+        - Restrict access to payment systems by role
+      standards:
+        - PCI DSS
+        - EMV specifications
+        - PCI P2PE
+      emerging_innovations:
+        - Contactless and wallet payments
+        - Network tokenization
+        - Real-time payment rails
+    sources: [pci-ssc, federal-reserve, ftc-data-security]
+    related: ["GOVERNED_BY regulation:pci-dss", "PROTECTED_BY control:payment-data-protection", "SUPPORTS process:payment-acceptance", "PROTECTED_BY control:fraud-monitoring"]
+    last_verified: 2026-12-19
+
+  - slug: erp
+    name: Enterprise Resource Planning (ERP)
+    category: Business applications
+    summary: Integrated software for finance, procurement, human resources and supply chain across an organization.
+    details:
+      layer: enterprise-it
+      plain_language: ERP is the back-office system that keeps the books, pays bills, buys supplies and often runs payroll.
+      what_it_does: Manages general ledger, accounts payable and receivable, procurement, fixed assets, human resources and supply chain data in an integrated platform.
+      why_it_matters: ERP holds the financial truth of the organization; fraud, errors or outages affect payments, payroll and reporting.
+      use_cases:
+        - Lease accounting and fixed assets for property owners
+        - Procurement for hotel chains and retailers
+        - Payroll for venue staff
+        - Financial consolidation for REITs
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly]
+      lifecycle: Selected and implemented in phases, operated with segregation of duties, upgraded on vendor cycles, and migrated through major programs.
+      maintenance_responsibilities:
+        - Segregation of duties and access reviews
+        - Change control for configuration
+        - Backup and recovery testing
+      reliability_considerations: Period-end processes are sensitive to outages; recovery planning prioritizes payroll and payments.
+      defensive_security_principles:
+        - Enforce segregation of duties and privileged access management
+        - Verify vendor bank-detail changes out of band to resist business email compromise
+        - Log and monitor high-risk transactions
+      standards:
+        - ISO/IEC 27001
+        - NIST SP 800-53
+        - COSO internal control framework
+      emerging_innovations:
+        - Cloud ERP suites
+        - Automated invoice processing
+    sources: [iso-27001, nist-sp-800-53]
+    related: ["SUPPORTS process:rent-collection", "MITIGATED_BY control:privileged-access-management", "RELATED_TO threat:business-email-compromise", "SUPPORTS process:capital-planning"]
+    last_verified: 2026-12-19
+
+  - slug: cafm-software
+    name: Computer-Aided Facility Management (CAFM)
+    category: Business applications
+    summary: Software that combines floor plans, space data and facility asset records to support space and facility planning.
+    details:
+      layer: business-application
+      plain_language: CAFM software links drawings of a building to information about rooms, people and equipment, so facility teams can plan space and moves.
+      what_it_does: Maintains space inventories, occupancy data, move management, asset locations and drawings, and reports on utilization and costs.
+      why_it_matters: Space is a major cost in commercial real estate; accurate space data supports leasing, chargebacks, moves and renovation planning.
+      use_cases:
+        - Space allocation in corporate campuses
+        - Move management for tenant reconfigurations
+        - Asset location tracking for venues
+      associated_subsectors: [real-estate, public-assembly]
+      lifecycle: Data captured from drawings and surveys, maintained with each move and renovation, integrated with CMMS and HR, and migrated into broader IWMS platforms.
+      maintenance_responsibilities:
+        - Keeping drawings and space data current
+        - Access governance for floor plans
+      reliability_considerations: Stale data undermines decisions; process ownership keeps records accurate.
+      defensive_security_principles:
+        - Treat detailed floor plans as sensitive information with need-to-know access
+        - Use role-based access and log exports
+        - Govern sharing with contractors
+      standards:
+        - ISO 41001 (facility management systems)
+        - BOMA floor measurement standards
+      emerging_innovations:
+        - BIM-integrated space management
+        - Sensor-based utilization analytics
+    sources: [ifma, iso-41001, boma]
+    related: ["SUPPORTS process:space-planning", "SUPPORTS process:occupancy-planning", "RELATED_TO technology:iwms", "PROTECTED_BY control:data-classification"]
+    last_verified: 2026-12-19
+
+  - slug: cmms
+    name: Computerized Maintenance Management System (CMMS)
+    category: Business applications
+    summary: Software that tracks maintenance assets, work orders, preventive schedules, parts and labor.
+    details:
+      layer: business-application
+      plain_language: A CMMS is the maintenance team's to-do list and equipment history. It schedules regular service, tracks repair requests and records what was done.
+      what_it_does: Maintains an asset register, generates preventive maintenance work orders, manages corrective requests, tracks labor and parts, and reports on backlog and compliance.
+      why_it_matters: Disciplined maintenance extends equipment life, reduces downtime and documents life-safety inspections; CMMS data also feeds capital planning.
+      use_cases:
+        - Preventive maintenance for HVAC and elevators
+        - Guest-room maintenance requests in hotels
+        - Life-safety inspection documentation
+        - Event-day issue tracking at venues
+      associated_subsectors: [real-estate, lodging, retail, public-assembly, sports-leagues, gaming, entertainment-and-media]
+      lifecycle: Asset data loaded and validated, PM schedules configured, mobile tools deployed, data quality maintained, and integrated with BMS alarms and analytics.
+      maintenance_responsibilities:
+        - Asset register accuracy
+        - PM schedule tuning
+        - User and contractor account governance
+      reliability_considerations: A CMMS outage delays work but should not stop critical maintenance; exportable schedules support continuity.
+      defensive_security_principles:
+        - Govern contractor accounts with expiry and least privilege
+        - Use the CMMS asset register to support the building technology inventory
+        - Protect integrations with BMS using scoped credentials
+      standards:
+        - ISO 55001 (asset management systems)
+        - ISO 41001 (facility management systems)
+      emerging_innovations:
+        - Mobile work orders with QR-tagged assets
+        - Predictive maintenance integration
+    sources: [ifma, iso-41001, boma]
+    related: ["SUPPORTS process:preventive-maintenance", "SUPPORTS process:work-order-management", "SUPPORTS control:building-technology-inventory", "RELATED_TO technology:predictive-maintenance-analytics"]
+    last_verified: 2026-12-19
+
+  - slug: iwms
+    name: Integrated Workplace Management System (IWMS)
+    category: Business applications
+    summary: Enterprise platforms combining real estate portfolio, lease, space, maintenance, project and sustainability management.
+    details:
+      layer: business-application
+      plain_language: An IWMS is an all-in-one platform for managing a real estate portfolio, from leases and space to maintenance and sustainability data.
+      what_it_does: Integrates lease administration, space management, maintenance, capital projects, environmental data and reporting in one system of record.
+      why_it_matters: Large property owners and corporate occupiers need consistent portfolio data for lease accounting, cost control and sustainability reporting.
+      use_cases:
+        - Portfolio lease administration for corporate occupiers
+        - Capital project tracking across retail portfolios
+        - Sustainability data collection for reporting
+      associated_subsectors: [real-estate, retail, lodging]
+      lifecycle: Phased implementation by module, data governance setup, integration with ERP and CMMS, ongoing configuration, and periodic upgrade.
+      maintenance_responsibilities:
+        - Data governance across modules
+        - Integration monitoring
+        - Role-based access reviews
+      reliability_considerations: Data accuracy and integration integrity matter more than real-time availability.
+      defensive_security_principles:
+        - Classify lease and financial data and restrict access
+        - Govern integrations and API credentials
+        - Review vendor assurance reports for hosted platforms
+      standards:
+        - ISO 41001 (facility management systems)
+        - ISO 55001 (asset management systems)
+      emerging_innovations:
+        - AI-assisted lease abstraction
+        - Portfolio digital twins
+    sources: [ifma, iso-41001, uli]
+    related: ["SUPPORTS process:lease-administration", "SUPPORTS process:sustainability-reporting", "RELATED_TO technology:cafm-software", "RELATED_TO technology:cmms"]
+    last_verified: 2026-12-19
+
+  - slug: tenant-experience-platforms
+    name: Tenant Experience Platforms
+    category: Business applications
+    summary: Apps and portals that let tenants and occupants request service, book amenities, receive notices and use mobile credentials.
+    details:
+      layer: business-application
+      plain_language: Tenant apps let people who work in a building book a conference room, report a problem, register visitors or get building news on their phone.
+      what_it_does: Provides service requests, amenity booking, visitor registration, communications and sometimes mobile access, integrating with CMMS, access control and BMS.
+      why_it_matters: Owners use these platforms to differentiate properties and gather occupancy insight, while integrations create new data and access governance responsibilities.
+      use_cases:
+        - Office tower amenity booking
+        - Visitor pre-registration
+        - Tenant service requests
+        - Building-wide notifications
+      associated_subsectors: [real-estate]
+      lifecycle: Selected with integration and privacy requirements, launched with tenant onboarding, iterated with features, and retired with data deletion.
+      maintenance_responsibilities:
+        - Integration and API governance
+        - Privacy notice and consent management
+        - User lifecycle when tenants move out
+      reliability_considerations: Building operations should not depend solely on the app; alternative channels remain available.
+      defensive_security_principles:
+        - Scope integrations with building systems to least privilege
+        - Remove users promptly when tenants depart
+        - Minimize collection of location and occupancy data
+      standards:
+        - NIST Privacy Framework
+        - Web Content Accessibility Guidelines (WCAG)
+      emerging_innovations:
+        - Mobile credentials and wallet integration
+        - Occupancy-driven services
+    sources: [boma, nist-privacy-framework]
+    related: ["SUPPORTS process:tenant-onboarding", "RELATED_TO system:access-control-systems", "PROTECTED_BY control:privacy-by-design", "RELATED_TO technology:smart-building-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: digital-signage
+    name: Digital Signage
+    category: Business applications
+    summary: Networked displays and content management systems used for wayfinding, advertising, menus, scoreboards and announcements.
+    details:
+      layer: business-application
+      plain_language: Digital signs are screens that show directions, menus, ads or event information and can be updated from a central computer.
+      what_it_does: Schedules and delivers content to displays through a content management system and media players, sometimes integrating with emergency messaging.
+      why_it_matters: Signage shapes guest experience and revenue, and when integrated with emergency communication it must be reliable and protected from unauthorized content.
+      use_cases:
+        - Mall wayfinding directories
+        - Stadium concourse menus and video boards
+        - Hotel event schedules
+        - Casino promotional displays
+      associated_subsectors: [retail, sports-leagues, lodging, gaming, public-assembly, entertainment-and-media]
+      lifecycle: Deployed with players and CMS, content governed by approval workflows, players updated and monitored, and devices retired with storage wiping.
+      maintenance_responsibilities:
+        - Content approval workflows
+        - Player patching and monitoring
+        - Display replacement
+      reliability_considerations: Integrated emergency messaging should be tested regularly and have a fallback.
+      defensive_security_principles:
+        - Inventory media players and CMS accounts
+        - Segment signage networks and change default credentials
+        - Require approval workflows and multifactor authentication for content publishing
+        - Wipe players at retirement
+      standards:
+        - NFPA 72 (where integrated with emergency communications)
+        - ADA 2010 Standards for Accessible Design (signage considerations)
+      emerging_innovations:
+        - Audience analytics with privacy safeguards
+        - Interactive wayfinding
+    sources: [nfpa, ada-2010-standards, cisa-cpg]
+    related: ["RELATED_TO system:emergency-communication-systems", "PROTECTED_BY control:secure-configuration", "PROTECTED_BY control:network-segmentation", "SUPPORTS process:sponsorship-management"]
+    last_verified: 2026-12-19
+
+  - slug: guest-wifi
+    name: Guest Wi-Fi
+    category: Business applications
+    summary: Wireless networks offered to guests, shoppers, fans and visitors, typically with captive portals and bandwidth management.
+    details:
+      layer: enterprise-it
+      plain_language: Guest Wi-Fi gives visitors free or paid internet. It must be kept completely separate from the business's own systems.
+      what_it_does: Provides wireless connectivity through access points and controllers, authenticates or registers users through portals, manages bandwidth and may support analytics and marketing opt-ins.
+      why_it_matters: Guests expect connectivity, and venues need high-density Wi-Fi for mobile ticketing and apps; poor isolation can expose business systems.
+      use_cases:
+        - Hotel guestroom and conference Wi-Fi
+        - High-density stadium Wi-Fi
+        - Mall and retail shopper Wi-Fi
+        - Festival connectivity
+      associated_subsectors: [lodging, sports-leagues, retail, public-assembly, entertainment-and-media, outdoor-events, gaming]
+      lifecycle: Designed for capacity and coverage, deployed, monitored, updated, and refreshed as wireless standards evolve.
+      maintenance_responsibilities:
+        - Capacity planning before major events
+        - Firmware updates on controllers and access points
+        - Portal terms and privacy notice maintenance
+      reliability_considerations: Separate guest network capacity from operational networks so guest demand cannot degrade ticketing or payments.
+      defensive_security_principles:
+        - Isolate guest networks from corporate, payment and building networks
+        - Enable client isolation and monitor for abuse
+        - Minimize data collected through captive portals
+      standards:
+        - IEEE 802.11 wireless standards
+        - WPA3 security
+        - PCI DSS (segmentation scope considerations)
+      emerging_innovations:
+        - Wi-Fi 6E and Wi-Fi 7
+        - Passpoint seamless roaming
+    sources: [cisa-cpg, pci-ssc, nist-csf-2]
+    related: ["PROTECTED_BY control:guest-network-isolation", "RELATED_TO technology:network-infrastructure", "MITIGATED_BY control:network-segmentation", "RELATED_TO threat:privacy-exposure"]
+    last_verified: 2026-12-19
+
+  - slug: casino-management-systems
+    name: Casino Management Systems
+    category: Business applications
+    summary: Slot accounting, player tracking, table games and cage systems that support gaming operations and regulatory controls.
+    details:
+      layer: business-application
+      plain_language: Casino management systems track activity on slot machines and tables, manage loyalty accounts and support the accounting and reporting regulators require.
+      what_it_does: Collects meter and event data from gaming devices, manages player accounts and rewards, supports table games rating, cage and vault accounting, and produces regulatory and tax reports.
+      why_it_matters: These systems are central to gaming revenue integrity and regulatory compliance, and they hold sensitive player and financial data.
+      use_cases:
+        - Slot accounting and meter reconciliation
+        - Player loyalty and comps
+        - Cage accounting and anti-money-laundering reporting support
+        - Responsible gaming tools
+      associated_subsectors: [gaming, lodging]
+      lifecycle: Approved and tested under jurisdictional requirements, deployed with change control, operated with strict access governance, and upgraded with regulatory notification where required.
+      maintenance_responsibilities:
+        - Regulatory change control and documentation
+        - Access reviews and segregation of duties
+        - Reconciliation and audit support
+      reliability_considerations: Gaming operations depend on documented manual procedures and regulatory approval for downtime processes.
+      defensive_security_principles:
+        - Segment gaming networks from guest and corporate networks
+        - Enforce segregation of duties and privileged access management
+        - Centralize logging for audit and regulatory review
+        - Govern vendor remote access with approval and recording
+      standards:
+        - NIGC Minimum Internal Control Standards (tribal gaming)
+        - State gaming regulator technical standards
+        - Bank Secrecy Act obligations for casinos
+        - Gaming Standards Association (GSA) protocols
+      emerging_innovations:
+        - Cashless gaming wallets
+        - Responsible gaming analytics
+    sources: [nigc, aga-gaming, fincen]
+    related: ["GOVERNED_BY regulation:nigc-mics", "GOVERNED_BY regulation:bank-secrecy-act-casinos", "SUPPORTS process:gaming-floor-operations", "SUPPORTS process:gaming-regulatory-reporting", "PROTECTED_BY control:centralized-logging"]
+    last_verified: 2026-12-19
+
+  - slug: inventory-management-systems
+    name: Inventory Management Systems
+    category: Business applications
+    summary: Software that tracks stock levels, locations and movements across stores, warehouses, kitchens and venues.
+    details:
+      layer: business-application
+      plain_language: Inventory systems keep count of what is on the shelves and in the back room, and help decide when to reorder.
+      what_it_does: Records receipts, transfers, sales and adjustments, maintains on-hand and in-transit quantities, supports cycle counts and triggers replenishment.
+      why_it_matters: Accurate inventory drives sales availability, working capital and omnichannel fulfillment; outages disrupt ordering and fulfillment.
+      use_cases:
+        - Store and distribution center inventory
+        - Concession and merchandise stock at venues
+        - Hotel food and beverage stores
+        - Buy-online-pickup-in-store fulfillment
+      associated_subsectors: [retail, sports-leagues, lodging, entertainment-and-media, gaming]
+      lifecycle: Implemented with item and location master data, integrated with POS and suppliers, maintained with counts and data governance, and upgraded with RFID or vision technologies.
+      maintenance_responsibilities:
+        - Cycle counts and shrink analysis
+        - Master data governance
+        - Integration monitoring with suppliers
+      reliability_considerations: Supplier integrations are dependencies; continuity plans include manual ordering procedures.
+      defensive_security_principles:
+        - Govern supplier integrations and credentials
+        - Restrict adjustment rights to reduce insider misuse
+        - Back up master data and test recovery
+      standards:
+        - GS1 standards (barcodes and RFID)
+        - ISO/IEC 27001
+      emerging_innovations:
+        - RFID item-level tracking
+        - Shelf-scanning robots and computer vision
+    sources: [nrf, census-retail]
+    related: ["SUPPORTS process:inventory-replenishment", "SUPPORTS process:demand-forecasting", "SIMULATED_BY simulation:retail-inventory", "MITIGATED_BY control:least-privilege"]
+    last_verified: 2026-12-19
+
+  - slug: workforce-management-systems
+    name: Workforce Management Systems
+    category: Business applications
+    summary: Scheduling, time and attendance, and labor forecasting software for hourly and event workforces.
+    details:
+      layer: business-application
+      plain_language: Workforce management software builds staff schedules, tracks hours worked and forecasts how many people are needed.
+      what_it_does: Forecasts labor demand, builds schedules, records time and attendance, manages leave and compliance rules, and feeds payroll.
+      why_it_matters: Labor is a major cost in hospitality, retail and venues; accurate scheduling affects service quality and compliance with labor rules.
+      use_cases:
+        - Retail store scheduling
+        - Hotel housekeeping staffing
+        - Event-day staffing for venues
+        - Casino shift management
+      associated_subsectors: [retail, lodging, sports-leagues, public-assembly, gaming, entertainment-and-media]
+      lifecycle: Configured with labor rules, integrated with HR and payroll, operated continuously, and updated with rule changes.
+      maintenance_responsibilities:
+        - Labor rule updates
+        - User lifecycle management
+        - Payroll integration reconciliation
+      reliability_considerations: Payroll continuity plans should address outages in time and attendance platforms.
+      defensive_security_principles:
+        - Protect employee personal data with access controls
+        - Govern biometric time clocks under biometric privacy requirements
+        - Remove access promptly at separation
+      standards:
+        - NIST Privacy Framework
+        - Illinois Biometric Information Privacy Act (where biometric clocks are used)
+      emerging_innovations:
+        - AI labor forecasting
+        - Self-service shift swapping
+    sources: [bls-oews, nist-privacy-framework]
+    related: ["GOVERNED_BY regulation:illinois-bipa", "SUPPORTS process:store-operations", "SUPPORTS process:housekeeping-operations", "RELATED_TO guidance:employee-privacy"]
+    last_verified: 2026-12-19
+
+  - slug: ecommerce-platforms
+    name: E-commerce Platforms
+    category: Business applications
+    summary: Web and mobile storefronts, carts and order management that let customers shop online.
+    details:
+      layer: business-application
+      plain_language: E-commerce platforms are online stores. They show products, take orders and payments, and send orders to stores or warehouses to fulfill.
+      what_it_does: Hosts catalogs and storefronts, manages carts and checkout, integrates payment, inventory and order management, and supports promotions and customer accounts.
+      why_it_matters: Online and omnichannel sales are core to modern retail; checkout pages are targeted by skimming, and outages directly lose revenue.
+      use_cases:
+        - Retailer web and app storefronts
+        - Team merchandise stores
+        - Buy-online-pickup-in-store
+        - Venue and attraction add-on sales
+      associated_subsectors: [retail, sports-leagues, entertainment-and-media]
+      lifecycle: Selected or built, integrated with back-end systems, load tested before peak seasons, continuously deployed with secure development practices, and replatformed periodically.
+      maintenance_responsibilities:
+        - Third-party script governance
+        - Peak-season capacity testing
+        - Vulnerability management
+      reliability_considerations: Capacity planning and graceful degradation protect peak sales periods.
+      defensive_security_principles:
+        - Inventory and approve third-party scripts on payment pages
+        - Apply secure software development and change management
+        - Protect customer accounts against credential stuffing
+        - Monitor for unauthorized page changes
+      standards:
+        - PCI DSS
+        - NIST Secure Software Development Framework (SSDF)
+        - OWASP Application Security Verification Standard
+      emerging_innovations:
+        - Headless commerce
+        - AI product discovery
+    sources: [pci-ssc, nist-ssdf, census-retail]
+    related: ["MITIGATED_BY control:secure-software-development", "RELATED_TO threat:ecommerce-skimming", "SUPPORTS process:omnichannel-fulfillment", "GOVERNED_BY regulation:pci-dss"]
+    last_verified: 2026-12-19
+
+  - slug: loyalty-platforms
+    name: Loyalty Platforms
+    category: Business applications
+    summary: Programs and systems that reward repeat customers, guests, players and fans with points, tiers and benefits.
+    details:
+      layer: business-application
+      plain_language: Loyalty platforms run rewards programs, keeping track of points and perks for frequent customers.
+      what_it_does: Enrolls members, accrues and redeems points, manages tiers and offers, and integrates with POS, PMS, casino and e-commerce systems.
+      why_it_matters: Loyalty drives repeat business across hotels, casinos and retail, and point balances have real value that attracts account takeover fraud.
+      use_cases:
+        - Hotel brand programs
+        - Casino player clubs
+        - Retail rewards
+        - Fan engagement programs
+      associated_subsectors: [lodging, gaming, retail, sports-leagues]
+      lifecycle: Program design, platform implementation, partner integrations, ongoing fraud monitoring, and program evolution.
+      maintenance_responsibilities:
+        - Fraud monitoring and account recovery
+        - Partner integration governance
+        - Privacy and consent management
+      reliability_considerations: Redemption outages harm customer trust; communications plans help.
+      defensive_security_principles:
+        - Offer and encourage multifactor authentication for member accounts
+        - Monitor for account takeover and abnormal redemptions
+        - Minimize stored personal data
+      standards:
+        - NIST Privacy Framework
+        - PCI DSS where payment data is stored
+      emerging_innovations:
+        - Personalized offers with machine learning
+        - Coalition and partner programs
+    sources: [nist-privacy-framework, ftc-data-security]
+    related: ["MITIGATED_BY control:fraud-monitoring", "RELATED_TO threat:credential-compromise", "SUPPORTS process:customer-data-management", "RELATED_TO technology:crm"]
+    last_verified: 2026-12-19
+
+  - slug: broadcast-production-systems
+    name: Broadcast Production Systems
+    category: Business applications
+    summary: Cameras, switchers, routers, replay, graphics and transmission systems used to produce live and recorded content.
+    details:
+      layer: ot
+      plain_language: Broadcast production systems are the equipment used to capture, mix and send out live video and audio, such as sports broadcasts and concerts.
+      what_it_does: Captures and routes audio and video signals, switches and mixes them, adds graphics and replays, and transmits content to distribution partners, increasingly over IP networks.
+      why_it_matters: Live productions have no second chance; outages affect media rights obligations and audiences. IP-based production expands the network attack surface.
+      use_cases:
+        - Stadium and arena broadcast operations
+        - Television production facilities
+        - Live-stream production for concerts
+        - Venue video boards
+      associated_subsectors: [entertainment-and-media, sports-leagues, public-assembly]
+      lifecycle: Designed for redundancy, tested before events, operated with rehearsed procedures, updated between seasons, and replaced as standards change.
+      maintenance_responsibilities:
+        - Pre-event system checks
+        - Firmware governance between productions
+        - Redundant path testing
+      reliability_considerations: Redundant signal paths, backup power and rehearsed failover are standard practice.
+      defensive_security_principles:
+        - Segment production networks from venue and corporate networks
+        - Inventory IP-connected production devices
+        - Govern remote production connections and vendor access
+        - Change-manage updates outside live events
+      standards:
+        - SMPTE ST 2110 (professional media over managed IP networks)
+        - NIST Cybersecurity Framework 2.0
+      emerging_innovations:
+        - Remote and cloud production
+        - IP-based production workflows
+    sources: [nist-csf-2, census-naics]
+    related: ["SUPPORTS process:content-production-workflow", "SUPPORTS process:media-rights-management", "PROTECTED_BY control:network-segmentation", "RELATED_TO technology:media-asset-management"]
+    last_verified: 2026-12-19
+
+  - slug: media-asset-management
+    name: Media Asset Management (MAM)
+    category: Business applications
+    summary: Systems that store, catalog, protect and distribute video, audio and image assets.
+    details:
+      layer: business-application
+      plain_language: MAM systems are libraries for video and audio files, helping teams find, reuse and share content safely.
+      what_it_does: Ingests media, applies metadata, manages storage tiers and archives, controls rights and access, and supports distribution workflows.
+      why_it_matters: Media assets carry rights obligations and commercial value; loss or leaks can breach contracts and harm revenue.
+      use_cases:
+        - Sports highlight libraries
+        - Studio production archives
+        - Venue marketing content
+      associated_subsectors: [entertainment-and-media, sports-leagues]
+      lifecycle: Implemented with metadata schemas, integrated with production tools, maintained with storage and rights management, and migrated as formats evolve.
+      maintenance_responsibilities:
+        - Metadata and rights data quality
+        - Backup and archive integrity checks
+        - Access reviews for partners
+      reliability_considerations: Immutable backups and archive verification protect against loss.
+      defensive_security_principles:
+        - Classify unreleased content and restrict access
+        - Maintain offline or immutable backups
+        - Log access and transfers to partners
+      standards:
+        - ISO/IEC 27001
+        - Trusted Partner Network (TPN) content security best practices
+      emerging_innovations:
+        - AI tagging and search
+        - Cloud archives
+    sources: [iso-27001, nist-csf-2]
+    related: ["SUPPORTS process:content-production-workflow", "PROTECTED_BY control:backup-management", "PROTECTED_BY control:data-classification", "RELATED_TO technology:broadcast-production-systems"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Infrastructure
+  - slug: enterprise-it
+    name: Enterprise IT
+    category: Infrastructure
+    summary: The corporate computing environment of endpoints, servers, email, collaboration and business applications.
+    details:
+      layer: enterprise-it
+      plain_language: Enterprise IT is the everyday office technology such as laptops, email and shared files that staff use to run the business.
+      what_it_does: Provides user devices, directory services, email, collaboration, file storage, business applications and service management.
+      why_it_matters: Most commercial facility organizations run on enterprise IT; ransomware and email compromise commonly begin here and can spread to operations.
+      use_cases:
+        - Corporate offices of property managers and hotel brands
+        - Store back-office computers
+        - Venue administrative operations
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly, outdoor-events]
+      lifecycle: Planned, procured, configured to baselines, patched and monitored, refreshed on cycles, and retired with secure data destruction.
+      maintenance_responsibilities:
+        - Patch management and endpoint protection
+        - Identity lifecycle
+        - Backup and recovery
+      reliability_considerations: Backups, tested recovery and segmentation limit the operational impact of IT incidents.
+      defensive_security_principles:
+        - Maintain asset inventory and secure configurations
+        - Apply patch governance and endpoint protection
+        - Use multifactor authentication and least privilege
+        - Centralize logging and prepare incident response plans
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - CIS Critical Security Controls
+        - ISO/IEC 27001
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      emerging_innovations:
+        - Zero trust architectures
+        - Passwordless authentication
+    sources: [nist-csf-2, cis-controls, cisa-cpg]
+    related: ["GOVERNED_BY regulation:nist-csf-2", "GOVERNED_BY regulation:cis-controls", "PROTECTED_BY control:endpoint-protection", "PROTECTED_BY control:patch-management"]
+    last_verified: 2026-12-19
+
+  - slug: operational-technology
+    name: Operational Technology (OT)
+    category: Infrastructure
+    summary: Hardware and software that monitor and control physical equipment, including building automation, elevators, lighting and plant controls.
+    details:
+      layer: ot
+      plain_language: Operational technology controls physical things such as fans, pumps, lights and elevators, rather than processing business information.
+      what_it_does: Senses and controls physical processes through controllers, supervisory systems and field devices, prioritizing safety and availability.
+      why_it_matters: In commercial facilities OT directly affects comfort, safety and operations; long lifecycles and vendor dependencies require dedicated governance.
+      use_cases:
+        - Building automation systems
+        - Elevator and escalator controls
+        - Refrigeration and plant controls
+        - Venue rigging and show control systems
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly]
+      lifecycle: Long-lived assets procured with security requirements, commissioned, maintained by specialized vendors, patched cautiously, and replaced on extended cycles.
+      maintenance_responsibilities:
+        - OT asset inventory
+        - Vendor coordination
+        - Change management and backup of configurations
+      reliability_considerations: Manual fallback procedures and local control preserve safety during network problems.
+      defensive_security_principles:
+        - Maintain a building technology inventory
+        - Separate OT networks from IT, guest and payment networks
+        - Govern vendor remote access
+        - Use change management with rollback and testing
+        - Plan for end-of-support replacement
+      standards:
+        - NIST SP 800-82 (Guide to Operational Technology Security)
+        - ISA/IEC 62443 series
+        - CISA Cross-Sector Cybersecurity Performance Goals
+      emerging_innovations:
+        - OT asset discovery tools suited for buildings
+        - Secure-by-design building controllers
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related: ["GOVERNED_BY regulation:nist-sp-800-82", "GOVERNED_BY regulation:isa-iec-62443", "PROTECTED_BY control:building-network-separation", "RELATED_TO threat:building-technology-compromise", "RELATED_TO system:building-management-system"]
+    last_verified: 2026-12-19
+
+  - slug: cloud-infrastructure
+    name: Cloud Infrastructure
+    category: Infrastructure
+    summary: Public and private cloud services hosting applications, data and analytics for commercial facility organizations.
+    details:
+      layer: cloud
+      plain_language: Cloud infrastructure means running software and storing data in large data centers operated by providers, instead of on servers on site.
+      what_it_does: Provides on-demand compute, storage, networking, databases and managed services under a shared responsibility model.
+      why_it_matters: PMS, POS, ticketing and building analytics increasingly run in the cloud; misconfiguration and identity weaknesses are leading risks.
+      use_cases:
+        - Cloud-hosted hotel PMS and POS
+        - Building analytics platforms
+        - E-commerce hosting
+        - Data warehouses for portfolio analytics
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly]
+      lifecycle: Architected with landing zones and guardrails, deployed through infrastructure-as-code, monitored for configuration drift, optimized for cost, and decommissioned with data deletion.
+      maintenance_responsibilities:
+        - Configuration and identity governance
+        - Cost and resource management
+        - Backup and resilience testing
+      reliability_considerations: Multi-zone architectures and tested recovery address provider and regional outages.
+      defensive_security_principles:
+        - Understand the shared responsibility model for each service
+        - Apply cloud security governance and configuration monitoring
+        - Use strong identity controls and least privilege
+        - Log and monitor administrative activity
+      standards:
+        - NIST Cybersecurity Framework 2.0
+        - CIS Benchmarks
+        - ISO/IEC 27001
+        - FedRAMP (as a reference for assessed cloud services)
+      emerging_innovations:
+        - Serverless architectures
+        - Edge computing for venues and stores
+    sources: [nist-csf-2, cis-controls, iso-27001]
+    related: ["PROTECTED_BY control:cloud-security-governance", "RELATED_TO threat:cloud-misconfiguration", "PROTECTED_BY control:identity-access-management", "SUPPORTS technology:smart-building-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: iot-platforms
+    name: IoT Platforms
+    category: Infrastructure
+    summary: Platforms that onboard, manage and collect data from connected devices such as sensors, meters, locks and smart equipment.
+    details:
+      layer: iot
+      plain_language: IoT platforms connect lots of small devices, like sensors and smart meters, collecting their data and managing their settings.
+      what_it_does: Provides device onboarding, identity, connectivity, firmware management, data ingestion and integration with analytics applications.
+      why_it_matters: IoT expands what buildings can measure, but large fleets of low-cost devices create inventory, patching and privacy challenges.
+      use_cases:
+        - Wireless IAQ and occupancy sensors
+        - Leak detection networks
+        - Smart restroom and cleaning sensors
+        - Asset tracking at venues
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+      lifecycle: Devices procured against security requirements, onboarded securely, monitored and updated, and decommissioned with credential revocation.
+      maintenance_responsibilities:
+        - Device inventory and health monitoring
+        - Firmware updates
+        - Credential and certificate management
+      reliability_considerations: Battery life, wireless coverage and vendor continuity affect long-term data reliability.
+      defensive_security_principles:
+        - Inventory every device with ownership and firmware version
+        - Use separate IoT network segments
+        - Prefer devices meeting recognized IoT security baselines
+        - Revoke credentials and remove devices at decommissioning
+      standards:
+        - NIST IR 8259 (IoT device cybersecurity capability core baseline)
+        - ETSI EN 303 645 (cybersecurity for consumer IoT)
+        - U.S. Cyber Trust Mark program
+      emerging_innovations:
+        - Matter and Thread interoperability
+        - Energy-harvesting sensors
+    sources: [nist-csf-2, cisa-cpg, doe-bto]
+    related: ["RELATED_TO threat:iot-device-weaknesses", "PROTECTED_BY control:network-segmentation", "PROTECTED_BY control:asset-inventory", "SUPPORTS system:indoor-air-quality-monitoring"]
+    last_verified: 2026-12-19
+
+  - slug: network-infrastructure
+    name: Network Infrastructure
+    category: Infrastructure
+    summary: Switches, routers, firewalls, wireless and wide-area links that connect facility systems and separate them into trust zones.
+    details:
+      layer: enterprise-it
+      plain_language: Network infrastructure is the wiring, switches and firewalls that let devices talk to each other and keep different groups of systems apart.
+      what_it_does: Provides wired and wireless connectivity, routing, internet access, segmentation into zones (corporate, guest, payment, building, production) and traffic control.
+      why_it_matters: A single facility can host corporate, guest, payment, building and broadcast systems; network design determines whether an incident in one spreads to others.
+      use_cases:
+        - Converged networks in smart buildings
+        - Stadium networks serving fans, broadcast and operations
+        - Retail store networks with payment segmentation
+        - Temporary networks at festivals
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly, outdoor-events]
+      lifecycle: Designed with zones and conduits, deployed with secure configurations, monitored, patched, documented, and refreshed.
+      maintenance_responsibilities:
+        - Configuration backups and change control
+        - Firmware updates
+        - Documentation of zones and rules
+      reliability_considerations: Redundant links and devices, and documented configurations, support rapid recovery.
+      defensive_security_principles:
+        - Define and enforce segmentation between corporate, guest, payment and building networks
+        - Maintain secure configurations and patch network devices
+        - Centralize network logs
+        - Review firewall rules periodically
+      standards:
+        - NIST SP 800-82 (zones and conduits for OT)
+        - ISA/IEC 62443 series
+        - PCI DSS (segmentation)
+        - CIS Critical Security Controls
+      emerging_innovations:
+        - Software-defined networking and SD-WAN
+        - Private cellular networks at venues
+    sources: [nist-sp-800-82r3, cis-controls, pci-ssc]
+    related: ["PROTECTED_BY control:network-segmentation", "PROTECTED_BY control:building-network-separation", "PROTECTED_BY control:guest-network-isolation", "RELATED_TO technology:guest-wifi"]
+    last_verified: 2026-12-19
+
+  - slug: identity-platforms
+    name: Identity Platforms
+    category: Infrastructure
+    summary: Directory, single sign-on, multifactor authentication and privileged access systems that manage who can use which systems.
+    details:
+      layer: enterprise-it
+      plain_language: Identity platforms keep track of user accounts and check that people are who they say they are before letting them into systems.
+      what_it_does: Manages identities and groups, provides single sign-on and multifactor authentication, governs privileged accounts and supports access reviews.
+      why_it_matters: Credential compromise is a common path into commercial organizations; strong identity governance protects every other system.
+      use_cases:
+        - Workforce single sign-on for corporate and store staff
+        - Vendor and contractor access governance
+        - Privileged access for building system administrators
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly]
+      lifecycle: Designed with identity governance processes, integrated with HR for joiner-mover-leaver, extended to applications, and continuously monitored.
+      maintenance_responsibilities:
+        - Access reviews and certification
+        - Lifecycle automation with HR
+        - Monitoring for risky sign-ins
+      reliability_considerations: Break-glass accounts and resilient identity services keep critical access available.
+      defensive_security_principles:
+        - Enforce multifactor authentication
+        - Apply least privilege and privileged access management
+        - Remove access promptly at role change or separation
+        - Monitor authentication logs
+      standards:
+        - NIST SP 800-63 (Digital Identity Guidelines)
+        - NIST Cybersecurity Framework 2.0
+        - FIDO2/WebAuthn
+      emerging_innovations:
+        - Passkeys
+        - Identity threat detection
+    sources: [nist-csf-2, nist-sp-800-53, cisa-cpg]
+    related: ["PROTECTED_BY control:identity-access-management", "PROTECTED_BY control:multifactor-authentication", "MITIGATED_BY control:privileged-access-management", "RELATED_TO threat:credential-compromise"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Emerging technologies
+  - slug: artificial-intelligence
+    name: Artificial Intelligence
+    category: Emerging technologies
+    summary: Systems that perform tasks associated with human judgment, such as prediction, classification and language understanding, applied across facility operations.
+    details:
+      layer: emerging
+      plain_language: AI lets computers spot patterns and make suggestions, like forecasting demand or flagging a failing machine. People still need to check its work.
+      what_it_does: Uses statistical and machine-learning models to forecast, optimize, classify and generate content, supporting decisions in energy, maintenance, revenue and customer service.
+      why_it_matters: AI is spreading quickly through commercial operations, bringing efficiency opportunities along with risks of bias, errors, privacy intrusion and AI-enabled fraud.
+      use_cases:
+        - Energy optimization in office buildings
+        - Demand and labor forecasting in retail and hospitality
+        - Customer service assistants
+        - Fraud detection in payments and loyalty
+      associated_subsectors: [real-estate, retail, lodging, gaming, sports-leagues, entertainment-and-media, public-assembly]
+      lifecycle: Use-case selection with risk assessment, data preparation, model development or procurement, validation, monitored deployment, and retirement when performance degrades.
+      maintenance_responsibilities:
+        - Model performance and drift monitoring
+        - Human oversight and escalation
+        - Data governance and documentation
+      reliability_considerations: AI outputs should be advisory for safety-relevant decisions, with human review and fallback.
+      defensive_security_principles:
+        - Maintain an inventory of AI systems and their data sources
+        - Assess risks before deployment and monitor in production
+        - Protect training and input data under privacy governance
+        - Keep humans accountable for consequential decisions
+      standards:
+        - NIST AI Risk Management Framework (AI RMF 1.0)
+        - ISO/IEC 42001 (AI management systems)
+        - NIST Privacy Framework
+      emerging_innovations:
+        - Foundation models adapted to building data
+        - Autonomous control with guardrails
+    sources: [nist-csf-2, nist-privacy-framework, openalex]
+    related: ["RELATED_TO threat:ai-enabled-fraud", "RELATED_TO technology:machine-learning-analytics", "STUDIED_BY course:ai-in-facility-management", "PROTECTED_BY control:risk-assessment"]
+    last_verified: 2026-12-19
+
+  - slug: machine-learning-analytics
+    name: Machine Learning Analytics
+    category: Emerging technologies
+    summary: Data-driven models that learn from historical operating, sales and sensor data to forecast, detect anomalies and optimize.
+    details:
+      layer: emerging
+      plain_language: Machine learning finds patterns in past data to predict what is likely to happen next, such as how many guests will arrive or which equipment may fail.
+      what_it_does: Trains models on historical data for forecasting, classification, clustering and anomaly detection, and integrates predictions into operational workflows.
+      why_it_matters: ML improves forecasts and detection beyond simple rules, but depends on data quality and needs ongoing validation.
+      use_cases:
+        - Hotel demand forecasting
+        - Retail assortment and markdown optimization
+        - Energy baseline and anomaly detection
+        - Attendance forecasting for venues
+      associated_subsectors: [lodging, retail, real-estate, sports-leagues, public-assembly, gaming]
+      lifecycle: Data pipelines built, models trained and validated, deployed with monitoring, retrained as conditions change, and retired.
+      maintenance_responsibilities:
+        - Data quality checks
+        - Drift monitoring and retraining
+        - Documentation of features and limitations
+      reliability_considerations: Structural changes such as a pandemic or renovation invalidate historical patterns; monitoring and human review catch drift.
+      defensive_security_principles:
+        - Protect data pipelines and model artifacts with access controls
+        - Validate inputs and monitor outputs for anomalies
+        - Minimize personal data in training sets
+      standards:
+        - NIST AI Risk Management Framework
+        - ISO/IEC 42001
+      emerging_innovations:
+        - Automated machine learning
+        - Federated learning across portfolios
+    sources: [openalex, nist-privacy-framework]
+    related: ["SUPPORTS process:demand-forecasting", "SUPPORTS process:revenue-management", "RELATED_TO technology:predictive-maintenance-analytics", "PROTECTED_BY control:data-minimization-retention"]
+    last_verified: 2026-12-19
+
+  - slug: digital-twins
+    name: Digital Twins
+    category: Emerging technologies
+    summary: Living digital models of buildings and their systems, linked to real-time data, used for operations, planning and simulation.
+    details:
+      layer: emerging
+      plain_language: A digital twin is a virtual copy of a building that updates with real data. Managers can test ideas on the model before changing the real building.
+      what_it_does: Combines building information models, asset data, sensor streams and analytics to visualize conditions, simulate scenarios and support decisions across the lifecycle.
+      why_it_matters: Twins can improve commissioning, maintenance, energy and space planning, but they aggregate sensitive building information that must be governed.
+      use_cases:
+        - Operations dashboards for office towers and campuses
+        - Venue event planning and crowd flow simulation
+        - Energy retrofit scenario analysis
+        - Handover from construction to operations
+      associated_subsectors: [real-estate, public-assembly, sports-leagues, retail]
+      lifecycle: Built from design and construction data, connected to operational systems, maintained as the building changes, and extended with simulation.
+      maintenance_responsibilities:
+        - Model updates after renovations
+        - Data integration governance
+        - Access control for sensitive building data
+      reliability_considerations: Twins are only as current as their data; governance keeps models aligned with reality.
+      defensive_security_principles:
+        - Classify twin data and restrict detailed building information to need-to-know
+        - Use read-only integrations unless control functions are explicitly governed
+        - Govern vendor and contractor access to the platform
+      standards:
+        - ISO 19650 (information management using BIM)
+        - NIST SP 800-82 (when connected to OT)
+      emerging_innovations:
+        - Physics-informed AI in twins
+        - Portfolio-scale twins
+    sources: [nist-sp-800-82r3, doe-bto, openalex]
+    related: ["STUDIED_BY course:digital-twins", "PROTECTED_BY control:data-classification", "RELATED_TO system:building-management-system", "SUPPORTS process:space-planning"]
+    last_verified: 2026-12-19
+
+  - slug: robotics-automation
+    name: Robotics and Automation
+    category: Emerging technologies
+    summary: Autonomous and semi-autonomous machines that clean, deliver, scan shelves, fulfill orders and assist guests.
+    details:
+      layer: emerging
+      plain_language: Robots in commercial buildings vacuum floors, deliver items to hotel rooms, check store shelves or pick online orders.
+      what_it_does: Navigates spaces with sensors and maps, performs repetitive physical tasks, and reports status to cloud fleet-management platforms.
+      why_it_matters: Robotics can address labor constraints and consistency, while raising safety, privacy and network governance considerations in public spaces.
+      use_cases:
+        - Autonomous floor cleaning in malls and airports
+        - Hotel delivery robots
+        - Shelf-scanning in supermarkets
+        - Micro-fulfillment automation
+      associated_subsectors: [retail, lodging, real-estate, public-assembly]
+      lifecycle: Pilot and safety assessment, deployment with mapping, fleet management, software updates, and decommissioning with data deletion.
+      maintenance_responsibilities:
+        - Safety checks and incident reporting
+        - Fleet software updates
+        - Map updates after layout changes
+      reliability_considerations: Robots must stop safely on faults and should not obstruct egress routes.
+      defensive_security_principles:
+        - Inventory robots and fleet-management accounts
+        - Segment robot connectivity and govern vendor access
+        - Minimize image and map data retention
+      standards:
+        - ANSI/A3 R15.08 (industrial mobile robots)
+        - ISO 13482 (personal care robots)
+      emerging_innovations:
+        - Elevator-integrated delivery robots
+        - Humanoid service robots
+    sources: [openalex, nrf, osha]
+    related: ["SUPPORTS process:janitorial-services", "SUPPORTS process:omnichannel-fulfillment", "PROTECTED_BY control:network-segmentation", "RELATED_TO safety:occupational-safety-program"]
+    last_verified: 2026-12-19
+
+  - slug: computer-vision-analytics
+    name: Computer Vision Analytics
+    category: Emerging technologies
+    summary: Software that interprets images and video for purposes such as occupancy counting, queue measurement and shelf monitoring, governed by strict privacy rules.
+    details:
+      layer: emerging
+      plain_language: Computer vision lets software understand pictures, for example counting how many people are in a line. Because it can involve images of people, it needs careful privacy rules.
+      what_it_does: Applies models to images or video to detect objects, count people, estimate queue lengths or check shelf conditions, ideally producing aggregate, non-identifying outputs.
+      why_it_matters: Vision analytics can improve operations, but face recognition and tracking raise significant privacy, fairness and legal issues, including biometric privacy laws.
+      use_cases:
+        - Aggregate occupancy counting for HVAC and space planning
+        - Queue length estimation at concessions
+        - Shelf out-of-stock detection
+        - Crowd density awareness at large events
+      associated_subsectors: [retail, sports-leagues, public-assembly, real-estate, gaming]
+      lifecycle: Privacy impact assessment, pilot with defined purpose, deployment with retention limits, monitoring for accuracy and bias, and retirement with data deletion.
+      maintenance_responsibilities:
+        - Privacy and legal review of use cases
+        - Accuracy and bias monitoring
+        - Retention enforcement
+      reliability_considerations: Accuracy varies with lighting and crowding; outputs should inform rather than replace human judgment.
+      defensive_security_principles:
+        - Conduct privacy impact assessments before deployment
+        - Prefer aggregate, on-device processing that does not retain identifiable images
+        - Obtain notice and consent where biometric laws apply
+        - Restrict access and log use of analytics outputs
+      standards:
+        - NIST Privacy Framework
+        - Illinois Biometric Information Privacy Act and similar state laws
+        - NIST AI Risk Management Framework
+      emerging_innovations:
+        - Edge processing that discards images
+        - Privacy-preserving redaction
+    sources: [nist-privacy-framework, ftc, openalex]
+    related: ["GOVERNED_BY regulation:illinois-bipa", "RELATED_TO guidance:biometric-data-governance", "PROTECTED_BY control:privacy-by-design", "RELATED_TO system:video-surveillance-systems"]
+    last_verified: 2026-12-19
+
+  - slug: predictive-maintenance-analytics
+    name: Predictive Maintenance Analytics
+    category: Emerging technologies
+    summary: Analytics that use equipment data to anticipate failures and schedule maintenance before breakdowns.
+    details:
+      layer: emerging
+      plain_language: Predictive maintenance watches equipment data, like vibration or temperature, to warn that something may break soon so it can be fixed in time.
+      what_it_does: Analyzes trends, fault rules and machine-learning models on BMS, meter and IoT data to detect degradation, prioritize work and generate CMMS work orders.
+      why_it_matters: It reduces unplanned downtime for chillers, elevators, refrigeration and escalators, and supports capital planning with condition evidence.
+      use_cases:
+        - Chiller and air handler fault detection
+        - Elevator condition monitoring
+        - Refrigeration failure prediction in supermarkets
+        - Escalator monitoring in malls and venues
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+      lifecycle: Data sources connected, rules and models configured, alerts tuned, integrated with work orders, and results reviewed.
+      maintenance_responsibilities:
+        - Alert tuning to reduce noise
+        - Closing the loop with work order outcomes
+        - Model and rule updates
+      reliability_considerations: False alarms erode trust; feedback loops from technicians improve accuracy.
+      defensive_security_principles:
+        - Use read-only data connections to building systems where possible
+        - Govern analytics vendor access and API credentials
+        - Inventory data flows between OT and cloud analytics
+      standards:
+        - ISO 55001 (asset management)
+        - ISO 13374 (condition monitoring and diagnostics of machines)
+      emerging_innovations:
+        - Fault detection and diagnostics embedded in controllers
+        - Digital twin integration
+    sources: [doe-bto, doe-better-buildings, openalex]
+    related: ["SUPPORTS process:preventive-maintenance", "SIMULATED_BY simulation:preventive-maintenance", "RELATED_TO technology:cmms", "PROTECTED_BY control:data-flow-mapping"]
+    last_verified: 2026-12-19
+
+  - slug: smart-building-platforms
+    name: Smart Building Platforms
+    category: Emerging technologies
+    summary: Integration platforms that unify data from building systems, IoT and business applications to enable analytics and coordinated control.
+    details:
+      layer: emerging
+      plain_language: Smart building platforms pull data from many building systems into one place so they can work together and be analyzed.
+      what_it_does: Normalizes data using semantic models, provides analytics and dashboards, orchestrates integrations among BMS, lighting, access, space and tenant apps, and may issue supervisory commands.
+      why_it_matters: Integration unlocks energy, comfort and space benefits, but concentrates access to many systems, making identity, segmentation and vendor governance especially important.
+      use_cases:
+        - Portfolio operations centers for office owners
+        - Integrated venue operations
+        - Occupancy-driven HVAC and cleaning
+      associated_subsectors: [real-estate, public-assembly, sports-leagues, retail, lodging]
+      lifecycle: Data and integration architecture defined, platform deployed, use cases rolled out, integrations governed, and platform evolved or replaced.
+      maintenance_responsibilities:
+        - Integration inventory and credential governance
+        - Data model maintenance
+        - Vendor assurance reviews
+      reliability_considerations: Building systems should continue operating locally if the platform is unavailable.
+      defensive_security_principles:
+        - Map data flows and integration privileges
+        - Use least-privilege, scoped integrations
+        - Require multifactor authentication and logging for administrative access
+        - Keep life-safety systems outside the platform's control path
+      standards:
+        - ASHRAE Standard 135 (BACnet)
+        - ASHRAE Standard 223P (semantic data model for building analytics)
+        - NIST SP 800-82
+        - ISA/IEC 62443 series
+      emerging_innovations:
+        - Open semantic models such as Brick
+        - AI copilots for operators
+    sources: [ashrae-standards, nist-sp-800-82r3, doe-bto]
+    related: ["RELATED_TO system:building-management-system", "PROTECTED_BY control:data-flow-mapping", "PROTECTED_BY control:building-network-separation", "STUDIED_BY course:smart-buildings"]
+    last_verified: 2026-12-19
+
+  - slug: generative-ai-assistants
+    name: Generative AI Assistants
+    category: Emerging technologies
+    summary: Large-language-model tools that draft text, answer questions and summarize documents for staff, tenants and guests.
+    details:
+      layer: emerging
+      plain_language: Generative AI assistants can write drafts, answer questions and summarize long documents. They can make mistakes, so people should review important outputs.
+      what_it_does: Generates text and other content from prompts, retrieves information from approved knowledge sources, and assists with customer service, documentation and analysis.
+      why_it_matters: These tools can speed work in leasing, hospitality and facility management, while introducing risks such as inaccurate answers, data leakage and AI-enabled impersonation.
+      use_cases:
+        - Guest messaging assistants in hotels
+        - Lease abstraction support
+        - Maintenance procedure lookup for technicians
+        - Drafting tenant communications
+      associated_subsectors: [lodging, real-estate, retail, public-assembly, entertainment-and-media]
+      lifecycle: Approved use policy, vendor and data protection review, controlled pilot, deployment with monitoring and feedback, and periodic reassessment.
+      maintenance_responsibilities:
+        - Acceptable use policy and training
+        - Monitoring output quality
+        - Managing knowledge sources
+      reliability_considerations: Outputs should be reviewed for consequential uses; assistants should hand off to people when uncertain.
+      defensive_security_principles:
+        - Prevent entry of sensitive data into unapproved tools
+        - Restrict assistant access to approved data sources with least privilege
+        - Train staff to verify unusual requests, including voice and text that may be AI-generated
+        - Log usage under enterprise governance
+      standards:
+        - NIST AI Risk Management Framework and its Generative AI Profile
+        - ISO/IEC 42001
+      emerging_innovations:
+        - Agentic assistants with tool use
+        - Domain-tuned models for building operations
+    sources: [nist-csf-2, openalex]
+    related: ["RELATED_TO threat:ai-enabled-fraud", "PROTECTED_BY control:security-awareness-training", "PROTECTED_BY control:data-classification", "RELATED_TO technology:artificial-intelligence"]
+    last_verified: 2026-12-19

@@ -1,0 +1,841 @@
+table: organizations
+sources:
+  - {slug: fbi, name: Federal Bureau of Investigation, publisher: FBI, url: "https://www.fbi.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fbi-ic3, name: Internet Crime Complaint Center (IC3), publisher: Federal Bureau of Investigation, url: "https://www.ic3.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ul-standards-engagement, name: UL Standards & Engagement, publisher: UL Standards & Engagement, url: "https://ulse.org/", license: "Copyrighted standards (summarised only)", access_method: manual}
+  - {slug: doj-crt, name: Civil Rights Division, publisher: U.S. Department of Justice, url: "https://www.justice.gov/crt", license: U.S. Government work (public domain), access_method: manual}
+# Public, factual descriptions only. No financial figures and no commentary on any organisation's security posture.
+items:
+  # ------------------------------------------------------------------ Government agencies
+  - slug: dhs
+    name: U.S. Department of Homeland Security
+    website: "https://www.dhs.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The cabinet department whose components include CISA, the Sector Risk Management Agency for Commercial Facilities, and FEMA.
+    details:
+      role_in_sector: DHS houses the federal agencies that lead critical infrastructure security and resilience and emergency management. Its components work with commercial facility owners and operators through voluntary partnership, information sharing, preparedness programs and grants.
+      programs_and_resources:
+        - Cybersecurity and Infrastructure Security Agency (CISA)
+        - Federal Emergency Management Agency (FEMA)
+        - "If You See Something, Say Something public awareness campaign"
+        - SAFETY Act program, which offers liability protections for qualified anti-terrorism technologies (administered by the Science and Technology Directorate)
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.dhs.gov/"]
+    sources: [dhs, cisa-sectors]
+    related: ["org:cisa", "org:fema", "regulation:safety-act"]
+    last_verified: 2026-12-19
+  - slug: cisa
+    name: Cybersecurity and Infrastructure Security Agency
+    website: "https://www.cisa.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: dhs
+    category: Government agencies
+    summary: The federal agency that serves as the Sector Risk Management Agency for the Commercial Facilities Sector and leads national efforts to understand and reduce risk to cyber and physical infrastructure.
+    details:
+      role_in_sector: As Sector Risk Management Agency, CISA coordinates with sector owners and operators and government partners, publishes sector resources including the Commercial Facilities Sector-Specific Plan, and provides voluntary cybersecurity and physical security services, assessments, training and guidance. Its regional staff, including Protective Security Advisors and cybersecurity advisors, support facilities and events.
+      programs_and_resources:
+        - Commercial Facilities Sector page and Sector-Specific Plan (2015)
+        - Cross-Sector Cybersecurity Performance Goals (CPGs)
+        - Known Exploited Vulnerabilities catalog
+        - StopRansomware guidance and resources
+        - Soft targets and crowded places security resources
+        - Active shooter preparedness and insider threat resources
+        - Industrial control systems advisories relevant to building automation
+        - Protective Security Advisors and cybersecurity advisors in regions
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources:
+        - "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector"
+        - "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals"
+        - "https://www.cisa.gov/stopransomware"
+        - "https://www.cisa.gov/topics/physical-security/soft-targets-and-crowded-places"
+    sources: [cisa-commercial-facilities, cisa-cf-ssp, cisa-cpg, cisa-crowded-places]
+    related: ["org:dhs", "org:cf-scc", "regulation:cisa-cpg", "guidance:security-governance", "course:introduction-to-commercial-facilities"]
+    last_verified: 2026-12-19
+  - slug: fema
+    name: Federal Emergency Management Agency
+    website: "https://www.fema.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: dhs
+    category: Government agencies
+    summary: The DHS agency that leads federal emergency management, disaster response and recovery support, and national preparedness programs.
+    details:
+      role_in_sector: FEMA's preparedness guidance, the National Incident Management System and Ready Business materials help commercial facilities plan for hazards and coordinate with responders. Its mitigation and recovery programs and the National Flood Insurance Program affect commercial property risk.
+      programs_and_resources:
+        - National Incident Management System (NIMS) and Incident Command System
+        - Ready Business toolkits (Ready.gov)
+        - National Preparedness Goal and related frameworks
+        - National Flood Insurance Program
+        - Emergency Management Institute independent study courses
+        - Hazard mitigation programs
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.ready.gov/business", "https://www.fema.gov/emergency-managers/nims"]
+    sources: [fema, fema-nims, ready-business, fema-preparedness]
+    related: ["org:dhs", "org:usfa", "regulation:nims", "guidance:all-hazards-planning", "course:emergency-preparedness"]
+    last_verified: 2026-12-19
+  - slug: usfa
+    name: U.S. Fire Administration
+    website: "https://www.usfa.fema.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: fema
+    category: Government agencies
+    summary: The FEMA component that supports the fire service and promotes fire prevention through data, training and public education.
+    details:
+      role_in_sector: USFA publishes fire data and research, trains fire service personnel through the National Fire Academy, and provides fire prevention education relevant to hotels, places of assembly, retail and other commercial occupancies.
+      programs_and_resources:
+        - National Fire Academy
+        - National fire incident data programs, including the National Fire Incident Reporting System and its successor initiative, the National Emergency Response Information System
+        - Fire prevention and public education materials
+      relevant_subsectors: [lodging, public-assembly, retail, entertainment-and-media, real-estate]
+      educational_resources: ["https://www.usfa.fema.gov/"]
+    sources: [usfa]
+    related: ["org:fema", "org:nfpa", "safety:fire-prevention-program", "course:fire-and-life-safety"]
+    last_verified: 2026-12-19
+  - slug: nist
+    name: National Institute of Standards and Technology
+    website: "https://www.nist.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: A non-regulatory federal agency that develops measurement science, standards and widely used cybersecurity and privacy frameworks, and studies building and fire failures.
+    details:
+      role_in_sector: NIST's Cybersecurity Framework 2.0, security control catalogue, operational technology guidance and Privacy Framework are common references for commercial facility cybersecurity and privacy programs. Its engineering laboratory conducts fire and building research and investigations under the National Construction Safety Team Act, informing codes and practice.
+      programs_and_resources:
+        - Cybersecurity Framework (CSF) 2.0
+        - SP 800-53 security and privacy controls
+        - SP 800-82 guide to operational technology security
+        - Privacy Framework
+        - Disaster and failure studies, including National Construction Safety Team investigations
+        - National Cybersecurity Center of Excellence practice guides
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.nist.gov/cyberframework", "https://www.nist.gov/privacy-framework", "https://www.nist.gov/disaster-failure-studies"]
+    sources: [nist-csf-2, nist-sp-800-82r3, nist-privacy-framework, nist-ncst]
+    related: ["regulation:nist-csf-2", "regulation:nist-sp-800-53", "regulation:nist-sp-800-82", "regulation:nist-privacy-framework"]
+    last_verified: 2026-12-19
+  - slug: osha
+    name: Occupational Safety and Health Administration
+    website: "https://www.osha.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The Department of Labor agency that sets and enforces workplace safety and health standards and provides training, outreach and compliance assistance.
+    details:
+      role_in_sector: OSHA standards for general industry apply to employers across the sector, covering topics such as walking-working surfaces, emergency action and fire prevention plans, electrical safety and injury recordkeeping, and the General Duty Clause addresses recognised hazards. OSHA also publishes crowd management guidance for retail events and workplace violence resources. Some states operate OSHA-approved State Plans.
+      programs_and_resources:
+        - General industry standards (29 CFR 1910)
+        - Injury and illness recordkeeping (29 CFR 1904)
+        - Emergency action plan and evacuation eTool
+        - Crowd management safety guidelines for retailers
+        - Workplace violence resources
+        - On-Site Consultation Program for small businesses
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.osha.gov/etools/evacuation-plans-procedures", "https://www.osha.gov/workplace-violence"]
+    sources: [osha, osha-eap, osha-workplace-violence, osha-crowd-management]
+    related: ["regulation:osh-act-general-duty", "regulation:osha-emergency-action-plans", "regulation:osha-walking-working-surfaces", "regulation:osha-recordkeeping", "safety:occupational-safety-program"]
+    last_verified: 2026-12-19
+  - slug: doj-civil-rights
+    name: U.S. Department of Justice, Civil Rights Division
+    website: "https://www.justice.gov/crt"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The Justice Department division that enforces federal civil rights laws, including Title III of the Americans with Disabilities Act for public accommodations and commercial facilities.
+    details:
+      role_in_sector: Hotels, stores, restaurants, theaters, stadiums, convention centers and other public accommodations must comply with ADA Title III. The Division issues regulations and technical assistance, maintains the ADA.gov website and information line, and enforces the 2010 ADA Standards for Accessible Design.
+      programs_and_resources:
+        - ADA Title III regulations and the 2010 ADA Standards for Accessible Design
+        - ADA.gov technical assistance materials
+        - ADA Information Line
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.ada.gov/", "https://www.ada.gov/law-and-regs/design-standards/2010-stds/"]
+    sources: [doj-crt, ada-gov, ada-2010-standards]
+    related: ["regulation:ada-title-iii", "regulation:ada-2010-standards", "org:us-access-board", "process:accessibility-management"]
+    last_verified: 2026-12-19
+  - slug: us-access-board
+    name: U.S. Access Board
+    website: "https://www.access-board.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: An independent federal agency that develops accessibility guidelines and standards for the built environment and provides technical assistance and training.
+    details:
+      role_in_sector: The Board develops the ADA Accessibility Guidelines that form the basis of enforceable standards adopted by the Department of Justice and others, and provides technical guides on topics such as accessible routes, assembly seating and recreation facilities.
+      programs_and_resources:
+        - ADA Accessibility Guidelines
+        - Technical guides to accessibility standards
+        - Training webinars and technical assistance
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.access-board.gov/"]
+    sources: [us-access-board]
+    related: ["org:doj-civil-rights", "regulation:ada-2010-standards", "safety:accessible-evacuation-planning"]
+    last_verified: 2026-12-19
+  - slug: epa
+    name: U.S. Environmental Protection Agency
+    website: "https://www.epa.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The federal agency that protects human health and the environment, with programs on building energy benchmarking, water efficiency, indoor air quality and refrigerant management.
+    details:
+      role_in_sector: EPA's ENERGY STAR Portfolio Manager is the most widely used tool for commercial building energy and water benchmarking and underpins many local benchmarking and building performance policies. WaterSense, indoor air quality guidance and Clean Air Act Section 608 refrigerant management requirements apply to commercial building operations.
+      programs_and_resources:
+        - ENERGY STAR Portfolio Manager and building certification
+        - WaterSense
+        - Indoor air quality guidance
+        - Section 608 refrigerant management program
+      relevant_subsectors: [lodging, real-estate, retail, public-assembly, entertainment-and-media, sports-leagues, gaming]
+      educational_resources: ["https://www.energystar.gov/buildings/benchmark", "https://www.epa.gov/watersense", "https://www.epa.gov/indoor-air-quality-iaq"]
+    sources: [epa, epa-energy-star-pm, epa-watersense, epa-iaq, epa-section-608]
+    related: ["regulation:energy-star-portfolio-manager", "regulation:epa-section-608", "safety:indoor-air-quality-management", "course:commercial-building-energy"]
+    last_verified: 2026-12-19
+  - slug: doe
+    name: U.S. Department of Energy
+    website: "https://www.energy.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The cabinet department responsible for energy policy and research, including building technology research, building energy codes support and appliance and equipment efficiency standards.
+    details:
+      role_in_sector: DOE's Building Technologies Office funds research on efficient building systems and controls and supports state and local adoption of building energy codes. The Better Buildings Initiative shares practices from commercial building owners. DOE is also the Sector Risk Management Agency for the Energy Sector, on which commercial facilities depend.
+      programs_and_resources:
+        - Building Technologies Office
+        - Better Buildings Initiative and Solution Center
+        - Building Energy Codes Program
+        - Appliance and equipment energy conservation standards
+        - Energy Information Administration (statistical agency within DOE)
+      relevant_subsectors: [lodging, real-estate, retail, public-assembly, sports-leagues, entertainment-and-media, gaming]
+      educational_resources: ["https://www.energy.gov/eere/buildings/building-technologies-office", "https://betterbuildingssolutioncenter.energy.gov/"]
+    sources: [doe-bto, doe-better-buildings]
+    related: ["org:eia", "sector:energy", "regulation:international-energy-conservation-code", "course:sustainable-building-technologies"]
+    last_verified: 2026-12-19
+  - slug: federal-reserve
+    name: Board of Governors of the Federal Reserve System
+    website: "https://www.federalreserve.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The central bank of the United States, whose monetary policy, bank supervision and financial stability work affect the financing conditions for commercial real estate and consumer spending.
+    details:
+      role_in_sector: Interest rate policy and bank supervision influence the cost and availability of commercial real estate credit. The Federal Reserve's financial stability reporting and its Senior Loan Officer Opinion Survey on Bank Lending Practices discuss commercial real estate lending conditions, and its data releases are widely used in sector analysis.
+      programs_and_resources:
+        - Monetary policy statements and economic projections
+        - Financial Stability Report
+        - Senior Loan Officer Opinion Survey on Bank Lending Practices
+        - Statistical releases on bank assets and lending
+        - Payment system services
+      relevant_subsectors: [real-estate, retail, lodging]
+      educational_resources: ["https://www.federalreserve.gov/"]
+    sources: [federal-reserve, fred]
+    related: ["sector:financial-services", "org:fdic", "process:development-financing", "simulation:cre-market"]
+    last_verified: 2026-12-19
+  - slug: fdic
+    name: Federal Deposit Insurance Corporation
+    website: "https://www.fdic.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The independent agency that insures bank deposits and supervises many banks, including community banks that are significant commercial real estate lenders.
+    details:
+      role_in_sector: FDIC supervision and interagency guidance on commercial real estate lending and loan workouts affect how banks finance and manage commercial property loans. Its Quarterly Banking Profile reports aggregate bank lending, including commercial real estate loans.
+      programs_and_resources:
+        - Deposit insurance
+        - Bank supervision and interagency guidance on commercial real estate lending
+        - Quarterly Banking Profile
+        - BankFind and institution data
+      relevant_subsectors: [real-estate]
+      educational_resources: ["https://www.fdic.gov/"]
+    sources: [fdic]
+    related: ["sector:financial-services", "org:federal-reserve", "process:development-financing"]
+    last_verified: 2026-12-19
+  - slug: ftc
+    name: Federal Trade Commission
+    website: "https://www.ftc.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The federal consumer protection and competition agency, whose authority over unfair or deceptive practices extends to data security, privacy, pricing disclosures and franchising.
+    details:
+      role_in_sector: Under Section 5 of the FTC Act the Commission has brought data security and privacy cases involving retailers and hotel companies and publishes data security guidance for businesses. It administers the Franchise Rule, relevant to franchised hotels and stores, enforces the Better Online Ticket Sales (BOTS) Act on ticket purchasing software, and has issued rules on price and fee disclosure that cover live-event tickets and short-term lodging.
+      programs_and_resources:
+        - Business guidance on data security and privacy
+        - Franchise Rule
+        - BOTS Act enforcement
+        - Rules and guidance on fee and price disclosure
+      relevant_subsectors: [retail, lodging, entertainment-and-media, sports-leagues, public-assembly, outdoor-events]
+      educational_resources: ["https://www.ftc.gov/business-guidance/privacy-security/data-security"]
+    sources: [ftc, ftc-data-security]
+    related: ["regulation:ftc-act-section-5", "guidance:guest-and-customer-privacy", "category:hotel-management-and-franchising", "threat:privacy-exposure"]
+    last_verified: 2026-12-19
+  - slug: fbi
+    name: Federal Bureau of Investigation
+    website: "https://www.fbi.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The Justice Department's principal federal investigative agency, which investigates cybercrime and other federal crimes and runs outreach programs with private-sector partners.
+    details:
+      role_in_sector: Businesses in the sector report cybercrime such as ransomware and business email compromise to the FBI, including through the Internet Crime Complaint Center, whose annual reports describe reported cybercrime trends. Field offices and the InfraGard partnership support information sharing with owners and operators, and the FBI publishes active shooter research and resources.
+      programs_and_resources:
+        - Internet Crime Complaint Center (IC3) and annual Internet Crime Reports
+        - InfraGard public-private partnership
+        - Field office cyber and private-sector engagement
+        - Active shooter safety resources
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.ic3.gov/"]
+    sources: [fbi, fbi-ic3]
+    related: ["threat:ransomware", "threat:business-email-compromise", "control:incident-communications", "guidance:coordination-with-responders"]
+    last_verified: 2026-12-19
+  - slug: noaa
+    name: National Oceanic and Atmospheric Administration
+    website: "https://www.noaa.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The science agency that includes the National Weather Service, which issues the forecasts and warnings that venues, events and facilities use for weather decisions.
+    details:
+      role_in_sector: Outdoor events, stadiums, resorts and retail centers rely on National Weather Service forecasts, watches and warnings for lightning, heat, wind, severe storm, flood and winter weather decisions. The Weather-Ready Nation program engages businesses and venues, and NWS offices provide decision support for large public events.
+      programs_and_resources:
+        - National Weather Service forecasts, watches and warnings
+        - Weather-Ready Nation and its Ambassador initiative
+        - StormReady recognition program
+        - Climate and weather data services
+      relevant_subsectors: [outdoor-events, sports-leagues, public-assembly, lodging, retail, entertainment-and-media]
+      educational_resources: ["https://www.weather.gov/wrn/"]
+    sources: [noaa, nws-weather-ready]
+    related: ["safety:weather-monitoring-thresholds", "guidance:severe-weather-planning", "guidance:extreme-heat-preparedness"]
+    last_verified: 2026-12-19
+  - slug: nigc
+    name: National Indian Gaming Commission
+    website: "https://www.nigc.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The independent federal regulatory agency established by the Indian Gaming Regulatory Act of 1988 to regulate gaming on Indian lands together with tribal gaming regulators.
+    details:
+      role_in_sector: NIGC approves tribal gaming ordinances and management contracts, oversees Class II gaming, issues minimum internal control standards for Class II gaming, conducts compliance and enforcement activity, and provides training and technical assistance to tribal gaming regulatory authorities. Tribes are the primary regulators of their own gaming operations, and Class III gaming is conducted under tribal-state compacts.
+      programs_and_resources:
+        - Approval of tribal gaming ordinances and management contracts
+        - Minimum Internal Control Standards (MICS) for Class II gaming
+        - Training and technical assistance for tribal gaming regulators
+        - Compliance and enforcement
+        - Information technology and cybersecurity guidance for tribal gaming operations
+      relevant_subsectors: [gaming]
+      educational_resources: ["https://www.nigc.gov/"]
+    sources: [nigc]
+    related: ["regulation:igra", "regulation:nigc-mics", "archetype:tribal-gaming-facility", "course:gaming-industry-fundamentals"]
+    last_verified: 2026-12-19
+  - slug: fincen
+    name: Financial Crimes Enforcement Network
+    website: "https://www.fincen.gov/"
+    hq_country: United States
+    org_type: Government agencies
+    parent: null
+    category: Government agencies
+    summary: The Treasury bureau that administers the Bank Secrecy Act, under which casinos and card clubs above a revenue threshold are treated as financial institutions with anti-money laundering obligations.
+    details:
+      role_in_sector: Covered casinos and card clubs must maintain risk-based anti-money laundering compliance programs, file currency transaction reports and suspicious activity reports, and keep required records. FinCEN issues regulations, guidance and advisories, and examination of casinos is delegated to the Internal Revenue Service.
+      programs_and_resources:
+        - Bank Secrecy Act regulations for casinos and card clubs (31 CFR Part 1021)
+        - Guidance, advisories and frequently asked questions
+        - BSA E-Filing system
+      relevant_subsectors: [gaming]
+      educational_resources: ["https://www.fincen.gov/"]
+    sources: [fincen]
+    related: ["regulation:bank-secrecy-act-casinos", "process:cage-and-cash-governance", "process:gaming-regulatory-reporting", "sector:financial-services"]
+    last_verified: 2026-12-19
+  # ------------------------------------------------------------------ Statistical agencies
+  - slug: census-bureau
+    name: U.S. Census Bureau
+    website: "https://www.census.gov/"
+    hq_country: United States
+    org_type: Statistical agencies
+    parent: null
+    category: Statistical agencies
+    summary: The federal statistical agency that maintains NAICS for the United States and publishes the business, retail, construction and economic data used throughout the Atlas.
+    details:
+      role_in_sector: Census programs measure the number of establishments, employment, payroll and revenue of the industries that approximate the Commercial Facilities subsectors, as well as retail sales, e-commerce and construction spending.
+      programs_and_resources:
+        - North American Industry Classification System (NAICS) materials
+        - Economic Census, conducted every five years for years ending in 2 and 7
+        - County Business Patterns
+        - Statistics of U.S. Businesses
+        - Monthly and Annual Retail Trade surveys and quarterly e-commerce estimates
+        - Construction Spending (Value of Construction Put in Place)
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.census.gov/naics/", "https://www.census.gov/programs-surveys/cbp.html"]
+    sources: [census-naics, census-cbp, census-susb, census-ecn, census-retail, census-construction-spending]
+    related: ["industry:44-45", "industry:531", "industry:721", "industry:71", "course:commercial-facilities-economics"]
+    last_verified: 2026-12-19
+  - slug: bls
+    name: U.S. Bureau of Labor Statistics
+    website: "https://www.bls.gov/"
+    hq_country: United States
+    org_type: Statistical agencies
+    parent: null
+    category: Statistical agencies
+    summary: The Department of Labor's statistical agency, which publishes employment, wage, occupational and workplace injury data used for the Atlas's workforce views.
+    details:
+      role_in_sector: BLS programs report employment and wages by industry and occupation, defining the occupations that staff commercial facilities through the Standard Occupational Classification and producing workplace safety statistics.
+      programs_and_resources:
+        - Quarterly Census of Employment and Wages (QCEW)
+        - Current Employment Statistics (CES)
+        - Occupational Employment and Wage Statistics (OEWS)
+        - Standard Occupational Classification (SOC)
+        - Occupational Outlook Handbook
+        - Injuries, Illnesses, and Fatalities program
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.bls.gov/oes/", "https://www.bls.gov/soc/", "https://www.bls.gov/cew/"]
+    sources: [bls-qcew, bls-ces, bls-oews, bls-soc]
+    related: ["occupation:facilities-managers", "occupation:retail-salespersons", "occupation:security-officers"]
+    last_verified: 2026-12-19
+  - slug: bea
+    name: U.S. Bureau of Economic Analysis
+    website: "https://www.bea.gov/"
+    hq_country: United States
+    org_type: Statistical agencies
+    parent: null
+    category: Statistical agencies
+    summary: The federal statistical agency that produces GDP, industry accounts and satellite accounts, including value added by the industries that approximate Commercial Facilities subsectors.
+    details:
+      role_in_sector: BEA's GDP by industry data show the economic contribution of retail trade, real estate, accommodation and arts, entertainment and recreation; its input-output accounts describe inter-industry flows; and satellite accounts cover travel and tourism, outdoor recreation and arts and cultural production.
+      programs_and_resources:
+        - GDP by Industry
+        - Input-Output accounts
+        - Travel and Tourism Satellite Account
+        - Outdoor Recreation Satellite Account
+        - Arts and Cultural Production Satellite Account
+      relevant_subsectors: [retail, real-estate, lodging, entertainment-and-media, sports-leagues, public-assembly, outdoor-events, gaming]
+      educational_resources: ["https://www.bea.gov/data/gdp/gdp-industry"]
+    sources: [bea-gdp-industry]
+    related: ["course:commercial-facilities-economics", "industry:531", "industry:72"]
+    last_verified: 2026-12-19
+  - slug: eia
+    name: U.S. Energy Information Administration
+    website: "https://www.eia.gov/"
+    hq_country: United States
+    org_type: Statistical agencies
+    parent: doe
+    category: Statistical agencies
+    summary: The statistical and analytical agency within the Department of Energy, publisher of the Commercial Buildings Energy Consumption Survey (CBECS).
+    details:
+      role_in_sector: CBECS is the national source on the number, size, characteristics and energy use of commercial buildings by principal building activity. EIA also publishes commercial-sector electricity and natural gas prices and consumption.
+      programs_and_resources:
+        - Commercial Buildings Energy Consumption Survey (CBECS)
+        - Electricity and natural gas data by sector
+        - Monthly Energy Review
+        - Open data API
+      relevant_subsectors: [retail, lodging, real-estate, public-assembly, entertainment-and-media, sports-leagues, gaming]
+      educational_resources: ["https://www.eia.gov/consumption/commercial/"]
+    sources: [eia-cbecs, eia]
+    related: ["org:doe", "sector:energy", "course:commercial-building-energy", "simulation:building-energy"]
+    last_verified: 2026-12-19
+  - slug: bts
+    name: Bureau of Transportation Statistics
+    website: "https://www.bts.gov/"
+    hq_country: United States
+    org_type: Statistical agencies
+    parent: null
+    category: Statistical agencies
+    summary: The Department of Transportation's statistical agency, publishing data on travel, freight and transportation infrastructure that shape visitor flows and supply chains for commercial facilities.
+    details:
+      role_in_sector: BTS data on air travel, freight movement and transportation economics provide context for lodging demand, event travel and retail supply chains.
+      programs_and_resources:
+        - Airline traffic and on-time performance data
+        - Freight and commodity flow statistics
+        - Transportation economic trends
+        - National transportation geospatial data
+      relevant_subsectors: [lodging, retail, outdoor-events, sports-leagues, public-assembly]
+      educational_resources: ["https://www.bts.gov/"]
+    sources: [bts]
+    related: ["sector:transportation-systems", "simulation:supply-chain-resilience"]
+    last_verified: 2026-12-19
+  # ------------------------------------------------------------------ Standards bodies
+  - slug: pci-ssc
+    name: PCI Security Standards Council
+    website: "https://www.pcisecuritystandards.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: The global standards body, founded by major payment card brands, that develops the Payment Card Industry Data Security Standard (PCI DSS) and related payment security standards.
+    details:
+      role_in_sector: Merchants, hotels, venues and casinos that accept payment cards are contractually required by card brands and their acquirers to comply with PCI DSS. The Council develops the standards and qualifies assessors; enforcement occurs through the card brands and acquirers, not the Council.
+      programs_and_resources:
+        - PCI Data Security Standard (version 4.0.1 current at last verification)
+        - Point-to-point encryption (P2PE) and PIN security standards
+        - Qualified Security Assessor and other assessor programs
+        - Self-assessment questionnaires and merchant resources
+      relevant_subsectors: [retail, lodging, gaming, entertainment-and-media, sports-leagues, public-assembly, outdoor-events]
+      educational_resources: ["https://www.pcisecuritystandards.org/"]
+    sources: [pci-ssc]
+    related: ["regulation:pci-dss", "control:payment-data-protection", "threat:payment-card-data-theft", "category:payment-processing-services"]
+    last_verified: 2026-12-19
+  - slug: nfpa
+    name: National Fire Protection Association
+    website: "https://www.nfpa.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: A nonprofit that develops hundreds of consensus codes and standards on fire, electrical and life safety, many adopted by states and localities.
+    details:
+      role_in_sector: NFPA codes govern life safety in assembly, mercantile, business and hotel occupancies, fire alarm and sprinkler systems, inspection and maintenance, and electrical installations. They become enforceable when adopted by authorities having jurisdiction. NFPA also offers free read-only online access to many of its codes.
+      programs_and_resources:
+        - NFPA 101 Life Safety Code
+        - NFPA 1 Fire Code
+        - NFPA 70 National Electrical Code
+        - NFPA 72 National Fire Alarm and Signaling Code
+        - NFPA 13 sprinkler installation and NFPA 25 inspection, testing and maintenance of water-based systems
+        - NFPA 3000 standard for active shooter / hostile event response programs
+        - Free read-only access to codes and standards
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.nfpa.org/"]
+    sources: [nfpa]
+    related: ["regulation:nfpa-101", "regulation:nfpa-72", "regulation:nfpa-13", "regulation:nfpa-25", "regulation:nfpa-70", "course:fire-and-life-safety"]
+    last_verified: 2026-12-19
+  - slug: icc
+    name: International Code Council
+    website: "https://www.iccsafe.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: A nonprofit that develops the International Codes (I-Codes), the model building, fire, energy and related codes adopted by most U.S. states and many localities.
+    details:
+      role_in_sector: The International Building Code, International Fire Code, International Energy Conservation Code and International Existing Building Code set requirements for the design, construction, renovation and maintenance of commercial buildings once adopted, often with local amendments. ICC also develops ICC A117.1 for accessible buildings and offers code official and contractor certifications.
+      programs_and_resources:
+        - International Building Code
+        - International Fire Code
+        - International Energy Conservation Code
+        - International Existing Building Code
+        - ICC A117.1 Accessible and Usable Buildings and Facilities
+        - Certification and training for code officials
+        - ICC digital codes library
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://codes.iccsafe.org/"]
+    sources: [icc-codes]
+    related: ["regulation:international-building-code", "regulation:international-fire-code", "regulation:international-energy-conservation-code", "course:building-science-fundamentals"]
+    last_verified: 2026-12-19
+  - slug: ashrae
+    name: ASHRAE
+    website: "https://www.ashrae.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: A professional society and standards developer for heating, ventilation, air conditioning, refrigeration and building energy performance.
+    details:
+      role_in_sector: ASHRAE standards define minimum energy performance, ventilation and thermal comfort for commercial buildings, are referenced in energy codes, and include the BACnet data communication protocol used by building automation systems.
+      programs_and_resources:
+        - Standard 90.1 energy standard for buildings except low-rise residential
+        - Standard 62.1 ventilation and acceptable indoor air quality
+        - Standard 55 thermal environmental conditions for human occupancy
+        - Standard 135 BACnet
+        - Standard 241 control of infectious aerosols
+        - Guideline 36 high-performance sequences of operation
+        - Professional certifications and handbooks
+      relevant_subsectors: [lodging, real-estate, retail, public-assembly, entertainment-and-media, sports-leagues, gaming]
+      educational_resources: ["https://www.ashrae.org/technical-resources/standards-and-guidelines"]
+    sources: [ashrae-standards]
+    related: ["regulation:ashrae-90-1", "regulation:ashrae-62-1", "system:hvac", "system:building-management-system", "course:building-automation-systems"]
+    last_verified: 2026-12-19
+  - slug: usgbc
+    name: U.S. Green Building Council
+    website: "https://www.usgbc.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: A nonprofit membership organization that developed the LEED (Leadership in Energy and Environmental Design) green building rating system.
+    details:
+      role_in_sector: LEED certification is widely used by office, retail, hospitality and venue owners to demonstrate sustainability performance in design, construction and operations. Certification is administered by Green Business Certification Inc. (GBCI).
+      programs_and_resources:
+        - LEED rating systems for building design and construction, interiors and operations and maintenance
+        - LEED professional credentials
+        - Education and research on green buildings
+      relevant_subsectors: [real-estate, lodging, retail, public-assembly, sports-leagues, entertainment-and-media]
+      educational_resources: ["https://www.usgbc.org/leed"]
+    sources: [usgbc-leed]
+    related: ["process:sustainability-reporting", "course:sustainable-building-technologies", "regulation:building-performance-standards"]
+    last_verified: 2026-12-19
+  - slug: ul-standards
+    name: UL Standards & Engagement
+    website: "https://ulse.org/"
+    hq_country: United States
+    org_type: Standards bodies
+    parent: null
+    category: Standards bodies
+    summary: A nonprofit standards developer that publishes UL safety standards used to test and certify products such as fire alarm equipment, emergency lighting, energy storage systems and network-connectable devices.
+    details:
+      role_in_sector: Building codes and fire codes commonly require that fire alarm control equipment, emergency lighting, kitchen fire suppression, generators and energy storage systems be listed to applicable UL standards. Testing and certification are performed by laboratories, separate from standards development.
+      programs_and_resources:
+        - UL 864 standard for control units and accessories for fire alarm systems
+        - UL 924 standard for emergency lighting and power equipment
+        - UL 9540 standard for energy storage systems and equipment
+        - UL 2900 series on software cybersecurity for network-connectable products
+        - Public safety research and education
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://ulse.org/"]
+    sources: [ul-standards-engagement]
+    related: ["system:fire-detection-alarm", "system:emergency-lighting-egress", "system:battery-energy-storage", "threat:iot-device-weaknesses"]
+    last_verified: 2026-12-19
+  # ------------------------------------------------------------------ Trade associations
+  - slug: boma
+    name: BOMA International (Building Owners and Managers Association International)
+    website: "https://boma.org/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: A federation of local associations representing owners and managers of commercial buildings, known for its floor measurement standards and operating benchmarks.
+    details:
+      role_in_sector: BOMA develops the ANSI/BOMA floor measurement standards used to calculate rentable area in office and other buildings, publishes income and expense benchmarking, runs a building performance recognition program and advocates on codes and policy affecting commercial real estate.
+      programs_and_resources:
+        - BOMA floor measurement standards
+        - Experience Exchange Report benchmarking
+        - BOMA 360 Performance Program
+        - Conferences, education and local associations
+      relevant_subsectors: [real-estate]
+      educational_resources: ["https://boma.org/"]
+    sources: [boma]
+    related: ["process:property-management-operations", "process:leasing", "occupation:property-managers", "course:commercial-property-management"]
+    last_verified: 2026-12-19
+  - slug: icsc
+    name: ICSC
+    website: "https://www.icsc.com/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The global trade association of the marketplaces industry (originally the International Council of Shopping Centers), representing owners, developers, retailers and service providers.
+    details:
+      role_in_sector: ICSC convenes shopping center and mixed-use owners and retailers, publishes industry research, offers professional certifications in leasing, management and development, and advocates on policy affecting retail real estate.
+      programs_and_resources:
+        - Industry conferences and deal-making events
+        - Professional certifications for leasing, management and development
+        - Research on retail real estate and consumer trends
+      relevant_subsectors: [retail, real-estate]
+      educational_resources: ["https://www.icsc.com/"]
+    sources: [icsc]
+    related: ["archetype:regional-enclosed-mall", "archetype:strip-shopping-center", "archetype:lifestyle-center", "course:retail-operations"]
+    last_verified: 2026-12-19
+  - slug: nrf
+    name: National Retail Federation
+    website: "https://nrf.com/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The largest U.S. retail trade association, representing retailers of all types and sizes and publishing research on consumer spending, retail employment and retail security.
+    details:
+      role_in_sector: NRF publishes retail forecasts and research, including surveys on retail security and loss prevention, convenes the industry through conferences and loss-prevention events, provides workforce training through its foundation and advocates on policy.
+      programs_and_resources:
+        - Retail sales forecasts and consumer research
+        - Retail security and loss-prevention research and conferences
+        - NRF Foundation retail workforce training and credentials
+        - Annual industry conference
+      relevant_subsectors: [retail]
+      educational_resources: ["https://nrf.com/"]
+    sources: [nrf]
+    related: ["process:loss-prevention-governance", "occupation:retail-salespersons", "course:retail-operations"]
+    last_verified: 2026-12-19
+  - slug: ahla
+    name: American Hotel & Lodging Association
+    website: "https://www.ahla.com/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The national association representing hotel owners, brands, management companies and suppliers in the U.S. lodging industry.
+    details:
+      role_in_sector: AHLA advocates for the lodging industry, publishes industry research, and leads voluntary initiatives on employee safety and human trafficking awareness. Its foundation supports workforce development, and the affiliated educational institute offers hospitality training and certifications.
+      programs_and_resources:
+        - "5-Star Promise commitment on employee safety and security"
+        - No Room for Trafficking human trafficking awareness campaign
+        - AHLA Foundation workforce programs
+        - Hospitality training and certifications through the educational institute
+        - Industry research and outlooks
+      relevant_subsectors: [lodging, gaming]
+      educational_resources: ["https://www.ahla.com/"]
+    sources: [ahla]
+    related: ["occupation:lodging-managers", "course:hospitality-operations", "safety:workplace-violence-prevention"]
+    last_verified: 2026-12-19
+  - slug: aga
+    name: American Gaming Association
+    website: "https://www.americangaming.org/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The national trade association of the U.S. casino gaming industry, representing commercial and tribal operators, suppliers and other gaming organisations.
+    details:
+      role_in_sector: AGA publishes research on commercial gaming revenue and state gaming markets, maintains a responsible gaming code of conduct and public education campaigns, and issues best practices on anti-money laundering compliance.
+      programs_and_resources:
+        - Commercial gaming revenue tracking and State of the States research
+        - Responsible Gaming Code of Conduct
+        - Have A Game Plan responsible sports betting campaign
+        - Best practices for anti-money laundering compliance
+      relevant_subsectors: [gaming]
+      educational_resources: ["https://www.americangaming.org/"]
+    sources: [aga-gaming]
+    related: ["process:responsible-gaming-programs", "regulation:bank-secrecy-act-casinos", "archetype:commercial-casino", "course:gaming-industry-fundamentals"]
+    last_verified: 2026-12-19
+  - slug: nareit
+    name: Nareit
+    website: "https://www.reit.com/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The association representing U.S. real estate investment trusts (REITs) and publicly traded real estate companies, and publisher of REIT industry data and index series.
+    details:
+      role_in_sector: Nareit explains the REIT structure created by Congress in 1960, publishes REIT data and research, maintains the FTSE Nareit index series with FTSE Russell, defines widely used REIT performance measures such as Funds From Operations, and advocates on REIT policy.
+      programs_and_resources:
+        - REIT education and data
+        - FTSE Nareit U.S. Real Estate Index Series
+        - Funds From Operations (FFO) definition and reporting guidance
+        - Investor and industry conferences
+      relevant_subsectors: [real-estate, retail, lodging]
+      educational_resources: ["https://www.reit.com/"]
+    sources: [nareit]
+    related: ["category:nonresidential-lessors", "process:development-financing", "course:commercial-real-estate"]
+    last_verified: 2026-12-19
+  - slug: iaapa
+    name: IAAPA (International Association of Amusement Parks and Attractions)
+    website: "https://www.iaapa.org/"
+    hq_country: United States
+    org_type: Trade associations
+    parent: null
+    category: Trade associations
+    summary: The global association for the attractions industry, including amusement parks, theme parks, water parks, family entertainment centers, zoos, aquariums and museums.
+    details:
+      role_in_sector: IAAPA convenes attractions operators and suppliers through expos and conferences, offers safety and operations education, and publishes industry resources. Amusement ride design standards themselves are developed by ASTM International Committee F24, and ride inspection is regulated by many states.
+      programs_and_resources:
+        - IAAPA Expos
+        - Safety and operations education and institutes
+        - Industry resources and research
+      relevant_subsectors: [entertainment-and-media, public-assembly, outdoor-events]
+      educational_resources: ["https://www.iaapa.org/"]
+    sources: [iaapa]
+    related: ["archetype:amusement-park", "archetype:theme-park", "archetype:water-park", "archetype:family-entertainment-center", "occupation:amusement-attendants"]
+    last_verified: 2026-12-19
+  # ------------------------------------------------------------------ Professional associations
+  - slug: ifma
+    name: International Facility Management Association
+    website: "https://www.ifma.org/"
+    hq_country: United States
+    org_type: Professional associations
+    parent: null
+    category: Professional associations
+    summary: The largest international association for facility management professionals, offering credentials, education and research.
+    details:
+      role_in_sector: IFMA defines core competencies for facility management, awards professional credentials, publishes research and benchmarking, and convenes practitioners. It has participated in the development of the ISO 41000 family of facility management standards.
+      programs_and_resources:
+        - Certified Facility Manager (CFM)
+        - Facility Management Professional (FMP)
+        - Sustainability Facility Professional (SFP)
+        - World Workplace conference
+        - Research and benchmarking
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, entertainment-and-media, gaming]
+      educational_resources: ["https://www.ifma.org/"]
+    sources: [ifma, iso-41001]
+    related: ["occupation:facilities-managers", "category:facilities-support-services", "course:introduction-to-facility-management"]
+    last_verified: 2026-12-19
+  - slug: iavm
+    name: International Association of Venue Managers
+    website: "https://www.iavm.org/"
+    hq_country: United States
+    org_type: Professional associations
+    parent: null
+    category: Professional associations
+    summary: The professional association for managers of public assembly venues such as arenas, stadiums, convention centers, performing arts centers and amphitheaters.
+    details:
+      role_in_sector: IAVM provides education, certification and peer networks for venue professionals, including training focused on venue safety and security and on emergency planning for public assembly facilities.
+      programs_and_resources:
+        - Venue Management School
+        - Certified Facilities Executive (CFE) credential
+        - Academy for Venue Safety and Security
+        - Annual VenueConnect conference
+      relevant_subsectors: [public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+      educational_resources: ["https://www.iavm.org/"]
+    sources: [iavm]
+    related: ["archetype:convention-center", "archetype:multipurpose-arena", "safety:crowd-management-principles", "course:public-assembly-management"]
+    last_verified: 2026-12-19
+  - slug: uli
+    name: Urban Land Institute
+    website: "https://uli.org/"
+    hq_country: United States
+    org_type: Professional associations
+    parent: null
+    category: Professional associations
+    summary: A nonprofit research and education organization for real estate and land-use professionals, founded in 1936.
+    details:
+      role_in_sector: ULI publishes research on real estate markets, development and resilience, convenes professionals across development, investment and public sectors, and provides advisory panels to communities on land-use challenges.
+      programs_and_resources:
+        - Emerging Trends in Real Estate (published with PwC)
+        - Advisory Services panels
+        - Research on resilience, sustainability and building performance
+        - District and national councils
+      relevant_subsectors: [real-estate, retail, lodging, public-assembly]
+      educational_resources: ["https://uli.org/"]
+    sources: [uli]
+    related: ["course:commercial-real-estate", "guidance:climate-adaptation", "process:site-selection"]
+    last_verified: 2026-12-19
+  - slug: asis-international
+    name: ASIS International
+    website: "https://www.asisonline.org/"
+    hq_country: United States
+    org_type: Professional associations
+    parent: null
+    category: Professional associations
+    summary: A professional association for security management practitioners that offers board certifications, standards and guidelines, and education.
+    details:
+      role_in_sector: ASIS certifications and ANSI-accredited standards and guidelines support security program governance, risk assessment, workplace violence prevention and organisational resilience at commercial facilities.
+      programs_and_resources:
+        - Certified Protection Professional (CPP)
+        - Physical Security Professional (PSP)
+        - Professional Certified Investigator (PCI) and Associate Protection Professional (APP)
+        - ASIS standards and guidelines
+        - Global Security Exchange (GSX) conference
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.asisonline.org/"]
+    sources: [asis]
+    related: ["occupation:security-officers", "guidance:security-governance", "guidance:security-risk-assessment", "course:physical-security-governance"]
+    last_verified: 2026-12-19
+  # ------------------------------------------------------------------ Sector partnerships
+  - slug: cf-scc
+    name: Commercial Facilities Sector Coordinating Council
+    website: null
+    hq_country: United States
+    org_type: Sector partnerships
+    parent: null
+    category: Sector partnerships
+    summary: The self-organised private-sector coordinating council for the Commercial Facilities Sector under the U.S. critical infrastructure partnership model.
+    details:
+      role_in_sector: The Sector Coordinating Council brings together owners, operators and trade associations from across the eight subsectors to coordinate with CISA, as Sector Risk Management Agency, and with the Commercial Facilities Government Coordinating Council on sector-wide security and resilience priorities, information sharing, planning and voluntary initiatives. It contributed to sector planning documents such as the Sector-Specific Plan. The mechanisms used to convene joint government and private-sector meetings have changed over time, so current arrangements should be confirmed with CISA.
+      programs_and_resources:
+        - Coordination with CISA and the Government Coordinating Council
+        - Contribution to sector planning documents
+        - Information sharing among member organisations and associations
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      educational_resources: ["https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector"]
+    sources: [cisa-commercial-facilities, cisa-cf-ssp]
+    related: ["org:cisa", "org:nrf", "org:ahla", "org:aga", "org:iavm", "org:boma"]
+    last_verified: 2026-12-19

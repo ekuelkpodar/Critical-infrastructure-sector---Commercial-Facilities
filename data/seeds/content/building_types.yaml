@@ -1,0 +1,268 @@
+table: building_types
+items:
+  - slug: office
+    name: Office building
+    category: Workplace
+    summary: Buildings used mainly for administrative, professional or business work at desks and in meeting rooms.
+    cbecs_activity: Office
+    details:
+      plain_language: An office building is where people work at desks, hold meetings and use computers. It can be a small two-story building or a tall tower downtown. Most offices are rented to one or more companies, called tenants.
+      technical: Office buildings are characterized by plug and lighting loads from occupant equipment, ventilation driven by occupant density, perimeter and core thermal zones, and in taller buildings central chilled and heating water plants, vertical transportation and smoke control. Leasing structures (gross, modified gross, net) determine who controls and pays for each building system.
+      typical_uses: ["Corporate headquarters and regional offices", "Professional services such as law and accounting", "Government contractor and administrative offices", "Coworking and flexible workspace", "Nondiagnostic medical and dental offices"]
+      energy_profile: Energy use is dominated by space conditioning, ventilation, lighting and plug loads, and follows weekday working hours; changes in hybrid work patterns can leave systems running for partially occupied floors, making scheduling and controls important.
+      cbecs_coverage_note: CBECS treats office as a principal building activity and includes administrative, professional, government and nondiagnostic medical offices. Like all CBECS categories it excludes buildings under 1,000 square feet, and mixed buildings are assigned to office only when office use occupies the most floor space.
+    sources: [eia-cbecs, boma, applied-insight-editorial]
+    related: ["CONTAINS archetype:high-rise-office-tower", "CONTAINS archetype:mid-rise-office-building", "CONTAINS archetype:suburban-office-park", "CONTAINS archetype:corporate-campus", "CONTAINS archetype:coworking-center", "CONTAINS archetype:medical-office-building"]
+    last_verified: "2026-12-19"
+  - slug: retail-store
+    name: Retail store (other than mall)
+    category: Retail
+    summary: Freestanding or in-line stores that sell goods to the public, other than food stores and multi-tenant malls.
+    cbecs_activity: Mercantile
+    details:
+      plain_language: A retail store is a shop where customers come in to browse and buy things such as clothes, tools or electronics. It can stand alone, sit along a street or be one store inside a bigger shopping center.
+      technical: Retail stores combine open sales floors with display lighting, back-of-house stockrooms and receiving areas. Many use packaged rooftop HVAC units; big-box formats add high-bay lighting, high racking that affects sprinkler design, and loading docks. Operating hours and seasonal peaks drive both energy use and staffing.
+      typical_uses: ["Department stores", "Specialty apparel and accessory stores", "Consumer electronics and appliance stores", "Home improvement and building material stores", "Warehouse clubs and supercenters"]
+      energy_profile: Lighting and space conditioning dominate, with long opening hours and seasonal peaks; large stores with grocery sections add significant refrigeration loads, and big flat roofs are well suited to solar generation.
+      cbecs_coverage_note: CBECS reports these buildings under the mercantile activity in the retail other than mall subcategory. Stores that are mainly grocery or convenience food sales are reported separately as food sales, and stores inside malls are captured within the mall building rather than individually.
+    sources: [eia-cbecs, nrf, census-retail]
+    related: ["CONTAINS archetype:department-store", "CONTAINS archetype:specialty-retail-store", "CONTAINS archetype:luxury-flagship-store", "CONTAINS archetype:consumer-electronics-store", "CONTAINS archetype:home-improvement-store", "CONTAINS archetype:warehouse-club"]
+    last_verified: "2026-12-19"
+  - slug: enclosed-mall
+    name: Enclosed mall
+    category: Retail
+    summary: A multi-tenant shopping center whose stores open onto interior, climate-controlled walkways.
+    cbecs_activity: Mercantile
+    details:
+      plain_language: An enclosed mall is a big indoor shopping center. Shoppers walk along heated and cooled hallways, called concourses, to reach many stores, a food court and large anchor stores.
+      technical: Enclosed malls combine landlord-controlled common areas (concourses, food courts, service corridors, central plant or common rooftop units, smoke control) with tenant-controlled spaces that have their own systems and meters. Reciprocal easement agreements often govern how anchors, the mall owner and outparcels share access, parking and costs.
+      typical_uses: ["Regional and super-regional malls", "Vertical urban shopping centers", "Malls partially converted to entertainment, fitness, medical or office uses"]
+      energy_profile: Large conditioned common areas with long operating hours create sizable landlord energy loads, while tenant loads vary widely by store type; food courts add cooking and exhaust demands.
+      cbecs_coverage_note: CBECS reports enclosed malls under the mercantile activity in the enclosed and strip malls subcategory, treating the mall as one building. Anchor stores that are separate buildings may be counted on their own, and statistics on individual tenant stores inside the mall are not reported separately.
+    sources: [eia-cbecs, icsc]
+    related: ["CONTAINS archetype:regional-enclosed-mall", "CONTAINS archetype:department-store", "CONTAINS archetype:specialty-retail-store"]
+    last_verified: "2026-12-19"
+  - slug: strip-shopping-center
+    name: Strip and open-air shopping center
+    category: Retail
+    summary: Open-air retail properties where stores have exterior entrances facing parking or pedestrian streets.
+    cbecs_activity: Mercantile
+    details:
+      plain_language: A strip center is a row of shops with doors that open straight onto a parking lot or sidewalk. Bigger versions include power centers full of big-box stores, outlet centers and outdoor lifestyle centers designed like a main street.
+      technical: Open-air centers have no conditioned common areas; each bay is typically served by its own rooftop units and meters. Landlords maintain roofs, parking, lighting and site utilities and recover costs through common area maintenance charges. Formats range from small neighborhood strips to large power and lifestyle centers.
+      typical_uses: ["Neighborhood and community strip centers", "Grocery-anchored centers", "Power centers with big-box anchors", "Outlet centers", "Lifestyle centers"]
+      energy_profile: Energy use sits mostly with individual tenants and varies with tenant mix; restaurants and grocers raise intensity, while landlord loads are concentrated in site lighting.
+      cbecs_coverage_note: CBECS groups strip malls with enclosed malls in the mercantile enclosed and strip malls subcategory. Very small single buildings under 1,000 square feet fall outside CBECS, and outdoor site features such as parking fields are not measured as building floor space.
+    sources: [eia-cbecs, icsc]
+    related: ["CONTAINS archetype:strip-shopping-center", "CONTAINS archetype:lifestyle-center", "CONTAINS archetype:outlet-center", "CONTAINS archetype:power-center", "CONTAINS archetype:convenience-store"]
+    last_verified: "2026-12-19"
+  - slug: food-sales
+    name: Food sales building
+    category: Retail
+    summary: Buildings used to sell food and beverages at retail, such as grocery stores, supermarkets and convenience stores.
+    cbecs_activity: Food sales
+    details:
+      plain_language: Food sales buildings are stores that mainly sell groceries, snacks and drinks. Supermarkets and convenience stores keep a lot of food cold, so they run refrigerators and freezers all day and night.
+      technical: Food sales buildings are dominated by commercial refrigeration (display cases, walk-in coolers and freezers, rack systems with remote condensers), with refrigerant management, defrost cycles and cold chain monitoring as central operational concerns. Many operate extended or continuous hours.
+      typical_uses: ["Supermarkets and grocery stores", "Convenience stores, with or without fuel", "Specialty food markets", "Store-based online order fulfillment"]
+      energy_profile: Among the most energy-intensive commercial building types because refrigeration runs continuously; refrigerant leaks, door retrofits, heat recovery and controls are major efficiency levers.
+      cbecs_coverage_note: CBECS reports food sales as its own principal building activity, separate from other mercantile buildings. Food-related sales inside a larger building, such as a grocery department in a supercenter, are reported under the building's main activity instead.
+    sources: [eia-cbecs, epa-section-608, census-retail]
+    related: ["CONTAINS archetype:supermarket", "CONTAINS archetype:convenience-store", "USES system:commercial-refrigeration"]
+    last_verified: "2026-12-19"
+  - slug: food-service
+    name: Food service building
+    category: Hospitality
+    summary: Buildings used to prepare and sell food and drink for consumption, such as restaurants, cafeterias and bars.
+    cbecs_activity: Food service
+    details:
+      plain_language: Food service buildings are places like restaurants, coffee shops, fast-food outlets and bars where meals are cooked and served. Their kitchens use a lot of energy and water.
+      technical: Food service buildings combine commercial kitchens (cooking equipment, exhaust hoods and makeup air, grease management, kitchen fire suppression) with dining areas. Ventilation, refrigeration and hot water are major systems, and food safety codes shape layout and operations.
+      typical_uses: ["Full-service restaurants", "Quick-service restaurants", "Cafeterias and food halls", "Bars and taverns", "Catering kitchens"]
+      energy_profile: Very energy-intensive per unit of floor area because of cooking, exhaust, refrigeration and hot water; makeup air and hood controls are significant efficiency opportunities.
+      cbecs_coverage_note: CBECS reports freestanding restaurants and similar buildings under food service. Restaurants inside hotels, malls, stadiums and office buildings are part of those buildings and are not counted separately, so food service statistics understate total restaurant floor space.
+    sources: [eia-cbecs, applied-insight-editorial]
+    related: ["RELATED_TO archetype:banquet-event-hall", "RELATED_TO archetype:lifestyle-center", "PROTECTED_BY safety:food-safety-management"]
+    last_verified: "2026-12-19"
+  - slug: hotel
+    name: Hotel
+    category: Lodging
+    summary: Multi-story lodging buildings with interior corridors, guest rooms and, often, restaurants, meeting rooms and amenities.
+    cbecs_activity: Lodging
+    details:
+      plain_language: A hotel is a building where travelers rent rooms for short stays. Larger hotels also have restaurants, meeting rooms, pools and fitness centers, and staff are on duty around the clock.
+      technical: Hotels operate continuously with guestroom HVAC (often packaged terminal units or fan coils), central domestic hot water, laundry, kitchens and meeting space. Property management, reservation and keycard systems are tightly integrated with operations, and franchise brand standards frequently govern technology and design.
+      typical_uses: ["Full-service and convention hotels", "Limited-service and extended-stay hotels", "Resort hotels", "Boutique hotels", "Airport hotels"]
+      energy_profile: Energy use is continuous and driven by guestroom conditioning, hot water, laundry and food service; occupancy-based guestroom controls and heat recovery are common efficiency approaches.
+      cbecs_coverage_note: CBECS reports hotels within the lodging principal building activity, which also includes motels, dormitories and some residential care facilities. Detailed results by lodging subtype may be limited, and short-term rentals in residential buildings are outside CBECS.
+    sources: [eia-cbecs, ahla]
+    related: ["CONTAINS archetype:full-service-hotel", "CONTAINS archetype:limited-service-hotel", "CONTAINS archetype:extended-stay-hotel", "CONTAINS archetype:boutique-hotel", "CONTAINS archetype:airport-hotel", "CONTAINS archetype:conference-hotel"]
+    last_verified: "2026-12-19"
+  - slug: motel-inn
+    name: Motel or inn
+    category: Lodging
+    summary: Smaller lodging buildings, often with exterior room entrances and limited services, including motels, inns and bed-and-breakfasts.
+    cbecs_activity: Lodging
+    details:
+      plain_language: Motels and inns are smaller places to stay. Motel rooms often open straight onto the parking lot, and inns and bed-and-breakfasts may be converted houses with only a few rooms.
+      technical: These buildings are typically low-rise with individual through-wall or split HVAC units per room, minimal common areas and small staff. Many are independently owned, with simpler property management and payment systems than branded hotels.
+      typical_uses: ["Roadside motels", "Small independent inns", "Bed-and-breakfasts", "Hostels"]
+      energy_profile: Room-by-room heating and cooling units and domestic hot water dominate; vacant rooms left conditioned are a common source of waste.
+      cbecs_coverage_note: CBECS reports motels and inns within lodging. Very small properties under 1,000 square feet and properties that are primarily residences fall outside CBECS, so small bed-and-breakfasts may not be represented.
+    sources: [eia-cbecs, ahla]
+    related: ["CONTAINS archetype:motel", "CONTAINS archetype:bed-and-breakfast-inn", "CONTAINS archetype:hostel", "RELATED_TO subsector:lodging"]
+    last_verified: "2026-12-19"
+  - slug: entertainment-culture
+    name: Entertainment and culture building
+    category: Public Assembly
+    summary: Enclosed buildings where audiences gather for performances, films, exhibitions or games, such as theaters, cinemas, museums and casinos.
+    cbecs_activity: Public assembly
+    details:
+      plain_language: These are indoor places people visit to be entertained or to learn, like theaters, movie houses, museums and casinos. Many have large rooms full of seats and need to move crowds in and out safely.
+      technical: Entertainment and culture buildings combine large assembly spaces with stage, projection, exhibition or gaming systems. Life safety design centers on occupant load, means of egress and, in tall auditoriums, smoke control; museums add tight environmental control for collections, and casinos add continuous operation and surveillance requirements.
+      typical_uses: ["Performing arts theaters and centers", "Movie theaters", "Museums and art galleries", "Auditoriums", "Casinos and card rooms", "Indoor music venues"]
+      energy_profile: Usage swings between near-idle and full audience loads, so ventilation and lighting scheduling matter; museums run steadier loads to protect collections, and casinos run around the clock.
+      cbecs_coverage_note: CBECS reports these buildings within the public assembly activity, which it subdivides into categories such as entertainment or culture, recreation, social or meeting, and library. Enclosed arenas are included, while open-air amphitheaters and outdoor stages are not buildings in the CBECS sense.
+    sources: [eia-cbecs, nfpa, iavm]
+    related: ["CONTAINS archetype:performing-arts-center", "CONTAINS archetype:auditorium", "CONTAINS archetype:museum", "CONTAINS archetype:art-gallery", "CONTAINS archetype:movie-theater", "CONTAINS archetype:commercial-casino"]
+    last_verified: "2026-12-19"
+  - slug: recreation
+    name: Recreation building
+    category: Public Assembly
+    summary: Enclosed buildings for active recreation and sport participation, such as gymnasiums, fitness centers, ice rinks, bowling centers and indoor pools.
+    cbecs_activity: Public assembly
+    details:
+      plain_language: Recreation buildings are places where people play sports or exercise indoors, like gyms, ice rinks, bowling alleys and swimming pools. Some are used by teams for practice.
+      technical: Recreation buildings feature high-ceiling activity spaces, locker rooms with high ventilation and hot water demand, and specialized systems such as ice plants with dehumidification or natatorium dehumidification and pool water treatment.
+      typical_uses: ["Fitness and health clubs", "Ice rinks", "Indoor pools and natatoriums", "Family entertainment centers", "Team training facilities", "Bowling centers"]
+      energy_profile: Specialized systems such as ice plants, pool heating and dehumidification can dominate; heat recovery between refrigeration and pool or water heating is a common opportunity.
+      cbecs_coverage_note: CBECS reports recreation as a subcategory within public assembly. Outdoor fields, courts and open-air pools are not buildings and are outside its scope.
+    sources: [eia-cbecs, applied-insight-editorial]
+    related: ["CONTAINS archetype:team-training-facility", "CONTAINS archetype:family-entertainment-center", "CONTAINS archetype:community-center", "PROTECTED_BY safety:aquatic-safety"]
+    last_verified: "2026-12-19"
+  - slug: social-meeting
+    name: Social and meeting building
+    category: Public Assembly
+    summary: Buildings where people gather for meetings, celebrations and community activities, such as community centers, conference centers and banquet halls.
+    cbecs_activity: Public assembly
+    details:
+      plain_language: Social and meeting buildings are where groups get together, for example for a wedding, a club meeting, a class or a conference. They usually have large flexible rooms and a kitchen.
+      technical: These buildings emphasize flexible, divisible rooms with variable occupant loads, catering kitchens, audiovisual infrastructure and ventilation sized for intermittent dense occupancy. Posted occupant limits and egress capacity must reflect each room configuration.
+      typical_uses: ["Conference centers", "Community and cultural centers", "Banquet and event halls", "Fraternal and civic lodges", "Senior centers"]
+      energy_profile: Intermittent occupancy means systems are often idle; demand-controlled ventilation and booking-linked scheduling help avoid conditioning empty rooms.
+      cbecs_coverage_note: CBECS reports social or meeting buildings as a public assembly subcategory, which it describes as including community centers, lodges, meeting halls and convention centers. Small halls under 1,000 square feet and meeting rooms inside buildings with another primary use are not counted here.
+    sources: [eia-cbecs, applied-insight-editorial]
+    related: ["CONTAINS archetype:conference-center", "CONTAINS archetype:community-center", "CONTAINS archetype:cultural-center", "CONTAINS archetype:banquet-event-hall"]
+    last_verified: "2026-12-19"
+  - slug: convention-exhibition
+    name: Convention and exhibition facility
+    category: Public Assembly
+    summary: Very large buildings with exhibit halls, meeting rooms and ballrooms that host trade shows, conventions and expos.
+    cbecs_activity: Public assembly
+    details:
+      plain_language: Convention and exhibition buildings have huge open halls where companies set up booths and visitors walk around, plus meeting rooms and ballrooms for talks and dinners.
+      technical: These facilities are defined by long-span roof structures, high floor load capacity, utility distribution through floor boxes, extensive loading docks and marshalling areas, and smoke management for very large volumes. Occupant loads and egress paths change with each show layout, requiring floor plan review.
+      typical_uses: ["Convention centers", "Exhibition halls", "Expo and trade show buildings at fairgrounds"]
+      energy_profile: Very large volumes are conditioned only during move-in, show and move-out periods; event-driven scheduling and efficient high-bay lighting are central to managing energy.
+      cbecs_coverage_note: CBECS generally reports convention centers within public assembly rather than as a separate activity, so convention-specific statistics are limited. Outdoor exhibit yards and temporary tents are outside CBECS.
+    sources: [eia-cbecs, iavm]
+    related: ["CONTAINS archetype:convention-center", "CONTAINS archetype:exhibition-hall", "USES process:venue-changeover"]
+    last_verified: "2026-12-19"
+  - slug: stadium-arena
+    name: Stadium and arena
+    category: Sports and Assembly
+    summary: Large spectator venues with tiered seating around a field, court or stage, from enclosed arenas to open-air stadiums.
+    cbecs_activity: Public assembly
+    details:
+      plain_language: Stadiums and arenas are huge venues where thousands of fans watch games or concerts. Arenas are indoors; many stadiums are open to the sky, and some have roofs that can open and close.
+      technical: These venues are defined by seating bowls, concourses, vertical circulation, premium spaces, broadcast infrastructure and event-day systems such as ticketing, concessions and public address. Enclosed venues need large ventilation and smoke control capacity; open stadiums must plan around weather thresholds. Crowd management for ingress and egress is a central design and operating concern.
+      typical_uses: ["Multipurpose and indoor sports arenas", "Open-air and domed stadiums", "Ballparks and soccer-specific stadiums", "Collegiate athletic venues"]
+      energy_profile: Event-day loads are very high and short-lived, with lighting, ventilation, concessions and broadcast power peaking together; between events loads drop sharply, except for ice plants in arenas.
+      cbecs_coverage_note: Enclosed arenas and domed stadiums can be reported within CBECS public assembly. Open-air stadiums, ballparks and speedways are generally not enclosed buildings in the CBECS sense, so national building surveys do not capture them; other sources are needed for those venues.
+    sources: [eia-cbecs, iavm, cisa-crowded-places]
+    related: ["CONTAINS archetype:multipurpose-arena", "CONTAINS archetype:indoor-sports-arena", "CONTAINS archetype:domed-stadium", "CONTAINS archetype:open-air-stadium", "CONTAINS archetype:ballpark", "CONTAINS archetype:soccer-specific-stadium"]
+    last_verified: "2026-12-19"
+  - slug: warehouse-distribution
+    name: Warehouse and distribution building
+    category: Logistics
+    summary: Buildings used to store goods or move them through distribution, including self-storage and store-like fulfillment centers.
+    cbecs_activity: Warehouse and storage
+    details:
+      plain_language: Warehouses are big buildings for storing things. Some hold goods on their way to stores, some fulfill online orders, and self-storage buildings rent small lockable rooms to people and businesses.
+      technical: Warehouse buildings feature high clear heights, racking that drives sprinkler design, dock doors and truck courts, and minimal conditioning except in refrigerated or climate-controlled storage. Automation, conveyors and warehouse management systems are increasingly common in fulfillment operations.
+      typical_uses: ["Self-storage facilities", "Retail distribution centers", "Micro-fulfillment centers and dark stores", "Refrigerated storage"]
+      energy_profile: Unconditioned or lightly conditioned warehouses use relatively little energy beyond lighting, while refrigerated and automated facilities have much higher loads; large roofs suit solar.
+      cbecs_coverage_note: CBECS reports warehouse and storage as a principal building activity covering non-refrigerated, refrigerated, distribution and self-storage buildings. Warehouses within manufacturing plants are outside CBECS, which excludes buildings primarily used for industrial production.
+    sources: [eia-cbecs, nareit]
+    related: ["CONTAINS archetype:self-storage-facility", "CONTAINS archetype:micro-fulfillment-dark-store", "RELATED_TO sector:transportation-systems"]
+    last_verified: "2026-12-19"
+  - slug: mixed-use
+    name: Mixed-use building
+    category: Real Estate
+    summary: Buildings or developments that combine several uses, such as housing, offices, shops and hotels, in one structure or district.
+    cbecs_activity: null
+    details:
+      plain_language: A mixed-use building puts different things together, like stores on the ground floor with apartments or offices above. It lets people live, work and shop in one place.
+      technical: Mixed-use buildings stack or co-locate occupancies with different code requirements, operating hours and system needs, requiring fire separations, separate metering, shared-system cost allocation and coordinated governance among owners or associations. Residential components bring housing-specific regulations.
+      typical_uses: ["Retail with apartments above", "Office and hotel towers with retail podiums", "Urban mixed-use districts", "Professionally managed apartment communities with ground-floor commercial space"]
+      energy_profile: Energy use reflects the blend of uses and their different schedules; shared plants and heat exchange between uses can create efficiency opportunities, while cost allocation becomes more complex.
+      cbecs_coverage_note: CBECS has no mixed-use activity; it assigns each building to the single activity that occupies the most floor space and records other activities as secondary. Buildings that are mainly residential are excluded from CBECS and covered by residential surveys instead.
+    sources: [eia-cbecs, uli]
+    related: ["CONTAINS archetype:mixed-use-development", "CONTAINS archetype:multifamily-apartment-community"]
+    last_verified: "2026-12-19"
+  - slug: outdoor-venue
+    name: Outdoor venue
+    category: Outdoor Events
+    summary: Permanent open-air sites for events and attractions, such as amphitheaters, fairgrounds, speedways, zoos and theme parks.
+    cbecs_activity: null
+    details:
+      plain_language: Outdoor venues are places where events or attractions happen mostly outside, like a concert amphitheater, a county fairground, a race track or a zoo. They may include some buildings, but most visitors are outdoors.
+      technical: Outdoor venues combine large land areas with scattered support buildings, site-wide electrical and water distribution, temporary infrastructure on event days, and operating decisions driven by weather monitoring and thresholds. Crowd circulation across open grounds, emergency access routes and shelter planning are key design concerns.
+      typical_uses: ["Outdoor amphitheaters", "Fairgrounds", "Motorsports speedways", "Zoos and theme parks", "Racetracks"]
+      energy_profile: Energy use is concentrated in lighting, rides or life-support systems and event-day temporary power; usage often follows seasons and event calendars.
+      cbecs_coverage_note: CBECS measures enclosed buildings, so open-air grounds, stands and stages fall outside its scope; individual enclosed buildings on these sites, such as exhibition halls or offices, may be counted under their own activity.
+    sources: [eia-cbecs, nws-weather-ready, iaapa]
+    related: ["CONTAINS archetype:outdoor-amphitheater", "CONTAINS archetype:fairgrounds", "CONTAINS archetype:motorsports-speedway", "CONTAINS archetype:zoo-or-aquarium", "CONTAINS archetype:theme-park"]
+    last_verified: "2026-12-19"
+  - slug: temporary-event-site
+    name: Temporary event site
+    category: Outdoor Events
+    summary: Locations set up for a limited time for festivals, markets, races or parades, using temporary structures and services.
+    cbecs_activity: null
+    details:
+      plain_language: A temporary event site is a park, street or field that becomes an event space for a few days. Organizers bring in tents, stages, fencing, portable toilets and generators, then take everything away.
+      technical: Temporary sites rely on permitted temporary structures, generators or temporary utility connections, portable sanitation, temporary fencing and wayfinding. Safety depends on site plans, structural sign-off of stages and tents, weather thresholds and coordination with permitting and public safety agencies.
+      typical_uses: ["Music festivals", "Cultural festivals and community celebrations", "Seasonal holiday markets", "Road races and parades", "Outdoor trade fairs"]
+      energy_profile: Power typically comes from portable generators or temporary grid connections for short periods; fuel logistics, noise and emissions are the main energy considerations.
+      cbecs_coverage_note: Temporary structures and open sites are not buildings under CBECS and are not covered by national commercial building surveys; event permits and organizer records are the usual information sources.
+    sources: [eia-cbecs, osha-crowd-management, nws-weather-ready]
+    related: ["CONTAINS archetype:music-festival-site", "CONTAINS archetype:temporary-event-venue", "CONTAINS archetype:seasonal-holiday-market", "CONTAINS archetype:road-race-event", "PROTECTED_BY safety:temporary-structure-safety"]
+    last_verified: "2026-12-19"
+  - slug: parking-structure
+    name: Parking structure
+    category: Real Estate
+    summary: Multi-level garages that store vehicles, either as standalone commercial facilities or attached to offices, venues and shopping centers.
+    cbecs_activity: null
+    details:
+      plain_language: A parking structure is a garage with several floors connected by ramps. Drivers park there to visit offices, shops, stadiums or transit stations.
+      technical: Parking structures are open or enclosed concrete or steel frames with drive aisles, ramps, revenue control equipment, lighting, stair and elevator cores and, where enclosed, mechanical ventilation with carbon monoxide monitoring. Durability against deicing salts, drainage and periodic structural assessment are major lifecycle concerns, and EV charging is increasing electrical demands.
+      typical_uses: ["Commercial public parking", "Office and mixed-use building garages", "Venue and stadium garages", "Retail center parking decks"]
+      energy_profile: Lighting dominates, typically operating around the clock; enclosed garages add ventilation fans, and EV charging is a growing load.
+      cbecs_coverage_note: Parking garages are not a CBECS principal building activity; consult CBECS documentation for how freestanding garages and parking within other buildings are treated, since parking area is generally not counted as building floor space for the main activity.
+    sources: [eia-cbecs, icc-codes]
+    related: ["CONTAINS archetype:commercial-parking-structure", "USES system:ev-charging"]
+    last_verified: "2026-12-19"
+  - slug: production-studio
+    name: Production studio
+    category: Entertainment and Media
+    summary: Buildings designed for producing film, television, music and broadcast content, including sound stages and recording studios.
+    cbecs_activity: null
+    details:
+      plain_language: A production studio is where movies, TV shows, music or live broadcasts are made. Inside are soundproof rooms and big empty stages where sets are built and filmed.
+      technical: Production studios include acoustically isolated sound stages with high clear heights and rigging grids, control rooms, edit suites and data centers for media storage. Large dedicated power for lighting, quiet HVAC, and high-bandwidth networks connecting cameras, editing and media asset management systems are characteristic.
+      typical_uses: ["Film production sound stages", "Television production facilities", "Recording studios", "Broadcast production centers"]
+      energy_profile: Production lighting, equipment and media storage create high but intermittent loads; quiet HVAC must remove substantial heat during shoots.
+      cbecs_coverage_note: CBECS has no specific production studio activity; such buildings may be reported as office, other or another activity depending on their dominant use, so their energy and floor space are not separately identifiable in CBECS tables.
+    sources: [eia-cbecs, applied-insight-editorial]
+    related: ["CONTAINS archetype:film-production-studio", "CONTAINS archetype:television-production-facility", "CONTAINS archetype:recording-studio", "CONTAINS archetype:broadcast-production-center"]
+    last_verified: "2026-12-19"

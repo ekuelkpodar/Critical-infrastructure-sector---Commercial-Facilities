@@ -1,0 +1,1349 @@
+table: business_processes
+items:
+  # ================================================================ Real estate lifecycle
+  - slug: site-selection
+    name: Site Selection
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, sports-leagues, public-assembly]
+    summary: Evaluating and choosing locations for new stores, hotels, venues or office properties based on market, access, zoning and risk.
+    details:
+      plain_language: Site selection is deciding where to build or lease. Teams compare places by customers nearby, transportation, cost, zoning rules and hazards like flooding.
+      steps:
+        - Define business requirements such as size, access, visibility and budget
+        - Screen markets with demographic, traffic and competitive data
+        - Evaluate candidate sites for zoning, utilities, environmental and natural hazard exposure
+        - Assess infrastructure dependencies such as power capacity, water and telecommunications
+        - Compare financial scenarios and select a preferred site
+        - Negotiate and secure site control
+      systems_used: [crm, erp, digital-twins]
+      roles: [Real estate and development managers, Market analysts, Brokers, Legal counsel, Engineers]
+      key_metrics: [Trade-area population and demand indicators, Projected sales or revenue per site, Total occupancy cost, Hazard exposure rating]
+      continuity_considerations:
+        - Consider flood, wildfire, wind and seismic exposure early
+        - Evaluate redundancy of utility and telecommunications service
+        - Assess access for emergency responders and evacuation
+      related_controls: [risk-assessment, business-impact-analysis, legal-regulatory-tracking]
+    sources: [uli, census-cbp, fema, applied-insight-editorial]
+    related: ["SUPPORTS process:property-acquisition", "RELATED_TO guidance:climate-adaptation", "RELATED_TO process:development-financing"]
+    last_verified: 2026-12-19
+
+  - slug: property-acquisition
+    name: Property Acquisition
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, gaming]
+    summary: Buying an existing commercial property through due diligence, valuation, negotiation and closing.
+    details:
+      plain_language: Property acquisition is buying a building. Buyers investigate its condition, leases, finances and legal status before agreeing to a price and closing the deal.
+      steps:
+        - Identify targets and perform initial underwriting
+        - Sign a letter of intent and purchase agreement
+        - Conduct due diligence on physical condition, environment, title, leases and finances
+        - Review building technology, life-safety and cybersecurity posture of systems that will transfer
+        - Finalize financing and close
+        - Transition management, vendor contracts, credentials and systems
+      systems_used: [erp, iwms, building-management-system]
+      roles: [Acquisitions professionals, Asset managers, Engineers and environmental consultants, Legal counsel, Lenders]
+      key_metrics: [Capitalization rate, Internal rate of return, Due diligence findings count and severity, Time to close]
+      continuity_considerations:
+        - Obtain system documentation and credentials at closing
+        - Change all building system and vendor credentials after transfer
+        - Confirm insurance is bound at closing
+      related_controls: [building-technology-inventory, third-party-inventory, risk-assessment, identity-access-management]
+    sources: [nareit, uli, applied-insight-editorial]
+    related: ["RELATED_TO process:property-valuation", "RELATED_TO process:development-financing", "SUPPORTS process:asset-disposition"]
+    last_verified: 2026-12-19
+
+  - slug: development-financing
+    name: Development Financing
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, sports-leagues, public-assembly]
+    summary: Assembling equity, debt and sometimes public incentives to fund construction or redevelopment of commercial facilities.
+    details:
+      plain_language: Development financing is raising the money to build. Developers combine their own money, investors' money and loans, and sometimes public support for projects like stadiums.
+      steps:
+        - Prepare a development budget and pro forma
+        - Secure equity partners
+        - Obtain construction financing and negotiate loan terms
+        - Pursue public incentives or financing tools where applicable
+        - Manage draws and lender reporting during construction
+        - Convert to permanent financing after stabilization
+      systems_used: [erp, crm]
+      roles: [Developers, Capital markets professionals, Lenders, Public finance officials, Legal counsel]
+      key_metrics: [Loan-to-cost ratio, Debt service coverage ratio, Cost of capital, Budget variance]
+      continuity_considerations:
+        - Maintain contingency budgets for cost and schedule risk
+        - Monitor interest rate and refinancing exposure
+        - Verify wire instructions out of band to resist payment fraud
+      related_controls: [risk-management-program, email-security, security-awareness-training]
+    sources: [federal-reserve, uli, nareit]
+    related: ["SUPPORTS process:design-and-construction", "RELATED_TO threat:business-email-compromise", "RELATED_TO process:site-selection"]
+    last_verified: 2026-12-19
+
+  - slug: design-and-construction
+    name: Design and Construction
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, sports-leagues, public-assembly, entertainment-and-media, gaming]
+    summary: Turning a program into drawings, permits and a completed building through architects, engineers, contractors and inspectors.
+    details:
+      plain_language: Design and construction is planning and building the facility. Architects and engineers draw it, officials approve permits and contractors build it under inspection.
+      steps:
+        - Develop the owner's project requirements and program
+        - Complete schematic design, design development and construction documents
+        - Obtain permits and code approvals
+        - Procure contractors and building technology with security requirements
+        - Construct under inspections and quality control
+        - Close out with as-built documents, warranties and training
+      systems_used: [digital-twins, cafm-software, erp]
+      roles: [Architects, Engineers, General contractors, Code officials, Owner's representatives]
+      key_metrics: [Schedule variance, Budget variance, Change order volume, Inspection pass rate]
+      continuity_considerations:
+        - Specify resilience features for the site's hazards
+        - Include cybersecurity requirements in building technology specifications
+        - Capture complete as-built and system documentation for operations
+      related_controls: [secure-procurement, building-technology-lifecycle, cyber-supply-chain-risk-management]
+    sources: [icc-codes, census-construction-spending, nist-sp-800-82r3]
+    related: ["GOVERNED_BY regulation:international-building-code", "SUPPORTS process:commissioning", "USES system:building-envelope"]
+    last_verified: 2026-12-19
+
+  - slug: commissioning
+    name: Commissioning
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+    summary: A quality process verifying that building systems are designed, installed, tested and able to operate as the owner intends.
+    details:
+      plain_language: Commissioning checks that a building's systems actually work the way they were supposed to, before people move in and periodically afterward.
+      steps:
+        - Document the owner's project requirements and basis of design
+        - Review designs and submittals for commissioning issues
+        - Verify installation with checklists
+        - Perform functional performance testing of systems and integrations
+        - Verify security configuration of building technology at handover
+        - Train operators and deliver a systems manual
+        - Conduct seasonal testing and warranty review
+      systems_used: [building-management-system, hvac, fire-detection-alarm, smoke-control, cmms]
+      roles: [Commissioning authorities, Mechanical and electrical engineers, Controls contractors, Facility managers]
+      key_metrics: [Issues identified and resolved, Functional tests passed, Operator training completion]
+      continuity_considerations:
+        - Record baseline configurations and backups of controller programs
+        - Confirm manual operating procedures exist for critical systems
+        - Ensure life-safety integrations are tested end to end
+      related_controls: [secure-configuration, building-technology-inventory, change-management]
+    sources: [ashrae-standards, doe-better-buildings, usgbc-leed]
+    related: ["SUPPORTS process:preventive-maintenance", "RELATED_TO system:building-management-system", "SUPPORTS safety:fire-protection-inspection-testing"]
+    last_verified: 2026-12-19
+
+  - slug: leasing
+    name: Leasing
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Marketing space, negotiating terms and executing leases with commercial tenants.
+    details:
+      plain_language: Leasing is renting space to businesses. Landlords advertise space, negotiate rent and terms, and sign a lease contract.
+      steps:
+        - Market available space with brokers and listings
+        - Qualify prospects and tour space
+        - Negotiate rent, term, improvements and clauses
+        - Assess tenant credit and use compatibility
+        - Draft and execute the lease
+        - Hand off to tenant onboarding and lease administration
+      systems_used: [crm, iwms, cafm-software]
+      roles: [Leasing agents, Brokers, Asset managers, Legal counsel]
+      key_metrics: [Occupancy rate, Leasing velocity, Net effective rent, Tenant retention]
+      continuity_considerations:
+        - Include clear responsibilities for building systems and incidents in leases
+        - Address data sharing and privacy for tenant apps and access systems
+      related_controls: [legal-regulatory-tracking, data-classification, third-party-inventory]
+    sources: [boma, uli, icsc]
+    related: ["SUPPORTS process:tenant-onboarding", "SUPPORTS process:lease-administration", "SIMULATED_BY simulation:cre-market"]
+    last_verified: 2026-12-19
+
+  - slug: tenant-onboarding
+    name: Tenant Onboarding
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Welcoming new tenants by completing fit-out, issuing credentials, sharing building rules and connecting them to services.
+    details:
+      plain_language: Tenant onboarding gets a new tenant settled. It covers building out their space, giving them access, explaining building rules and emergency plans.
+      steps:
+        - Coordinate tenant improvement design and construction
+        - Issue access credentials through governed processes
+        - Provide building rules, emergency procedures and contacts
+        - Connect utilities, metering and tenant services
+        - Enroll occupants in tenant communications and apps
+        - Confirm insurance certificates and compliance documents
+      systems_used: [tenant-experience-platforms, access-control-systems, cmms, submetering]
+      roles: [Property managers, Tenant coordinators, Security managers, Facility engineers]
+      key_metrics: [Time from lease execution to occupancy, Onboarding satisfaction, Credential issuance accuracy]
+      continuity_considerations:
+        - Include tenants in emergency action plan training
+        - Collect emergency contacts and accessibility needs voluntarily and protect them
+      related_controls: [identity-access-management, least-privilege, privacy-by-design]
+    sources: [boma, osha-eap, nist-privacy-framework]
+    related: ["RELATED_TO safety:emergency-action-plans", "RELATED_TO process:leasing", "USES technology:tenant-experience-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: rent-collection
+    name: Rent Collection
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Billing tenants, receiving payments, managing delinquencies and reconciling receipts.
+    details:
+      plain_language: Rent collection is billing tenants and making sure payments arrive and are recorded correctly.
+      steps:
+        - Generate invoices from lease terms
+        - Deliver invoices through portals or mail
+        - Receive and apply payments
+        - Follow up on delinquencies
+        - Reconcile receipts with bank records
+      systems_used: [erp, iwms, payment-processing]
+      roles: [Property accountants, Property managers, Accounts receivable staff]
+      key_metrics: [Collection rate, Days sales outstanding, Delinquency rate]
+      continuity_considerations:
+        - Verify any change to payment instructions out of band
+        - Maintain backup methods for invoicing and receipt
+      related_controls: [email-security, fraud-monitoring, security-awareness-training]
+    sources: [boma, nareit, ftc-data-security]
+    related: ["RELATED_TO threat:business-email-compromise", "RELATED_TO process:lease-administration", "RELATED_TO process:cam-reconciliation"]
+    last_verified: 2026-12-19
+
+  - slug: cam-reconciliation
+    name: CAM Reconciliation
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Annual true-up of common area maintenance, tax and insurance charges between estimates billed and actual costs.
+    details:
+      plain_language: Tenants usually pay estimated monthly charges for shared costs like cleaning and landscaping. Once a year, the landlord compares estimates with actual costs and settles the difference.
+      steps:
+        - Compile actual operating expenses for the year
+        - Apply lease-specific pro-rata shares, caps and exclusions
+        - Calculate each tenant's reconciliation
+        - Issue statements with supporting detail
+        - Respond to tenant audit requests
+      systems_used: [erp, iwms, submetering]
+      roles: [Property accountants, Lease administrators, Property managers]
+      key_metrics: [Reconciliation completion timeliness, Recovery ratio, Tenant dispute rate]
+      continuity_considerations:
+        - Keep expense records backed up and retrievable for audits
+      related_controls: [backup-management, data-classification]
+    sources: [boma, icsc]
+    related: ["RELATED_TO process:lease-administration", "RELATED_TO process:rent-collection", "MEASURED_BY system:submetering"]
+    last_verified: 2026-12-19
+
+  - slug: property-management-operations
+    name: Property Management Operations
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Day-to-day management of a commercial property's tenants, services, vendors, budgets and building systems.
+    details:
+      plain_language: Property management keeps a building running smoothly every day, looking after tenants, vendors, budgets and repairs.
+      steps:
+        - Prepare and manage the annual operating budget
+        - Oversee vendors for cleaning, security, landscaping and maintenance
+        - Respond to tenant requests and communicate building notices
+        - Monitor building system performance and safety programs
+        - Report financial and operating results to owners
+      systems_used: [cmms, building-management-system, tenant-experience-platforms, erp]
+      roles: [Property managers, Building engineers, Assistant property managers, Vendors]
+      key_metrics: [Net operating income versus budget, Tenant satisfaction, Work order response time]
+      continuity_considerations:
+        - Maintain current vendor and emergency contact lists
+        - Keep emergency and continuity plans exercised
+      related_controls: [vendor-assurance, building-system-monitoring, roles-and-responsibilities]
+    sources: [boma, ifma, iso-41001]
+    related: ["RELATED_TO process:work-order-management", "RELATED_TO process:contractor-management", "EMPLOYS occupation:property-managers"]
+    last_verified: 2026-12-19
+
+  - slug: capital-planning
+    name: Capital Planning
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+    summary: Forecasting and prioritizing major repairs, replacements and improvements over multiple years.
+    details:
+      plain_language: Capital planning looks ahead several years to decide when to replace big items like roofs, chillers and elevators, and how to pay for them.
+      steps:
+        - Assess asset condition and remaining useful life
+        - Identify regulatory, safety and end-of-support drivers
+        - Estimate costs and timing
+        - Prioritize projects by risk, return and strategy
+        - Approve the capital plan and reserves
+        - Track execution and update annually
+      systems_used: [cmms, iwms, energy-management-system, predictive-maintenance-analytics]
+      roles: [Asset managers, Facility managers, Engineers, Finance staff]
+      key_metrics: [Facility condition index, Deferred maintenance backlog, Capital plan completion]
+      continuity_considerations:
+        - Prioritize replacement of life-safety and single-point-of-failure equipment
+        - Plan replacement of building technology before vendor support ends
+      related_controls: [building-technology-lifecycle, risk-assessment, asset-inventory]
+    sources: [ifma, boma, doe-better-buildings]
+    related: ["RELATED_TO process:renovation-and-repositioning", "RELATED_TO process:preventive-maintenance", "GOVERNED_BY regulation:building-performance-standards"]
+    last_verified: 2026-12-19
+
+  - slug: renovation-and-repositioning
+    name: Renovation and Repositioning
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly]
+    summary: Upgrading or changing the use of an existing property to improve competitiveness, performance or compliance.
+    details:
+      plain_language: Renovation and repositioning refresh an older property or give it a new purpose, like turning a vacant department store into offices or entertainment space.
+      steps:
+        - Define the strategy and market case
+        - Assess existing conditions, codes and accessibility
+        - Design and permit improvements
+        - Phase construction to keep operations safe where occupied
+        - Manage life-safety impairments and temporary protections during work
+        - Recommission systems and update documentation
+      systems_used: [digital-twins, cmms, building-management-system, fire-detection-alarm]
+      roles: [Asset managers, Architects, Contractors, Facility managers, Code officials]
+      key_metrics: [Return on investment, Downtime of revenue space, Schedule adherence]
+      continuity_considerations:
+        - Maintain fire watch and impairment procedures during work
+        - Keep egress routes open and protected
+        - Update building technology inventory after changes
+      related_controls: [change-management, building-technology-inventory, vendor-assurance]
+    sources: [uli, nfpa, ada-2010-standards]
+    related: ["RELATED_TO safety:hot-work-permits", "RELATED_TO safety:sprinkler-impairment-management", "GOVERNED_BY regulation:ada-2010-standards"]
+    last_verified: 2026-12-19
+
+  - slug: asset-disposition
+    name: Asset Disposition
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging]
+    summary: Selling or exiting a property, including marketing, due diligence support, closing and transfer of systems and records.
+    details:
+      plain_language: Asset disposition is selling a property. The owner prepares documents, works with buyers and hands over the building and its systems.
+      steps:
+        - Decide on disposition strategy and timing
+        - Prepare offering materials and data room
+        - Support buyer due diligence
+        - Negotiate and close the sale
+        - Transfer records, vendor contracts and system credentials securely
+        - Revoke seller access and securely dispose of retained data
+      systems_used: [erp, iwms, building-management-system]
+      roles: [Asset managers, Brokers, Legal counsel, Property managers]
+      key_metrics: [Sale price versus valuation, Time on market, Transition completeness]
+      continuity_considerations:
+        - Restrict data room access to vetted parties
+        - Revoke credentials and remote access at transfer
+      related_controls: [identity-access-management, data-minimization-retention, data-classification]
+    sources: [nareit, uli]
+    related: ["RELATED_TO process:property-valuation", "RELATED_TO process:property-acquisition", "PROTECTED_BY control:remote-access-security"]
+    last_verified: 2026-12-19
+
+  - slug: property-valuation
+    name: Property Valuation
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail, lodging, gaming]
+    summary: Estimating the market value of commercial property using income, sales comparison and cost approaches.
+    details:
+      plain_language: Valuation estimates what a property is worth, usually by looking at the income it produces, recent sales of similar buildings and the cost to rebuild.
+      steps:
+        - Define purpose and scope of the valuation
+        - Gather property, lease and market data
+        - Apply income, sales comparison and cost approaches
+        - Reconcile results into a value conclusion
+        - Document assumptions and limitations
+      systems_used: [erp, iwms, machine-learning-analytics]
+      roles: [Appraisers, Asset managers, Analysts, Lenders]
+      key_metrics: [Capitalization rate, Net operating income, Value per unit of area]
+      continuity_considerations:
+        - Consider climate and hazard risk in long-term value assumptions
+      related_controls: [risk-assessment, independent-assurance]
+    sources: [nareit, fred, uli]
+    related: ["SIMULATED_BY simulation:cre-market", "RELATED_TO process:property-acquisition", "RELATED_TO process:asset-disposition"]
+    last_verified: 2026-12-19
+
+  - slug: lease-administration
+    name: Lease Administration
+    category: Real estate lifecycle
+    subsectors: [real-estate, retail]
+    summary: Abstracting, tracking and enforcing lease terms, critical dates, options and obligations.
+    details:
+      plain_language: Lease administration keeps track of what each lease says, such as rent changes, renewal dates and who must repair what.
+      steps:
+        - Abstract key lease terms into a system of record
+        - Track critical dates and options
+        - Administer rent escalations and charges
+        - Monitor landlord and tenant obligations
+        - Support lease accounting and audits
+      systems_used: [iwms, erp, generative-ai-assistants]
+      roles: [Lease administrators, Property accountants, Legal counsel]
+      key_metrics: [Abstract accuracy, Missed critical dates, Audit findings]
+      continuity_considerations:
+        - Back up lease documents and abstracts
+        - Restrict access to confidential lease terms
+      related_controls: [backup-management, data-classification, least-privilege]
+    sources: [boma, ifma]
+    related: ["RELATED_TO process:cam-reconciliation", "RELATED_TO process:leasing", "USES technology:iwms"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Hospitality operations
+  - slug: hotel-reservations
+    name: Hotel Reservations
+    category: Hospitality operations
+    subsectors: [lodging, gaming]
+    summary: Capturing, modifying and confirming room bookings across direct and third-party channels.
+    details:
+      plain_language: Hotel reservations are how guests book rooms, whether on the hotel website, by phone or through travel sites.
+      steps:
+        - Publish availability and rates to channels
+        - Capture booking details and guarantees
+        - Confirm and communicate with the guest
+        - Manage changes and cancellations
+        - Synchronize with the property management system
+      systems_used: [reservation-systems, property-management-system, payment-processing, crm]
+      roles: [Reservations agents, Revenue managers, Front office managers]
+      key_metrics: [Booking conversion, Channel mix, Cancellation rate]
+      continuity_considerations:
+        - Maintain manual booking procedures and downtime reports
+        - Monitor channel connections for failures
+      related_controls: [payment-data-protection, fraud-monitoring, manual-fallback-operations]
+    sources: [ahla, pci-ssc]
+    related: ["SUPPORTS process:revenue-management", "SUPPORTS process:guest-check-in-out", "SIMULATED_BY simulation:hotel-revenue"]
+    last_verified: 2026-12-19
+
+  - slug: revenue-management
+    name: Revenue Management
+    category: Hospitality operations
+    subsectors: [lodging, gaming, sports-leagues, entertainment-and-media]
+    summary: Setting prices and controlling inventory by segment and channel to maximize revenue from perishable capacity.
+    details:
+      plain_language: Revenue management adjusts prices up or down based on expected demand, so hotel rooms or event seats are sold at the best possible mix of price and volume.
+      steps:
+        - Forecast demand by date and segment
+        - Set prices and inventory controls
+        - Manage overbooking and length-of-stay rules
+        - Monitor pickup and competitive pricing
+        - Review results and refine strategies
+      systems_used: [reservation-systems, property-management-system, machine-learning-analytics, ticketing-platforms]
+      roles: [Revenue managers, Sales leaders, Analysts]
+      key_metrics: [Revenue per available room, Average daily rate, Occupancy, Forecast accuracy]
+      continuity_considerations:
+        - Retain rate strategies that can be applied manually if systems fail
+      related_controls: [data-classification, least-privilege]
+    sources: [ahla, applied-insight-synthetic]
+    related: ["SIMULATED_BY simulation:hotel-revenue", "RELATED_TO process:pricing-and-promotions", "RELATED_TO process:demand-forecasting"]
+    last_verified: 2026-12-19
+
+  - slug: guest-check-in-out
+    name: Guest Check-in and Check-out
+    category: Hospitality operations
+    subsectors: [lodging, gaming]
+    summary: Registering arriving guests, issuing room keys, settling folios and processing departures.
+    details:
+      plain_language: Check-in and check-out is the front desk welcoming guests, giving them room keys and settling their bills when they leave.
+      steps:
+        - Verify reservation and guest identity
+        - Authorize payment and incidental holds
+        - Assign room and encode keys or digital keys
+        - Provide safety and amenity information
+        - Settle the folio and close the stay at departure
+      systems_used: [property-management-system, payment-processing, access-control-systems, crm]
+      roles: [Front desk agents, Front office managers, Night auditors]
+      key_metrics: [Check-in wait time, Guest satisfaction, Folio dispute rate]
+      continuity_considerations:
+        - Keep printed arrival lists and manual key procedures for outages
+        - Protect identity documents and minimize copies retained
+      related_controls: [manual-fallback-operations, payment-data-protection, data-minimization-retention]
+    sources: [ahla, pci-ssc, nist-privacy-framework]
+    related: ["EMPLOYS occupation:hotel-desk-clerks", "RELATED_TO process:housekeeping-operations", "SIMULATED_BY simulation:service-queueing"]
+    last_verified: 2026-12-19
+
+  - slug: housekeeping-operations
+    name: Housekeeping Operations
+    category: Hospitality operations
+    subsectors: [lodging, gaming]
+    summary: Cleaning and inspecting guestrooms and public areas, managing linens and reporting maintenance issues.
+    details:
+      plain_language: Housekeeping cleans rooms and public spaces, restocks supplies and tells maintenance about broken items.
+      steps:
+        - Assign room boards based on occupancy and departures
+        - Clean and restock rooms and public areas
+        - Inspect rooms and update status
+        - Report maintenance and lost-and-found items
+        - Manage linen and chemical inventory safely
+      systems_used: [property-management-system, workforce-management-systems, cmms]
+      roles: [Housekeeping cleaners, Executive housekeepers, Room inspectors]
+      key_metrics: [Rooms cleaned per shift, Inspection pass rate, Room readiness time]
+      continuity_considerations:
+        - Maintain paper room boards for system outages
+        - Plan for enhanced cleaning during public health events
+      related_controls: [manual-fallback-operations]
+    sources: [ahla, osha, bls-oews]
+    related: ["EMPLOYS occupation:housekeeping-cleaners", "RELATED_TO safety:occupational-safety-program", "RELATED_TO process:work-order-management"]
+    last_verified: 2026-12-19
+
+  - slug: food-and-beverage-operations
+    name: Food and Beverage Operations
+    category: Hospitality operations
+    subsectors: [lodging, gaming, sports-leagues, public-assembly, entertainment-and-media]
+    summary: Running restaurants, bars, banquets, room service and concessions, including purchasing, preparation, service and food safety.
+    details:
+      plain_language: Food and beverage covers restaurants, bars, catering and concessions, from buying ingredients to serving guests safely.
+      steps:
+        - Plan menus and purchase supplies
+        - Receive and store food at safe temperatures
+        - Prepare and serve food under food safety controls
+        - Process sales and payments
+        - Clean and sanitize equipment and areas
+      systems_used: [point-of-sale, inventory-management-systems, commercial-refrigeration, payment-processing]
+      roles: [Food service managers, Chefs and cooks, Servers and bartenders, Concession staff]
+      key_metrics: [Food cost percentage, Covers served, Health inspection results, Waste]
+      continuity_considerations:
+        - Plan for refrigeration failure and power outage product protection
+        - Maintain offline sales procedures
+      related_controls: [payment-data-protection, network-segmentation]
+    sources: [ahla, nrf, osha]
+    related: ["RELATED_TO safety:food-safety-management", "GOVERNED_BY regulation:fda-food-code", "USES system:commercial-refrigeration"]
+    last_verified: 2026-12-19
+
+  - slug: group-sales-and-events
+    name: Group Sales and Events
+    category: Hospitality operations
+    subsectors: [lodging, public-assembly, gaming]
+    summary: Selling and delivering room blocks, meetings, conferences and banquets for groups.
+    details:
+      plain_language: Group sales books conferences, weddings and meetings, and the events team makes sure the rooms, food and equipment are ready.
+      steps:
+        - Qualify group leads and check availability
+        - Propose and contract room blocks and event space
+        - Plan event details through banquet event orders
+        - Execute events with operations teams
+        - Bill and review the event
+      systems_used: [crm, property-management-system, payment-processing]
+      roles: [Sales managers, Event planners, Banquet managers]
+      key_metrics: [Group revenue, Room block pickup, Event satisfaction]
+      continuity_considerations:
+        - Include force majeure and contingency terms in contracts
+        - Coordinate emergency plans with event organizers
+      related_controls: [incident-communications, data-classification]
+    sources: [ahla, iavm]
+    related: ["RELATED_TO process:event-planning", "EMPLOYS occupation:event-planners", "RELATED_TO safety:event-safety-planning"]
+    last_verified: 2026-12-19
+
+  - slug: franchise-brand-standards
+    name: Franchise and Brand Standards
+    category: Hospitality operations
+    subsectors: [lodging, retail]
+    summary: Defining, auditing and supporting the operating, design and technology standards franchised or branded properties must meet.
+    details:
+      plain_language: Brands set rules for how their hotels or stores look and operate. Franchisees follow those standards and are checked through audits.
+      steps:
+        - Publish brand standards for design, service and technology
+        - Onboard franchisees and train staff
+        - Conduct quality and compliance audits
+        - Remediate deficiencies with action plans
+        - Update standards as the brand evolves
+      systems_used: [property-management-system, point-of-sale, crm, enterprise-it]
+      roles: [Brand standards managers, Franchise owners, Quality auditors]
+      key_metrics: [Audit scores, Guest satisfaction indexes, Standards compliance]
+      continuity_considerations:
+        - Clarify cybersecurity and incident responsibilities between brand and franchisee
+      related_controls: [roles-and-responsibilities, vendor-assurance, policy-framework]
+    sources: [ahla, nrf]
+    related: ["RELATED_TO threat:third-party-compromise", "PROTECTED_BY control:cyber-supply-chain-risk-management", "RELATED_TO process:store-operations"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Retail operations
+  - slug: merchandising-and-assortment
+    name: Merchandising and Assortment Planning
+    category: Retail operations
+    subsectors: [retail]
+    summary: Deciding which products to carry, in what quantities and how to present them in stores and online.
+    details:
+      plain_language: Merchandising decides what products a store sells and how they are displayed to attract shoppers.
+      steps:
+        - Analyze sales and customer data
+        - Plan category assortments by store cluster
+        - Negotiate with suppliers
+        - Create planograms and visual standards
+        - Review performance and adjust
+      systems_used: [inventory-management-systems, machine-learning-analytics, point-of-sale, ecommerce-platforms]
+      roles: [Merchants and buyers, Planners, Visual merchandisers]
+      key_metrics: [Sales per unit of area, Gross margin, Sell-through rate]
+      continuity_considerations:
+        - Identify single-source products and alternate suppliers
+      related_controls: [cyber-supply-chain-risk-management]
+    sources: [nrf, census-retail]
+    related: ["RELATED_TO process:demand-forecasting", "RELATED_TO guidance:supply-chain-resilience", "RELATED_TO process:pricing-and-promotions"]
+    last_verified: 2026-12-19
+
+  - slug: demand-forecasting
+    name: Demand Forecasting
+    category: Retail operations
+    subsectors: [retail, lodging, sports-leagues, public-assembly]
+    summary: Predicting future customer demand to plan inventory, staffing and capacity.
+    details:
+      plain_language: Demand forecasting estimates how many customers or sales to expect, so the business can stock and staff the right amount.
+      steps:
+        - Collect historical sales, traffic and event data
+        - Account for seasonality, promotions and external drivers
+        - Generate forecasts by item, location and time
+        - Review and adjust with business input
+        - Measure forecast accuracy and improve models
+      systems_used: [machine-learning-analytics, inventory-management-systems, point-of-sale, workforce-management-systems]
+      roles: [Demand planners, Analysts, Store operations leaders]
+      key_metrics: [Forecast accuracy, Forecast bias, Stockout rate]
+      continuity_considerations:
+        - Recognize when disruptions break historical patterns and adjust
+      related_controls: [data-classification]
+    sources: [nrf, census-retail, applied-insight-synthetic]
+    related: ["SIMULATED_BY simulation:retail-inventory", "SUPPORTS process:inventory-replenishment", "USES technology:machine-learning-analytics"]
+    last_verified: 2026-12-19
+
+  - slug: inventory-replenishment
+    name: Inventory Replenishment
+    category: Retail operations
+    subsectors: [retail, sports-leagues, lodging]
+    summary: Ordering and moving stock to keep shelves and storerooms at target levels.
+    details:
+      plain_language: Replenishment refills shelves by ordering more products before they run out.
+      steps:
+        - Monitor on-hand and in-transit inventory
+        - Calculate reorder points and quantities
+        - Generate purchase orders or transfers
+        - Receive and put away stock
+        - Reconcile discrepancies
+      systems_used: [inventory-management-systems, erp, point-of-sale]
+      roles: [Inventory planners, Store associates, Distribution staff]
+      key_metrics: [In-stock rate, Inventory turnover, Days of supply]
+      continuity_considerations:
+        - Maintain safety stock for critical items
+        - Have manual ordering procedures if systems are unavailable
+      related_controls: [backup-management, manual-fallback-operations]
+    sources: [nrf, census-retail, applied-insight-synthetic]
+    related: ["SIMULATED_BY simulation:retail-inventory", "SIMULATED_BY simulation:supply-chain-resilience", "RELATED_TO process:demand-forecasting"]
+    last_verified: 2026-12-19
+
+  - slug: store-operations
+    name: Store Operations
+    category: Retail operations
+    subsectors: [retail]
+    summary: Daily running of retail stores, including opening and closing, staffing, customer service, merchandising and safety.
+    details:
+      plain_language: Store operations is everything needed to run a store each day, from opening the doors to serving customers and keeping the store clean and safe.
+      steps:
+        - Open the store following safety and readiness checklists
+        - Schedule and deploy staff
+        - Serve customers and process transactions
+        - Maintain merchandising, cleanliness and safety
+        - Close and reconcile the day
+      systems_used: [point-of-sale, workforce-management-systems, inventory-management-systems, lighting-and-controls]
+      roles: [Store managers, Retail supervisors, Retail salespersons, Cashiers]
+      key_metrics: [Sales, Conversion rate, Labor cost, Customer satisfaction]
+      continuity_considerations:
+        - Maintain offline transaction and manual procedures
+        - Train staff on emergency action plans
+      related_controls: [security-awareness-training, manual-fallback-operations, endpoint-protection]
+    sources: [nrf, osha, bls-oews]
+    related: ["EMPLOYS occupation:retail-supervisors", "RELATED_TO safety:slip-trip-fall-prevention", "RELATED_TO process:payment-acceptance"]
+    last_verified: 2026-12-19
+
+  - slug: omnichannel-fulfillment
+    name: Omnichannel Fulfillment
+    category: Retail operations
+    subsectors: [retail]
+    summary: Fulfilling orders from any channel through stores, distribution centers or micro-fulfillment sites, including pickup and delivery.
+    details:
+      plain_language: Omnichannel fulfillment lets customers buy online and pick up in store, have items shipped from a store, or get same-day delivery.
+      steps:
+        - Capture orders from web, app and store channels
+        - Allocate orders to the best fulfillment location
+        - Pick, pack and stage orders
+        - Hand off for pickup or delivery
+        - Handle exceptions and customer notifications
+      systems_used: [ecommerce-platforms, inventory-management-systems, robotics-automation, payment-processing]
+      roles: [Fulfillment associates, Store managers, Logistics coordinators]
+      key_metrics: [Order fill rate, On-time fulfillment, Cost per order]
+      continuity_considerations:
+        - Plan for third-party delivery partner outages
+        - Maintain inventory accuracy to avoid cancellations
+      related_controls: [third-party-inventory, vendor-assurance]
+    sources: [nrf, census-retail]
+    related: ["RELATED_TO process:returns-processing", "RELATED_TO process:inventory-replenishment", "USES technology:ecommerce-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: returns-processing
+    name: Returns Processing
+    category: Retail operations
+    subsectors: [retail]
+    summary: Accepting, inspecting, refunding and disposing of or reselling returned merchandise.
+    details:
+      plain_language: Returns processing handles items customers bring back, issuing refunds and deciding whether to resell, repair or recycle them.
+      steps:
+        - Verify the purchase and return policy
+        - Inspect the item
+        - Issue refund or exchange
+        - Route the item to restock, refurbishment or disposal
+        - Monitor for return fraud patterns
+      systems_used: [point-of-sale, inventory-management-systems, crm]
+      roles: [Customer service associates, Loss prevention staff, Reverse logistics staff]
+      key_metrics: [Return rate, Recovery value, Return fraud indicators]
+      continuity_considerations:
+        - Maintain manual return procedures with authorization limits
+      related_controls: [fraud-monitoring, least-privilege]
+    sources: [nrf]
+    related: ["RELATED_TO process:loss-prevention-governance", "RELATED_TO process:omnichannel-fulfillment", "RELATED_TO process:store-operations"]
+    last_verified: 2026-12-19
+
+  - slug: loss-prevention-governance
+    name: Loss Prevention Governance
+    category: Retail operations
+    subsectors: [retail]
+    summary: Policies, analytics and training that reduce inventory shrink from error, fraud and theft while respecting customer and employee rights.
+    details:
+      plain_language: Loss prevention aims to reduce lost merchandise and money, through good processes, training and data analysis, with clear rules that protect people's privacy and safety.
+      steps:
+        - Analyze shrink data to identify causes
+        - Set policies for cash handling, receiving and returns
+        - Train employees on procedures and safe response
+        - Monitor exceptions and investigate under governance
+        - Review program effectiveness and privacy compliance
+      systems_used: [point-of-sale, inventory-management-systems, video-surveillance-systems, machine-learning-analytics]
+      roles: [Loss prevention managers, Store managers, Privacy and legal staff]
+      key_metrics: [Shrink rate, Exception resolution, Training completion]
+      continuity_considerations:
+        - Prioritize employee and customer safety over merchandise recovery
+      related_controls: [least-privilege, fraud-monitoring, data-minimization-retention, security-awareness-training]
+    sources: [nrf, nist-privacy-framework]
+    related: ["RELATED_TO threat:insider-misuse", "RELATED_TO guidance:video-data-governance", "RELATED_TO safety:workplace-violence-prevention"]
+    last_verified: 2026-12-19
+
+  - slug: pricing-and-promotions
+    name: Pricing and Promotions
+    category: Retail operations
+    subsectors: [retail, sports-leagues, entertainment-and-media, lodging]
+    summary: Setting regular prices, markdowns and promotional offers across channels.
+    details:
+      plain_language: Pricing and promotions decide how much products cost and when to run sales or discounts.
+      steps:
+        - Analyze price elasticity and competition
+        - Set regular prices and promotional calendars
+        - Publish prices to POS, shelves and online channels
+        - Monitor promotional performance
+        - Adjust markdowns and strategies
+      systems_used: [point-of-sale, ecommerce-platforms, machine-learning-analytics, digital-signage]
+      roles: [Pricing analysts, Merchants, Marketing managers]
+      key_metrics: [Gross margin, Promotional lift, Price accuracy]
+      continuity_considerations:
+        - Ensure price changes are controlled so errors can be reverted quickly
+      related_controls: [change-management, least-privilege]
+    sources: [nrf, ftc]
+    related: ["RELATED_TO process:revenue-management", "RELATED_TO process:merchandising-and-assortment", "GOVERNED_BY regulation:ftc-act-section-5"]
+    last_verified: 2026-12-19
+
+  - slug: payment-acceptance
+    name: Payment Acceptance
+    category: Retail operations
+    subsectors: [retail, lodging, gaming, sports-leagues, entertainment-and-media, outdoor-events, public-assembly]
+    summary: Accepting card, mobile and cash payments securely and reconciling them.
+    details:
+      plain_language: Payment acceptance is taking customers' money, whether by card, phone or cash, safely and accurately.
+      steps:
+        - Select payment providers and scope the cardholder data environment
+        - Deploy secure terminals and checkout flows
+        - Process transactions and settlements
+        - Reconcile payments and manage chargebacks
+        - Validate PCI DSS compliance annually
+      systems_used: [point-of-sale, payment-processing, ecommerce-platforms, network-infrastructure]
+      roles: [Finance staff, IT and security staff, Store and venue managers]
+      key_metrics: [Authorization rate, Chargeback rate, Compliance validation status]
+      continuity_considerations:
+        - Maintain offline or backup authorization procedures within risk limits
+        - Have a provider outage communication plan
+      related_controls: [payment-data-protection, network-segmentation, encryption-in-transit, vendor-assurance]
+    sources: [pci-ssc, federal-reserve]
+    related: ["GOVERNED_BY regulation:pci-dss", "RELATED_TO threat:payment-card-data-theft", "USES technology:payment-processing"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Venue and event operations
+  - slug: event-booking-and-scheduling
+    name: Event Booking and Scheduling
+    category: Venue and event operations
+    subsectors: [public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+    summary: Securing dates, negotiating contracts and building the calendar of events for venues.
+    details:
+      plain_language: Event booking fills a venue's calendar with games, concerts, conventions and shows, and makes sure dates do not conflict.
+      steps:
+        - Solicit and evaluate event inquiries
+        - Place holds and resolve date conflicts
+        - Negotiate contracts and riders
+        - Confirm and publish the calendar
+        - Hand off to event planning and operations
+      systems_used: [crm, ticketing-platforms, erp]
+      roles: [Booking managers, Venue general managers, Promoters]
+      key_metrics: [Event days booked, Utilization, Revenue per event]
+      continuity_considerations:
+        - Include cancellation, weather and force majeure provisions
+      related_controls: [legal-regulatory-tracking]
+    sources: [iavm, census-naics]
+    related: ["RELATED_TO process:event-planning", "RELATED_TO process:venue-changeover", "RELATED_TO process:ticket-sales-and-distribution"]
+    last_verified: 2026-12-19
+
+  - slug: ticket-sales-and-distribution
+    name: Ticket Sales and Distribution
+    category: Venue and event operations
+    subsectors: [sports-leagues, entertainment-and-media, public-assembly, outdoor-events]
+    summary: Pricing, selling, delivering and validating tickets across primary and secondary channels.
+    details:
+      plain_language: Ticket sales covers selling tickets, delivering them to fans and checking them at the gate.
+      steps:
+        - Configure seating manifests and pricing
+        - Run presales and public on-sales
+        - Deliver digital tickets and manage transfers
+        - Validate tickets at entry
+        - Reconcile sales and settle with promoters
+      systems_used: [ticketing-platforms, payment-processing, crm]
+      roles: [Box office managers, Ticketing staff, Ushers and ticket takers]
+      key_metrics: [Tickets sold, Entry throughput, Fraud and dispute rate]
+      continuity_considerations:
+        - Plan capacity for high-demand on-sales
+        - Keep offline scanning and manual entry procedures
+      related_controls: [fraud-monitoring, multifactor-authentication, manual-fallback-operations]
+    sources: [iavm, pci-ssc]
+    related: ["USES technology:ticketing-platforms", "RELATED_TO threat:service-disruption-ddos", "EMPLOYS occupation:ushers-and-ticket-takers"]
+    last_verified: 2026-12-19
+
+  - slug: venue-changeover
+    name: Venue Changeover
+    category: Venue and event operations
+    subsectors: [public-assembly, sports-leagues, entertainment-and-media]
+    summary: Converting a venue between event configurations, such as from a hockey game to a concert, safely and on schedule.
+    details:
+      plain_language: Changeover transforms a venue between events, like covering an ice rink with flooring and setting up a stage for a concert.
+      steps:
+        - Plan configuration requirements and timeline
+        - Coordinate crews, equipment and contractors
+        - Reconfigure seating, flooring, staging and rigging
+        - Adjust building systems such as HVAC and lighting
+        - Inspect egress, life-safety and accessibility before opening
+      systems_used: [building-management-system, lighting-and-controls, cmms, structural-systems]
+      roles: [Operations managers, Stagehands and riggers, Facility engineers, Safety officers]
+      key_metrics: [Changeover duration, Safety incidents, Readiness inspection results]
+      continuity_considerations:
+        - Verify egress paths and fire protection after each change
+      related_controls: [change-management]
+    sources: [iavm, osha, nfpa]
+    related: ["RELATED_TO safety:occupational-safety-program", "RELATED_TO safety:means-of-egress", "RELATED_TO process:event-planning"]
+    last_verified: 2026-12-19
+
+  - slug: event-planning
+    name: Event Planning
+    category: Venue and event operations
+    subsectors: [public-assembly, outdoor-events, sports-leagues, entertainment-and-media, lodging]
+    summary: Coordinating logistics, staffing, safety, permits and services for an event from concept to close-out.
+    details:
+      plain_language: Event planning organizes everything an event needs, from staff and vendors to safety plans and permits.
+      steps:
+        - Define event goals, audience and requirements
+        - Develop an event safety and operations plan
+        - Obtain permits and coordinate with public agencies
+        - Contract vendors and schedule staffing
+        - Run pre-event briefings and execute the event
+        - Debrief and capture lessons learned
+      systems_used: [crm, ticketing-platforms, emergency-communication-systems, workforce-management-systems]
+      roles: [Event planners, Operations managers, Safety officers, Public agency liaisons]
+      key_metrics: [Attendance, Incidents reported, Attendee satisfaction, Budget variance]
+      continuity_considerations:
+        - Establish weather thresholds and decision authority
+        - Pre-plan shelter, delay and cancellation communications
+      related_controls: [incident-response-plan, incident-communications]
+    sources: [iavm, cisa-crowded-places, fema]
+    related: ["RELATED_TO safety:event-safety-planning", "RELATED_TO safety:crowd-management-principles", "RELATED_TO safety:weather-monitoring-thresholds"]
+    last_verified: 2026-12-19
+
+  - slug: vendor-and-concession-management
+    name: Vendor and Concession Management
+    category: Venue and event operations
+    subsectors: [sports-leagues, public-assembly, entertainment-and-media, outdoor-events]
+    summary: Selecting, contracting and overseeing food, merchandise and service vendors operating in venues and events.
+    details:
+      plain_language: Venues work with many outside vendors for food, merchandise and services. This process selects them and makes sure they follow rules.
+      steps:
+        - Define vendor requirements and selection criteria
+        - Contract with insurance, safety and data security terms
+        - Onboard vendors and credential staff
+        - Monitor performance and compliance
+        - Settle revenue and review contracts
+      systems_used: [point-of-sale, payment-processing, erp, network-infrastructure]
+      roles: [Concessions managers, Procurement staff, Vendor staff]
+      key_metrics: [Per-capita spending, Vendor compliance, Service times]
+      continuity_considerations:
+        - Ensure vendor payment systems are segmented from venue networks
+      related_controls: [vendor-assurance, third-party-inventory, network-segmentation]
+    sources: [iavm, pci-ssc]
+    related: ["RELATED_TO threat:third-party-compromise", "RELATED_TO safety:food-safety-management", "RELATED_TO process:contractor-management"]
+    last_verified: 2026-12-19
+
+  - slug: occupancy-planning
+    name: Occupancy Planning
+    category: Venue and event operations
+    subsectors: [public-assembly, sports-leagues, entertainment-and-media, real-estate, outdoor-events]
+    summary: Determining how many people a space can safely and comfortably hold and how they will move, using codes and operational analysis.
+    details:
+      plain_language: Occupancy planning figures out how many people can safely be in a space and how they will enter, move around and leave.
+      steps:
+        - Determine code-based occupant loads and egress capacity
+        - Model entry, circulation and exit flows
+        - Plan staffing and crowd management resources
+        - Coordinate with the authority having jurisdiction
+        - Monitor occupancy during events and adjust
+      systems_used: [cafm-software, digital-twins, ticketing-platforms, computer-vision-analytics]
+      roles: [Venue operations managers, Fire protection engineers, Crowd managers]
+      key_metrics: [Occupant load compliance, Entry throughput, Egress time estimates]
+      continuity_considerations:
+        - Plan for reduced egress capacity if routes are blocked
+      related_controls: [risk-assessment]
+    sources: [nfpa, osha-crowd-management, iavm]
+    related: ["RELATED_TO safety:occupant-load-management", "GOVERNED_BY regulation:nfpa-101", "SIMULATED_BY simulation:service-queueing"]
+    last_verified: 2026-12-19
+
+  - slug: sponsorship-management
+    name: Sponsorship Management
+    category: Venue and event operations
+    subsectors: [sports-leagues, entertainment-and-media, public-assembly, outdoor-events]
+    summary: Selling, activating and reporting on sponsorships and naming rights.
+    details:
+      plain_language: Sponsorship management sells brand partnerships, like naming rights or signs, and makes sure sponsors get what they paid for.
+      steps:
+        - Develop sponsorship inventory and pricing
+        - Sell and contract partnerships
+        - Activate signage, hospitality and digital assets
+        - Measure and report results to sponsors
+        - Renew or replace partners
+      systems_used: [crm, digital-signage, media-asset-management]
+      roles: [Partnership sales managers, Activation coordinators, Analysts]
+      key_metrics: [Sponsorship revenue, Renewal rate, Activation delivery]
+      continuity_considerations:
+        - Define make-good provisions for canceled events
+      related_controls: [data-classification]
+    sources: [iavm, census-naics]
+    related: ["RELATED_TO process:media-rights-management", "USES technology:digital-signage", "RELATED_TO process:event-booking-and-scheduling"]
+    last_verified: 2026-12-19
+
+  - slug: media-rights-management
+    name: Media Rights Management
+    category: Venue and event operations
+    subsectors: [sports-leagues, entertainment-and-media]
+    summary: Licensing, delivering and protecting broadcast and digital rights to events and content.
+    details:
+      plain_language: Media rights management sells and protects the right to broadcast games, concerts and shows.
+      steps:
+        - Define rights packages by territory and platform
+        - Negotiate and contract with media partners
+        - Deliver feeds and content under technical requirements
+        - Monitor and act against unauthorized distribution
+        - Report and reconcile rights revenue
+      systems_used: [broadcast-production-systems, media-asset-management, crm]
+      roles: [Media rights managers, Producers, Legal counsel]
+      key_metrics: [Rights revenue, Delivery compliance, Piracy takedown time]
+      continuity_considerations:
+        - Maintain redundant transmission paths for live events
+      related_controls: [backup-management, encryption-in-transit]
+    sources: [census-naics, bea-gdp-industry]
+    related: ["RELATED_TO process:content-production-workflow", "USES technology:broadcast-production-systems", "RELATED_TO process:sponsorship-management"]
+    last_verified: 2026-12-19
+
+  - slug: content-production-workflow
+    name: Content Production Workflow
+    category: Venue and event operations
+    subsectors: [entertainment-and-media, sports-leagues]
+    summary: Planning, capturing, editing, approving and distributing film, television, audio and live event content.
+    details:
+      plain_language: Content production is how shows, films and broadcasts are made, from planning and filming to editing and release.
+      steps:
+        - Develop and approve the production plan
+        - Pre-produce schedules, crews and locations
+        - Capture content in studios or on location
+        - Edit, finish and review in post-production
+        - Distribute and archive assets
+      systems_used: [broadcast-production-systems, media-asset-management, cloud-infrastructure]
+      roles: [Producers and directors, Audio and video technicians, Editors]
+      key_metrics: [Schedule adherence, Budget variance, Delivery quality]
+      continuity_considerations:
+        - Protect unreleased content with backups and access control
+        - Plan for production disruptions such as weather or illness
+      related_controls: [backup-management, data-classification, identity-access-management]
+    sources: [census-naics, bls-oews]
+    related: ["EMPLOYS occupation:producers-and-directors", "EMPLOYS occupation:audio-video-technicians", "RELATED_TO process:media-rights-management"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Gaming operations
+  - slug: gaming-floor-operations
+    name: Gaming Floor Operations
+    category: Gaming operations
+    subsectors: [gaming]
+    summary: Running slot machines and table games under regulatory controls, with surveillance, accounting and guest service.
+    details:
+      plain_language: Gaming floor operations run the slot machines and table games in a casino, following strict rules set by regulators.
+      steps:
+        - Staff tables and slot areas per regulatory requirements
+        - Open and close games with documented procedures
+        - Monitor play and service guests
+        - Record transactions and meter data
+        - Reconcile drop and handle exceptions
+      systems_used: [casino-management-systems, video-surveillance-systems, point-of-sale, workforce-management-systems]
+      roles: [Gaming dealers, Floor supervisors, Slot technicians, Surveillance staff]
+      key_metrics: [Handle and hold, Table utilization, Compliance exceptions]
+      continuity_considerations:
+        - Follow regulator-approved procedures for system outages
+        - Maintain backup power for gaming and surveillance systems
+      related_controls: [centralized-logging, least-privilege, network-segmentation]
+    sources: [aga-gaming, nigc]
+    related: ["GOVERNED_BY regulation:nigc-mics", "EMPLOYS occupation:gaming-dealers", "RELATED_TO process:cage-and-cash-governance"]
+    last_verified: 2026-12-19
+
+  - slug: gaming-regulatory-reporting
+    name: Gaming Regulatory Reporting
+    category: Gaming operations
+    subsectors: [gaming]
+    summary: Preparing and filing the financial, tax, anti-money-laundering and operational reports required by gaming regulators and federal law.
+    details:
+      plain_language: Casinos must regularly report revenue, large cash transactions and other information to regulators. This process makes sure reports are accurate and on time.
+      steps:
+        - Identify reporting obligations by jurisdiction
+        - Collect data from gaming and cage systems
+        - Prepare and review reports
+        - File reports on required schedules
+        - Respond to audits and inquiries
+      systems_used: [casino-management-systems, erp, enterprise-it]
+      roles: [Compliance officers, Gaming accountants, Internal auditors]
+      key_metrics: [Timely filings, Audit findings, Reporting accuracy]
+      continuity_considerations:
+        - Back up reporting data and maintain recovery procedures to meet deadlines
+      related_controls: [legal-regulatory-tracking, centralized-logging, independent-assurance]
+    sources: [fincen, nigc, aga-gaming]
+    related: ["GOVERNED_BY regulation:bank-secrecy-act-casinos", "GOVERNED_BY regulation:igra", "RELATED_TO process:cage-and-cash-governance"]
+    last_verified: 2026-12-19
+
+  - slug: responsible-gaming-programs
+    name: Responsible Gaming Programs
+    category: Gaming operations
+    subsectors: [gaming]
+    summary: Policies, training and tools that help prevent gambling harm, including self-exclusion and limit-setting.
+    details:
+      plain_language: Responsible gaming programs help people gamble safely and give support to those who may have a problem, such as letting them ban themselves from playing.
+      steps:
+        - Adopt a responsible gaming policy
+        - Train employees to recognize and respond to concerns
+        - Offer self-exclusion and limit-setting tools
+        - Provide information on help resources
+        - Evaluate program effectiveness
+      systems_used: [casino-management-systems, loyalty-platforms, crm]
+      roles: [Responsible gaming managers, Gaming staff, Compliance officers]
+      key_metrics: [Training completion, Self-exclusion enforcement, Program reviews]
+      continuity_considerations:
+        - Protect self-exclusion data as sensitive personal information
+      related_controls: [data-classification, privacy-by-design]
+    sources: [aga-gaming, nigc]
+    related: ["RELATED_TO process:gaming-floor-operations", "RELATED_TO guidance:guest-and-customer-privacy", "GOVERNED_BY regulation:nigc-mics"]
+    last_verified: 2026-12-19
+
+  - slug: cage-and-cash-governance
+    name: Cage and Cash Governance
+    category: Gaming operations
+    subsectors: [gaming, sports-leagues, entertainment-and-media, retail]
+    summary: Controls over cash handling, counting, custody and reconciliation in casinos, venues and stores.
+    details:
+      plain_language: Cash governance makes sure money is counted, stored and moved carefully, with records and checks at every step.
+      steps:
+        - Define segregation of duties and authorization levels
+        - Count and verify cash with dual control
+        - Record transactions and maintain custody logs
+        - Reconcile daily and investigate variances
+        - Report required transactions under anti-money-laundering rules
+      systems_used: [casino-management-systems, point-of-sale, erp]
+      roles: [Cage cashiers, Count team members, Controllers, Compliance officers]
+      key_metrics: [Variance rate, Reconciliation timeliness, Audit findings]
+      continuity_considerations:
+        - Maintain manual cash logs if systems fail
+      related_controls: [least-privilege, fraud-monitoring, independent-assurance]
+    sources: [fincen, nigc]
+    related: ["GOVERNED_BY regulation:bank-secrecy-act-casinos", "GOVERNED_BY regulation:nigc-mics", "RELATED_TO threat:insider-misuse"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Facility management
+  - slug: preventive-maintenance
+    name: Preventive Maintenance
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media]
+    summary: Scheduled inspection and servicing of building equipment to prevent failures and extend service life.
+    details:
+      plain_language: Preventive maintenance is regular care for equipment, like changing filters and checking belts, so it does not break unexpectedly.
+      steps:
+        - Build an asset register with criticality ratings
+        - Define maintenance tasks and frequencies
+        - Schedule and assign work orders
+        - Perform and document maintenance
+        - Review completion and failure trends
+        - Adjust schedules using condition data
+      systems_used: [cmms, building-management-system, predictive-maintenance-analytics, hvac]
+      roles: [Maintenance technicians, HVAC mechanics, Facility managers]
+      key_metrics: [PM completion rate, Mean time between failures, Planned versus reactive maintenance ratio]
+      continuity_considerations:
+        - Prioritize life-safety and critical equipment
+        - Maintain spare parts for single points of failure
+      related_controls: [asset-inventory, building-technology-lifecycle]
+    sources: [ifma, doe-better-buildings, iso-41001]
+    related: ["SIMULATED_BY simulation:preventive-maintenance", "EMPLOYS occupation:maintenance-workers", "RELATED_TO process:work-order-management"]
+    last_verified: 2026-12-19
+
+  - slug: work-order-management
+    name: Work Order Management
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues]
+    summary: Receiving, prioritizing, dispatching, completing and closing maintenance and service requests.
+    details:
+      plain_language: Work order management tracks repair requests from start to finish, so nothing is forgotten and urgent problems are fixed first.
+      steps:
+        - Receive requests from occupants, alarms and inspections
+        - Triage and prioritize by impact and safety
+        - Dispatch technicians or contractors
+        - Complete and document work
+        - Close and analyze for trends
+      systems_used: [cmms, tenant-experience-platforms, building-management-system]
+      roles: [Maintenance coordinators, Technicians, Facility managers]
+      key_metrics: [Response time, Completion time, Backlog, Requester satisfaction]
+      continuity_considerations:
+        - Maintain phone and paper intake if systems fail
+      related_controls: [manual-fallback-operations]
+    sources: [ifma, boma]
+    related: ["USES technology:cmms", "RELATED_TO process:preventive-maintenance", "RELATED_TO process:contractor-management"]
+    last_verified: 2026-12-19
+
+  - slug: energy-management-process
+    name: Energy Management
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues]
+    summary: A continuous cycle of measuring, benchmarking and improving energy performance across buildings.
+    details:
+      plain_language: Energy management is an ongoing effort to measure how much energy a building uses, compare it with others and find ways to use less.
+      steps:
+        - Establish an energy policy and targets
+        - Meter and benchmark consumption
+        - Identify and prioritize efficiency measures
+        - Implement projects and operational changes
+        - Verify savings and report progress
+        - Comply with benchmarking and performance standards
+      systems_used: [energy-management-system, submetering, building-management-system, lighting-and-controls]
+      roles: [Energy managers, Facility managers, Stationary engineers]
+      key_metrics: [Energy use intensity, ENERGY STAR score, Peak demand, Verified savings]
+      continuity_considerations:
+        - Consider resilience when changing equipment, such as maintaining backup capacity
+      related_controls: [building-system-monitoring, least-privilege]
+    sources: [epa-energy-star-pm, doe-better-buildings, eia-cbecs]
+    related: ["GOVERNED_BY regulation:energy-star-portfolio-manager", "GOVERNED_BY regulation:building-performance-standards", "SIMULATED_BY simulation:building-energy"]
+    last_verified: 2026-12-19
+
+  - slug: janitorial-services
+    name: Janitorial Services
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+    summary: Cleaning and sanitation of common areas, restrooms and tenant spaces, often by contracted service providers.
+    details:
+      plain_language: Janitorial services keep buildings clean and sanitary, including restrooms, floors and trash removal.
+      steps:
+        - Define cleaning specifications and frequencies
+        - Contract or staff cleaning teams
+        - Perform cleaning with safe chemical practices
+        - Inspect quality and respond to requests
+        - Adjust plans for events and public health conditions
+      systems_used: [cmms, robotics-automation, workforce-management-systems]
+      roles: [Janitors and cleaners, Supervisors, Facility managers]
+      key_metrics: [Inspection scores, Complaint volume, Cost per unit of area]
+      continuity_considerations:
+        - Plan staffing for surges after events or outbreaks
+      related_controls: [vendor-assurance]
+    sources: [bls-oews, osha, epa]
+    related: ["EMPLOYS occupation:janitors-and-cleaners", "RELATED_TO safety:slip-trip-fall-prevention", "RELATED_TO safety:public-health-preparedness"]
+    last_verified: 2026-12-19
+
+  - slug: contractor-management
+    name: Contractor Management
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media]
+    summary: Prequalifying, onboarding, supervising and evaluating contractors who work on facility systems and premises.
+    details:
+      plain_language: Contractor management makes sure outside workers are qualified, follow safety rules and only access what they need.
+      steps:
+        - Prequalify contractors for safety, insurance and security practices
+        - Onboard with site rules, permits and credentials
+        - Govern remote access to building systems through approved channels
+        - Supervise work and enforce permits
+        - Revoke access and evaluate performance at completion
+      systems_used: [cmms, access-control-systems, identity-platforms]
+      roles: [Facility managers, Safety managers, Procurement staff, IT and security staff]
+      key_metrics: [Contractor safety incidents, Access revocation timeliness, Performance ratings]
+      continuity_considerations:
+        - Maintain alternative contractors for critical systems
+      related_controls: [remote-access-security, vendor-assurance, third-party-inventory, privileged-access-management]
+    sources: [osha, cisa-cpg, nist-sp-800-161]
+    related: ["RELATED_TO safety:contractor-safety-management", "RELATED_TO safety:hot-work-permits", "RELATED_TO threat:third-party-compromise"]
+    last_verified: 2026-12-19
+
+  - slug: space-planning
+    name: Space Planning
+    category: Facility management
+    subsectors: [real-estate, public-assembly]
+    summary: Allocating and configuring space to meet organizational needs efficiently.
+    details:
+      plain_language: Space planning decides who uses which areas of a building and how rooms are arranged.
+      steps:
+        - Gather space requirements and utilization data
+        - Develop space standards and scenarios
+        - Plan moves and reconfigurations
+        - Coordinate with construction and IT
+        - Update records and monitor utilization
+      systems_used: [cafm-software, iwms, digital-twins, sensors-and-actuators]
+      roles: [Space planners, Facility managers, Interior designers]
+      key_metrics: [Utilization rate, Area per occupant, Move cost]
+      continuity_considerations:
+        - Identify alternate workspace for continuity scenarios
+      related_controls: [data-classification, privacy-by-design]
+    sources: [ifma, iso-41001, boma]
+    related: ["USES technology:cafm-software", "RELATED_TO process:occupancy-planning", "RELATED_TO process:capital-planning"]
+    last_verified: 2026-12-19
+
+  - slug: sustainability-reporting
+    name: Sustainability Reporting
+    category: Facility management
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues]
+    summary: Collecting, validating and disclosing energy, water, waste and emissions data to stakeholders and regulators.
+    details:
+      plain_language: Sustainability reporting gathers data on energy, water and waste and shares it with investors, regulators and the public.
+      steps:
+        - Define reporting boundaries and frameworks
+        - Collect utility and operational data
+        - Validate data quality
+        - Calculate metrics and emissions
+        - Disclose and respond to stakeholder questions
+      systems_used: [energy-management-system, submetering, water-metering-monitoring, iwms]
+      roles: [Sustainability managers, Energy managers, Finance staff]
+      key_metrics: [Energy use intensity, Water use intensity, Greenhouse gas emissions, Data coverage]
+      continuity_considerations:
+        - Protect data integrity and retain evidence for verification
+      related_controls: [data-classification, backup-management]
+    sources: [epa-energy-star-pm, usgbc-leed, doe-better-buildings]
+    related: ["GOVERNED_BY regulation:building-performance-standards", "SIMULATED_BY simulation:sustainability-transition", "RELATED_TO process:energy-management-process"]
+    last_verified: 2026-12-19
+
+  # ================================================================ Risk and continuity
+  - slug: emergency-planning-process
+    name: Emergency Planning
+    category: Risk and continuity
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+    summary: Developing, training and exercising emergency action plans for fires, severe weather, medical emergencies and other hazards.
+    details:
+      plain_language: Emergency planning prepares people for emergencies, deciding in advance how to warn, evacuate or shelter and who is in charge.
+      steps:
+        - Assess hazards and vulnerabilities
+        - Write emergency action plans with roles and procedures
+        - Coordinate with local responders
+        - Train staff and inform occupants
+        - Exercise plans through drills and tabletop exercises
+        - Update plans after exercises and incidents
+      systems_used: [emergency-communication-systems, fire-detection-alarm, emergency-lighting-egress, crm]
+      roles: [Emergency managers, Safety managers, Facility managers, Floor wardens]
+      key_metrics: [Drill completion, Training coverage, Plan update timeliness]
+      continuity_considerations:
+        - Include accessible evacuation planning
+        - Plan for communications failures
+      related_controls: [incident-response-plan, incident-response-exercises, roles-and-responsibilities]
+    sources: [osha-eap, fema-preparedness, ready-business]
+    related: ["GOVERNED_BY regulation:osha-emergency-action-plans", "RELATED_TO safety:emergency-action-plans", "RELATED_TO guidance:all-hazards-planning"]
+    last_verified: 2026-12-19
+
+  - slug: business-continuity-planning
+    name: Business Continuity Planning
+    category: Risk and continuity
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+    summary: Identifying critical activities and preparing strategies to keep them running or restore them after disruption.
+    details:
+      plain_language: Business continuity planning figures out which activities matter most and how to keep them going, or get them back quickly, after a disruption.
+      steps:
+        - Conduct a business impact analysis
+        - Assess risks and dependencies
+        - Develop continuity and recovery strategies
+        - Document plans and responsibilities
+        - Test plans through exercises
+        - Review and improve after tests and events
+      systems_used: [enterprise-it, cloud-infrastructure, backup-power, property-management-system]
+      roles: [Continuity managers, Executives, IT recovery leads, Facility managers]
+      key_metrics: [Recovery time objectives met, Plan test results, Plan currency]
+      continuity_considerations:
+        - Include building technology and third-party dependencies
+        - Plan manual operating procedures for critical systems
+      related_controls: [business-impact-analysis, recovery-planning, recovery-testing, service-restoration-priorities]
+    sources: [iso-22301, nist-sp-800-34, ready-business]
+    related: ["GOVERNED_BY regulation:iso-22301", "SIMULATED_BY simulation:business-continuity", "RELATED_TO guidance:business-continuity-lifecycle"]
+    last_verified: 2026-12-19
+
+  - slug: insurance-and-risk-transfer
+    name: Insurance and Risk Transfer
+    category: Risk and continuity
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+    summary: Transferring financial risk through property, liability, business interruption, event cancellation and cyber insurance, and contractual risk allocation.
+    details:
+      plain_language: Insurance and contracts move some financial risk to insurers or partners, so a disaster does not bankrupt the business.
+      steps:
+        - Identify insurable risks and exposures
+        - Determine coverage needs and limits
+        - Prepare underwriting submissions with risk information
+        - Place coverage and review contractual indemnities
+        - Manage claims and loss control recommendations
+      systems_used: [erp, enterprise-it]
+      roles: [Risk managers, Insurance brokers, Finance executives, Legal counsel]
+      key_metrics: [Total cost of risk, Claims frequency, Coverage adequacy]
+      continuity_considerations:
+        - Understand business interruption waiting periods and exclusions
+        - Keep documentation needed for claims backed up off site
+      related_controls: [cyber-insurance-governance, risk-management-program]
+    sources: [fema, ready-business]
+    related: ["RELATED_TO guidance:insurance-and-risk-financing", "RELATED_TO process:business-continuity-planning", "PROTECTED_BY control:cyber-insurance-governance"]
+    last_verified: 2026-12-19
+
+  - slug: customer-data-management
+    name: Customer Data Management
+    category: Risk and continuity
+    subsectors: [retail, lodging, gaming, sports-leagues, entertainment-and-media, real-estate]
+    summary: Governing collection, use, sharing, retention and protection of guest, customer, tenant and fan personal data.
+    details:
+      plain_language: Customer data management sets rules for what personal information is collected, how it is used and protected, and when it is deleted.
+      steps:
+        - Inventory personal data and map data flows
+        - Define lawful purposes and notices
+        - Apply access controls and security measures
+        - Honor privacy rights requests
+        - Enforce retention and deletion
+        - Prepare for breach response and notification
+      systems_used: [crm, loyalty-platforms, property-management-system, ecommerce-platforms]
+      roles: [Privacy officers, Data stewards, IT and security staff, Marketing managers]
+      key_metrics: [Rights request response time, Data inventory coverage, Retention compliance]
+      continuity_considerations:
+        - Maintain breach notification procedures for each applicable jurisdiction
+      related_controls: [data-flow-mapping, data-minimization-retention, privacy-by-design, breach-notification-process]
+    sources: [nist-privacy-framework, ftc-data-security]
+    related: ["GOVERNED_BY regulation:ccpa-cpra", "GOVERNED_BY regulation:state-breach-notification-laws", "RELATED_TO guidance:guest-and-customer-privacy"]
+    last_verified: 2026-12-19
+
+  - slug: accessibility-management
+    name: Accessibility Management
+    category: Risk and continuity
+    subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, entertainment-and-media, outdoor-events]
+    summary: Ensuring facilities, services, digital channels and emergency plans are usable by people with disabilities.
+    details:
+      plain_language: Accessibility management makes sure people with disabilities can enter, use and enjoy a facility and its services, including websites and evacuation plans.
+      steps:
+        - Assess facilities and digital channels against accessibility standards
+        - Prioritize barrier removal and improvements
+        - Train staff on accessible service and assistance
+        - Maintain accessible features such as lifts and routes
+        - Include accessibility in emergency planning and events
+      systems_used: [elevators, accessibility-lifts, ticketing-platforms, emergency-communication-systems]
+      roles: [Accessibility coordinators, Facility managers, Guest services staff]
+      key_metrics: [Barrier removal progress, Accessible feature uptime, Accessibility feedback]
+      continuity_considerations:
+        - Plan accessible evacuation and alternative routes when lifts are out of service
+      related_controls: [policy-framework, legal-regulatory-tracking]
+    sources: [ada-gov, ada-2010-standards, us-access-board]
+    related: ["GOVERNED_BY regulation:ada-title-iii", "GOVERNED_BY regulation:ada-2010-standards", "RELATED_TO safety:accessible-evacuation-planning"]
+    last_verified: 2026-12-19

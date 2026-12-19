@@ -1,0 +1,223 @@
+# Versioned crosswalk: CISA Commercial Facilities subsectors -> NAICS 2022 industries.
+#
+# A CISA subsector is a policy grouping of *facilities*; NAICS classifies *establishments* by primary
+# activity. They never match exactly. Each entry records how good the approximation is:
+#   match_quality  core       - most establishments in the code operate facilities of the subsector
+#                  partial    - a meaningful share does; the code also includes unrelated activity
+#                  peripheral - related or supporting activity; shown for context, never counted
+#   primary_for_counting - true for at most ONE subsector per code. Sector-level totals add only primary
+#                  codes, so an establishment is never counted twice (for example casino hotels, 721120,
+#                  are counted once, under Gaming, even though they also provide lodging).
+# Codes are disjoint at the level used (no primary code is the ancestor of another primary code).
+version: "1.0"
+effective_from: "2026-12-19"
+effective_to: null
+classification: NAICS2022
+evidence: [cisa-commercial-facilities, census-naics]
+entries:
+  # ---------------------------------------------------------------- Retail
+  - subject: retail
+    code: "44-45"
+    title: Retail Trade
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Store and nonstore retailers; storefront retail establishments are the facility base of the Retail subsector.
+    exclusion: Includes nonstore retailers (electronic shopping, vending, direct selling) and gasoline stations that are not commercial facilities in the CISA sense; food service (NAICS 722) is excluded.
+    overlap: Retail space inside malls is owned by Real Estate lessors (531120); the retailer (tenant) is counted here and the landlord under Real Estate, which is two different establishments, not double counting.
+  # ---------------------------------------------------------------- Lodging
+  - subject: lodging
+    code: "721110"
+    title: Hotels (except Casino Hotels) and Motels
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Hotels, motels, resort hotels and extended-stay properties.
+    exclusion: Casino hotels are a separate code (721120).
+  - subject: lodging
+    code: "721191"
+    title: Bed-and-Breakfast Inns
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Small inns providing overnight lodging with breakfast.
+  - subject: lodging
+    code: "721199"
+    title: All Other Traveler Accommodation
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Hostels, tourist cabins and other short-term accommodation.
+    exclusion: Short-term rentals run by individuals are often not establishments with paid employees and are therefore missing from CBP and QCEW.
+  - subject: lodging
+    code: "721120"
+    title: Casino Hotels
+    match_quality: partial
+    primary_for_counting: false
+    inclusion: Casino hotels provide lodging.
+    overlap: Counted under Gaming (primary activity includes casino gaming); shown here for context only.
+  - subject: lodging
+    code: "7212"
+    title: RV (Recreational Vehicle) Parks and Recreational Camps
+    match_quality: peripheral
+    primary_for_counting: false
+    inclusion: Outdoor accommodation related to tourism.
+    exclusion: Not typically treated as commercial facilities of the Lodging subsector.
+  # ---------------------------------------------------------------- Gaming
+  - subject: gaming
+    code: "713210"
+    title: Casinos (except Casino Hotels)
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Stand-alone commercial casinos and riverboat casinos without lodging.
+    exclusion: Tribal government gaming operations are generally classified in government ownership in QCEW and may be absent from private-industry counts.
+  - subject: gaming
+    code: "721120"
+    title: Casino Hotels
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Integrated casino resorts with lodging.
+    overlap: Counted only here; Lodging shows the code without counting it.
+  - subject: gaming
+    code: "713290"
+    title: Other Gambling Industries
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Card rooms, bingo halls, off-track betting and distributed gaming route operators.
+    exclusion: Includes lottery-ticket and gaming-device operators that do not run a public facility.
+  - subject: gaming
+    code: "711212"
+    title: Racetracks
+    match_quality: partial
+    primary_for_counting: false
+    inclusion: Pari-mutuel racetracks and racinos combine racing with wagering.
+    overlap: Counted under Sports Leagues; shown here for context.
+  # ---------------------------------------------------------------- Real Estate
+  - subject: real-estate
+    code: "531120"
+    title: Lessors of Nonresidential Buildings (except Miniwarehouses)
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Owners and lessors of office buildings, shopping centers, malls and other commercial property.
+    exclusion: Owner-occupied buildings are classified by the occupant's activity, not here.
+  - subject: real-estate
+    code: "531312"
+    title: Nonresidential Property Managers
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Firms that manage commercial property on behalf of owners.
+  - subject: real-estate
+    code: "531130"
+    title: Lessors of Miniwarehouses and Self-Storage Units
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Self-storage facilities.
+  - subject: real-estate
+    code: "5312"
+    title: Offices of Real Estate Agents and Brokers
+    match_quality: peripheral
+    primary_for_counting: false
+    inclusion: Brokerage supports the commercial property market.
+    exclusion: Brokers do not operate the facilities; mostly residential activity.
+  - subject: real-estate
+    code: "531311"
+    title: Residential Property Managers
+    match_quality: peripheral
+    primary_for_counting: false
+    inclusion: Large multifamily communities are listed by CISA under Real Estate.
+    exclusion: Mostly residential management with no public-assembly character.
+  # ---------------------------------------------------------------- Entertainment and Media
+  - subject: entertainment-and-media
+    code: "512131"
+    title: Motion Picture Theaters (except Drive-Ins)
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Movie theaters are public-facing entertainment venues.
+  - subject: entertainment-and-media
+    code: "713110"
+    title: Amusement and Theme Parks
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Amusement, theme and water parks.
+  - subject: entertainment-and-media
+    code: "512110"
+    title: Motion Picture and Video Production
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Studios and production facilities.
+    exclusion: Many production establishments are offices or small firms without a dedicated facility.
+  - subject: entertainment-and-media
+    code: "5122"
+    title: Sound Recording Industries
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Recording studios.
+    exclusion: Includes music publishers and labels without a studio facility.
+  - subject: entertainment-and-media
+    code: "5161"
+    title: Radio and Television Broadcasting Stations
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Broadcast studios and production centers.
+    overlap: Transmission infrastructure belongs to the Communications Sector, not Commercial Facilities.
+  # ---------------------------------------------------------------- Sports Leagues
+  - subject: sports-leagues
+    code: "711211"
+    title: Sports Teams and Clubs
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Professional and semi-professional teams.
+    exclusion: Stadium ownership is often public or held by a separate lessor; the facility itself may be classified elsewhere (for example 531120 or government).
+  - subject: sports-leagues
+    code: "711212"
+    title: Racetracks
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Horse, dog and motorsports racetracks.
+    overlap: Also relevant to Gaming (wagering); counted only here.
+  - subject: sports-leagues
+    code: "7114"
+    title: Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures
+    match_quality: peripheral
+    primary_for_counting: false
+    inclusion: Supporting business activity.
+    exclusion: Does not operate facilities.
+  # ---------------------------------------------------------------- Public Assembly
+  - subject: public-assembly
+    code: "712110"
+    title: Museums
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Museums and galleries open to the public.
+    exclusion: Government-run museums appear under government ownership in QCEW and are missing from private counts.
+  - subject: public-assembly
+    code: "712130"
+    title: Zoos and Botanical Gardens
+    match_quality: core
+    primary_for_counting: true
+    inclusion: Zoos, aquariums and botanical gardens.
+  - subject: public-assembly
+    code: "7111"
+    title: Performing Arts Companies
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Theater, dance and music companies that often operate performance venues.
+    exclusion: Many companies tour or rent venues they do not operate.
+  - subject: public-assembly
+    code: "561920"
+    title: Convention and Trade Show Organizers
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Organisers of conventions and trade shows held in convention centers.
+    exclusion: Publicly owned convention centers are frequently operated by government authorities and are absent from private-industry statistics.
+  - subject: public-assembly
+    code: "713940"
+    title: Fitness and Recreational Sports Centers
+    match_quality: peripheral
+    primary_for_counting: false
+    inclusion: Some community and recreation centers.
+    exclusion: Mostly membership gyms, not public-assembly facilities.
+  # ---------------------------------------------------------------- Outdoor Events
+  - subject: outdoor-events
+    code: "7113"
+    title: Promoters of Performing Arts, Sports, and Similar Events
+    match_quality: partial
+    primary_for_counting: true
+    inclusion: Festival, fair, concert and sports-event promoters, with and without their own facilities.
+    exclusion: Temporary events are often run by non-employer organisations, volunteers or government, which CBP and QCEW do not fully capture. There is no NAICS code for outdoor event sites as such.

@@ -1,0 +1,449 @@
+# Cross-sector relationships and the category-level supply chain of the Commercial Facilities Sector.
+# All relationships are general and category-level. No named companies, facilities or site-specific
+# dependencies. Strength reflects how directly typical commercial facilities depend on, or interact with,
+# the other sector; it is deliberately not inflated to fill the matrix.
+cross_sector:
+  # ------------------------------------------------------------------ Energy
+  - sector: energy
+    relationship_classes: [physical, economic, environmental, regulatory]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Commercial buildings are a major end-use market for electricity and natural gas; energy is one of the largest controllable operating expenses for owners and operators, and energy prices feed directly into rents, room rates and operating margins."
+    services_exchanged: ["Electricity delivery", "Natural gas delivery", "Fuel for standby generators", "Demand response and energy efficiency programs"]
+    resource_categories: ["Electricity", "Natural gas", "Diesel and other generator fuels", "Steam and chilled water from district systems where available"]
+    information_flows: ["Utility outage notifications and restoration estimates", "Interval meter and billing data", "Demand response event signals", "Rate and tariff information"]
+    operational_dependencies: ["Lighting, HVAC, refrigeration, vertical transportation, IT and life-safety systems require electric power", "Heating plants and kitchens commonly rely on natural gas", "Standby power duration depends on on-site fuel supply and refuelling"]
+    continuity_considerations: ["Define which loads backup power must carry and for how long", "Plan for refrigerated inventory loss during extended outages", "Arrange fuel resupply and generator testing", "Decide in advance when to close, shelter in place or evacuate during outages"]
+    resilience_practices: ["Backup power sized for life-safety and critical loads", "On-site solar and battery storage where feasible", "Energy management and demand flexibility", "Coordination with utilities on restoration priorities and communications"]
+    relevant_standards: ["NFPA 70 National Electrical Code", "NFPA 110 emergency and standby power systems", "ASHRAE 90.1", "International Energy Conservation Code", "ENERGY STAR Portfolio Manager"]
+    research_references: [eia-cbecs, doe-better-buildings, doe-bto]
+    sources: [cisa-sectors, eia-cbecs, eia, doe-bto]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Electricity and natural gas", description: "Utilities deliver the power and fuel that run building systems, refrigeration, IT and life-safety equipment."}
+      - {direction: to_commercial, type: economic, exchanged: "Efficiency incentives and demand response programs", description: "Utility programs pay or credit facilities for efficiency upgrades and load reduction during peak periods."}
+      - {direction: from_commercial, type: economic, exchanged: "Energy demand and revenue", description: "Commercial buildings purchase a large share of retail electricity and natural gas, shaping utility load and revenue."}
+      - {direction: from_commercial, type: environmental, exchanged: "Load flexibility and distributed generation", description: "Facilities with controllable loads, on-site solar or batteries can reduce grid stress during peak demand."}
+  # ------------------------------------------------------------------ Communications
+  - sector: communications
+    relationship_classes: [digital, physical, economic]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Facilities purchase wired, wireless and broadband services; entertainment, media and sports organisations are also major producers and distributors of content carried over communications networks."
+    services_exchanged: ["Internet and wide-area connectivity", "Voice and emergency calling", "Cellular coverage and in-building wireless", "Broadcast and content distribution"]
+    resource_categories: ["Fixed broadband and fibre", "Wireless and cellular capacity", "Broadcast transmission", "Satellite links"]
+    information_flows: ["Payment authorisations and booking traffic", "Emergency calls and public alerts", "Live broadcasts and streaming feeds", "Remote monitoring of building systems"]
+    operational_dependencies: ["Card payments, reservations, ticketing and cloud systems require connectivity", "Large venues depend on in-building wireless capacity for operations and attendee communications", "Broadcast operations depend on transmission and distribution networks"]
+    continuity_considerations: ["Identify which operations stop without connectivity", "Plan offline payment and check-in procedures", "Maintain alternative channels for staff and emergency communications"]
+    resilience_practices: ["Diverse carriers and physically diverse entry paths where feasible", "Cellular or satellite failover", "Radio communications for event staff", "Manual fallback procedures"]
+    relevant_standards: ["NFPA 72 emergency communications provisions", "Fire code requirements for emergency responder radio coverage as adopted locally"]
+    research_references: [cisa-sectors]
+    sources: [cisa-sectors, cisa-commercial-facilities]
+    flows:
+      - {direction: to_commercial, type: digital, exchanged: "Broadband, voice and wireless services", description: "Carriers provide the connectivity on which payments, bookings, ticketing and cloud-hosted systems depend."}
+      - {direction: to_commercial, type: digital, exchanged: "Emergency alerting and 911 connectivity", description: "Networks carry emergency calls and public warnings to and from facilities."}
+      - {direction: from_commercial, type: economic, exchanged: "Content and demand for capacity", description: "Sports, entertainment and media facilities produce content distributed over communications networks and create concentrated demand for wireless capacity at events."}
+  # ------------------------------------------------------------------ Information Technology
+  - sector: information-technology
+    relationship_classes: [digital, economic, organizational]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Commercial facilities are large buyers of software, cloud services and IT services, from property management and point-of-sale platforms to building automation software and e-commerce."
+    services_exchanged: ["Cloud hosting and software as a service", "Managed IT and security services", "Hardware and network equipment", "Identity and authentication services"]
+    resource_categories: ["Business applications", "Cloud infrastructure", "Building technology software", "Security tools"]
+    information_flows: ["Software updates and vulnerability advisories", "Telemetry and logs from managed services", "Customer and transaction data processed by vendors"]
+    operational_dependencies: ["Reservations, ticketing, point-of-sale and property management are commonly cloud-hosted or vendor-managed", "Building automation increasingly relies on IP networks and vendor software", "Shared platforms mean one provider outage can affect many facilities at once"]
+    continuity_considerations: ["Map critical applications and their providers", "Plan for vendor outages as well as cyber incidents", "Keep offline procedures and data exports for essential operations"]
+    resilience_practices: ["Third-party risk management and contract security requirements", "Backups and tested recovery", "Network segmentation", "Patch and vulnerability management"]
+    relevant_standards: ["NIST CSF 2.0", "NIST SP 800-161", "CIS Controls", "ISO/IEC 27001", "PCI DSS"]
+    research_references: [nist-csf-2, nist-sp-800-161]
+    sources: [cisa-sectors, nist-csf-2, nist-sp-800-161, cisa-cpg]
+    flows:
+      - {direction: to_commercial, type: digital, exchanged: "Software platforms and cloud services", description: "IT providers supply the business applications and infrastructure that run bookings, sales, ticketing and building management."}
+      - {direction: to_commercial, type: organizational, exchanged: "Managed services and security support", description: "Service providers often administer facility systems remotely, which makes them part of the facility's risk boundary."}
+      - {direction: from_commercial, type: economic, exchanged: "Technology demand and transaction data", description: "Facilities are a large customer base for vertical software and IT services and generate data processed by providers."}
+  # ------------------------------------------------------------------ Water and Wastewater
+  - sector: water-and-wastewater
+    relationship_classes: [physical, environmental, regulatory]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Facilities pay for potable water and wastewater service; lodging, food retail, venues and resorts are water-intensive, and water costs and conservation requirements affect operations."
+    services_exchanged: ["Potable water supply", "Wastewater collection and treatment", "Water for fire protection", "Stormwater management"]
+    resource_categories: ["Potable water", "Fire service water", "Wastewater capacity"]
+    information_flows: ["Boil water and service interruption notices", "Water quality reports", "Pretreatment and discharge requirements"]
+    operational_dependencies: ["Sprinkler systems and fire hydrants need adequate water pressure", "Restrooms, kitchens, cooling towers, pools and laundries require water", "Loss of water or sewer service commonly forces closure of occupied buildings"]
+    continuity_considerations: ["Know closure triggers for loss of water or sanitation", "Plan for fire watch if sprinkler water supply is impaired", "Arrange temporary water and sanitation for prolonged disruptions"]
+    resilience_practices: ["Water conservation fixtures and metering", "Water management programs for building water systems", "Temporary water and sanitation contingency contracts", "Backflow prevention maintenance"]
+    relevant_standards: ["NFPA 13", "NFPA 25", "EPA WaterSense", "ASHRAE Standard 188 legionellosis risk management for building water systems"]
+    research_references: [epa-watersense]
+    sources: [cisa-sectors, epa-watersense, nfpa]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Potable and fire service water", description: "Water utilities supply domestic water and the pressure needed for sprinklers and hydrants."}
+      - {direction: to_commercial, type: physical, exchanged: "Wastewater collection and treatment", description: "Sewer service removes wastewater from restrooms, kitchens and laundries."}
+      - {direction: from_commercial, type: environmental, exchanged: "Wastewater discharges and demand", description: "Food service and other facilities discharge fats, oils and grease and other wastewater subject to local pretreatment rules."}
+  # ------------------------------------------------------------------ Transportation Systems
+  - sector: transportation-systems
+    relationship_classes: [physical, economic, geographic, workforce]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Transportation brings customers, guests, fans and workers to facilities and moves goods to stores and venues; air travel and road access drive lodging and event demand."
+    services_exchanged: ["Freight and parcel delivery", "Public transit and roads for visitors and workers", "Air travel for guests and event attendees", "Parking and mobility services"]
+    resource_categories: ["Trucking and logistics", "Transit", "Aviation", "Road networks"]
+    information_flows: ["Traffic and transit service status", "Shipment tracking", "Travel demand indicators"]
+    operational_dependencies: ["Retail replenishment depends on timely freight", "Event ingress and egress depend on road, transit and parking capacity", "Lodging demand depends on air and road travel"]
+    continuity_considerations: ["Plan for delivery delays and road closures", "Coordinate event transportation plans with authorities", "Consider worker commuting disruptions"]
+    resilience_practices: ["Inventory buffers for critical goods", "Multiple carriers and routes", "Transportation management plans for events", "Remote or flexible staffing where feasible"]
+    relevant_standards: ["Local traffic management and special event permits"]
+    research_references: [bts]
+    sources: [cisa-sectors, bts]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Freight delivery of goods and supplies", description: "Carriers deliver merchandise, food and operating supplies to stores, hotels and venues."}
+      - {direction: to_commercial, type: physical, exchanged: "Movement of customers and workers", description: "Roads, transit and air service bring visitors and staff to facilities."}
+      - {direction: from_commercial, type: economic, exchanged: "Travel and freight demand", description: "Events, tourism and retail generate passenger trips and freight volumes."}
+  # ------------------------------------------------------------------ Financial Services
+  - sector: financial-services
+    relationship_classes: [digital, economic, regulatory]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Commercial real estate is financed by banks, insurers and capital markets; card and electronic payments are the main way customers pay; insurance transfers property and business interruption risk."
+    services_exchanged: ["Payment processing and card acceptance", "Commercial real estate lending and equity", "Property and business interruption insurance", "Cash handling and banking services"]
+    resource_categories: ["Payments", "Credit", "Insurance", "Cash logistics"]
+    information_flows: ["Payment authorisations and settlement data", "Loan covenants and financial reporting", "Anti-money laundering reports from casinos and card clubs"]
+    operational_dependencies: ["Most customer transactions depend on payment networks", "Development and refinancing depend on credit markets", "Casinos have Bank Secrecy Act obligations as financial institutions"]
+    continuity_considerations: ["Plan for payment processor outages", "Understand insurance coverage, deductibles and business interruption terms", "Monitor refinancing risk"]
+    resilience_practices: ["Backup payment processing and offline procedures", "Insurance and risk financing reviews", "Payment security under PCI DSS"]
+    relevant_standards: ["PCI DSS", "Bank Secrecy Act requirements for casinos"]
+    research_references: [federal-reserve, fdic]
+    sources: [cisa-sectors, pci-ssc, federal-reserve, fdic, fincen]
+    flows:
+      - {direction: to_commercial, type: digital, exchanged: "Payment processing", description: "Acquirers and processors authorise and settle card and digital payments for merchants, hotels and venues."}
+      - {direction: to_commercial, type: economic, exchanged: "Credit, equity and insurance", description: "Lenders, investors and insurers finance and protect commercial property and operations."}
+      - {direction: from_commercial, type: economic, exchanged: "Loan demand, premiums and payment volume", description: "Commercial real estate loans are a significant asset class for many banks, and facilities generate large payment volumes."}
+      - {direction: from_commercial, type: regulatory, exchanged: "Currency transaction and suspicious activity reports", description: "Covered casinos and card clubs report to FinCEN under the Bank Secrecy Act."}
+  # ------------------------------------------------------------------ Emergency Services
+  - sector: emergency-services
+    relationship_classes: [physical, organizational, regulatory]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Large events often contract for public safety and emergency medical staffing; facilities rely on public fire, EMS and law enforcement response."
+    services_exchanged: ["Fire suppression and rescue", "Emergency medical services", "Law enforcement response", "Fire inspection and code enforcement", "Event public safety coordination"]
+    resource_categories: ["Responder personnel", "Fire and EMS apparatus", "Dispatch and 911 services"]
+    information_flows: ["Pre-incident planning information", "Event operations plans and permits", "Public alerts and incident communications"]
+    operational_dependencies: ["Life-safety design assumes timely fire department response", "Large events require coordinated medical and public safety coverage", "Alarm monitoring connects to emergency dispatch"]
+    continuity_considerations: ["Coordinate in advance with local responders", "Plan for responder delays during regional disasters", "Integrate with incident command"]
+    resilience_practices: ["Joint exercises and pre-incident planning", "NIMS-compatible incident management", "On-site medical and first aid capability", "Accessible evacuation planning"]
+    relevant_standards: ["NIMS", "NFPA 101", "NFPA 3000"]
+    research_references: [fema-nims, usfa]
+    sources: [cisa-sectors, fema-nims, usfa, cisa-crowded-places]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Emergency response", description: "Fire, EMS and law enforcement agencies respond to incidents at commercial facilities."}
+      - {direction: to_commercial, type: regulatory, exchanged: "Inspection and permitting", description: "Fire marshals and code officials inspect facilities and permit events and special effects."}
+      - {direction: from_commercial, type: organizational, exchanged: "Planning information and coordination", description: "Facilities share emergency plans and event information with responders and support unified command."}
+  # ------------------------------------------------------------------ Food and Agriculture
+  - sector: food-and-agriculture
+    relationship_classes: [physical, economic, regulatory]
+    strength: direct
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Grocery retailers are a primary channel through which food reaches consumers, and lodging, venues and attractions run extensive food and beverage operations."
+    services_exchanged: ["Food and beverage supply", "Food distribution", "Food safety oversight"]
+    resource_categories: ["Fresh and packaged food", "Beverages", "Food service supplies"]
+    information_flows: ["Product recalls", "Food safety inspection results", "Supply availability and pricing"]
+    operational_dependencies: ["Supermarkets and convenience stores depend on continuous food supply and cold chain", "Concessions and restaurants in facilities depend on food distributors", "Food safety requirements apply to food handling at facilities"]
+    continuity_considerations: ["Protect refrigerated inventory during power loss", "Plan alternate suppliers for key items", "Implement recall response procedures"]
+    resilience_practices: ["Cold chain monitoring", "Supplier diversification", "Food safety management systems"]
+    relevant_standards: ["FDA Food Code as adopted by states and localities"]
+    research_references: [census-retail]
+    sources: [cisa-sectors, census-retail]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Food and beverage products", description: "Producers and distributors supply grocery stores, restaurants, concessions and hotel kitchens."}
+      - {direction: from_commercial, type: economic, exchanged: "Retail and food service sales channel", description: "Stores, hotels and venues sell food to consumers and are a major market for food producers."}
+  # ------------------------------------------------------------------ Healthcare and Public Health
+  - sector: healthcare-and-public-health
+    relationship_classes: [organizational, regulatory, economic]
+    strength: conditional
+    confidence: high
+    evidence_status: widely_accepted
+    economic_relationship: "Medical office buildings are a commercial real estate property type, retail pharmacies sit within retail facilities, and public health conditions strongly affect demand for lodging, events and retail."
+    services_exchanged: ["Public health guidance", "Emergency medical care for guests and workers", "Space for medical offices and clinics", "Retail pharmacy access"]
+    resource_categories: ["Public health information", "Medical care capacity"]
+    information_flows: ["Public health advisories", "Disease outbreak information", "Guidance on ventilation and cleaning"]
+    operational_dependencies: ["During public health emergencies, public health orders and guidance can restrict or reshape facility operations", "Large events plan around hospital and EMS capacity"]
+    continuity_considerations: ["Maintain public health emergency plans", "Plan for workforce absenteeism", "Prepare ventilation and cleaning measures"]
+    resilience_practices: ["Public health preparedness plans", "Indoor air quality management", "Coordination with local health departments"]
+    relevant_standards: ["ASHRAE Standard 241", "ASHRAE 62.1"]
+    research_references: [epa-iaq]
+    sources: [cisa-sectors, epa-iaq]
+    flows:
+      - {direction: to_commercial, type: regulatory, exchanged: "Public health guidance and orders", description: "Health authorities issue guidance and, in emergencies, orders that affect occupancy and operations."}
+      - {direction: from_commercial, type: economic, exchanged: "Space and access to the public", description: "Real estate provides medical office space, and retail facilities host pharmacies and clinics."}
+  # ------------------------------------------------------------------ Government Services and Facilities
+  - sector: government-services-and-facilities
+    relationship_classes: [regulatory, organizational, economic]
+    strength: indirect
+    confidence: medium
+    evidence_status: documented
+    economic_relationship: "Governments lease commercial office space, own many convention centers, arenas and museums, and levy property, sales and occupancy taxes that fund public services."
+    services_exchanged: ["Permitting, zoning and code enforcement", "Leasing of commercial space by agencies", "Public ownership of venues"]
+    resource_categories: ["Regulatory services", "Public venues and land"]
+    information_flows: ["Permits and inspections", "Tax filings", "Emergency management coordination"]
+    operational_dependencies: ["Construction and events require permits", "Some public assembly venues are government-owned and operated"]
+    continuity_considerations: ["Account for permitting delays", "Clarify roles when venues serve emergency functions"]
+    resilience_practices: ["Public-private partnership in emergency planning", "Clear agreements for emergency use of facilities"]
+    relevant_standards: ["International Building Code and other adopted codes"]
+    research_references: [census-construction-spending]
+    sources: [cisa-sectors, cisa-cf-ssp]
+    flows:
+      - {direction: to_commercial, type: regulatory, exchanged: "Permits, inspections and zoning", description: "State and local governments regulate construction, occupancy and events."}
+      - {direction: from_commercial, type: economic, exchanged: "Tax revenue and leased space", description: "Facilities generate sales, property and occupancy tax revenue and lease space to government agencies."}
+  # ------------------------------------------------------------------ Critical Manufacturing
+  - sector: critical-manufacturing
+    relationship_classes: [physical, economic]
+    strength: indirect
+    confidence: medium
+    evidence_status: documented
+    economic_relationship: "Building equipment such as HVAC units, elevators, electrical gear and generators is produced by manufacturers, and replacement lead times affect facility maintenance and construction schedules."
+    services_exchanged: ["Electrical equipment", "HVAC and refrigeration equipment", "Elevators and escalators", "Generators and transformers"]
+    resource_categories: ["Building equipment", "Replacement parts"]
+    information_flows: ["Equipment lead times", "Product safety notices", "Firmware updates for connected equipment"]
+    operational_dependencies: ["Major equipment failures may require long-lead replacement components", "Connected equipment relies on manufacturer support and updates"]
+    continuity_considerations: ["Track lead times for critical equipment", "Hold spares for critical components", "Plan temporary equipment rental"]
+    resilience_practices: ["Spare parts strategies", "Equipment lifecycle planning", "Rental agreements for temporary chillers and generators"]
+    relevant_standards: ["UL product safety standards", "ISA/IEC 62443 for connected equipment"]
+    research_references: [isa-62443]
+    sources: [cisa-sectors, isa-62443]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Building equipment and components", description: "Manufacturers supply equipment that facilities install and replace over building lifecycles."}
+      - {direction: from_commercial, type: economic, exchanged: "Equipment demand", description: "Construction and replacement cycles in commercial buildings are a market for equipment manufacturers."}
+  # ------------------------------------------------------------------ Chemical
+  - sector: chemical
+    relationship_classes: [physical, regulatory, economic]
+    strength: indirect
+    confidence: medium
+    evidence_status: documented
+    economic_relationship: "Facilities purchase refrigerants, cleaning and sanitation products, pool and water treatment chemicals and fuels; retailers sell many consumer chemical products."
+    services_exchanged: ["Refrigerants", "Cleaning and disinfection products", "Pool and water treatment chemicals", "Consumer chemical products for resale"]
+    resource_categories: ["Refrigerants", "Sanitation chemicals", "Water treatment chemicals"]
+    information_flows: ["Safety data sheets", "Refrigerant regulatory changes", "Product recalls"]
+    operational_dependencies: ["Refrigeration and HVAC depend on refrigerant availability and regulatory compliance", "Pools, spas and cooling towers require treatment chemicals", "Cleaning programs depend on sanitation products"]
+    continuity_considerations: ["Plan for refrigerant transitions and supply constraints", "Store chemicals safely and in limited quantities"]
+    resilience_practices: ["Refrigerant management and leak detection", "Hazard communication training", "Approved supplier lists"]
+    relevant_standards: ["EPA Section 608 refrigerant management", "OSHA hazard communication standard"]
+    research_references: [epa-section-608]
+    sources: [cisa-sectors, epa-section-608, osha]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Refrigerants, cleaning and treatment chemicals", description: "Chemical producers and distributors supply products used in refrigeration, sanitation and water treatment."}
+      - {direction: from_commercial, type: economic, exchanged: "Retail distribution of consumer chemicals", description: "Retailers sell household and consumer chemical products to the public."}
+  # ------------------------------------------------------------------ Defense Industrial Base
+  - sector: defense-industrial-base
+    relationship_classes: [economic]
+    strength: weak
+    confidence: low
+    evidence_status: editorial
+    economic_relationship: "Limited direct relationship. Some defense contractors lease commercial office and flex space, and some lodging and retail demand is linked to defense installations in particular regions."
+    services_exchanged: ["Leased office and flex space"]
+    resource_categories: ["Commercial space"]
+    information_flows: ["Lease requirements"]
+    operational_dependencies: ["No general operational dependency of commercial facilities on this sector"]
+    continuity_considerations: ["Regional demand may shift with defense spending patterns"]
+    resilience_practices: ["Tenant diversification"]
+    relevant_standards: []
+    research_references: [applied-insight-editorial]
+    sources: [cisa-sectors, applied-insight-editorial]
+    flows:
+      - {direction: from_commercial, type: economic, exchanged: "Leased commercial space", description: "Commercial real estate provides office and flex space to some defense contractors."}
+  # ------------------------------------------------------------------ Dams
+  - sector: dams
+    relationship_classes: [physical, geographic, environmental]
+    strength: conditional
+    confidence: medium
+    evidence_status: documented
+    economic_relationship: "Indirect. Dams contribute hydropower to the grid, water supply and flood control; reservoirs support recreation and tourism that draw on lodging and outdoor events in some regions."
+    services_exchanged: ["Flood risk reduction", "Water supply storage", "Hydropower contribution to the grid"]
+    resource_categories: ["Water storage", "Flood control"]
+    information_flows: ["Emergency action plan notifications for downstream areas", "Flood inundation information"]
+    operational_dependencies: ["Facilities downstream of dams may be within inundation areas and should know local warning procedures"]
+    continuity_considerations: ["Check whether a facility lies in a dam inundation area and include it in flood planning"]
+    resilience_practices: ["Flood preparedness", "Subscription to local alerts"]
+    relevant_standards: []
+    research_references: [fema]
+    sources: [cisa-sectors, fema]
+    flows:
+      - {direction: to_commercial, type: environmental, exchanged: "Flood risk reduction and water storage", description: "Where present, dams reduce flood risk and store water used downstream, while failure or emergency releases pose a location-specific hazard."}
+  # ------------------------------------------------------------------ Nuclear
+  - sector: nuclear
+    relationship_classes: [physical, geographic]
+    strength: weak
+    confidence: medium
+    evidence_status: documented
+    economic_relationship: "Minimal direct relationship. Nuclear plants supply electricity to the grid, and facilities within emergency planning zones around plants are included in offsite emergency plans."
+    services_exchanged: ["Electricity via the grid (indirect)"]
+    resource_categories: ["Grid electricity"]
+    information_flows: ["Public protective action information within emergency planning zones"]
+    operational_dependencies: ["No direct operational dependency beyond grid electricity"]
+    continuity_considerations: ["Facilities near nuclear plants should understand local public alert and protective action procedures"]
+    resilience_practices: ["Inclusion in local all-hazards planning"]
+    relevant_standards: []
+    research_references: [fema]
+    sources: [cisa-sectors, fema]
+    flows:
+      - {direction: to_commercial, type: physical, exchanged: "Electricity via the grid", description: "Nuclear generation contributes to grid supply; commercial facilities do not usually contract with plants directly."}
+
+supply_chain:
+  nodes:
+    # ---------------------------------------------------------- inputs
+    - {key: electricity-supply, label: Electricity supply, layer: inputs, description: "Grid electricity delivered by utilities, plus on-site generation, powering nearly every building system."}
+    - {key: natural-gas-and-fuel, label: Natural gas and fuels, layer: inputs, description: "Natural gas for heating and kitchens and fuels for standby generators."}
+    - {key: water-supply, label: Water and wastewater service, layer: inputs, description: "Potable water, fire service water and sewer service."}
+    - {key: connectivity, label: Telecommunications connectivity, layer: inputs, description: "Broadband, voice, cellular and in-building wireless services."}
+    - {key: software-and-cloud, label: Software and cloud services, layer: inputs, description: "Business applications, cloud hosting and building technology software provided by vendors."}
+    - {key: building-equipment, label: Building equipment and parts, layer: inputs, description: "HVAC, refrigeration, electrical, vertical transportation and life-safety equipment and replacement parts."}
+    - {key: merchandise, label: Merchandise and consumer goods, layer: inputs, description: "Goods purchased from manufacturers and wholesalers for resale."}
+    - {key: food-and-beverage, label: Food and beverage supply, layer: inputs, description: "Food and beverages for grocery, restaurants, concessions and hotel kitchens."}
+    - {key: capital-and-insurance, label: Capital and insurance, layer: inputs, description: "Equity, debt and insurance that finance and protect property and operations."}
+    - {key: workforce, label: Workforce, layer: inputs, description: "Employees and contractors who staff and operate facilities."}
+    - {key: content-and-talent, label: Content, talent and events, layer: inputs, description: "Performers, teams, productions and event programming that create demand for venues."}
+    # ---------------------------------------------------------- services
+    - {key: facility-services, label: Facility management and maintenance services, layer: services, description: "Integrated facility management, building equipment contractors and maintenance providers."}
+    - {key: cleaning-and-security-services, label: Cleaning and security services, layer: services, description: "Janitorial, pest control and contract security providers."}
+    - {key: logistics, label: Logistics and distribution, layer: services, description: "Freight carriers, distribution centers and last-mile delivery."}
+    - {key: payment-services, label: Payment processing services, layer: services, description: "Acquirers, processors and gateways that authorise and settle payments."}
+    - {key: property-management, label: Property management and leasing services, layer: services, description: "Managers, brokers and leasing agents acting for owners."}
+    - {key: event-services, label: Event production and promotion services, layer: services, description: "Promoters, organisers, staging, ticketing and food service contractors."}
+    # ---------------------------------------------------------- facilities
+    - {key: retail-facilities, label: Retail stores and shopping centers, layer: facilities, description: "Stores, malls and shopping centers."}
+    - {key: lodging-facilities, label: Hotels and lodging, layer: facilities, description: "Hotels, motels, resorts and other lodging."}
+    - {key: office-and-mixed-use, label: Office and mixed-use real estate, layer: facilities, description: "Office buildings, mixed-use developments, business parks and multifamily communities."}
+    - {key: venues, label: Stadiums, arenas and assembly venues, layer: facilities, description: "Sports venues, convention centers, theaters, museums and other assembly facilities."}
+    - {key: gaming-facilities, label: Casinos and gaming facilities, layer: facilities, description: "Commercial and tribal casinos, card rooms and racinos."}
+    - {key: event-sites, label: Outdoor event sites, layer: facilities, description: "Temporary and recurring outdoor event sites."}
+    # ---------------------------------------------------------- channels
+    - {key: in-person-channel, label: In-person visits, layer: channels, description: "Customers visiting facilities directly."}
+    - {key: digital-channels, label: Online booking, ticketing and e-commerce, layer: channels, description: "Websites, apps and platforms used to buy goods, book rooms and purchase tickets."}
+    - {key: broadcast-channel, label: Broadcast and streaming, layer: channels, description: "Distribution of live events and content to remote audiences."}
+    # ---------------------------------------------------------- customers
+    - {key: consumers, label: Consumers and shoppers, layer: customers, description: "Individuals buying goods and services."}
+    - {key: travelers, label: Travelers and guests, layer: customers, description: "Business and leisure travelers staying overnight."}
+    - {key: attendees, label: Event attendees and fans, layer: customers, description: "People attending events, games, shows and attractions."}
+    - {key: tenants, label: Tenants and businesses, layer: customers, description: "Businesses that lease space or buy services from facilities."}
+  links:
+    - {from: electricity-supply, to: retail-facilities, exchanged: "Power for lighting, refrigeration, point-of-sale and HVAC", description: "Stores cannot operate refrigeration or payments without power.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities, eia-cbecs]}
+    - {from: electricity-supply, to: lodging-facilities, exchanged: "Power for guest rooms, life-safety and building systems", description: "Hotels need power for occupied sleeping areas, elevators and life-safety systems.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities, eia-cbecs]}
+    - {from: electricity-supply, to: office-and-mixed-use, exchanged: "Power for HVAC, elevators, IT and lighting", description: "Office occupancy depends on functioning building systems.", confidence: high, evidence_status: widely_accepted, sources: [eia-cbecs]}
+    - {from: electricity-supply, to: venues, exchanged: "Power for venue systems and event production", description: "Large venues have high event-day loads for lighting, video, broadcast and HVAC.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities]}
+    - {from: electricity-supply, to: gaming-facilities, exchanged: "Continuous power for gaming systems and floors", description: "Gaming floors and systems operate around the clock and require reliable power.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities]}
+    - {from: natural-gas-and-fuel, to: lodging-facilities, exchanged: "Heating, hot water, kitchens and generator fuel", description: "Hotels commonly use gas for heating, laundry and kitchens and fuel for standby generators.", confidence: medium, evidence_status: documented, sources: [eia-cbecs]}
+    - {from: natural-gas-and-fuel, to: event-sites, exchanged: "Generator fuel for temporary power", description: "Outdoor events often rely on generators for temporary power.", confidence: high, evidence_status: widely_accepted, sources: [applied-insight-editorial]}
+    - {from: water-supply, to: lodging-facilities, exchanged: "Domestic, laundry, pool and fire service water", description: "Loss of water service generally forces hotel closure.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: water-supply, to: venues, exchanged: "Restroom, concession and fire service water", description: "Venues need water for sanitation, food service and sprinkler systems.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: connectivity, to: payment-services, exchanged: "Network transport for payment transactions", description: "Card authorisations require network connectivity between facilities and processors.", confidence: high, evidence_status: widely_accepted, sources: [pci-ssc]}
+    - {from: connectivity, to: digital-channels, exchanged: "Internet access for booking and e-commerce", description: "Online channels depend on connectivity for customers and operators.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: connectivity, to: broadcast-channel, exchanged: "Transmission and distribution capacity", description: "Live events reach remote audiences over broadcast and broadband networks.", confidence: high, evidence_status: widely_accepted, sources: [cisa-sectors]}
+    - {from: software-and-cloud, to: lodging-facilities, exchanged: "Property management, reservation and loyalty systems", description: "Hotel operations depend on vendor-provided property and reservation platforms.", confidence: high, evidence_status: widely_accepted, sources: [nist-sp-800-161]}
+    - {from: software-and-cloud, to: retail-facilities, exchanged: "Point-of-sale, inventory and e-commerce platforms", description: "Store and online sales run on vendor software and cloud services.", confidence: high, evidence_status: widely_accepted, sources: [nist-sp-800-161]}
+    - {from: software-and-cloud, to: gaming-facilities, exchanged: "Casino management and player tracking systems", description: "Gaming operations rely on licensed system suppliers.", confidence: high, evidence_status: documented, sources: [nigc]}
+    - {from: software-and-cloud, to: digital-channels, exchanged: "Ticketing, booking and commerce platforms", description: "Digital sales channels are commonly provided by specialised platforms.", confidence: high, evidence_status: widely_accepted, sources: [nist-sp-800-161]}
+    - {from: building-equipment, to: facility-services, exchanged: "Equipment and parts for installation and repair", description: "Contractors install and maintain equipment from manufacturers and distributors.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: merchandise, to: logistics, exchanged: "Goods shipped from suppliers", description: "Manufacturers and wholesalers ship goods through distribution networks.", confidence: high, evidence_status: widely_accepted, sources: [bts]}
+    - {from: food-and-beverage, to: logistics, exchanged: "Food shipped through cold chain distribution", description: "Perishable food moves through temperature-controlled distribution.", confidence: high, evidence_status: widely_accepted, sources: [bts]}
+    - {from: logistics, to: retail-facilities, exchanged: "Store replenishment", description: "Regular deliveries replenish store inventory.", confidence: high, evidence_status: widely_accepted, sources: [bts, census-retail]}
+    - {from: logistics, to: venues, exchanged: "Concession and event supplies", description: "Venues receive food, beverage and event equipment before events.", confidence: medium, evidence_status: documented, sources: [applied-insight-editorial]}
+    - {from: logistics, to: consumers, exchanged: "Last-mile delivery of online orders", description: "Carriers deliver e-commerce orders, some fulfilled from stores.", confidence: high, evidence_status: widely_accepted, sources: [census-retail]}
+    - {from: capital-and-insurance, to: office-and-mixed-use, exchanged: "Financing and insurance", description: "Development, acquisition and refinancing depend on capital markets and insurance.", confidence: high, evidence_status: widely_accepted, sources: [federal-reserve, fdic]}
+    - {from: capital-and-insurance, to: retail-facilities, exchanged: "Financing of shopping centers and stores", description: "Shopping centers and store networks rely on debt and equity financing.", confidence: high, evidence_status: widely_accepted, sources: [federal-reserve]}
+    - {from: workforce, to: facility-services, exchanged: "Skilled trades and technicians", description: "Maintenance depends on available HVAC, electrical and general maintenance workers.", confidence: high, evidence_status: widely_accepted, sources: [bls-oews]}
+    - {from: workforce, to: lodging-facilities, exchanged: "Hospitality staff", description: "Hotels are labour-intensive and depend on housekeeping, front desk and food service staff.", confidence: high, evidence_status: widely_accepted, sources: [bls-oews]}
+    - {from: content-and-talent, to: event-services, exchanged: "Performances, games and productions", description: "Promoters and leagues supply the events that fill venues.", confidence: high, evidence_status: widely_accepted, sources: [census-naics]}
+    - {from: event-services, to: venues, exchanged: "Booked events, ticketing and concessions", description: "Promoters and organisers book venues and supply event services.", confidence: high, evidence_status: widely_accepted, sources: [iavm]}
+    - {from: event-services, to: event-sites, exchanged: "Staging, power, sanitation and production", description: "Outdoor event sites are built largely from vendor-supplied infrastructure.", confidence: high, evidence_status: documented, sources: [applied-insight-editorial]}
+    - {from: facility-services, to: office-and-mixed-use, exchanged: "Operations and maintenance", description: "Service providers operate and maintain building systems for owners.", confidence: high, evidence_status: widely_accepted, sources: [ifma]}
+    - {from: facility-services, to: venues, exchanged: "Building operations and changeover support", description: "Venues rely on maintenance and operations staff and contractors.", confidence: high, evidence_status: widely_accepted, sources: [iavm]}
+    - {from: cleaning-and-security-services, to: venues, exchanged: "Event cleaning and contract security", description: "Venues commonly contract cleaning and event staffing.", confidence: high, evidence_status: widely_accepted, sources: [asis]}
+    - {from: cleaning-and-security-services, to: office-and-mixed-use, exchanged: "Janitorial and security services", description: "Office buildings commonly contract janitorial and security services.", confidence: high, evidence_status: widely_accepted, sources: [boma]}
+    - {from: property-management, to: office-and-mixed-use, exchanged: "Management and leasing", description: "Property managers and brokers operate and lease buildings for owners.", confidence: high, evidence_status: widely_accepted, sources: [boma]}
+    - {from: property-management, to: retail-facilities, exchanged: "Shopping center management and leasing", description: "Center managers and leasing teams handle common areas and tenant mix.", confidence: high, evidence_status: widely_accepted, sources: [icsc]}
+    - {from: payment-services, to: retail-facilities, exchanged: "Card authorisation and settlement", description: "Stores depend on processors to accept card payments.", confidence: high, evidence_status: widely_accepted, sources: [pci-ssc]}
+    - {from: payment-services, to: lodging-facilities, exchanged: "Payment for stays and outlets", description: "Hotels process deposits, room charges and outlet payments.", confidence: high, evidence_status: widely_accepted, sources: [pci-ssc]}
+    - {from: payment-services, to: digital-channels, exchanged: "Online payment gateways", description: "E-commerce, booking and ticketing depend on payment gateways.", confidence: high, evidence_status: widely_accepted, sources: [pci-ssc]}
+    - {from: retail-facilities, to: in-person-channel, exchanged: "Store shopping", description: "Stores serve customers in person.", confidence: high, evidence_status: widely_accepted, sources: [census-retail]}
+    - {from: retail-facilities, to: digital-channels, exchanged: "Store-based fulfillment of online orders", description: "Stores fulfill online orders for pickup or delivery.", confidence: high, evidence_status: widely_accepted, sources: [census-retail]}
+    - {from: venues, to: broadcast-channel, exchanged: "Live event feeds", description: "Sports and entertainment venues originate broadcast and streaming content.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities]}
+    - {from: in-person-channel, to: consumers, exchanged: "Goods and services purchased on site", description: "Shoppers and visitors receive goods and experiences directly.", confidence: high, evidence_status: widely_accepted, sources: [census-retail]}
+    - {from: digital-channels, to: travelers, exchanged: "Room bookings", description: "Travelers book rooms through brand sites and online travel agencies.", confidence: high, evidence_status: widely_accepted, sources: [ahla]}
+    - {from: digital-channels, to: attendees, exchanged: "Tickets and admission", description: "Attendees buy tickets through online and mobile platforms.", confidence: high, evidence_status: widely_accepted, sources: [ftc]}
+    - {from: lodging-facilities, to: travelers, exchanged: "Overnight accommodation", description: "Hotels provide rooms and services to guests.", confidence: high, evidence_status: widely_accepted, sources: [ahla]}
+    - {from: venues, to: attendees, exchanged: "Live events and experiences", description: "Venues host games, concerts, shows and conventions.", confidence: high, evidence_status: widely_accepted, sources: [iavm]}
+    - {from: gaming-facilities, to: attendees, exchanged: "Gaming and entertainment", description: "Casinos provide gaming, dining and entertainment to visitors.", confidence: high, evidence_status: widely_accepted, sources: [aga-gaming]}
+    - {from: event-sites, to: attendees, exchanged: "Festivals, fairs and outdoor events", description: "Temporary sites host outdoor gatherings.", confidence: high, evidence_status: widely_accepted, sources: [cisa-commercial-facilities]}
+    - {from: office-and-mixed-use, to: tenants, exchanged: "Leased space and building services", description: "Owners provide space and services to business tenants.", confidence: high, evidence_status: widely_accepted, sources: [boma]}
+  strategies:
+    - slug: supplier-diversification
+      name: Supplier diversification
+      summary: "Qualify more than one source for critical goods and services so that the failure of a single supplier does not stop operations."
+      details:
+        how_it_helps: "Reduces single points of failure for merchandise, food, operating supplies, equipment parts and key service providers."
+        tradeoffs: "Additional sourcing and qualification effort, smaller volume discounts and more contracts to manage."
+        examples: ["Approved alternate distributors for food and operating supplies", "Second-source contracts for critical building equipment service", "Alternate carriers for store replenishment"]
+      sources: [ready-business, nist-sp-800-161]
+    - slug: strategic-buffers
+      name: Strategic inventory and spares buffers
+      summary: "Hold limited, deliberate stocks of critical goods and spare parts sized to expected disruption durations."
+      details:
+        how_it_helps: "Allows operations to continue through short supply interruptions and long equipment lead times."
+        tradeoffs: "Ties up capital and space; perishable goods cannot be buffered for long."
+        examples: ["Spare parts for critical HVAC and refrigeration components", "Reserve stocks of high-demand emergency goods before hurricane season", "Generator fuel reserves"]
+      sources: [ready-business]
+    - slug: utility-redundancy
+      name: Utility and power redundancy
+      summary: "Provide backup power, alternative fuel arrangements and on-site resources for the loads that must keep running during utility outages."
+      details:
+        how_it_helps: "Maintains life safety and critical operations and protects refrigerated inventory during grid or fuel disruptions."
+        tradeoffs: "Capital and maintenance costs, testing obligations and fuel storage requirements."
+        examples: ["Standby generators for life-safety and critical loads", "Solar with battery storage", "Pre-arranged temporary generator and chiller rental"]
+      sources: [ready-business, doe-better-buildings]
+    - slug: connectivity-and-payment-fallback
+      name: Connectivity and payment fallback
+      summary: "Plan alternate network paths and offline procedures so sales, check-in and admission can continue when connectivity or payment services fail."
+      details:
+        how_it_helps: "Limits revenue loss and customer impact from carrier, cloud or processor outages."
+        tradeoffs: "Offline transactions carry fraud and reconciliation risk and must be governed carefully."
+        examples: ["Cellular failover for store networks", "Store-and-forward payment procedures within processor rules", "Paper or offline check-in and ticket validation procedures"]
+      sources: [cisa-cpg, pci-ssc]
+    - slug: vendor-risk-management
+      name: Third-party and vendor risk management
+      summary: "Inventory critical vendors, set security and continuity requirements in contracts, and monitor them over time."
+      details:
+        how_it_helps: "Addresses the reality that many facility systems and services are operated by third parties whose failures or compromises affect many customers at once."
+        tradeoffs: "Requires governance capacity; smaller organisations have limited leverage over large providers."
+        examples: ["Contract clauses on incident notification and recovery times", "Remote access controls for building system vendors", "Periodic review of vendor assurance reports"]
+      sources: [nist-sp-800-161, cisa-cpg]
+    - slug: cross-training-and-staffing-flexibility
+      name: Cross-training and staffing flexibility
+      summary: "Train staff across roles and maintain relationships with staffing partners so essential functions continue when workers are unavailable."
+      details:
+        how_it_helps: "Reduces vulnerability to absenteeism during public health events, severe weather and transportation disruptions."
+        tradeoffs: "Training time and costs; some roles require licences or certifications."
+        examples: ["Cross-trained front desk and reservations staff", "Agreements with staffing agencies for event surges", "Documented procedures for critical tasks"]
+      sources: [ready-business]
+    - slug: mutual-aid-and-partnerships
+      name: Mutual aid and public-private partnerships
+      summary: "Build relationships with neighbouring facilities, local emergency management, utilities and responders before disruptions occur."
+      details:
+        how_it_helps: "Speeds information sharing, restoration and coordinated response during regional events."
+        tradeoffs: "Requires sustained engagement and clear agreements on roles and liabilities."
+        examples: ["Participation in local emergency management planning", "Agreements for use of venues as shelters or staging areas", "Joint exercises with responders"]
+      sources: [fema, fema-nims, cisa-commercial-facilities]
+    - slug: risk-transfer-and-contracts
+      name: Insurance and contractual risk transfer
+      summary: "Use insurance and contract terms to finance recovery from losses that cannot be prevented."
+      details:
+        how_it_helps: "Provides funds for repair and lost income and clarifies responsibilities among owners, tenants, operators and vendors."
+        tradeoffs: "Premiums and deductibles rise with risk; coverage exclusions and waiting periods can leave gaps."
+        examples: ["Property and business interruption insurance", "Event cancellation insurance", "Contingent business interruption coverage for supplier failures", "Lease and service contract clauses on responsibilities after damage"]
+      sources: [ready-business, applied-insight-editorial]

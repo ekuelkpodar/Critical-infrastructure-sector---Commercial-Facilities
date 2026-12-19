@@ -1,0 +1,663 @@
+# Threat categories for the Commercial Facilities Intelligence Atlas.
+# Defensive and educational descriptions only: no attack techniques, tooling, exploit steps or
+# facility-specific vulnerability information. No statistics are asserted.
+table: threat_categories
+items:
+  - slug: ransomware
+    name: Ransomware
+    category: Malicious software
+    summary: Malicious software that locks or steals an organization's data and systems and demands payment, which can halt reservations, ticketing, sales and building operations.
+    details:
+      plain_language: Ransomware is harmful software that scrambles files or locks computers so they cannot be used, and criminals demand money to unlock them. Some groups also steal data and threaten to publish it. For a hotel, store or venue, this can mean guests cannot check in, tickets cannot be scanned and cash registers stop working.
+      business_consequences:
+        - Interruption of reservations, check-in, point-of-sale, ticketing or gaming operations
+        - Loss of revenue during peak seasons or major events
+        - Exposure of guest, employee or payment data when data is stolen
+        - Recovery, investigation and legal costs
+        - Reputational harm and loss of guest trust
+        - Possible disruption of building management systems if connected networks are affected
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Assume an incident can happen and design for rapid recovery
+        - Limit the spread of any single compromise through segmentation and least privilege
+        - Protect the identities and backups that recovery depends on
+        - Plan for operating without technology for a period of time
+      prevention:
+        - Require multifactor authentication for remote access, email and administrator accounts
+        - Patch internet-facing systems promptly, prioritizing known exploited vulnerabilities
+        - Segment corporate, payment, guest and building technology networks
+        - Remove unapproved remote access tools and control vendor access
+        - Maintain offline or immutable backups protected by separate credentials
+      detection:
+        - Monitor endpoints and identities for unusual activity, especially privileged account use
+        - Alert on large-scale file changes or disabling of security tools
+        - Encourage staff to report unusual system behavior immediately
+      incident_response:
+        - Activate the incident response plan and assemble technical, legal, communications and operations leads
+        - Contain affected systems using pre-approved procedures while preserving evidence
+        - Engage insurers, counsel and forensic support according to plan
+        - Switch critical operations to manual fallback procedures
+        - Coordinate with law enforcement and follow government guidance on reporting
+      recovery:
+        - Restore systems in the agreed priority order from verified clean backups
+        - Reset credentials and confirm systems are trustworthy before reconnecting
+        - Reconcile transactions recorded manually during the outage
+        - Conduct a post-incident review and track improvements
+      workforce_education:
+        - Teach staff to recognize phishing and report suspicious messages
+        - Train property teams on manual fallback procedures
+        - Brief executives on decision-making during a ransomware event
+      guidance:
+        - CISA StopRansomware guidance and resources
+        - CISA Cross-Sector Cybersecurity Performance Goals
+        - NIST CSF 2.0 and NIST SP 800-61 incident response recommendations
+    sources: [cisa-stopransomware, cisa-cpg, nist-csf-2, nist-sp-800-61]
+    related: ["MITIGATED_BY control:backup-management", "MITIGATED_BY control:multifactor-authentication", "MITIGATED_BY control:network-segmentation", "MITIGATED_BY control:patch-management", "MITIGATED_BY control:incident-response-plan", "MITIGATED_BY control:privileged-access-management", "MITIGATED_BY control:manual-fallback-operations", "MITIGATED_BY control:recovery-testing"]
+    last_verified: "2026-12-19"
+
+  - slug: phishing-social-engineering
+    name: Phishing and social engineering
+    category: Social engineering
+    summary: Deceptive emails, texts, calls or in-person approaches that trick staff into revealing information, granting access or taking harmful actions.
+    details:
+      plain_language: Social engineering means fooling people rather than breaking technology. A message might pretend to be a manager, a vendor, a guest or IT support and ask someone to click a link, share a password or change account details. Busy frontline teams in hotels, stores and venues are frequent targets.
+      business_consequences:
+        - Stolen credentials leading to account takeover and further compromise
+        - Fraudulent payments, refunds or gift card purchases
+        - Disclosure of guest or employee personal information
+        - Malware infections that can lead to ransomware
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Combine technical filtering with a well-informed workforce
+        - Verify unusual requests through a separate, trusted channel
+        - Make reporting easy and blame-free
+        - Reduce the value of stolen passwords with strong authentication
+      prevention:
+        - Filter email for malicious links and attachments and authenticate sending domains
+        - Require multifactor authentication, preferring phishing-resistant methods for high-risk roles
+        - Establish call-back and verification procedures for password resets and payment changes
+        - Limit the personal and organizational information exposed in public directories where practical
+      detection:
+        - Provide a report-phishing button and monitor reports
+        - Watch for unusual sign-ins following reported messages
+        - Review mailbox rule changes and unexpected forwarding
+      incident_response:
+        - Remove malicious messages from all mailboxes once identified
+        - Reset affected credentials and review account activity
+        - Assess whether data or funds were affected and escalate per the incident plan
+      recovery:
+        - Restore any altered accounts or settings
+        - Share anonymized lessons with staff
+        - Update training and filtering based on the incident
+      workforce_education:
+        - Role-based training for front desk, cashiers, finance, engineering and executives
+        - Practice exercises framed as learning opportunities
+        - Clear guidance on what to do after clicking a suspicious link
+      guidance:
+        - CISA guidance on recognizing and reporting phishing
+        - NIST CSF 2.0 Awareness and Training category
+        - CIS Controls v8 Control 14 (Security Awareness and Skills Training)
+    sources: [cisa-cpg, nist-csf-2, cis-controls]
+    related: ["MITIGATED_BY control:email-security", "MITIGATED_BY control:security-awareness-training", "MITIGATED_BY control:multifactor-authentication", "MITIGATED_BY control:user-reporting", "MITIGATED_BY control:endpoint-protection"]
+    last_verified: "2026-12-19"
+
+  - slug: payment-card-data-theft
+    name: Payment card data theft
+    category: Data theft
+    summary: Unauthorized capture of cardholder data from point-of-sale systems, payment devices, back-office systems or service providers.
+    details:
+      plain_language: Hotels, stores, restaurants, casinos and stadiums process many card payments. Criminals try to steal card numbers so they can commit fraud. Protecting payment data means keeping as little of it as possible and keeping payment systems separate and well protected.
+      business_consequences:
+        - Fraud losses and chargebacks
+        - Card brand assessments and contractual penalties under acquirer agreements
+        - Forensic investigation and remediation costs
+        - Notification obligations and reputational harm
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, retail, sports-leagues]
+      defensive_principles:
+        - Minimize where card data exists through tokenization and encryption
+        - Isolate payment systems from other networks
+        - Treat payment devices as sensitive physical assets
+        - Hold service providers to the same expectations
+      prevention:
+        - Use point-to-point encryption and tokenization solutions where appropriate
+        - Segment the cardholder data environment
+        - Inspect payment devices for signs of tampering on a defined schedule
+        - Restrict and monitor access to payment systems, including vendor support access
+        - Maintain PCI DSS controls applicable to the organization
+      detection:
+        - Monitor payment environment logs and endpoints
+        - Use fraud monitoring and respond to common point of purchase notifications from processors
+        - Encourage staff to report devices that look altered
+      incident_response:
+        - Follow the incident plan, including obligations to notify the acquirer and card brands
+        - Preserve evidence and engage qualified forensic investigators where required
+        - Contain affected systems while maintaining safe payment alternatives
+      recovery:
+        - Remediate root causes before restoring normal payment processing
+        - Validate the environment against PCI DSS requirements
+        - Complete notifications as legally and contractually required
+      workforce_education:
+        - Train cashiers and front desk staff to inspect payment devices and handle cards safely
+        - Teach staff never to record card numbers on paper or in unapproved systems
+      guidance:
+        - PCI Security Standards Council resources (PCI DSS)
+        - FTC data security guidance for businesses
+    sources: [pci-ssc, ftc-data-security, nist-csf-2]
+    related: ["MITIGATED_BY control:payment-data-protection", "MITIGATED_BY control:network-segmentation", "MITIGATED_BY control:encryption-in-transit", "MITIGATED_BY control:fraud-monitoring", "MITIGATED_BY control:physical-protection-of-it-spaces", "MITIGATED_BY control:remote-access-security", "RELATED_TO technology:point-of-sale"]
+    last_verified: "2026-12-19"
+
+  - slug: business-email-compromise
+    name: Business email compromise
+    category: Fraud
+    summary: Fraud in which criminals impersonate or take over business email accounts to redirect payments, change payroll details or obtain sensitive information.
+    details:
+      plain_language: In business email compromise, a criminal pretends to be a trusted person, such as an executive, a vendor or a group booking client, or takes over their real email account. They then ask for a payment to a new bank account or for sensitive records. These scams can look very convincing.
+      business_consequences:
+        - Direct financial loss from misdirected payments
+        - Diverted payroll or vendor payments
+        - Disclosure of employee tax or personal information
+        - Damage to relationships with vendors and clients
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Never rely on email alone to authorize payment changes
+        - Protect email accounts with strong authentication
+        - Separate duties for financial transactions
+      prevention:
+        - Require independent verification, using known contact details, for any change to payment instructions
+        - Enforce multifactor authentication on email
+        - Authenticate sending domains and flag external and lookalike senders
+        - Apply dual approval for high-value or unusual payments
+      detection:
+        - Monitor for suspicious mailbox rules, forwarding and unusual sign-in locations
+        - Train finance and sales staff to recognize urgency and secrecy cues
+        - Encourage vendors and clients to confirm unexpected requests
+      incident_response:
+        - Contact the bank immediately to attempt payment recall
+        - Report the incident to law enforcement according to government guidance
+        - Secure compromised accounts and review for further misuse
+      recovery:
+        - Notify affected partners and review contractual implications
+        - Strengthen verification procedures based on lessons learned
+      workforce_education:
+        - Targeted training for finance, payroll, procurement, group sales and executive assistants
+        - Clear, practiced verification procedures
+      guidance:
+        - FBI and CISA public guidance on business email compromise
+        - NIST CSF 2.0
+    sources: [nist-csf-2, cis-controls, ftc-data-security]
+    related: ["MITIGATED_BY control:email-security", "MITIGATED_BY control:multifactor-authentication", "MITIGATED_BY control:security-awareness-training", "MITIGATED_BY control:fraud-monitoring", "MITIGATED_BY control:user-reporting", "RELATED_TO org:fbi"]
+    last_verified: "2026-12-19"
+
+  - slug: credential-compromise
+    name: Credential compromise
+    category: Identity
+    summary: Theft, guessing or reuse of usernames and passwords that allows unauthorized access to email, cloud services, property systems or loyalty accounts.
+    details:
+      plain_language: If someone obtains a person's password, they can log in as that person. Passwords can be stolen through scams, leaked from other websites or guessed when they are weak or reused. Both staff accounts and customer loyalty accounts can be affected.
+      business_consequences:
+        - Unauthorized access to business systems and data
+        - Loyalty point theft and customer account fraud
+        - Footholds for broader attacks including ransomware
+        - Investigation and customer support costs
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Make a stolen password insufficient on its own
+        - Give each person their own account with only the access they need
+        - Remove access quickly when it is no longer needed
+      prevention:
+        - Require multifactor authentication for staff and offer it to customers
+        - Eliminate shared accounts where possible and change default passwords
+        - Use single sign-on and centralized identity management
+        - Remove accounts promptly when staff or vendors leave
+      detection:
+        - Monitor for unusual sign-in patterns and impossible travel
+        - Watch for bulk login failures against customer portals
+        - Review privileged account use
+      incident_response:
+        - Reset compromised credentials and revoke active sessions
+        - Investigate what the account accessed
+        - Notify affected customers where required
+      recovery:
+        - Restore altered account settings and balances
+        - Strengthen authentication for affected systems
+      workforce_education:
+        - Teach staff about password managers and not reusing work passwords
+        - Explain how to respond to unexpected multifactor prompts
+      guidance:
+        - NIST CSF 2.0 Identity Management, Authentication, and Access Control category
+        - CISA Cross-Sector Cybersecurity Performance Goals
+    sources: [nist-csf-2, cisa-cpg, cis-controls]
+    related: ["MITIGATED_BY control:multifactor-authentication", "MITIGATED_BY control:identity-access-management", "MITIGATED_BY control:privileged-access-management", "MITIGATED_BY control:anomaly-detection", "MITIGATED_BY control:least-privilege", "RELATED_TO technology:identity-platforms"]
+    last_verified: "2026-12-19"
+
+  - slug: third-party-compromise
+    name: Third-party compromise
+    category: Third-party
+    summary: Security incidents originating at vendors, service providers or partners that affect the organization's systems, data or operations.
+    details:
+      plain_language: Commercial facilities depend on many outside companies, such as booking platforms, payment processors, IT providers and building maintenance contractors. If one of those companies is breached or goes offline, the problem can spread to its customers.
+      business_consequences:
+        - Exposure of guest or employee data held by vendors
+        - Disruption of outsourced services such as reservations, ticketing or payments
+        - Unauthorized access through vendor remote connections
+        - Shared liability and complex notification obligations
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Know every vendor that touches systems or data
+        - Grant vendors the least access needed, only when needed
+        - Plan for vendor failure
+      prevention:
+        - Maintain a third-party inventory with criticality tiers
+        - Assess vendor security before contracting and periodically afterwards
+        - Include security and incident-notification requirements in contracts
+        - Control and monitor vendor remote access
+      detection:
+        - Monitor vendor connections and activity in your environment
+        - Track vendor security notifications and public advisories
+      incident_response:
+        - Coordinate with the vendor to understand scope and impact
+        - Restrict or disconnect vendor access where needed
+        - Assess notification obligations with counsel
+      recovery:
+        - Activate contingency plans or alternate providers for critical services
+        - Reassess the vendor relationship and contract terms
+      workforce_education:
+        - Train procurement and business owners on vendor risk
+        - Ensure facilities staff understand rules for contractor remote access
+      guidance:
+        - NIST SP 800-161 Rev. 1 cybersecurity supply chain risk management practices
+        - NIST CSF 2.0 Cybersecurity Supply Chain Risk Management category
+    sources: [nist-sp-800-161, nist-csf-2, cis-controls]
+    related: ["MITIGATED_BY control:vendor-assurance", "MITIGATED_BY control:third-party-inventory", "MITIGATED_BY control:cyber-supply-chain-risk-management", "MITIGATED_BY control:remote-access-security", "MITIGATED_BY control:incident-response-plan", "MITIGATED_BY control:manual-fallback-operations"]
+    last_verified: "2026-12-19"
+
+  - slug: building-technology-compromise
+    name: Building technology compromise
+    category: Building technology
+    summary: Unauthorized access to or misuse of building automation, energy management and connected building systems, which could affect comfort, operations and safety.
+    details:
+      plain_language: Modern buildings use networked computers to run heating, cooling, lighting, elevators and energy systems. If those systems are accessed without permission or disrupted, occupants could be affected. Protecting them requires cooperation between facilities engineers, IT and vendors.
+      business_consequences:
+        - Loss of heating, cooling, ventilation or lighting in occupied spaces
+        - Spoilage risk where refrigeration is affected
+        - Disruption of events, guest stays or tenant operations
+        - Increased energy costs and equipment wear
+        - Potential safety concerns where systems support life-safety functions
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Put occupant safety and system availability first in every security decision
+        - Know what building systems exist and how they connect
+        - Separate building systems from other networks and from the internet
+        - Ensure buildings can be operated manually if automation is unavailable
+      prevention:
+        - Maintain a building technology inventory
+        - Place building systems on separated networks with documented connections
+        - Control and log vendor remote access to building platforms
+        - Change default credentials and use named accounts where supported
+        - Plan upgrades for unsupported building controllers and software
+      detection:
+        - Use passive monitoring suitable for operational technology
+        - Alert on configuration changes outside approved windows
+        - Encourage engineers to report unexplained system behavior to security
+      incident_response:
+        - Involve facilities engineering immediately and prioritize occupant safety
+        - Isolate external connections while keeping local control functioning
+        - Switch to manual operation where needed
+      recovery:
+        - Restore controller programs and configurations from verified backups
+        - Verify safe operation, including life-safety interfaces, before resuming automation
+        - Review vendor access and network design
+      workforce_education:
+        - Train engineers on cyber hygiene for building workstations and vendor sessions
+        - Train IT staff on the safety implications of building systems
+      guidance:
+        - NIST SP 800-82 Rev. 3 Guide to Operational Technology Security
+        - ISA/IEC 62443 series concepts
+        - CISA industrial control systems resources
+    sources: [nist-sp-800-82r3, isa-62443, cisa-ics]
+    related: ["MITIGATED_BY control:building-network-separation", "MITIGATED_BY control:building-technology-inventory", "MITIGATED_BY control:building-system-monitoring", "MITIGATED_BY control:remote-access-security", "MITIGATED_BY control:building-technology-lifecycle", "MITIGATED_BY control:manual-fallback-operations", "RELATED_TO system:building-management-system", "RELATED_TO technology:operational-technology"]
+    last_verified: "2026-12-19"
+
+  - slug: ecommerce-skimming
+    name: E-commerce skimming
+    category: Data theft
+    summary: Unauthorized changes to websites or payment pages that capture customers' payment or personal details during online booking or checkout.
+    details:
+      plain_language: When people book rooms, buy tickets or shop online, they type card details into web pages. If a criminal secretly changes the code on those pages, the details can be copied. Protecting payment pages and the scripts they load is essential.
+      business_consequences:
+        - Theft of customer card and personal data
+        - Fraud, chargebacks and contractual penalties
+        - Notification obligations and reputational damage
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, retail, sports-leagues]
+      defensive_principles:
+        - Keep control of every script running on payment pages
+        - Reduce exposure by using hosted payment fields from validated providers
+        - Detect unauthorized page changes quickly
+      prevention:
+        - Inventory and authorize scripts loaded on payment pages
+        - Use hosted or embedded payment solutions that reduce data handled by your site
+        - Apply secure development and change management to web properties
+        - Assess third-party web components and services
+      detection:
+        - Monitor payment pages for unauthorized changes
+        - Respond to processor and customer reports of fraud linked to online purchases
+      incident_response:
+        - Remove unauthorized code and preserve evidence
+        - Notify acquirers and card brands as contractually required
+        - Assess notification obligations with counsel
+      recovery:
+        - Validate the site's integrity before resuming normal operation
+        - Review vendor and development practices
+      workforce_education:
+        - Train web developers and marketing teams on the risks of adding third-party scripts
+      guidance:
+        - PCI DSS v4.0 requirements for payment page script management
+        - NIST Secure Software Development Framework
+    sources: [pci-ssc, nist-ssdf, ftc-data-security]
+    related: ["MITIGATED_BY control:payment-data-protection", "MITIGATED_BY control:secure-software-development", "MITIGATED_BY control:change-management", "MITIGATED_BY control:fraud-monitoring", "MITIGATED_BY control:authorized-vulnerability-scanning", "RELATED_TO technology:ecommerce-platforms"]
+    last_verified: "2026-12-19"
+
+  - slug: service-disruption-ddos
+    name: Service disruption and denial of service
+    category: Availability
+    summary: Deliberate overloading of websites, networks or online services that makes booking, ticketing or guest services unavailable.
+    details:
+      plain_language: A denial-of-service attack floods a website or network with so much traffic that real customers cannot get through. This can be especially harmful during ticket on-sales, holiday shopping or major events.
+      business_consequences:
+        - Lost sales and bookings during the disruption
+        - Customer frustration and reputational harm
+        - Disruption of in-venue connectivity and digital ticketing
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, retail, sports-leagues]
+      defensive_principles:
+        - Design critical online services for resilience and capacity
+        - Use providers that can absorb and filter traffic
+        - Plan alternatives for critical services
+      prevention:
+        - Use content delivery and traffic filtering services for public websites
+        - Plan capacity for predictable peaks such as on-sales
+        - Coordinate protections with internet service providers
+      detection:
+        - Monitor traffic levels and service availability
+        - Set alerts for abnormal traffic patterns
+      incident_response:
+        - Activate provider mitigation and communicate with customers
+        - Use alternative channels for critical transactions
+      recovery:
+        - Review capacity and mitigation arrangements after the event
+      workforce_education:
+        - Prepare customer service teams with messages for service disruptions
+      guidance:
+        - CISA guidance on understanding and responding to denial-of-service attacks
+        - NIST CSF 2.0 Technology Infrastructure Resilience category
+    sources: [nist-csf-2, cisa-cpg]
+    related: ["MITIGATED_BY control:security-monitoring", "MITIGATED_BY control:incident-communications", "MITIGATED_BY control:manual-fallback-operations", "MITIGATED_BY control:business-impact-analysis", "MITIGATED_BY control:incident-response-exercises", "RELATED_TO technology:ticketing-platforms"]
+    last_verified: "2026-12-19"
+
+  - slug: insider-misuse
+    name: Insider misuse
+    category: Insider
+    summary: Intentional or careless misuse of authorized access by employees, contractors or partners that harms the organization, guests or tenants.
+    details:
+      plain_language: Insiders are people who already have access, such as staff or contractors. Most are trustworthy, but sometimes access is misused on purpose or by mistake, for example by looking up guest records without a reason or mishandling cash and refunds.
+      business_consequences:
+        - Privacy violations involving guests, celebrities or employees
+        - Fraud, theft and financial loss
+        - Sabotage or disruption of systems
+        - Legal liability and reputational harm
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Grant access based on job need and review it regularly
+        - Separate duties for sensitive transactions
+        - Monitor sensitive actions fairly and transparently
+        - Foster a positive workplace culture and clear reporting channels
+      prevention:
+        - Apply least privilege and segregation of duties
+        - Remove access promptly when roles change or employment ends
+        - Communicate acceptable use policies and consequences
+      detection:
+        - Log and review access to sensitive records
+        - Monitor for unusual transactions and data downloads
+        - Provide confidential reporting channels
+      incident_response:
+        - Involve human resources and legal early
+        - Preserve evidence and follow fair investigation procedures
+      recovery:
+        - Revoke access and address affected individuals' needs
+        - Review controls that allowed the misuse
+      workforce_education:
+        - Train managers on access reviews and recognizing concerning behavior respectfully
+        - Explain to staff why access to guest data is limited and monitored
+      guidance:
+        - CISA insider threat mitigation resources
+        - NIST SP 800-53 Rev. 5 Personnel Security and Access Control families
+    sources: [nist-sp-800-53, nist-csf-2, cis-controls]
+    related: ["MITIGATED_BY control:least-privilege", "MITIGATED_BY control:identity-access-management", "MITIGATED_BY control:centralized-logging", "MITIGATED_BY control:anomaly-detection", "MITIGATED_BY control:data-minimization-retention", "RELATED_TO guidance:insider-risk-governance"]
+    last_verified: "2026-12-19"
+
+  - slug: privacy-exposure
+    name: Privacy exposure
+    category: Privacy
+    summary: Unauthorized or unexpected disclosure, collection or use of personal information about guests, customers, fans, tenants or employees.
+    details:
+      plain_language: Commercial facilities collect a lot of personal information, such as names, addresses, identity documents, travel plans, purchase histories, video and sometimes biometrics. Privacy exposure happens when that information is shared, leaked or used in ways people did not expect.
+      business_consequences:
+        - Harm to affected individuals
+        - Legal obligations under state privacy, biometric and breach notification laws
+        - Regulatory scrutiny, including under the FTC Act for unfair or deceptive practices
+        - Loss of guest and customer trust
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Collect only what is needed and keep it only as long as needed
+        - Be transparent about data practices
+        - Protect personal data wherever it is stored or shared
+      prevention:
+        - Classify data and map where personal data flows
+        - Apply privacy by design and privacy impact assessments
+        - Enforce retention schedules and secure disposal
+        - Encrypt sensitive personal data and restrict access
+      detection:
+        - Use data discovery to find personal data in unexpected locations
+        - Monitor access to sensitive records and cloud storage exposure
+      incident_response:
+        - Assess notification obligations with counsel
+        - Communicate clearly with affected individuals
+      recovery:
+        - Address root causes and update privacy practices
+        - Offer support to affected individuals where appropriate
+      workforce_education:
+        - Train staff on handling guest information, identity documents and video
+        - Explain privacy notices and how to respond to privacy requests
+      guidance:
+        - NIST Privacy Framework
+        - FTC data security and privacy guidance for businesses
+    sources: [nist-privacy-framework, ftc-data-security, nist-csf-2]
+    related: ["MITIGATED_BY control:data-minimization-retention", "MITIGATED_BY control:privacy-by-design", "MITIGATED_BY control:data-classification", "MITIGATED_BY control:encryption-at-rest", "MITIGATED_BY control:breach-notification-process", "MITIGATED_BY control:data-flow-mapping", "RELATED_TO regulation:state-breach-notification-laws"]
+    last_verified: "2026-12-19"
+
+  - slug: cloud-misconfiguration
+    name: Cloud misconfiguration
+    category: Cloud
+    summary: Insecure settings in cloud infrastructure or software-as-a-service platforms that unintentionally expose data or systems.
+    details:
+      plain_language: Cloud services are powerful but have many settings. A single wrong setting, such as making a storage folder public, can expose guest or business data. Most cloud problems come from configuration mistakes rather than flaws in the cloud itself.
+      business_consequences:
+        - Exposure of personal or confidential data
+        - Unauthorized access to cloud-hosted applications
+        - Unexpected costs from misused resources
+        - Notification obligations and reputational harm
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Understand the shared responsibility model for each service
+        - Apply secure defaults and guardrails
+        - Continuously check configurations
+      prevention:
+        - Establish cloud configuration standards and approved account structures
+        - Use posture management tools and policy guardrails
+        - Integrate cloud services with central identity and multifactor authentication
+        - Apply change management to cloud configurations
+      detection:
+        - Continuously scan for misconfigurations and public exposure
+        - Centralize cloud audit logs into monitoring
+      incident_response:
+        - Correct the configuration and determine whether data was accessed
+        - Assess notification obligations
+      recovery:
+        - Strengthen guardrails to prevent recurrence
+      workforce_education:
+        - Train cloud administrators and developers on secure configuration
+      guidance:
+        - NIST CSF 2.0 Platform Security category
+        - CIS Controls v8 Control 4 (Secure Configuration of Enterprise Assets and Software)
+    sources: [nist-csf-2, cis-controls, nist-sp-800-53]
+    related: ["MITIGATED_BY control:cloud-security-governance", "MITIGATED_BY control:secure-configuration", "MITIGATED_BY control:change-management", "MITIGATED_BY control:centralized-logging", "MITIGATED_BY control:identity-access-management", "RELATED_TO technology:cloud-infrastructure"]
+    last_verified: "2026-12-19"
+
+  - slug: iot-device-weaknesses
+    name: IoT device weaknesses
+    category: Building technology
+    summary: Security weaknesses in connected devices such as smart thermostats, sensors, cameras, digital signage and kiosks that are hard to update or manage.
+    details:
+      plain_language: Many small connected devices, like sensors, smart TVs, signs and kiosks, are now common in hotels, stores and venues. Some have weak default settings or stop receiving updates. If not managed, they can be misused or become a path into other systems.
+      business_consequences:
+        - Device malfunction affecting guest experience or operations
+        - Use of devices as entry points to other networks
+        - Privacy concerns from cameras or sensors
+        - Replacement costs for unsupported devices
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Buy devices that can be managed and updated securely
+        - Keep devices on separate networks
+        - Track every device and its support status
+      prevention:
+        - Include security requirements in device procurement
+        - Change default credentials and disable unneeded features
+        - Place IoT devices on dedicated network segments
+        - Plan replacement before end of support
+      detection:
+        - Monitor IoT network segments for unusual communication
+        - Track device firmware status against manufacturer advisories
+      incident_response:
+        - Isolate affected devices while maintaining essential functions
+        - Coordinate with manufacturers and integrators
+      recovery:
+        - Restore or replace devices with secure configurations
+      workforce_education:
+        - Train facilities and operations staff on device setup standards
+      guidance:
+        - NIST CSF 2.0 Asset Management and Platform Security categories
+        - NIST SP 800-82 Rev. 3 for operational technology contexts
+    sources: [nist-csf-2, nist-sp-800-82r3, cisa-cpg]
+    related: ["MITIGATED_BY control:building-technology-inventory", "MITIGATED_BY control:secure-procurement", "MITIGATED_BY control:secure-configuration", "MITIGATED_BY control:building-network-separation", "MITIGATED_BY control:guest-network-isolation", "MITIGATED_BY control:vulnerability-management", "RELATED_TO technology:iot-platforms"]
+    last_verified: "2026-12-19"
+
+  - slug: ai-enabled-fraud
+    name: AI-enabled fraud
+    category: Emerging
+    summary: Fraud and impersonation made more convincing or scalable through artificial intelligence, such as synthetic voices, realistic messages or fake documents.
+    details:
+      plain_language: New AI tools can create realistic voices, videos, images and messages. Criminals may use them to impersonate executives, guests or vendors, making scams harder to spot. Verification procedures matter more than ever.
+      business_consequences:
+        - Fraudulent payments or refunds authorized by deceived staff
+        - Account takeover through convincing impersonation
+        - Reputational harm from fake communications attributed to the brand
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Do not trust a voice, video or message alone for high-risk requests
+        - Use independent verification channels and shared secrets
+        - Keep processes resilient to convincing impersonation
+      prevention:
+        - Require call-back verification using known numbers for payment, payroll and account changes
+        - Apply multi-person approval for high-value transactions
+        - Strengthen identity verification for customer account recovery
+      detection:
+        - Use fraud monitoring for unusual transactions and account changes
+        - Encourage staff to pause and report requests that feel unusual
+      incident_response:
+        - Follow business email compromise and fraud procedures
+        - Notify affected parties and law enforcement as appropriate
+      recovery:
+        - Update verification procedures and training with lessons learned
+      workforce_education:
+        - Teach staff that realistic voices and videos can be faked
+        - Practice verification steps for common high-risk requests
+      guidance:
+        - FTC consumer and business guidance on impersonation scams
+        - NIST CSF 2.0 Awareness and Training category
+    sources: [ftc, nist-csf-2]
+    related: ["MITIGATED_BY control:security-awareness-training", "MITIGATED_BY control:fraud-monitoring", "MITIGATED_BY control:user-reporting", "MITIGATED_BY control:email-security", "MITIGATED_BY control:threat-intelligence", "RELATED_TO technology:generative-ai-assistants"]
+    last_verified: "2026-12-19"
+
+  - slug: software-supply-chain-compromise
+    name: Software supply chain compromise
+    category: Third-party
+    summary: Compromise of software, updates or components from a trusted supplier that then affects the organizations using them.
+    details:
+      plain_language: Organizations trust the software and updates they receive from vendors. If a vendor's development or update process is compromised, harmful code can arrive through normal channels. Defenses focus on supplier diligence, limiting what software can do and being ready to respond.
+      business_consequences:
+        - Simultaneous impact across many properties using the same software
+        - Unauthorized access or data exposure through trusted software
+        - Disruption while affected software is removed or replaced
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Choose suppliers with mature secure development practices
+        - Limit the privileges and network access of third-party software
+        - Know which software components are deployed where
+      prevention:
+        - Assess supplier development and update practices during procurement
+        - Maintain software inventories, including components where available
+        - Apply least privilege to applications and service accounts
+        - Test updates before broad deployment where feasible
+      detection:
+        - Monitor for unusual behavior of trusted software
+        - Track supplier and government advisories
+      incident_response:
+        - Identify affected systems using inventories
+        - Isolate or remove affected software following supplier and government guidance
+      recovery:
+        - Restore from known-good versions and verify integrity
+        - Reassess the supplier relationship
+      workforce_education:
+        - Train IT and engineering staff on supplier advisories and safe update practices
+      guidance:
+        - NIST SP 800-218 Secure Software Development Framework
+        - NIST SP 800-161 Rev. 1 cybersecurity supply chain risk management practices
+    sources: [nist-ssdf, nist-sp-800-161, nist-csf-2]
+    related: ["MITIGATED_BY control:cyber-supply-chain-risk-management", "MITIGATED_BY control:secure-software-development", "MITIGATED_BY control:asset-inventory", "MITIGATED_BY control:vendor-assurance", "MITIGATED_BY control:secure-procurement", "MITIGATED_BY control:threat-intelligence"]
+    last_verified: "2026-12-19"
+
+  - slug: non-malicious-technology-outage
+    name: Non-malicious technology outage
+    category: Operational
+    summary: Failures of technology caused by errors, faulty updates, hardware failure, power or network loss, or provider outages rather than attacks.
+    details:
+      plain_language: Not every technology problem is an attack. A faulty update, a failed server, a power cut or a cloud provider outage can stop systems just as effectively. Resilience planning treats these events seriously because they are common.
+      business_consequences:
+        - Interruption of check-in, sales, ticketing or building operations
+        - Lost revenue and guest dissatisfaction
+        - Overtime and recovery costs
+      relevant_subsectors: [entertainment-and-media, gaming, lodging, outdoor-events, public-assembly, real-estate, retail, sports-leagues]
+      defensive_principles:
+        - Design for failure and avoid single points of failure for critical services
+        - Control changes carefully
+        - Prepare manual alternatives
+      prevention:
+        - Apply change management with testing and rollback
+        - Build redundancy for critical systems and connectivity
+        - Understand provider resilience commitments
+      detection:
+        - Monitor availability and performance of critical services
+        - Receive provider status notifications
+      incident_response:
+        - Activate continuity and manual fallback procedures
+        - Communicate with guests and staff about service impacts
+      recovery:
+        - Restore services in priority order and reconcile manual records
+        - Review causes and improve resilience
+      workforce_education:
+        - Train staff on fallback procedures and escalation
+      guidance:
+        - ISO 22301 business continuity concepts
+        - NIST SP 800-34 contingency planning
+    sources: [iso-22301, nist-sp-800-34, nist-csf-2]
+    related: ["MITIGATED_BY control:change-management", "MITIGATED_BY control:business-impact-analysis", "MITIGATED_BY control:manual-fallback-operations", "MITIGATED_BY control:recovery-planning", "MITIGATED_BY control:service-restoration-priorities", "MITIGATED_BY control:backup-management"]
+    last_verified: "2026-12-19"

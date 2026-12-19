@@ -1,0 +1,2666 @@
+table: learning_courses
+items:
+- slug: smart-buildings
+  name: 'Smart Buildings: Concepts and Building Blocks'
+  category: Technology
+  level: beginner
+  summary: 'An introduction to what makes a commercial building ''smart'': connected systems, data, automation and the people
+    who use them to run facilities more comfortably, efficiently and reliably.'
+  details:
+    objectives:
+    - Describe the layers of a smart building, from sensors to analytics and user applications
+    - Explain how connected building systems share data and why interoperability matters
+    - Identify common benefits and trade-offs of smart building technology for owners and occupants
+    - Recognize the governance, cybersecurity and privacy questions that come with connectivity
+    prerequisites:
+    - introduction-to-commercial-facilities
+    - building-science-fundamentals
+    estimated_minutes: '75'
+    further_reading:
+    - doe-bto
+    - ashrae-standards
+    - nist-sp-800-82r3
+    diagram: layers
+  modules:
+  - slug: what-makes-a-building-smart
+    title: What makes a building smart
+    body:
+    - 'A conventional commercial building already contains many automated systems: thermostats that switch heating on and
+      off, lighting timers, elevator controllers and fire alarm panels. What distinguishes a so-called smart building is not
+      any single device but the way these systems are connected, how their data is collected and combined, and how that combined
+      view is used to make better operating decisions. A smart building is best understood as an operating approach supported
+      by technology rather than as a product that can be bought off the shelf.'
+    - 'It is useful to describe a smart building in layers. At the bottom are field devices: sensors that measure temperature,
+      humidity, carbon dioxide, occupancy or electrical current, and actuators such as valves, dampers and relays that change
+      the physical environment. Above them sit controllers that run control sequences locally. A supervisory layer, usually
+      a building management system, gives operators a single view, schedules and alarms. At the top are analytics and business
+      applications such as fault detection, energy dashboards, work-order systems and tenant apps.'
+    - Data moves between these layers over networks and protocols. Some are specific to buildings, such as BACnet (ASHRAE
+      Standard 135) and Modbus, while others are ordinary IT networks and cloud services. Because many vendors supply pieces
+      of the same building, interoperability, meaning the ability of systems to exchange data with shared meaning, is one
+      of the main practical challenges. A temperature value is only useful to an analytics tool if the tool knows which room
+      and which piece of equipment it describes.
+    - The goals usually given for smart buildings are occupant comfort and health, lower energy and water use, more reliable
+      equipment, better use of space, and more responsive service. None of these outcomes is automatic. They depend on good
+      commissioning, maintained sensors, trained operators and clear ownership of the data. A building full of connected devices
+      that nobody looks after can perform worse than a simple, well-run one.
+    key_terms:
+    - term: Field device
+      definition: A sensor or actuator that measures or changes physical conditions in a building.
+    - term: Supervisory layer
+      definition: Software, usually a BMS, that gives operators a combined view of controllers, schedules, trends and alarms.
+    - term: Interoperability
+      definition: The ability of different systems to exchange data and interpret it consistently.
+    see_also:
+    - /building-systems
+    - /building-systems/building-management-system
+    - /technology
+  - slug: data-and-applications
+    title: Data, analytics and occupant applications
+    body:
+    - Once building data is collected it can support several kinds of applications. Trend logs let operators see how a space
+      or a piece of equipment behaved over days or months. Fault detection and diagnostics compare measured behaviour with
+      expected behaviour and flag likely problems, such as a valve that leaks or a schedule that runs equipment overnight.
+      Energy dashboards and submetering show where energy is used, which helps prioritize improvements.
+    - Space and occupancy data are another major use. Sensors or badge and Wi-Fi data, aggregated appropriately, can show
+      how meeting rooms and floors are used, which supports decisions about cleaning schedules, ventilation and leasing. Because
+      occupancy data can relate to individuals, privacy principles such as data minimization, aggregation and clear notice
+      apply. A responsible design asks what decision the data will support before it is collected.
+    - Many smart building programs connect operational data to facility management software such as computerized maintenance
+      management systems (CMMS) and integrated workplace management systems (IWMS). When an analytics tool detects a fault,
+      it can open a work order automatically, giving technicians context about what was observed. Tenant and visitor applications
+      may offer room booking, comfort requests or wayfinding. Each integration adds value but also adds an interface that
+      must be maintained and secured.
+    - Data quality is the quiet foundation of all of these applications. Sensors drift, points are mislabeled, and equipment
+      is replaced without updating the records. Semantic tagging approaches, which attach consistent descriptive labels to
+      data points, help software understand what each point represents. Owners increasingly write data-access and naming requirements
+      into procurement documents so that new systems arrive ready to share well-described data.
+    key_terms:
+    - term: Fault detection and diagnostics
+      definition: Software that compares observed equipment behaviour with expected behaviour to flag probable faults.
+    - term: Semantic tagging
+      definition: Applying consistent, machine-readable labels to data points so software knows what each point measures.
+    - term: Trend log
+      definition: A time-stamped record of a point's values used to review system behaviour over time.
+    see_also:
+    - /facility-management
+    - /technology/cmms
+    - /technology/smart-building-platforms
+  - slug: governance-and-trade-offs
+    title: Governance, security and trade-offs
+    body:
+    - Connectivity creates new responsibilities. Building systems that were once isolated are now reachable from corporate
+      networks, vendor remote-access tools and cloud platforms. Frameworks such as the NIST Cybersecurity Framework 2.0 and
+      NIST SP 800-82 guidance on operational technology encourage owners to inventory these systems, separate them from general
+      business networks, control remote access and monitor for unusual activity. These are defensive, organizational measures,
+      and they are most effective when designed in from the start.
+    - A clear division of responsibilities is essential. In many commercial buildings the owner, a property manager, a facility
+      services contractor, several equipment vendors and the tenants' IT teams all touch building technology. Without written
+      roles, simple questions such as who approves a firmware update or who reviews remote-access logs can go unanswered.
+      Smart building governance therefore includes contracts, service-level expectations and an agreed process for changes.
+    - There are also lifecycle trade-offs. Building equipment often stays in service for decades, while software and network
+      components may need updating every few years. Owners should consider vendor support periods, open standards and the
+      ability to replace one component without replacing everything. Proprietary systems can be convenient at installation
+      but costly to change later.
+    - Finally, smart building programs succeed when they are tied to clear outcomes and people. Operators need training to
+      use analytics, and occupants need confidence that data about them is handled respectfully. Starting with a small number
+      of measurable goals, such as reducing after-hours energy use or response time to comfort complaints, makes it easier
+      to show value and to learn before scaling.
+    key_terms:
+    - term: Operational technology (OT)
+      definition: Hardware and software that monitors or controls physical equipment and processes.
+    - term: Vendor remote access
+      definition: Connections that let equipment suppliers support systems from outside the building, which require strong
+        controls.
+    - term: Lifecycle mismatch
+      definition: The difference between long-lived building equipment and shorter-lived software and network components.
+    see_also:
+    - /building-security
+    - /cyber-defense/building-network-separation
+    - /privacy
+  quiz:
+  - q: Which statement best describes a smart building?
+    options:
+    - A building that uses only wireless devices
+    - Any building with a fire alarm panel
+    - A building certified by a single vendor
+    - An operating approach in which connected systems and data support better decisions
+    answer: 3
+    explain: Smart buildings are defined by how systems are connected and how their data is used, not by one product or technology.
+  - q: What is the standard number for BACnet?
+    options:
+    - ASHRAE Standard 62.1
+    - NFPA 72
+    - ASHRAE Standard 135
+    - ISO 22301
+    answer: 2
+    explain: BACnet, the data communication protocol for building automation and control networks, is ASHRAE Standard 135.
+  - q: Why is semantic tagging useful?
+    options:
+    - It encrypts sensor data
+    - It tells software what each data point represents
+    - It replaces the BMS
+    - It reduces electricity tariffs
+    answer: 1
+    explain: Consistent labels let analytics tools interpret which equipment and space each point describes.
+  - q: Which is a responsible first step before collecting occupancy data?
+    options:
+    - Define the decision the data will support and minimize what is collected
+    - Collect everything in case it is useful later
+    - Store names with every sensor reading
+    - Share raw data publicly
+    answer: 0
+    explain: Data minimization and purpose definition are core privacy principles.
+  - q: What does the 'lifecycle mismatch' in building technology refer to?
+    options:
+    - Leases that end before equipment warranties
+    - Seasonal changes in energy use
+    - Differences between design and as-built drawings
+    - Long-lived equipment paired with shorter-lived software and network components
+    answer: 3
+    explain: Mechanical equipment may last decades while software and network components need more frequent updates and vendor
+      support.
+  - q: Which document offers guidance specifically on securing operational technology?
+    options:
+    - NFPA 101
+    - ASHRAE 90.1
+    - NIST SP 800-82
+    - ISO 41001
+    answer: 2
+    explain: NIST SP 800-82 is the NIST guide to operational technology security.
+  sources:
+  - doe-bto
+  - ashrae-standards
+  - nist-sp-800-82r3
+  related:
+  - RELATED_TO system:building-management-system
+  - RELATED_TO technology:smart-building-platforms
+  - RELATED_TO control:building-network-separation
+  - RELATED_TO course:building-automation-systems
+  last_verified: 2026-12-19
+- slug: building-automation-systems
+  name: Building Automation Systems
+  category: Technology
+  level: intermediate
+  summary: 'How building automation systems monitor and control HVAC, lighting and other equipment: architecture, control
+    sequences, protocols, alarms and the operating practices that keep them effective.'
+  details:
+    objectives:
+    - Describe the architecture of a building automation system from field devices to the operator workstation
+    - Explain basic control concepts such as setpoints, feedback loops, schedules and resets
+    - Compare common building protocols including BACnet and Modbus
+    - Apply good practices for alarm management, documentation and change control
+    prerequisites:
+    - smart-buildings
+    - building-science-fundamentals
+    estimated_minutes: '90'
+    further_reading:
+    - ashrae-standards
+    - doe-better-buildings
+    - nist-sp-800-82r3
+    diagram: layers
+  modules:
+  - slug: architecture-and-components
+    title: Architecture and components
+    body:
+    - A building automation system (BAS), often called a building management system (BMS), is the network of controllers,
+      sensors, actuators and software that monitors and controls building equipment. Its most common job is managing heating,
+      ventilation and air conditioning, but it may also control lighting, monitor electrical meters, supervise pumps and fans,
+      and exchange status information with other systems.
+    - A typical BAS has three tiers. Field devices measure conditions and move equipment. Controllers, ranging from small
+      unitary controllers on a single variable air volume (VAV) box to larger programmable controllers serving an air-handling
+      unit or a central plant, run control logic locally so that equipment keeps operating even if the network is interrupted.
+      A supervisory server and operator workstation collect data, store trends, manage schedules and alarms, and present graphics.
+    - Controllers are connected by networks. Older installations often use serial field buses, while newer ones increasingly
+      use Ethernet and IP-based networks. Gateways translate between protocols when equipment from different manufacturers
+      must work together, for example a chiller that speaks Modbus feeding data into a BACnet-based supervisory system.
+    - Good documentation is part of the system. A points list identifies every input and output; sequences of operation describe
+      in words how equipment should behave; and as-built drawings show where devices and network segments are. Without this
+      documentation, troubleshooting, upgrades and security reviews become guesswork.
+    key_terms:
+    - term: BAS / BMS
+      definition: A system of controllers, devices and software that monitors and controls building equipment.
+    - term: Points list
+      definition: An inventory of every input, output and software value a BAS uses.
+    - term: Gateway
+      definition: A device that translates data between different communication protocols.
+    see_also:
+    - /building-systems/building-automation-controllers
+    - /building-systems/building-management-system
+    - /building-systems/air-handling-units
+  - slug: control-fundamentals
+    title: Control fundamentals and sequences
+    body:
+    - Most building control relies on feedback. A sensor measures a controlled variable, such as supply air temperature; the
+      controller compares it with a setpoint; and it adjusts an output, such as a chilled-water valve, to reduce the difference.
+      Proportional-integral (PI) control is common because it responds to the size of the error and gradually removes steady
+      offsets. Poorly tuned loops can oscillate, wasting energy and wearing equipment.
+    - Schedules and occupancy modes define when equipment should run and to what conditions. Many systems use occupied, unoccupied
+      and setback modes, with optimal start routines that begin conditioning a space just early enough to reach the setpoint
+      when people arrive. Resets adjust setpoints based on conditions, for example raising supply air temperature when cooling
+      demand is low, which can save energy while maintaining comfort.
+    - Economizers use cooler outdoor air for free cooling when conditions allow, while ventilation logic ensures enough outdoor
+      air for occupants, with standards such as ASHRAE Standard 62.1 commonly used to set ventilation rates. Demand-controlled
+      ventilation uses measurements such as carbon dioxide or occupancy counts to vary outdoor air with occupancy. These sequences
+      interact, so they should be designed and tested together.
+    - Sequences of operation are the bridge between design intent and controller programming. Industry guidance such as ASHRAE
+      Guideline 36 provides standardized high-performance sequences for common HVAC systems. Using well-documented sequences
+      makes commissioning and later troubleshooting easier because operators can compare actual behaviour with a clear written
+      description.
+    key_terms:
+    - term: Setpoint
+      definition: The target value a control loop tries to maintain.
+    - term: PI control
+      definition: A feedback method that combines a response proportional to the error with a correction for accumulated error.
+    - term: Economizer
+      definition: A control strategy that uses outdoor air for cooling when it is cool and dry enough.
+    - term: Reset
+      definition: Automatically adjusting a setpoint based on another condition, such as outdoor temperature or demand.
+    see_also:
+    - /building-systems/hvac
+    - /building-systems/thermal-comfort-controls
+    - /energy
+  - slug: protocols-alarms-and-operations
+    title: Protocols, alarms and operations
+    body:
+    - BACnet, published as ASHRAE Standard 135, defines how building automation devices represent data as objects (such as
+      analog inputs or schedules) and exchange it using services. It runs over several network types, including BACnet/IP.
+      Modbus is a simpler register-based protocol widely used by meters, drives and plant equipment. Both were designed for
+      trusted networks and, in their basic forms, do not authenticate who is sending a command, which is one reason network
+      separation and controlled access matter. BACnet Secure Connect (BACnet/SC) adds encrypted, authenticated communication
+      for newer deployments.
+    - Alarms tell operators that something needs attention, but too many alarms are as harmful as too few. Alarm management
+      practices include assigning priorities, suppressing nuisance alarms, defining who responds, and reviewing alarm statistics
+      regularly. An alarm that fires every day and is always acknowledged without action trains staff to ignore the system.
+    - Change control protects the reliability of the BAS. Programming edits, setpoint changes and overrides should be recorded
+      with who made them and why. Manual overrides left in place are a frequent cause of wasted energy and comfort problems.
+      Periodic reviews of overrides, schedules and trend data, sometimes called ongoing commissioning, keep the system aligned
+      with how the building is actually used.
+    - From a defensive security perspective, a BAS should be included in the organization's asset inventory, placed on a separate
+      network segment, accessed through managed and logged remote-access paths with multifactor authentication, kept on vendor-supported
+      software, and backed up so controllers can be restored. These measures are described in CISA and NIST guidance and are
+      owner and operator responsibilities rather than technical tricks.
+    key_terms:
+    - term: BACnet/SC
+      definition: BACnet Secure Connect, an option that adds authenticated, encrypted communication to BACnet.
+    - term: Alarm flood
+      definition: A burst of alarms too numerous for operators to assess, often masking the important ones.
+    - term: Ongoing commissioning
+      definition: Continued review of system performance to keep it aligned with design intent and actual use.
+    see_also:
+    - /building-security
+    - /cyber-defense/building-network-separation
+    - /cyber-defense/change-management
+  quiz:
+  - q: What is the main purpose of running control logic in local controllers rather than only on the supervisory server?
+    options:
+    - To reduce the number of sensors
+    - To keep equipment operating if the network is interrupted
+    - To avoid documenting sequences
+    - To eliminate alarms
+    answer: 1
+    explain: Local controllers continue to run sequences even when communication with the supervisory layer is lost.
+  - q: Which document describes in words how equipment should behave?
+    options:
+    - Sequence of operation
+    - Points list
+    - Network diagram
+    - Lease abstract
+    answer: 0
+    explain: Sequences of operation translate design intent into a description that guides programming and commissioning.
+  - q: What does an economizer do?
+    options:
+    - Shuts down equipment during peak pricing
+    - Measures electricity consumption
+    - Encrypts BACnet traffic
+    - Uses outdoor air for cooling when conditions allow
+    answer: 3
+    explain: Air-side economizers use suitable outdoor air to reduce mechanical cooling.
+  - q: Which statement about basic BACnet and Modbus is accurate?
+    options:
+    - They require certificates for every message
+    - They only work over wireless networks
+    - They were designed for trusted networks and do not authenticate commands in their basic form
+    - They are fire alarm standards
+    answer: 2
+    explain: Basic forms of these protocols lack authentication, so network separation and access control are important; BACnet/SC
+      adds security.
+  - q: Why is an alarm that is acknowledged every day without action a problem?
+    options:
+    - It increases energy prices
+    - It trains staff to ignore alarms and can hide important ones
+    - It violates NFPA 13
+    - It deletes trend logs
+    answer: 1
+    explain: Nuisance alarms erode attention; alarm management aims to make every alarm meaningful.
+  - q: Which standard is commonly used to set ventilation rates for acceptable indoor air quality?
+    options:
+    - ASHRAE Standard 62.1
+    - NFPA 25
+    - ISO 27001
+    - PCI DSS
+    answer: 0
+    explain: ASHRAE 62.1 addresses ventilation and acceptable indoor air quality.
+  sources:
+  - ashrae-standards
+  - doe-better-buildings
+  - nist-sp-800-82r3
+  - cisa-ics
+  related:
+  - RELATED_TO system:building-automation-controllers
+  - RELATED_TO system:building-management-system
+  - RELATED_TO control:building-network-separation
+  - RELATED_TO regulation:ashrae-62-1
+  last_verified: 2026-12-19
+- slug: commercial-building-energy
+  name: Commercial Building Energy
+  category: Technology
+  level: intermediate
+  summary: Where energy goes in commercial buildings, how it is measured and benchmarked, and the operational and capital
+    strategies that reduce use, cost and emissions.
+  details:
+    objectives:
+    - Identify the major energy end uses in commercial buildings and the data sources that describe them
+    - Explain benchmarking concepts including energy use intensity and ENERGY STAR scores
+    - Distinguish operational, retrofit and grid-interactive energy strategies
+    - Describe how building energy codes and building performance standards shape decisions
+    prerequisites:
+    - building-science-fundamentals
+    - smart-buildings
+    estimated_minutes: '90'
+    further_reading:
+    - eia-cbecs
+    - epa-energy-star-pm
+    - doe-better-buildings
+    - ashrae-standards
+    diagram: flow
+  modules:
+  - slug: where-energy-goes
+    title: Where energy goes
+    body:
+    - 'Commercial buildings use energy for space heating, cooling, ventilation, lighting, water heating, refrigeration, cooking,
+      computing and office equipment, and many other loads. The mix varies by building activity: a supermarket is dominated
+      by refrigeration, a data-heavy office by plug and IT loads, and a hotel by heating, cooling and hot water. The U.S.
+      Energy Information Administration''s Commercial Buildings Energy Consumption Survey (CBECS) is the main national source
+      describing these patterns by building type, size, age and region.'
+    - Energy arrives as electricity, natural gas, district steam or hot and chilled water, fuel oil and, increasingly, on-site
+      renewable generation. Utility bills report consumption and demand. Demand charges, based on the highest rate of electricity
+      use during a billing period, can be a large share of the bill, which is why peak management matters in addition to total
+      consumption.
+    - 'Metering detail determines what can be learned. A single utility meter shows the whole building; submeters on tenants,
+      floors or major equipment reveal where energy is used and allow fair cost allocation. Interval data, recorded every
+      fifteen minutes or hour, shows load shapes: when the building starts up, how much runs overnight, and how weather affects
+      use.'
+    - A simple but powerful analysis is comparing occupied and unoccupied loads. A high baseload at night or on weekends often
+      points to schedules, overrides or equipment that could be turned off. This kind of analysis requires no new equipment,
+      only access to interval data and someone with time to review it.
+    key_terms:
+    - term: End use
+      definition: A purpose for which energy is consumed, such as lighting or space cooling.
+    - term: Demand charge
+      definition: A utility charge based on the highest rate of power use during a billing period.
+    - term: Interval data
+      definition: Meter readings recorded at regular short intervals, revealing the shape of energy use over time.
+    see_also:
+    - /energy
+    - /building-systems/submetering
+    - /building-types
+  - slug: benchmarking-and-codes
+    title: Benchmarking, codes and performance standards
+    body:
+    - Benchmarking compares a building's energy performance with its own history or with similar buildings. Energy use intensity
+      (EUI) normalizes annual energy by floor area. EPA's ENERGY STAR Portfolio Manager is a widely used free tool that tracks
+      energy and water and, for eligible building types, calculates a 1–100 ENERGY STAR score comparing the building with
+      similar buildings nationally after adjusting for factors such as climate and operating characteristics. A score of 75
+      or higher can qualify a building for ENERGY STAR certification.
+    - Many jurisdictions require large buildings to benchmark and disclose energy performance, and some have adopted building
+      performance standards that set performance targets or emissions limits that buildings must meet over time. The requirements,
+      thresholds and timelines differ by jurisdiction, so owners need to track the specific local law that applies to each
+      property.
+    - New construction and major renovations are shaped by energy codes. The International Energy Conservation Code (IECC)
+      and ASHRAE Standard 90.1 are the main model codes and standards for commercial buildings; states and localities adopt
+      specific editions, sometimes with amendments. Codes set minimum requirements for envelope insulation, lighting power,
+      HVAC efficiency and controls.
+    - Benchmarking results are a starting point rather than a conclusion. A low score may reflect long operating hours or
+      special loads, and a good score does not mean there are no savings opportunities. Combining benchmarking with interval
+      data analysis and on-site assessment gives a fuller picture.
+    key_terms:
+    - term: Energy use intensity (EUI)
+      definition: Annual energy use divided by floor area, used to compare buildings.
+    - term: ENERGY STAR score
+      definition: A 1–100 percentile-style rating from Portfolio Manager comparing a building with similar buildings nationally.
+    - term: Building performance standard
+      definition: A law that requires existing buildings to meet energy or emissions targets over time.
+    see_also:
+    - /regulations
+    - /environment
+    - /energy
+  - slug: strategies
+    title: Operational, retrofit and grid-interactive strategies
+    body:
+    - 'Operational measures adjust how existing equipment runs: correcting schedules, removing overrides, tuning control loops,
+      resetting setpoints and fixing simultaneous heating and cooling. Programs such as retro-commissioning systematically
+      look for these problems. They usually cost little and can be implemented quickly, which makes them a common first step.'
+    - 'Retrofit measures replace or upgrade equipment: LED lighting with controls, high-efficiency chillers and boilers, variable-speed
+      drives on fans and pumps, envelope improvements and heat pumps that can replace fossil-fuel heating. Capital planning
+      compares these options by cost, savings, remaining equipment life and their effect on emissions, often aligning projects
+      with natural replacement cycles.'
+    - Grid-interactive efficient buildings coordinate their loads with the electricity system. Demand response programs pay
+      or credit customers for reducing load at specific times. Load shifting moves consumption to periods when electricity
+      is cheaper or cleaner, for example by pre-cooling a building or using thermal or battery storage. On-site solar and
+      battery energy storage systems add generation and flexibility but must be designed with fire codes, interconnection
+      rules and maintenance in mind.
+    - Measurement and verification closes the loop. Comparing actual use with a baseline adjusted for weather and occupancy
+      shows whether projects delivered expected savings. Without verification, savings estimates remain assumptions and lessons
+      cannot inform future projects.
+    key_terms:
+    - term: Retro-commissioning
+      definition: A systematic process to find and correct operating problems in an existing building.
+    - term: Demand response
+      definition: Reducing or shifting electricity use in response to grid signals or price incentives.
+    - term: Measurement and verification
+      definition: Methods for determining actual savings by comparing use with an adjusted baseline.
+    see_also:
+    - /simulation
+    - /building-systems/battery-energy-storage
+    - /building-systems/onsite-solar-pv
+  quiz:
+  - q: Which federal survey is the main national source on commercial building energy use?
+    options:
+    - American Community Survey
+    - County Business Patterns
+    - CBECS
+    - Current Population Survey
+    answer: 2
+    explain: EIA's Commercial Buildings Energy Consumption Survey (CBECS) describes commercial building energy use nationally.
+  - q: What is a demand charge based on?
+    options:
+    - Total annual gas use
+    - Peak rate of electricity use in a billing period
+    - Number of meters
+    - Floor area
+    answer: 1
+    explain: Demand charges reflect the highest power draw during the billing period.
+  - q: What ENERGY STAR score generally makes a building eligible for certification?
+    options:
+    - 75 or higher
+    - 50 or higher
+    - 60 or higher
+    - 100 only
+    answer: 0
+    explain: Buildings scoring 75 or higher may be eligible for ENERGY STAR certification, subject to verification.
+  - q: Which pair are the main model energy code and standard for commercial buildings?
+    options:
+    - NFPA 72 and NFPA 13
+    - ISO 22301 and ISO 27001
+    - PCI DSS and NIST CSF
+    - IECC and ASHRAE 90.1
+    answer: 3
+    explain: The IECC and ASHRAE 90.1 set minimum energy requirements and are adopted by jurisdictions.
+  - q: A high nighttime baseload most often suggests what?
+    options:
+    - Excellent performance
+    - Meter failure in every case
+    - Schedules, overrides or equipment that could be turned off
+    - Low occupancy during the day
+    answer: 2
+    explain: Unexpected after-hours loads frequently reveal operational savings opportunities.
+  - q: What is load shifting?
+    options:
+    - Moving tenants between floors
+    - Moving electricity use to different times, for example by pre-cooling or storage
+    - Replacing lighting fixtures
+    - Reducing ventilation permanently
+    answer: 1
+    explain: Load shifting changes when energy is used rather than only how much.
+  sources:
+  - eia-cbecs
+  - epa-energy-star-pm
+  - doe-better-buildings
+  - icc-codes
+  related:
+  - RELATED_TO system:energy-management-system
+  - RELATED_TO regulation:energy-star-portfolio-manager
+  - RELATED_TO regulation:building-performance-standards
+  - SIMULATED_BY simulation:building-energy
+  last_verified: 2026-12-19
+- slug: iot-and-connected-buildings
+  name: IoT and Connected Buildings
+  category: Technology
+  level: intermediate
+  summary: How Internet of Things devices, wireless networks, edge computing and cloud platforms extend building data, and
+    how to deploy them reliably and defensibly.
+  details:
+    objectives:
+    - Describe the components of a building IoT architecture from device to cloud
+    - Compare wired, wireless and edge options for connecting building devices
+    - Plan device onboarding, lifecycle management and network separation
+    - Recognize privacy and supply chain considerations for connected devices
+    prerequisites:
+    - smart-buildings
+    estimated_minutes: '80'
+    further_reading:
+    - nist-sp-800-82r3
+    - cisa-cpg
+    - nist-privacy-framework
+    diagram: layers
+  modules:
+  - slug: iot-architecture
+    title: IoT architecture in buildings
+    body:
+    - Internet of Things (IoT) devices are network-connected sensors and actuators that report data or accept commands, often
+      directly to a cloud service. In buildings they include wireless temperature and air-quality sensors, occupancy and people-counting
+      sensors, smart meters, leak detectors, connected lighting and equipment monitoring devices. They can add measurement
+      points cheaply where wiring a traditional BAS point would be expensive.
+    - 'A typical IoT architecture has four parts: devices; a connectivity layer such as Wi-Fi, low-power wide-area radio,
+      mesh networks or cellular; an edge gateway that aggregates, filters and sometimes processes data locally; and a cloud
+      or on-premises platform that stores data, runs analytics and exposes it to applications. Integration with an existing
+      BMS may happen at the gateway or through application programming interfaces.'
+    - Edge computing places processing close to the devices. This reduces latency, keeps working during internet outages,
+      and limits how much raw data leaves the building. For example, an edge device might count people from sensor readings
+      and send only aggregated counts, which is both more efficient and more privacy-preserving.
+    - The main design question is not which device to buy but what decision the data supports. An air-quality sensor network
+      is useful if someone reviews the data and adjusts ventilation; a leak sensor is useful if an alert reaches a person
+      who can respond. Linking each device class to a use case, owner and response process avoids collections of unused gadgets.
+    key_terms:
+    - term: IoT device
+      definition: A network-connected sensor or actuator that reports data or accepts commands.
+    - term: Edge gateway
+      definition: A local device that aggregates and processes data from many devices before sending it onward.
+    - term: Edge computing
+      definition: Processing data near its source rather than in a distant data center.
+    see_also:
+    - /technology/iot-platforms
+    - /building-systems/sensors-and-actuators
+    - /technology
+  - slug: deployment-and-lifecycle
+    title: Deployment, onboarding and lifecycle
+    body:
+    - Connected devices must be onboarded, meaning registered, configured and associated with a location and an asset. A good
+      onboarding process records each device's identity, firmware version, network address, owner and the space or equipment
+      it serves. This record becomes part of the asset inventory and is essential for troubleshooting and security.
+    - Batteries, firmware and calibration are recurring maintenance tasks. Battery-powered sensors need replacement schedules;
+      sensors drift and may need recalibration or replacement; and firmware should be updated when vendors fix defects or
+      vulnerabilities. Choosing devices whose vendors publish support periods and update processes reduces long-term risk.
+    - Wireless performance depends on building construction, interference and density. Concrete, metal and glass can attenuate
+      signals, and many devices sharing the same spectrum can cause congestion. Site surveys and pilot deployments help confirm
+      coverage before scaling.
+    - Decommissioning is often forgotten. When devices are removed or a vendor contract ends, credentials should be revoked,
+      data retention decisions made, and devices wiped or disposed of responsibly. Orphaned devices that keep connecting to
+      the network are a common weakness.
+    key_terms:
+    - term: Onboarding
+      definition: Registering and configuring a device so it is known, located and managed.
+    - term: Firmware
+      definition: Software embedded in a device that controls its basic functions.
+    - term: Decommissioning
+      definition: Retiring a device, including revoking credentials and handling its data.
+    see_also:
+    - /cyber-defense/asset-inventory
+    - /cyber-defense/building-technology-lifecycle
+    - /facility-management
+  - slug: defensive-design
+    title: Defensive design, privacy and supply chain
+    body:
+    - IoT devices are frequently cited as a weak point because some ship with default credentials, rarely receive updates
+      or expose unnecessary services. Defensive practices include changing default passwords, disabling unused features, placing
+      devices on dedicated network segments separated from business and guest networks, restricting outbound connections to
+      required services, and monitoring for unusual behaviour. CISA's Cross-Sector Cybersecurity Performance Goals summarize
+      many of these baseline practices.
+    - Privacy should be designed in. Occupancy, video-derived and location data can relate to individuals even when no names
+      are stored. Privacy-by-design approaches favour aggregation at the edge, short retention, clear notice to occupants
+      and limiting access to those who need it. The NIST Privacy Framework provides a structure for identifying and managing
+      these risks.
+    - Supply chain considerations include the vendor's security practices, where data is hosted, how long the product will
+      be supported, and whether a software bill of materials (SBOM) is available listing the components inside the product.
+      Procurement contracts are the best place to set these expectations, since they are hard to add after installation.
+    - Finally, resilience matters. If the cloud service or internet connection is unavailable, what still works? Critical
+      functions such as life safety and basic HVAC control should not depend on a cloud connection. Designing graceful degradation
+      ensures that connectivity adds value without becoming a single point of failure.
+    key_terms:
+    - term: Default credentials
+      definition: Factory-set usernames and passwords that must be changed before deployment.
+    - term: SBOM
+      definition: 'Software bill of materials: a list of the software components inside a product.'
+    - term: Graceful degradation
+      definition: A design in which a system keeps essential functions when a component or connection fails.
+    see_also:
+    - /cyber/iot-device-weaknesses
+    - /cyber-defense/network-segmentation
+    - /privacy
+  quiz:
+  - q: What is a key benefit of edge computing for occupancy sensing?
+    options:
+    - It eliminates the need for sensors
+    - It can send only aggregated counts, reducing data volume and privacy exposure
+    - It guarantees perfect accuracy
+    - It replaces fire alarm panels
+    answer: 1
+    explain: Processing at the edge allows sharing results rather than raw data.
+  - q: Which information belongs in a device onboarding record?
+    options:
+    - Device identity, firmware version, location, network address and owner
+    - Only the purchase price
+    - The installer's home address
+    - The occupant's name
+    answer: 0
+    explain: An onboarding record ties a device to its location, configuration and responsible owner.
+  - q: Which is a recommended defensive practice for IoT devices?
+    options:
+    - Keep default passwords for vendor support
+    - Place devices on the guest Wi-Fi
+    - Disable all monitoring
+    - Change default credentials and place devices on dedicated segments
+    answer: 3
+    explain: Changing defaults and segmenting devices are baseline protections.
+  - q: What is an SBOM?
+    options:
+    - A building occupancy map
+    - A billing method for IoT data
+    - A list of software components inside a product
+    - A type of wireless radio
+    answer: 2
+    explain: A software bill of materials lists the components included in software.
+  - q: Which functions should not depend on a cloud connection?
+    options:
+    - Marketing dashboards
+    - Life safety and basic HVAC control
+    - Monthly energy reports
+    - Tenant newsletters
+    answer: 1
+    explain: Essential functions should continue to work if connectivity is lost.
+  - q: What should happen when an IoT device is decommissioned?
+    options:
+    - Revoke credentials and handle its data and disposal responsibly
+    - Leave it connected in case it is needed
+    - Rename it
+    - Move it to the guest network
+    answer: 0
+    explain: Orphaned devices with active credentials are a common weakness.
+  sources:
+  - nist-sp-800-82r3
+  - cisa-cpg
+  - nist-privacy-framework
+  related:
+  - RELATED_TO technology:iot-platforms
+  - RELATED_TO threat:iot-device-weaknesses
+  - RELATED_TO control:network-segmentation
+  - RELATED_TO control:building-technology-lifecycle
+  last_verified: 2026-12-19
+- slug: ai-in-facility-management
+  name: Artificial Intelligence in Facility Management
+  category: Technology
+  level: professional
+  summary: Practical, evidence-minded uses of AI and machine learning in facility operations, with attention to data requirements,
+    validation, human oversight and governance.
+  details:
+    objectives:
+    - Distinguish rule-based analytics, machine learning and generative AI as applied to facilities
+    - Evaluate data readiness and validation needs for an AI use case
+    - Apply governance principles including human oversight, transparency and risk management
+    - Identify risks such as model drift, bias, privacy exposure and over-reliance
+    prerequisites:
+    - smart-buildings
+    - introduction-to-facility-management
+    estimated_minutes: '90'
+    further_reading:
+    - nist-csf-2
+    - nist-privacy-framework
+    - doe-bto
+    diagram: flow
+  modules:
+  - slug: kinds-of-ai
+    title: Kinds of AI in facilities
+    body:
+    - Artificial intelligence is a broad label. In facilities it usually means one of three things. Rule-based analytics apply
+      expert-written logic, such as flagging an air-handling unit that heats and cools at the same time. Machine learning
+      (ML) learns patterns from historical data, for example predicting tomorrow's energy use from weather and occupancy.
+      Generative AI models produce text or other content and can help staff search manuals, summarize work orders or draft
+      reports.
+    - Common facility use cases include load forecasting, anomaly detection on equipment data, predictive maintenance, optimization
+      of HVAC setpoints, computer-vision analysis of space use, and assistants that answer questions about procedures. Each
+      has different data needs, accuracy expectations and consequences if it is wrong.
+    - It is helpful to classify use cases by consequence. An energy forecast that is slightly off has modest effects; an automated
+      control action that changes ventilation in an occupied space has more; anything touching life safety systems should
+      not be delegated to an AI model. Higher-consequence uses require stronger validation, tighter limits on automated actions
+      and clear human authority.
+    - Claims about AI savings vary widely and are often based on vendor case studies. A careful buyer asks how savings were
+      measured, against what baseline, over what period, and whether results were independently verified. Pilots with clear
+      measurement plans are the best way to learn what works in a specific portfolio.
+    key_terms:
+    - term: Machine learning
+      definition: Methods that learn patterns from data to make predictions or classifications.
+    - term: Generative AI
+      definition: Models that produce new text, images or other content from prompts.
+    - term: Anomaly detection
+      definition: Identifying observations that differ markedly from expected patterns.
+    see_also:
+    - /technology/artificial-intelligence
+    - /technology/machine-learning-analytics
+    - /emerging-tech
+  - slug: data-and-validation
+    title: Data readiness and validation
+    body:
+    - AI is only as good as the data it learns from. Facility data often has gaps, mislabeled points, sensor drift and changes
+      in how the building is used. Before training a model, teams should check completeness, consistency of naming, time alignment
+      across sources and whether historical periods reflect current operations; a dataset dominated by an unusual year can
+      teach a model the wrong patterns.
+    - Validation means testing a model on data it has not seen and comparing it with a simple baseline. If a complex model
+      cannot beat a basic rule or a seasonal average, it may not be worth its cost. For predictive maintenance, validation
+      should consider both missed failures and false alarms, since technicians' time is limited.
+    - Models drift. Equipment is replaced, tenants change, schedules move and climate shifts. Monitoring model performance
+      over time, with triggers for retraining or retirement, is part of operating an AI system. A model that was accurate
+      at launch may quietly degrade.
+    - Explainability helps people trust and correct models. Technicians are more likely to act on a recommendation that shows
+      which measurements drove it. Where full explanations are impossible, showing supporting evidence such as trend charts
+      and historical comparisons still helps staff judge whether a recommendation makes sense.
+    key_terms:
+    - term: Validation
+      definition: Testing a model on data not used for training, often against a simple baseline.
+    - term: Model drift
+      definition: Decline in model accuracy as conditions change over time.
+    - term: Baseline model
+      definition: A simple reference method used to judge whether a complex model adds value.
+    see_also:
+    - /models
+    - /data
+    - /technology/predictive-maintenance-analytics
+  - slug: governance-and-oversight
+    title: Governance, oversight and risk
+    body:
+    - 'AI governance assigns responsibility for each model: who approved it, what it may do, how it is monitored and who can
+      switch it off. Many organizations map AI risks into their existing enterprise risk and cybersecurity governance, using
+      structures such as the Govern function of the NIST Cybersecurity Framework 2.0 to define roles and oversight.'
+    - Human oversight is especially important for automated control. Common safeguards include limiting the range of setpoints
+      a model may change, requiring human approval for certain actions, logging every recommendation and action, and providing
+      a simple way to revert to standard sequences. Life safety systems should remain outside AI control.
+    - Privacy and fairness also apply. Computer vision and occupancy analytics can capture information about individuals,
+      so privacy-by-design principles, data minimization and clear notice are needed. Generative AI assistants should not
+      receive sensitive data unless the organization has approved the service for that data and understands how it is stored
+      and used.
+    - Finally, staff skills matter. Operators need to understand what a model does and its limits, and organizations should
+      avoid over-reliance where people stop checking outputs. Training, clear escalation paths and periodic reviews of AI
+      performance help keep humans in charge of facility decisions.
+    key_terms:
+    - term: Human oversight
+      definition: Arrangements that keep people able to review, approve, override and stop automated decisions.
+    - term: Guardrail
+      definition: A limit placed on what an automated system may do, such as a setpoint range.
+    - term: Over-reliance
+      definition: The tendency to accept automated outputs without appropriate checking.
+    see_also:
+    - /technology/generative-ai-assistants
+    - /privacy
+    - /cyber-defense/risk-management-program
+  quiz:
+  - q: Which is an example of rule-based analytics?
+    options:
+    - A language model drafting a report
+    - Logic that flags simultaneous heating and cooling
+    - A neural network trained on images
+    - A random number generator
+    answer: 1
+    explain: Rule-based analytics apply expert-written logic to data.
+  - q: Why compare an AI model with a simple baseline?
+    options:
+    - To judge whether the added complexity provides real value
+    - To make the model run faster
+    - To satisfy fire codes
+    - To reduce sensor count
+    answer: 0
+    explain: If a complex model cannot beat a simple method, it may not justify its cost.
+  - q: What is model drift?
+    options:
+    - The physical movement of sensors
+    - A wireless interference problem
+    - A type of HVAC reset
+    - Decline in model accuracy as conditions change
+    answer: 3
+    explain: Changes in equipment, use and climate can degrade a model over time.
+  - q: Which systems should remain outside AI control?
+    options:
+    - Energy dashboards
+    - Work-order summaries
+    - Life safety systems
+    - Load forecasts
+    answer: 2
+    explain: Life safety functions must not be delegated to AI models.
+  - q: Which is an appropriate guardrail for an AI that adjusts HVAC?
+    options:
+    - Unlimited setpoint changes
+    - Limiting setpoint ranges and logging all actions
+    - No logging
+    - Disabling manual override
+    answer: 1
+    explain: Bounded actions, logging and override capability keep humans in control.
+  - q: Which question best tests a vendor's savings claim?
+    options:
+    - How was savings measured, against what baseline and over what period?
+    - What color is the dashboard?
+    - How many customers follow the vendor online?
+    - Is the model large?
+    answer: 0
+    explain: Measurement method, baseline and period determine whether savings claims are credible.
+  sources:
+  - nist-csf-2
+  - nist-privacy-framework
+  - doe-bto
+  related:
+  - RELATED_TO technology:artificial-intelligence
+  - RELATED_TO technology:machine-learning-analytics
+  - RELATED_TO technology:generative-ai-assistants
+  - RELATED_TO threat:ai-enabled-fraud
+  last_verified: 2026-12-19
+- slug: digital-twins
+  name: Digital Twins for Commercial Facilities
+  category: Technology
+  level: professional
+  summary: What digital twins are, how they combine models, data and simulation, and how owners can use them across design,
+    operations and resilience planning without overstating their maturity.
+  details:
+    objectives:
+    - Define a digital twin and distinguish it from a static model or dashboard
+    - Describe the data, model and integration layers of a facility digital twin
+    - Identify practical use cases across the building lifecycle
+    - Evaluate data governance, security and fidelity questions before investing
+    prerequisites:
+    - smart-buildings
+    - building-automation-systems
+    estimated_minutes: '85'
+    further_reading:
+    - nist-sp-800-82r3
+    - iso-41001
+    - doe-bto
+    diagram: layers
+  modules:
+  - slug: what-is-a-digital-twin
+    title: What is a digital twin?
+    body:
+    - A digital twin is a digital representation of a physical asset, system or facility that is connected to data from that
+      asset and used to understand, predict or improve its behaviour. The connection to current data is what distinguishes
+      a twin from a static three-dimensional model or a set of drawings. Definitions vary across industries, and the term
+      is sometimes used loosely in marketing.
+    - 'In facilities, twins exist at different scales: a single chiller, a floor''s HVAC system, a whole building or a portfolio.
+      They also vary in fidelity. Some are mainly spatial models linked to asset records and live sensor values; others include
+      physics-based or data-driven models that can simulate what would happen under different conditions.'
+    - 'A useful way to think about maturity is a progression: a descriptive twin shows current conditions in context; a diagnostic
+      twin helps explain why something is happening; a predictive twin forecasts future states; and a prescriptive twin recommends
+      actions. Most real deployments are descriptive or diagnostic, with predictive capability for specific systems.'
+    - The value of a twin comes from decisions it improves, not its visual sophistication. A simple model that helps technicians
+      locate equipment and see its maintenance history may deliver more value than a photorealistic model with little connected
+      data.
+    key_terms:
+    - term: Digital twin
+      definition: A digital representation of a physical asset connected to its data and used to understand or predict its
+        behaviour.
+    - term: Fidelity
+      definition: How closely a model represents the real system's detail and behaviour.
+    - term: Descriptive twin
+      definition: A twin that shows current state in context without prediction.
+    see_also:
+    - /technology/digital-twins
+    - /emerging-tech
+    - /models
+  - slug: building-blocks
+    title: 'Building blocks: data, models and integration'
+    body:
+    - A facility twin typically combines a spatial model (often from building information modeling, or BIM), an asset register
+      describing equipment and its relationships, live and historical operational data from the BMS, meters and IoT devices,
+      and analytics or simulation models. Linking these requires consistent identifiers so that a sensor reading can be associated
+      with a specific space and piece of equipment.
+    - Semantic models describe relationships, such as which air-handling unit serves which zones, or which electrical panel
+      feeds which equipment. These relationships let software answer questions like 'which spaces would be affected if this
+      unit fails?' This is a form of dependency analysis, closely related to the network concepts used in resilience research.
+    - Integration is usually the largest effort. Data comes from systems installed at different times by different vendors,
+      with inconsistent naming. Handover requirements during construction, such as structured asset data delivered with the
+      building, greatly reduce the cost of creating a twin later.
+    - Simulation models range from physics-based energy models to statistical models trained on operating data. Calibrating
+      a model means adjusting it so its outputs match measured performance within acceptable tolerances. An uncalibrated model
+      can still be useful for comparing options, but its absolute predictions should be treated cautiously.
+    key_terms:
+    - term: BIM
+      definition: 'Building information modeling: structured digital models of a building''s geometry and components.'
+    - term: Asset register
+      definition: A structured list of equipment with attributes, locations and relationships.
+    - term: Calibration
+      definition: Adjusting a model so its outputs match measured data within defined tolerances.
+    see_also:
+    - /lifecycle
+    - /building-systems
+    - /graph
+  - slug: use-cases-and-governance
+    title: Use cases and governance
+    body:
+    - 'Twins support use cases across the lifecycle: design option analysis, commissioning, space and maintenance planning,
+      energy optimization, emergency planning and scenario analysis. For resilience, a twin can help planners understand which
+      systems depend on one another and explore the effects of equipment outages, using synthetic or hypothetical scenarios.'
+    - A twin aggregates detailed information about a facility, including layouts and system configurations, so it should be
+      treated as sensitive. Access should be role-based and logged; hosting arrangements, vendor access and data retention
+      should be defined in contracts; and connections back to operational systems should be read-only unless there is a strong,
+      governed reason for control actions.
+    - Data ownership deserves attention. When a vendor builds and hosts a twin, the owner should confirm that it retains rights
+      to its data and models in a usable format if the contract ends. Open formats and documented data models reduce lock-in.
+    - 'A phased approach works well: start with a defined use case and a limited scope, prove value, and extend. Standards
+      for facility management such as ISO 41001 emphasize aligning facility services with organizational objectives, and the
+      same principle applies here: the twin should serve clear organizational goals.'
+    key_terms:
+    - term: Read-only integration
+      definition: A connection that lets a system receive data but not send commands.
+    - term: Vendor lock-in
+      definition: Dependence on a single supplier because data or systems cannot easily be moved.
+    - term: Scenario analysis
+      definition: Exploring how a system would behave under hypothetical conditions.
+    see_also:
+    - /scenarios
+    - /building-security
+    - /resilience
+  quiz:
+  - q: What most distinguishes a digital twin from a static 3D model?
+    options:
+    - Higher resolution graphics
+    - Use of virtual reality headsets
+    - Being created by an architect
+    - A connection to data from the physical asset
+    answer: 3
+    explain: A twin is linked to current data from the asset it represents.
+  - q: Which maturity level recommends actions?
+    options:
+    - Descriptive
+    - Diagnostic
+    - Prescriptive
+    - Predictive
+    answer: 2
+    explain: Prescriptive twins go beyond prediction to recommend actions.
+  - q: Why are semantic relationships important in a twin?
+    options:
+    - They improve colors
+    - They let software determine, for example, which zones a unit serves
+    - They replace sensors
+    - They reduce lease costs
+    answer: 1
+    explain: Relationships enable dependency questions such as what is affected by an outage.
+  - q: What does calibrating a model mean?
+    options:
+    - Adjusting it so outputs match measured data within tolerances
+    - Painting the model
+    - Encrypting it
+    - Converting it to BIM
+    answer: 0
+    explain: Calibration aligns model outputs with observed performance.
+  - q: How should connections from a twin to operational systems usually be configured?
+    options:
+    - Full write access for all users
+    - Open to the internet
+    - Shared credentials
+    - Read-only unless there is a governed reason for control
+    answer: 3
+    explain: Read-only integration limits risk to building operations.
+  - q: Why is a facility digital twin considered sensitive?
+    options:
+    - It contains tenant rent rolls by default
+    - It is always public
+    - It aggregates detailed layout and system configuration information
+    - It controls fire alarms
+    answer: 2
+    explain: Detailed facility information warrants role-based access and protection.
+  sources:
+  - iso-41001
+  - doe-bto
+  - nist-sp-800-82r3
+  related:
+  - RELATED_TO technology:digital-twins
+  - RELATED_TO process:commissioning
+  - RELATED_TO control:data-classification
+  - RELATED_TO simulation:network-resilience
+  last_verified: 2026-12-19
+- slug: predictive-maintenance
+  name: Predictive Maintenance and Reliability
+  category: Technology
+  level: professional
+  summary: Maintenance strategies from reactive to predictive, the reliability metrics behind them, and how condition data
+    and analytics fit into a well-run maintenance program.
+  details:
+    objectives:
+    - Compare reactive, preventive, condition-based and predictive maintenance
+    - Calculate and interpret MTBF, MTTR and availability
+    - Describe condition monitoring techniques and the data they need
+    - Integrate predictive insights with CMMS work processes and spare-parts planning
+    prerequisites:
+    - introduction-to-facility-management
+    - building-automation-systems
+    estimated_minutes: '85'
+    further_reading:
+    - doe-better-buildings
+    - iso-41001
+    - ifma
+    diagram: lifecycle
+  modules:
+  - slug: maintenance-strategies
+    title: Maintenance strategies
+    body:
+    - Reactive maintenance, also called run-to-failure, repairs equipment only after it breaks. It is appropriate for inexpensive,
+      non-critical items where failure has little consequence, such as some light fixtures. For critical equipment it leads
+      to unplanned downtime, emergency costs and sometimes secondary damage.
+    - Preventive maintenance performs tasks at fixed intervals of time or usage, such as changing filters every quarter or
+      inspecting belts monthly. It reduces some failures but can result in unnecessary work on healthy equipment and does
+      not catch failures that develop between intervals. Manufacturer recommendations and codes often set minimum preventive
+      tasks, for example inspection, testing and maintenance of fire protection systems under NFPA 25.
+    - Condition-based maintenance triggers work when measured condition crosses a threshold, such as vibration levels or pressure
+      drop across a filter. Predictive maintenance goes further, using trends and models to estimate when a failure is likely,
+      so that work can be planned before it happens.
+    - Most organizations use a mix. Reliability-centered maintenance (RCM) is a structured method for choosing the right strategy
+      for each asset based on its function, failure modes and the consequences of failure. The goal is not to make everything
+      predictive but to match effort to risk.
+    key_terms:
+    - term: Run-to-failure
+      definition: A strategy of repairing equipment only after it fails.
+    - term: Preventive maintenance
+      definition: Maintenance at scheduled intervals regardless of observed condition.
+    - term: Reliability-centered maintenance
+      definition: A method for selecting maintenance strategies based on functions, failure modes and consequences.
+    see_also:
+    - /facility-management
+    - /technology/cmms
+    - /lifecycle
+  - slug: reliability-metrics
+    title: Reliability metrics
+    body:
+    - Mean time between failures (MTBF) is the average operating time between failures for repairable equipment. Mean time
+      to repair (MTTR) is the average time needed to restore equipment after a failure, including diagnosis, parts and repair.
+      Both are estimated from maintenance records, so their quality depends on consistent work-order data.
+    - Inherent availability can be estimated as MTBF divided by the sum of MTBF and MTTR. For example, equipment with an MTBF
+      of 990 hours and an MTTR of 10 hours has an availability of 990/1000, or 99 percent. Improving either reliability (longer
+      MTBF) or maintainability (shorter MTTR) raises availability.
+    - Redundancy also affects availability. Two pumps, either of which can carry the load, provide much higher system availability
+      than one, provided failures are independent and the standby unit is maintained and tested. Common-cause failures, such
+      as both pumps sharing one electrical feed, reduce the benefit of redundancy.
+    - Other useful indicators include the ratio of planned to unplanned work, preventive maintenance completion rate, backlog,
+      and repeat failures. These indicators help managers see whether a program is moving from reactive firefighting to planned
+      work.
+    key_terms:
+    - term: MTBF
+      definition: 'Mean time between failures: average operating time between failures of repairable equipment.'
+    - term: MTTR
+      definition: 'Mean time to repair: average time to restore equipment after failure.'
+    - term: Availability
+      definition: The proportion of time a system is able to perform its function.
+    - term: Common-cause failure
+      definition: A single event that causes multiple redundant components to fail together.
+    see_also:
+    - /simulation
+    - /calculators
+    - /models
+  - slug: condition-monitoring
+    title: Condition monitoring and analytics in practice
+    body:
+    - Condition monitoring techniques include vibration analysis for rotating equipment, infrared thermography for electrical
+      connections and mechanical components, oil analysis, ultrasonic testing, and motor current analysis. In buildings, BAS
+      trend data such as temperatures, pressures, valve positions and run hours can also reveal developing problems.
+    - Analytics turns these signals into actionable insight. Simple thresholds catch obvious deviations; statistical and machine-learning
+      models can detect subtle patterns. Every alert should map to a likely cause and a recommended action, otherwise technicians
+      receive noise rather than help.
+    - Integration with the computerized maintenance management system (CMMS) is what turns predictions into results. When
+      an analytics platform detects a probable fault, it should create or recommend a work order with supporting evidence,
+      so the technician arrives prepared. Feedback from completed work orders, confirming or rejecting the predicted fault,
+      improves future predictions.
+    - Spare parts and contractor planning complete the picture. Predicting a failure is of limited value if the replacement
+      part has a long lead time and is not stocked. Critical spares analysis, which weighs lead time, cost and consequence
+      of failure, should be part of any predictive maintenance program.
+    key_terms:
+    - term: Vibration analysis
+      definition: Measuring vibration patterns of rotating machinery to detect wear or imbalance.
+    - term: Infrared thermography
+      definition: Using thermal imaging to find abnormal heat in electrical or mechanical components.
+    - term: Critical spares
+      definition: Parts stocked in advance because their absence would cause unacceptable downtime.
+    see_also:
+    - /technology/predictive-maintenance-analytics
+    - /technology/cmms
+    - /supply-chain
+  quiz:
+  - q: When is run-to-failure an appropriate strategy?
+    options:
+    - For life safety equipment
+    - For central chillers in hospitals
+    - For inexpensive, non-critical items where failure has little consequence
+    - Never
+    answer: 2
+    explain: Run-to-failure fits low-consequence, low-cost assets.
+  - q: Equipment has MTBF of 990 hours and MTTR of 10 hours. What is its inherent availability?
+    options:
+    - 90%
+    - 99%
+    - 99.9%
+    - 9.9%
+    answer: 1
+    explain: Availability = MTBF/(MTBF+MTTR) = 990/1000 = 99%.
+  - q: Which NFPA standard covers inspection, testing and maintenance of water-based fire protection systems?
+    options:
+    - NFPA 25
+    - NFPA 72
+    - NFPA 101
+    - NFPA 70
+    answer: 0
+    explain: NFPA 25 covers ITM of water-based fire protection systems.
+  - q: What reduces the benefit of redundant pumps?
+    options:
+    - Regular testing of the standby pump
+    - Independent power supplies
+    - Accurate maintenance records
+    - A common-cause failure such as a shared electrical feed
+    answer: 3
+    explain: Shared dependencies can cause both redundant units to fail together.
+  - q: What makes a predictive alert useful to technicians?
+    options:
+    - It has a bright color
+    - It is sent to everyone
+    - It maps to a likely cause and recommended action with evidence
+    - It repeats hourly
+    answer: 2
+    explain: Actionable alerts with evidence lead to effective work.
+  - q: What does RCM help determine?
+    options:
+    - Rental rates
+    - The right maintenance strategy for each asset based on failure consequences
+    - Fire alarm wiring
+    - Network addresses
+    answer: 1
+    explain: Reliability-centered maintenance matches strategy to function, failure modes and consequences.
+  sources:
+  - doe-better-buildings
+  - iso-41001
+  - nfpa
+  related:
+  - RELATED_TO technology:predictive-maintenance-analytics
+  - RELATED_TO technology:cmms
+  - RELATED_TO process:preventive-maintenance
+  - SIMULATED_BY simulation:preventive-maintenance
+  last_verified: 2026-12-19
+- slug: sustainable-building-technologies
+  name: Sustainable Building Technologies
+  category: Technology
+  level: intermediate
+  summary: 'Technologies and practices that reduce the environmental footprint of commercial buildings: efficiency, electrification,
+    on-site energy, water, refrigerants and the rating and reporting systems that track progress.'
+  details:
+    objectives:
+    - Describe major categories of sustainable building technology and their purposes
+    - Explain refrigerant management, global warming potential and related EPA requirements
+    - Compare rating and benchmarking programs such as LEED and ENERGY STAR
+    - Plan technology adoption around equipment lifecycles, safety and verification
+    prerequisites:
+    - commercial-building-energy
+    estimated_minutes: '80'
+    further_reading:
+    - usgbc-leed
+    - epa-energy-star-pm
+    - epa-section-608
+    - epa-watersense
+    diagram: matrix
+  modules:
+  - slug: efficiency-and-electrification
+    title: Efficiency and electrification
+    body:
+    - Efficiency comes first in most sustainability plans because the cleanest energy is the energy not used. Key technologies
+      include LED lighting with occupancy and daylight controls, high-performance envelopes and windows, variable-speed drives
+      on fans and pumps, energy recovery ventilation, and advanced controls that match operation to need.
+    - Electrification replaces on-site fossil fuel combustion for heating and hot water with electric equipment, especially
+      heat pumps. Heat pumps move heat rather than generate it, so they can deliver more heat energy than the electricity
+      they consume. Their performance depends on climate, design and controls, and cold-climate applications require careful
+      equipment selection and sometimes supplemental heat.
+    - Commercial kitchens, laundry and process loads are also candidates for efficiency and electrification. Each change interacts
+      with electrical capacity; a building may need service upgrades, which affects cost and timeline. Planning electrification
+      alongside natural equipment replacement usually reduces cost.
+    - Operations matter as much as equipment. Without good commissioning and ongoing monitoring, high-efficiency equipment
+      can run inefficiently. Sustainability programs therefore combine technology with training, maintenance and measurement.
+    key_terms:
+    - term: Heat pump
+      definition: Equipment that moves heat from one place to another, providing heating or cooling using electricity.
+    - term: Energy recovery ventilation
+      definition: Systems that transfer heat (and sometimes moisture) between exhaust and incoming air.
+    - term: Electrification
+      definition: Replacing fossil-fuel equipment with electric alternatives.
+    see_also:
+    - /energy
+    - /building-systems/heating-plant
+    - /environment
+  - slug: onsite-energy-water-refrigerants
+    title: On-site energy, water and refrigerants
+    body:
+    - On-site solar photovoltaic (PV) systems generate electricity on roofs, canopies or land. Battery energy storage systems
+      (BESS) store electricity for later use, supporting peak demand reduction, resilience during outages and integration
+      with solar. Both require attention to structural loads, electrical interconnection, maintenance and fire safety; storage
+      systems are addressed by fire codes and product safety standards, and local authorities having jurisdiction review installations.
+    - Water efficiency technologies include low-flow fixtures, WaterSense-labeled products, smart irrigation, cooling tower
+      water management, leak detection and water reuse systems. Water submetering helps identify leaks and high-use areas,
+      such as cooling towers and kitchens.
+    - Refrigerants used in air conditioning and commercial refrigeration can be powerful greenhouse gases when they leak.
+      Global warming potential (GWP) compares a gas's warming effect with carbon dioxide over a set period. EPA regulations
+      under Section 608 of the Clean Air Act govern refrigerant handling, technician certification and leak management for
+      many appliances, and federal rules are phasing down hydrofluorocarbons (HFCs).
+    - Refrigerant management programs track equipment inventories, refrigerant charges and leak rates, schedule leak inspections
+      and repairs, and plan transitions to lower-GWP refrigerants. Some lower-GWP refrigerants have different safety classifications,
+      such as mild flammability, which affects equipment design and technician training.
+    key_terms:
+    - term: Global warming potential (GWP)
+      definition: A measure of how much a gas warms the atmosphere relative to carbon dioxide over a period.
+    - term: BESS
+      definition: Battery energy storage system used to store electricity for later use.
+    - term: Leak rate
+      definition: The rate at which refrigerant is lost from equipment, tracked for compliance and emissions.
+    see_also:
+    - /building-systems/onsite-solar-pv
+    - /building-systems/commercial-refrigeration
+    - /water
+  - slug: ratings-and-reporting
+    title: Ratings, reporting and adoption planning
+    body:
+    - Rating systems and programs help structure sustainability efforts. LEED, from the U.S. Green Building Council, is a
+      rating system covering energy, water, materials, indoor environmental quality and site; certification levels are awarded
+      based on points earned. ENERGY STAR certification focuses on energy performance using Portfolio Manager scores. Other
+      programs address health, wellness or embodied carbon.
+    - Sustainability reporting increasingly includes greenhouse gas emissions. Emissions are often grouped into Scope 1 (direct
+      emissions such as on-site combustion and refrigerant leaks), Scope 2 (purchased electricity and steam) and Scope 3 (other
+      value-chain emissions). Owners and tenants may have different responsibilities for each, which makes data sharing important.
+    - Adoption planning considers equipment life, capital budgets, incentives, regulatory deadlines such as building performance
+      standards, and operational readiness. A roadmap that sequences projects, for example efficiency before electrification
+      and electrification before sizing solar, avoids oversizing and stranded investments.
+    - Verification is essential. Measured performance after installation, rather than design estimates, should inform reports
+      and future decisions. Claims should be supported by data, and where results are modeled or estimated, that should be
+      stated clearly.
+    key_terms:
+    - term: LEED
+      definition: A green building rating system administered by the U.S. Green Building Council.
+    - term: Scope 1, 2 and 3
+      definition: 'Categories of greenhouse gas emissions: direct, purchased energy, and other value-chain emissions.'
+    - term: Embodied carbon
+      definition: Emissions associated with manufacturing, transporting and installing building materials.
+    see_also:
+    - /environment
+    - /regulations
+    - /simulation
+  quiz:
+  - q: Why do heat pumps often deliver more heat than the electricity they consume?
+    options:
+    - They burn fuel internally
+    - They store heat from the previous year
+    - They only work in summer
+    - They move heat rather than generate it
+    answer: 3
+    explain: Heat pumps transfer existing heat, so delivered heat can exceed electrical input.
+  - q: What does GWP compare?
+    options:
+    - Water use to floor area
+    - Electricity price to demand
+    - A gas's warming effect relative to carbon dioxide
+    - Solar output to roof area
+    answer: 2
+    explain: Global warming potential is a relative measure against CO2 over a set period.
+  - q: Which EPA program governs refrigerant handling and technician certification for many appliances?
+    options:
+    - Safe Drinking Water Act
+    - Clean Air Act Section 608
+    - ENERGY STAR
+    - WaterSense
+    answer: 1
+    explain: Section 608 regulations cover refrigerant management and technician certification.
+  - q: Which organization administers LEED?
+    options:
+    - U.S. Green Building Council
+    - EPA
+    - NFPA
+    - ASHRAE
+    answer: 0
+    explain: LEED is a rating system of the U.S. Green Building Council.
+  - q: Refrigerant leaks from on-site equipment are typically counted in which emissions scope?
+    options:
+    - Scope 3
+    - Scope 2
+    - They are not counted
+    - Scope 1
+    answer: 3
+    explain: Direct emissions, including refrigerant leaks, are Scope 1.
+  - q: Why sequence efficiency before sizing solar?
+    options:
+    - Solar panels need efficiency certificates
+    - Codes forbid solar on inefficient buildings
+    - Reducing load first avoids oversizing generation
+    - Efficiency increases demand charges
+    answer: 2
+    explain: Lower loads mean smaller, less costly generation and storage systems.
+  sources:
+  - usgbc-leed
+  - epa-energy-star-pm
+  - epa-section-608
+  - epa-watersense
+  related:
+  - RELATED_TO system:onsite-solar-pv
+  - RELATED_TO system:battery-energy-storage
+  - RELATED_TO regulation:epa-section-608
+  - SIMULATED_BY simulation:sustainability-transition
+  last_verified: 2026-12-19
+- slug: commercial-facilities-cybersecurity
+  name: Cybersecurity for Commercial Facilities
+  category: Security and resilience
+  level: intermediate
+  summary: A defensive overview of cybersecurity for hotels, retailers, venues, offices and other commercial facilities, organized
+    around the six functions of the NIST Cybersecurity Framework 2.0.
+  details:
+    objectives:
+    - Explain the six functions of NIST CSF 2.0 and how they apply to commercial facilities
+    - Identify common threat categories facing the sector, such as ransomware, phishing and payment card data theft
+    - Prioritize baseline defensive controls using resources such as the CISA Cross-Sector Cybersecurity Performance Goals
+    - Describe incident response and recovery planning for customer-facing operations
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '90'
+    further_reading:
+    - nist-csf-2
+    - cisa-cpg
+    - cisa-stopransomware
+    - pci-ssc
+    diagram: matrix
+  modules:
+  - slug: landscape
+    title: The commercial facilities cyber landscape
+    body:
+    - Commercial facilities are places where large numbers of people gather to shop, stay, work, watch or play. Their operations
+      rely on information technology such as reservation, ticketing, point-of-sale and payment systems, customer relationship
+      management and e-commerce, as well as operational technology that runs buildings. Many organizations in the sector are
+      small or medium-sized, operate many locations, or depend heavily on franchise and vendor relationships.
+    - Threat categories commonly described in government guidance include ransomware, which encrypts or steals data and disrupts
+      operations; phishing and other social engineering that tricks people into revealing credentials or making payments;
+      business email compromise; payment card data theft; compromise of third-party service providers; and disruptions to
+      online services. Non-malicious outages, such as a failed software update at a key vendor, can have similar business
+      effects.
+    - 'Consequences are often operational and customer-facing: guests unable to check in, stores unable to take payments,
+      events unable to scan tickets, and personal data exposed. Because commercial facilities serve the public, incidents
+      can quickly affect reputation and require coordinated communication.'
+    - This course is defensive. It describes how organizations reduce risk, detect problems and recover, not how attacks are
+      carried out. The aim is to equip managers, staff and technologists to ask the right questions and to prioritize practical
+      safeguards.
+    key_terms:
+    - term: Ransomware
+      definition: Malicious software or extortion activity that encrypts or steals data to demand payment.
+    - term: Business email compromise
+      definition: Fraud in which criminals impersonate trusted parties by email to redirect payments or data.
+    - term: Third-party risk
+      definition: Risk arising from vendors, service providers and partners that access systems or data.
+    see_also:
+    - /cyber
+    - /cyber/ransomware
+    - /cyber/business-email-compromise
+  - slug: csf-functions
+    title: Applying the NIST CSF 2.0 functions
+    body:
+    - 'The NIST Cybersecurity Framework 2.0 organizes cybersecurity outcomes into six functions: Govern, Identify, Protect,
+      Detect, Respond and Recover. Govern, added in version 2.0, covers strategy, roles, policy, risk management and supply
+      chain risk management, and it informs how the other five are carried out.'
+    - 'Identify means understanding assets, data, suppliers and risks: what systems support guest check-in or store payments,
+      where customer data flows, and which vendors have access. Protect covers safeguards such as identity and access management,
+      multifactor authentication, least privilege, network segmentation, secure configuration, patching, encryption, backups
+      and staff awareness training.'
+    - Detect covers monitoring and analysis that reveal possible incidents, such as centralized logging, alerting on unusual
+      sign-ins and encouraging staff to report suspicious messages. Respond covers incident response plans, communications,
+      analysis and containment. Recover covers restoring services according to priorities, testing restoration, and learning
+      from incidents.
+    - For a multi-location business, the framework helps make security consistent across sites. A franchise brand, for instance,
+      can define minimum expectations for every property, while each property maps its own systems and responsibilities. The
+      framework is voluntary and outcome-based; organizations choose implementation approaches suited to their size and risk.
+    key_terms:
+    - term: Govern function
+      definition: CSF 2.0 function covering cybersecurity strategy, roles, policy and supply chain risk management.
+    - term: Multifactor authentication
+      definition: Requiring two or more independent factors to verify a user's identity.
+    - term: Least privilege
+      definition: Granting users and systems only the access they need to perform their tasks.
+    see_also:
+    - /cyber-defense
+    - /regulations
+    - /cyber-defense/multifactor-authentication
+  - slug: baseline-and-response
+    title: Baseline controls, response and recovery
+    body:
+    - Many organizations start with a baseline. The CISA Cross-Sector Cybersecurity Performance Goals (CPGs) describe a prioritized
+      set of practices with high impact, such as multifactor authentication, asset inventory, separating IT and OT networks,
+      logging, patching known exploited vulnerabilities, backups and incident reporting. The CIS Critical Security Controls
+      provide another widely used prioritized set.
+    - Payment environments have specific requirements. Merchants and service providers that store, process or transmit cardholder
+      data must comply with the Payment Card Industry Data Security Standard (PCI DSS), which is a contractual industry standard.
+      Approaches such as point-to-point encryption and tokenization can reduce the amount of systems in scope and the value
+      of data if it is stolen.
+    - Incident response planning defines roles, decision-making authority, communication channels, legal and regulatory notification
+      steps, and relationships with outside help such as insurers, forensic firms and law enforcement. Plans should include
+      manual fallback procedures, for example how a hotel registers guests or a venue admits ticket holders if systems are
+      unavailable.
+    - Recovery depends on preparation. Backups that are separated from the main network and tested regularly, documented restoration
+      priorities, and exercises that rehearse decisions shorten recovery. After an incident, a blameless post-incident review
+      captures lessons and tracks improvements.
+    key_terms:
+    - term: PCI DSS
+      definition: Payment Card Industry Data Security Standard, a contractual standard for protecting cardholder data.
+    - term: Tokenization
+      definition: Replacing sensitive data such as card numbers with non-sensitive substitute values.
+    - term: Manual fallback
+      definition: Pre-planned procedures for continuing essential operations without normal technology.
+    see_also:
+    - /cyber-defense/incident-response-plan
+    - /cyber-defense/backup-management
+    - /continuity
+  quiz:
+  - q: How many functions does NIST CSF 2.0 define?
+    options:
+    - Four
+    - Five
+    - Seven
+    - Six
+    answer: 3
+    explain: 'CSF 2.0 has six functions: Govern, Identify, Protect, Detect, Respond and Recover.'
+  - q: Which CSF function was added in version 2.0?
+    options:
+    - Identify
+    - Detect
+    - Govern
+    - Recover
+    answer: 2
+    explain: Govern was added in CSF 2.0 to emphasize strategy, roles, policy and supply chain risk.
+  - q: What is the nature of PCI DSS?
+    options:
+    - A federal criminal statute
+    - A contractual industry standard for cardholder data
+    - A fire code
+    - A building energy standard
+    answer: 1
+    explain: PCI DSS is an industry standard enforced through card brand and acquirer contracts.
+  - q: Which practice reduces the value of stolen payment data?
+    options:
+    - Tokenization
+    - Storing card numbers in spreadsheets
+    - Sharing admin passwords
+    - Disabling logs
+    answer: 0
+    explain: Tokens replace card numbers, limiting what an intruder can use.
+  - q: Which resource offers a prioritized baseline of cross-sector practices from CISA?
+    options:
+    - NFPA 72
+    - ASHRAE 90.1
+    - ISO 41001
+    - Cross-Sector Cybersecurity Performance Goals
+    answer: 3
+    explain: CISA's CPGs list high-impact baseline practices.
+  - q: Why should incident plans include manual fallback procedures?
+    options:
+    - To avoid notifying anyone
+    - To replace backups
+    - So essential operations can continue if systems are unavailable
+    - To satisfy LEED
+    answer: 2
+    explain: Manual procedures keep guest-facing operations running during outages.
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - cisa-stopransomware
+  - pci-ssc
+  related:
+  - GOVERNED_BY regulation:nist-csf-2
+  - RELATED_TO threat:ransomware
+  - RELATED_TO control:multifactor-authentication
+  - RELATED_TO regulation:pci-dss
+  last_verified: 2026-12-19
+- slug: building-technology-security
+  name: Building Technology Security
+  category: Security and resilience
+  level: professional
+  summary: Defensive governance and engineering practices for building automation, operational technology and connected building
+    systems, from inventory and segmentation to vendor access and recovery.
+  details:
+    objectives:
+    - Explain why building technology needs security practices distinct from office IT
+    - Build and maintain a building technology inventory and data-flow map
+    - Apply network separation, remote access controls and secure configuration to building systems
+    - Plan monitoring, incident response and recovery for building systems in coordination with facility operations
+    prerequisites:
+    - building-automation-systems
+    - commercial-facilities-cybersecurity
+    estimated_minutes: '100'
+    further_reading:
+    - nist-sp-800-82r3
+    - isa-62443
+    - cisa-cpg
+    - cisa-ics
+    diagram: layers
+  modules:
+  - slug: why-different
+    title: Why building technology is different
+    body:
+    - Building technology includes building automation systems, lighting controls, elevator monitoring, metering, access control
+      and video systems, parking and EV charging systems, and many IoT devices. These systems interact with the physical environment,
+      often run for many years on specialized hardware, and are installed and maintained by facility contractors rather than
+      IT teams. NIST SP 800-82 describes these as operational technology (OT) and explains how their priorities differ from
+      typical IT.
+    - In OT, availability and safe operation usually come first. Rebooting a server to apply a patch is routine in IT but
+      may interrupt ventilation or refrigeration in a building. Testing changes, scheduling maintenance windows and coordinating
+      with operations staff are therefore part of OT security. Some devices cannot run security software or be patched easily,
+      so compensating controls such as segmentation and monitoring are essential.
+    - Responsibility is often fragmented. The owner, property manager, facility services provider, integrators and equipment
+      manufacturers may all have accounts and remote access. Tenants may connect their own systems. Without clear governance,
+      nobody may know which systems exist, who can reach them or who should respond to an alert.
+    - The ISA/IEC 62443 series of standards provides a framework for securing industrial automation and control systems, including
+      concepts of zones and conduits and security requirements for asset owners, integrators and product suppliers. It is
+      increasingly referenced for building automation as well.
+    key_terms:
+    - term: Operational technology
+      definition: Systems that monitor and control physical equipment and processes.
+    - term: Compensating control
+      definition: An alternative safeguard used when a primary control cannot be applied.
+    - term: Zones and conduits
+      definition: ISA/IEC 62443 concepts for grouping assets with similar security needs and controlling communications between
+        groups.
+    see_also:
+    - /building-security
+    - /cyber/building-technology-compromise
+    - /technology/operational-technology
+  - slug: inventory-and-architecture
+    title: Inventory, data flows and architecture
+    body:
+    - A building technology inventory lists each system and device, its location, function, owner, vendor, software and firmware
+      versions, network connections and remote access arrangements. It should also record which business functions depend
+      on the system. Passive network discovery tools designed for OT, vendor records and walk-downs together can build an
+      initial inventory; it must then be maintained through change management.
+    - 'Data-flow mapping shows how information moves: from controllers to the supervisory server, from the server to cloud
+      analytics, from meters to billing, and from vendors into the network for support. Mapping exposes unexpected connections,
+      such as a controller reachable directly from the internet or a flat network shared with guest Wi-Fi.'
+    - Network separation places building systems in their own segments, isolated from guest and corporate networks, with traffic
+      allowed only where needed and documented. Remote access should pass through managed, logged gateways with multifactor
+      authentication, individual accounts and time-limited sessions approved by the owner. Direct internet exposure of building
+      controllers should be avoided.
+    - Secure configuration includes changing default credentials, disabling unused services, applying vendor-supported updates
+      through tested procedures, and keeping configuration backups of controllers and servers. Procurement requirements should
+      ask vendors for supported lifecycles, update processes, vulnerability disclosure practices and, where available, a software
+      bill of materials.
+    key_terms:
+    - term: Building technology inventory
+      definition: A maintained list of building systems and devices with their attributes, owners and connections.
+    - term: Data-flow map
+      definition: A diagram showing how data moves between systems, networks and external parties.
+    - term: Jump host
+      definition: A managed, monitored system through which administrators reach protected networks.
+    see_also:
+    - /cyber-defense/building-technology-inventory
+    - /cyber-defense/building-network-separation
+    - /cyber-defense/remote-access-security
+  - slug: monitoring-and-recovery
+    title: Monitoring, response and recovery
+    body:
+    - Monitoring building networks can detect new devices, unexpected connections, unusual commands or configuration changes.
+      Building system monitoring should feed into the organization's security operations so that alerts are triaged by people
+      who understand both cyber and facility context. Many alerts in OT turn out to be maintenance activity, so maintenance
+      windows and change records help analysts.
+    - Incident response for building systems requires coordination between IT security, facility operations and vendors. Plans
+      should define who can isolate a network segment, how equipment will be run manually or in a safe fallback mode, and
+      how life safety systems, which must remain independent and code-compliant, are protected from disruption.
+    - Recovery relies on configuration backups, documented sequences, spare controllers and vendor support agreements. Restoring
+      a building system is often slower than restoring an IT server because physical devices may need to be reprogrammed on
+      site. Exercises that walk through a scenario such as loss of the BMS server help teams discover gaps.
+    - Maturity grows over time. Many owners begin with an inventory and remote-access review, then add segmentation, monitoring
+      and procurement requirements. Tracking progress with simple metrics, such as the percentage of building systems with
+      named owners or using managed remote access, keeps the program moving.
+    key_terms:
+    - term: Safe fallback mode
+      definition: A predefined operating state that keeps equipment safe when automation is unavailable.
+    - term: Maintenance window
+      definition: A scheduled period when changes to systems are permitted.
+    - term: Configuration backup
+      definition: A saved copy of device settings and programs used to restore systems.
+    see_also:
+    - /cyber-defense/building-system-monitoring
+    - /cyber-defense/recovery-planning
+    - /cyber-defense/incident-response-exercises
+  quiz:
+  - q: In OT environments, which priority usually comes first?
+    options:
+    - Confidentiality of marketing data
+    - Fastest possible patching
+    - Availability and safe operation
+    - Lowest software cost
+    answer: 2
+    explain: Building systems control physical conditions, so availability and safety typically come first.
+  - q: Which standards series introduces zones and conduits for automation security?
+    options:
+    - NFPA 13
+    - ISA/IEC 62443
+    - ISO 22301
+    - ASHRAE 62.1
+    answer: 1
+    explain: ISA/IEC 62443 uses zones and conduits to structure automation security.
+  - q: What should remote vendor access to building systems use?
+    options:
+    - Managed, logged gateways with MFA and individual accounts
+    - Shared passwords
+    - Direct internet exposure of controllers
+    - Guest Wi-Fi
+    answer: 0
+    explain: Managed and logged access with MFA and individual accountability is a baseline practice.
+  - q: What is a compensating control?
+    options:
+    - A financial penalty
+    - A thermostat reset
+    - A type of sprinkler
+    - An alternative safeguard when a primary control cannot be applied
+    answer: 3
+    explain: When devices cannot be patched, segmentation and monitoring can compensate.
+  - q: Why can restoring a building system be slower than restoring an IT server?
+    options:
+    - Buildings have no backups
+    - IT servers never fail
+    - Physical devices may need on-site reprogramming
+    - Codes prohibit restoration
+    answer: 2
+    explain: Field controllers may need technicians on site to restore configurations.
+  - q: What helps analysts distinguish maintenance from suspicious activity?
+    options:
+    - Turning off logging
+    - Maintenance windows and change records
+    - Removing the inventory
+    - Using a single shared account
+    answer: 1
+    explain: Documented changes give context to alerts.
+  sources:
+  - nist-sp-800-82r3
+  - isa-62443
+  - cisa-cpg
+  - cisa-ics
+  related:
+  - RELATED_TO threat:building-technology-compromise
+  - RELATED_TO control:building-technology-inventory
+  - RELATED_TO control:building-network-separation
+  - GOVERNED_BY regulation:nist-sp-800-82
+  last_verified: 2026-12-19
+- slug: privacy-and-data-protection
+  name: Privacy and Data Protection
+  category: Security and resilience
+  level: intermediate
+  summary: How commercial facilities collect and use personal data about guests, customers, employees and visitors, and the
+    principles, laws and practices that protect it.
+  details:
+    objectives:
+    - Identify the categories of personal data commercial facilities commonly handle
+    - Explain core privacy principles including notice, purpose limitation, minimization and retention
+    - Describe major U.S. privacy and data security obligations relevant to the sector
+    - Plan privacy-by-design reviews and breach preparedness
+    prerequisites:
+    - commercial-facilities-cybersecurity
+    estimated_minutes: '80'
+    further_reading:
+    - nist-privacy-framework
+    - ftc-data-security
+    - pci-ssc
+    diagram: flow
+  modules:
+  - slug: data-in-facilities
+    title: Personal data in commercial facilities
+    body:
+    - Commercial facilities handle many kinds of personal data. Hotels hold guest identities, stay histories and payment details;
+      retailers collect transaction records, loyalty data and online browsing; venues manage ticket holder information; offices
+      record visitor logs and badge activity; and almost all employ staff whose employment records must be protected. Video,
+      Wi-Fi analytics and sensors can also generate data linked to individuals.
+    - Some data is especially sensitive. Payment card data is protected by PCI DSS. Biometric identifiers, such as fingerprints
+      or face geometry, are regulated by specific state laws, including Illinois' Biometric Information Privacy Act. Data
+      about children, health information and precise location also carry elevated expectations and legal obligations.
+    - Data flows across many organizations. Reservation platforms, payment processors, marketing services, cloud providers
+      and franchise systems may all receive personal data. Understanding these flows is the first step in managing privacy
+      risk and meeting obligations.
+    - Privacy is about appropriate use, not only security. Data can be perfectly secured and still be used in ways people
+      would not expect or accept. Privacy programs therefore address what is collected and why, as well as how it is protected.
+    key_terms:
+    - term: Personal data
+      definition: Information that identifies or can reasonably be linked to an individual.
+    - term: Biometric identifier
+      definition: A measurement of a physical characteristic, such as a fingerprint or face geometry, used to identify a person.
+    - term: Data flow
+      definition: The path data takes as it moves between systems and organizations.
+    see_also:
+    - /privacy
+    - /cyber/privacy-exposure
+    - /technology/crm
+  - slug: principles-and-law
+    title: Principles and legal landscape
+    body:
+    - Widely recognized privacy principles include transparency (clear notice about what is collected and why), purpose limitation
+      (using data only for stated purposes), data minimization (collecting only what is needed), retention limits (keeping
+      data no longer than necessary), security, individual rights such as access and deletion where provided by law, and accountability.
+    - In the United States there is no single comprehensive federal privacy law for the private sector. Instead, obligations
+      come from sector-specific laws, the Federal Trade Commission's authority over unfair or deceptive practices under Section
+      5 of the FTC Act, state comprehensive privacy laws such as the California Consumer Privacy Act as amended by the CPRA,
+      state biometric laws, and state data breach notification laws, which exist in all fifty states.
+    - The NIST Privacy Framework is a voluntary tool that helps organizations identify and manage privacy risk. It is structured
+      to work alongside the NIST Cybersecurity Framework and helps organizations connect privacy goals with practical activities.
+    - Because laws vary by state and change frequently, organizations operating in many locations should track legal requirements
+      centrally, with legal counsel, and design practices that can meet the strictest applicable requirements where practical.
+    key_terms:
+    - term: Purpose limitation
+      definition: Using personal data only for the purposes disclosed when it was collected.
+    - term: Data minimization
+      definition: Collecting and keeping only the personal data needed for a purpose.
+    - term: Breach notification law
+      definition: A law requiring organizations to notify affected people, and sometimes regulators, after certain data breaches.
+    see_also:
+    - /regulations
+    - /cyber-defense/data-minimization-retention
+    - /privacy
+  - slug: privacy-by-design
+    title: Privacy by design and breach preparedness
+    body:
+    - Privacy by design means considering privacy at the start of a project rather than after deployment. A privacy review
+      for a new system, such as occupancy analytics or a loyalty app, asks what data is needed, whether less identifying alternatives
+      exist, who will have access, how long data will be kept, what notice will be given and how individuals can exercise
+      rights.
+    - Practical techniques include aggregation and de-identification, edge processing that discards raw data, role-based access,
+      encryption, retention schedules with automated deletion, and vendor contracts that limit use of data. Video and biometric
+      systems deserve particular care, including clear policies on purpose, access and retention.
+    - Breach preparedness combines security incident response with privacy obligations. Organizations should know which data
+      they hold and where, so that they can quickly determine whether a security incident involves personal data, which jurisdictions'
+      notification laws apply, and what deadlines exist. Pre-approved communication templates and relationships with counsel
+      speed response.
+    - Employees are both data subjects and data handlers. Training staff on handling guest information, recognizing social
+      engineering and reporting concerns supports privacy. Respecting employee privacy, for example in monitoring practices,
+      also builds trust.
+    key_terms:
+    - term: Privacy by design
+      definition: Building privacy protections into systems and processes from the beginning.
+    - term: De-identification
+      definition: Removing or transforming identifiers so data cannot reasonably be linked to individuals.
+    - term: Retention schedule
+      definition: A policy defining how long categories of data are kept and when they are deleted.
+    see_also:
+    - /cyber-defense/privacy-by-design
+    - /cyber-defense/breach-notification-process
+    - /privacy
+  quiz:
+  - q: Which Illinois law regulates biometric identifiers?
+    options:
+    - CCPA
+    - PCI DSS
+    - IGRA
+    - BIPA
+    answer: 3
+    explain: The Illinois Biometric Information Privacy Act regulates collection and use of biometric identifiers.
+  - q: Which statement about U.S. privacy law is accurate?
+    options:
+    - A single comprehensive federal law covers all private-sector data
+    - Only cities regulate privacy
+    - Obligations come from a mix of federal sector laws, FTC authority and state laws
+    - There are no breach notification laws
+    answer: 2
+    explain: U.S. privacy obligations are a patchwork of federal and state laws.
+  - q: How many U.S. states have data breach notification laws?
+    options:
+    - Ten
+    - All fifty
+    - Twenty-five
+    - None
+    answer: 1
+    explain: All fifty states have breach notification laws, with differing requirements.
+  - q: What does data minimization mean?
+    options:
+    - Collecting and keeping only what is needed
+    - Compressing files
+    - Deleting all data immediately
+    - Storing data on small devices
+    answer: 0
+    explain: Minimization limits collection and retention to what a purpose requires.
+  - q: Which is a privacy-by-design technique for occupancy analytics?
+    options:
+    - Storing raw video indefinitely
+    - Sharing data with all vendors
+    - Collecting names with each count
+    - Aggregating counts at the edge and discarding raw data
+    answer: 3
+    explain: Edge aggregation reduces identifiability and data exposure.
+  - q: 'The NIST Privacy Framework is best described as:'
+    options:
+    - A mandatory federal regulation
+    - A fire code
+    - A voluntary tool for managing privacy risk
+    - A payment standard
+    answer: 2
+    explain: The NIST Privacy Framework is voluntary and designed to complement the CSF.
+  sources:
+  - nist-privacy-framework
+  - ftc-data-security
+  - pci-ssc
+  related:
+  - RELATED_TO threat:privacy-exposure
+  - RELATED_TO control:privacy-by-design
+  - RELATED_TO regulation:illinois-bipa
+  - RELATED_TO guidance:guest-and-customer-privacy
+  last_verified: 2026-12-19
+- slug: physical-security-governance
+  name: Physical Security Governance
+  category: Security and resilience
+  level: intermediate
+  summary: 'How commercial facilities govern physical security at a program level: risk assessment, layered protection principles,
+    roles, partnerships and the convergence of physical and cyber security, described in general, non-site-specific terms.'
+  details:
+    objectives:
+    - Describe the components of a physical security program and its governance
+    - Explain all-hazards security risk assessment concepts in general terms
+    - Apply layered protection and CPTED principles at a conceptual level
+    - Coordinate physical security with cybersecurity, privacy and emergency management
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '75'
+    further_reading:
+    - cisa-crowded-places
+    - cisa-commercial-facilities
+    - asis
+    - dhs
+    diagram: layers
+  modules:
+  - slug: program-governance
+    title: Program governance
+    body:
+    - 'Physical security in commercial facilities protects people, property, operations and information from harm. Effective
+      programs are governed like any other risk area: leadership sets objectives and risk tolerance, a responsible executive
+      owns the program, policies define expectations, and performance is reviewed regularly. Security should support the facility''s
+      purpose of welcoming the public rather than work against it.'
+    - Roles typically include security leadership, facility management, operations managers, contract security providers,
+      human resources, legal and IT. Contracts with security service providers should define duties, training, reporting and
+      performance measures. Tenants and event organizers may have their own responsibilities that need to be coordinated.
+    - CISA's resources for the Commercial Facilities Sector and for securing public gatherings provide general guidance for
+      owners and operators. Professional bodies such as ASIS International publish standards and guidelines on security management
+      practices.
+    - Governance also covers ethics and community relations. Security measures affect guests, employees and neighbors. Policies
+      should respect civil rights, privacy and accessibility, and staff should be trained to apply them consistently and respectfully.
+    key_terms:
+    - term: Security program
+      definition: The organized set of policies, roles, resources and practices that manage security risk.
+    - term: Risk tolerance
+      definition: The level of risk an organization is willing to accept in pursuit of its objectives.
+    - term: Contract security
+      definition: Security services provided by an outside company under a service agreement.
+    see_also:
+    - /physical-security
+    - /organizations
+    - /public-safety
+  - slug: risk-and-layers
+    title: Risk assessment and layered principles
+    body:
+    - A security risk assessment considers threats, vulnerabilities and consequences across an all-hazards range, from crime
+      and workplace violence to severe weather and accidents. Assessments are qualitative or semi-quantitative and are used
+      to prioritize improvements, not to predict specific events. Results are sensitive and should be protected and shared
+      only with those who need them.
+    - Layered protection, sometimes called defense in depth, means relying on several complementary measures rather than a
+      single barrier. At a conceptual level, layers include deterring, detecting, delaying and responding, supported by policies,
+      trained people and technology. No single layer is expected to be perfect.
+    - Crime Prevention Through Environmental Design (CPTED) uses design and management of the built environment, such as natural
+      surveillance, territorial definition, access management and maintenance, to discourage crime while keeping spaces welcoming.
+      CPTED illustrates that good security can align with good design and customer experience.
+    - Security technologies such as access control and video systems are tools within this program. Their policies, privacy
+      safeguards and cybersecurity protection matter as much as the devices themselves. This course discusses them only conceptually
+      and does not address the design of protective measures for any specific site.
+    key_terms:
+    - term: All-hazards
+      definition: An approach that plans for a broad range of natural, technological and human-caused hazards.
+    - term: Defense in depth
+      definition: Using multiple complementary layers of protection so one failure does not compromise the whole.
+    - term: CPTED
+      definition: 'Crime Prevention Through Environmental Design: using environmental design and management to discourage
+        crime.'
+    see_also:
+    - /physical-security
+    - /building-systems/access-control-systems
+    - /assessment
+  - slug: convergence-and-partnerships
+    title: Convergence and partnerships
+    body:
+    - Physical and cyber security increasingly overlap. Access control and video systems run on networks and software, and
+      their compromise can have physical consequences; conversely, physical access to IT spaces can lead to cyber incidents.
+      Converged governance brings these teams together through shared risk assessments, incident procedures and asset inventories.
+    - Privacy considerations apply to video, visitor management and biometric systems. Clear policies on purpose, retention,
+      access and disclosure protect individuals and the organization. Physical security leaders should coordinate with privacy
+      and legal teams before deploying new monitoring technologies.
+    - Partnerships extend capability. Relationships with local law enforcement, fire services and emergency management support
+      planning and response. Information-sharing programs and sector partnerships help organizations learn about trends and
+      guidance. Neighboring businesses and community organizations also contribute to safer districts.
+    - Training and exercises keep plans practical. Staff need to know how to recognize and report concerns, how to support
+      guests in an emergency and where to find help. Programs that encourage reporting suspicious activity, combined with
+      clear procedures, build an engaged workforce.
+    key_terms:
+    - term: Convergence
+      definition: Integrating governance of physical security, cybersecurity and related risk functions.
+    - term: Information sharing
+      definition: Exchanging threat and guidance information among organizations and government partners.
+    - term: Visitor management
+      definition: Processes and tools for registering and hosting visitors to a facility.
+    see_also:
+    - /cyber-defense/physical-protection-of-it-spaces
+    - /emergency
+    - /privacy
+  quiz:
+  - q: What is the main purpose of layered protection?
+    options:
+    - To rely on one perfect barrier
+    - To eliminate staff training
+    - To ensure a single failure does not compromise overall protection
+    - To replace policies
+    answer: 2
+    explain: Multiple complementary layers provide resilience if one fails.
+  - q: What does CPTED stand for?
+    options:
+    - Cyber Protection Through Encrypted Data
+    - Crime Prevention Through Environmental Design
+    - Central Police Training and Education Directive
+    - Customer Privacy Through Enhanced Disclosure
+    answer: 1
+    explain: CPTED uses environmental design and management to discourage crime.
+  - q: How should security risk assessment results be handled?
+    options:
+    - Protected and shared only with those who need them
+    - Published online
+    - Posted at entrances
+    - Ignored after completion
+    answer: 0
+    explain: Assessment results are sensitive and require controlled distribution.
+  - q: Why is physical and cyber security convergence important?
+    options:
+    - Cyber teams manage HVAC billing
+    - It reduces rent
+    - It replaces emergency services
+    - Security cameras and access control run on networks and software
+    answer: 3
+    explain: Physical security systems are networked, so their governance overlaps with cybersecurity.
+  - q: Which federal agency publishes resources for the Commercial Facilities Sector and public gatherings?
+    options:
+    - FDA
+    - USDA
+    - CISA
+    - FAA
+    answer: 2
+    explain: CISA is the Sector Risk Management Agency for Commercial Facilities and provides guidance.
+  - q: What does an all-hazards approach consider?
+    options:
+    - Only cyberattacks
+    - A broad range of natural, technological and human-caused hazards
+    - Only fires
+    - Only crime
+    answer: 1
+    explain: All-hazards planning addresses many types of events.
+  sources:
+  - cisa-crowded-places
+  - cisa-commercial-facilities
+  - asis
+  - dhs
+  related:
+  - RELATED_TO guidance:layered-protection-principles
+  - RELATED_TO guidance:cpted-principles
+  - RELATED_TO guidance:cyber-physical-convergence
+  - RELATED_TO safety:defense-in-depth
+  last_verified: 2026-12-19
+- slug: fire-and-life-safety
+  name: Fire and Life Safety Fundamentals
+  category: Security and resilience
+  level: beginner
+  summary: How codes, building systems and operational practices protect occupants from fire and other emergencies in commercial
+    facilities, including the roles of NFPA codes, the authority having jurisdiction and ongoing maintenance.
+  details:
+    objectives:
+    - Describe how model codes are developed, adopted and enforced in the United States
+    - Explain the functions of fire alarm, sprinkler, egress and smoke control systems
+    - Identify the role of inspection, testing and maintenance in keeping systems reliable
+    - Recognize operational practices such as impairment management, fire watch and drills
+    prerequisites:
+    - introduction-to-commercial-facilities
+    - building-science-fundamentals
+    estimated_minutes: '75'
+    further_reading:
+    - nfpa
+    - icc-codes
+    - usfa
+    - osha-eap
+    diagram: layers
+  modules:
+  - slug: codes-and-authorities
+    title: Codes, standards and authorities
+    body:
+    - Fire and life safety in the United States rests on model codes and standards developed by organizations such as the
+      National Fire Protection Association (NFPA) and the International Code Council (ICC). These documents become legally
+      enforceable when a state or local government adopts them, often with amendments. Which edition applies depends on the
+      jurisdiction.
+    - Key documents include NFPA 101, the Life Safety Code, which addresses egress and occupant protection; NFPA 72, the National
+      Fire Alarm and Signaling Code; NFPA 13, the Standard for the Installation of Sprinkler Systems; NFPA 25, covering inspection,
+      testing and maintenance of water-based fire protection systems; and the ICC's International Building Code and International
+      Fire Code.
+    - The authority having jurisdiction (AHJ) is the organization, office or individual responsible for enforcing requirements
+      and approving equipment, installations and procedures. For commercial facilities this is often the local fire marshal
+      and building department. Early engagement with the AHJ on new projects, events and changes in use avoids surprises.
+    - Codes set minimum requirements. Owners may choose to exceed them, and insurers may add their own expectations. Codes
+      also change through regular revision cycles, so facility teams should know which editions apply to their buildings.
+    key_terms:
+    - term: Model code
+      definition: A code developed by a standards organization for adoption by governments.
+    - term: AHJ
+      definition: 'Authority having jurisdiction: the entity responsible for enforcing code requirements.'
+    - term: NFPA 101
+      definition: The Life Safety Code, addressing egress and occupant protection.
+    see_also:
+    - /fire-life-safety
+    - /regulations
+    - /building-systems/fire-detection-alarm
+  - slug: systems
+    title: Fire protection and life safety systems
+    body:
+    - Fire detection and alarm systems, governed by NFPA 72, detect smoke, heat or flame, or receive manual pull-station signals,
+      and then notify occupants and summon the fire department. They may also trigger other functions, such as recalling elevators,
+      closing fire doors and starting smoke control. Emergency communication systems can deliver voice instructions to occupants.
+    - Automatic sprinkler systems, designed and installed according to NFPA 13, control or suppress fires by discharging water
+      from heads that open individually when heated. Sprinklers have a strong record of limiting fire damage and protecting
+      occupants. Other suppression systems, such as kitchen hood systems, protect specific hazards.
+    - Means of egress are the continuous, unobstructed paths from any point in a building to a public way, including exit
+      access, exits and exit discharge. Occupant load, calculated from floor area and use, determines how many exits and how
+      much exit capacity are required. Emergency lighting and exit signs help people find their way when normal power fails.
+    - 'Smoke control systems, fire-resistance-rated construction and fire doors limit the spread of smoke and fire. These
+      features work together: detection gives warning, suppression controls the fire, compartmentation limits spread and egress
+      lets people leave safely. This combination is an example of defense in depth.'
+    key_terms:
+    - term: Means of egress
+      definition: A continuous and unobstructed path of travel from any point in a building to a public way.
+    - term: Occupant load
+      definition: The number of people for which egress is designed, based on area and use.
+    - term: Compartmentation
+      definition: Dividing a building with fire-resistance-rated construction to limit fire and smoke spread.
+    see_also:
+    - /building-systems/fire-suppression-sprinklers
+    - /building-systems/emergency-lighting-egress
+    - /building-systems/smoke-control
+  - slug: operations
+    title: 'Operations: maintenance, impairments and drills'
+    body:
+    - Systems only protect people if they work when needed. Inspection, testing and maintenance (ITM) at the frequencies required
+      by NFPA 25 for water-based systems and NFPA 72 for alarm systems, documented in records, is a core facility responsibility.
+      Many facilities use qualified contractors and track ITM tasks in their maintenance management systems.
+    - An impairment is a shutdown or condition in which a fire protection system cannot perform as designed. Impairment management
+      procedures include notifying the AHJ, insurer and monitoring company as required, limiting the duration, taking interim
+      measures, and restoring the system promptly. A fire watch, in which trained people patrol to watch for fire and summon
+      help, may be required when systems are impaired.
+    - 'Daily operations matter: keeping exits unlocked and unobstructed, maintaining clearance around sprinklers, controlling
+      hot work through permits, managing decorations and temporary structures at events, and controlling occupant load. Many
+      fire safety problems found during inspections are housekeeping issues.'
+    - Emergency action plans, required by OSHA for many employers, describe how to report emergencies, evacuate, account for
+      employees and assist people with disabilities. Drills and training help staff guide guests who are unfamiliar with the
+      building, which is especially important in hotels, venues and stores.
+    key_terms:
+    - term: ITM
+      definition: Inspection, testing and maintenance of fire protection and life safety systems.
+    - term: Impairment
+      definition: A condition in which a fire protection system cannot perform its designed function.
+    - term: Fire watch
+      definition: Trained personnel assigned to watch for fire and summon help when systems are impaired or hazards exist.
+    see_also:
+    - /fire-life-safety
+    - /emergency
+    - /facility-management
+  quiz:
+  - q: Which NFPA document is the Life Safety Code?
+    options:
+    - NFPA 101
+    - NFPA 13
+    - NFPA 72
+    - NFPA 25
+    answer: 0
+    explain: NFPA 101 is the Life Safety Code.
+  - q: Which standard governs sprinkler system installation?
+    options:
+    - NFPA 70
+    - ISO 22301
+    - ASHRAE 90.1
+    - NFPA 13
+    answer: 3
+    explain: NFPA 13 is the Standard for the Installation of Sprinkler Systems.
+  - q: What is the AHJ?
+    options:
+    - A sprinkler manufacturer
+    - A type of alarm
+    - The entity responsible for enforcing code requirements
+    - An insurance policy
+    answer: 2
+    explain: The authority having jurisdiction enforces requirements and approves installations.
+  - q: What does NFPA 72 address?
+    options:
+    - Electrical wiring
+    - Fire alarm and signaling systems
+    - Food safety
+    - Energy codes
+    answer: 1
+    explain: NFPA 72 is the National Fire Alarm and Signaling Code.
+  - q: When might a fire watch be required?
+    options:
+    - When a fire protection system is impaired
+    - During routine cleaning
+    - When energy prices rise
+    - Whenever guests check in
+    answer: 0
+    explain: Fire watches provide interim protection during impairments or hazardous work.
+  - q: What determines required exit capacity?
+    options:
+    - Rent per square foot
+    - The building's color
+    - Energy use intensity
+    - Occupant load based on area and use
+    answer: 3
+    explain: Occupant load drives the number and capacity of exits.
+  sources:
+  - nfpa
+  - icc-codes
+  - usfa
+  - osha-eap
+  related:
+  - REGULATED_BY regulation:nfpa-101
+  - REGULATED_BY regulation:nfpa-72
+  - REGULATED_BY regulation:nfpa-13
+  - RELATED_TO safety:sprinkler-impairment-management
+  last_verified: 2026-12-19
+- slug: emergency-preparedness
+  name: Emergency Preparedness for Commercial Facilities
+  category: Security and resilience
+  level: beginner
+  summary: 'An all-hazards introduction to preparing commercial facilities for emergencies: planning, roles, communication,
+    coordination with responders, exercises and recovery.'
+  details:
+    objectives:
+    - Describe the emergency management lifecycle and the all-hazards approach
+    - Outline the contents of an emergency action plan for a commercial facility
+    - Explain how NIMS and the Incident Command System support coordination
+    - Plan and evaluate exercises such as tabletop discussions and drills
+    prerequisites:
+    - introduction-to-commercial-facilities
+    estimated_minutes: '70'
+    further_reading:
+    - fema
+    - fema-nims
+    - ready-business
+    - osha-eap
+    diagram: lifecycle
+  modules:
+  - slug: lifecycle-and-hazards
+    title: The emergency management lifecycle
+    body:
+    - Emergency management is commonly described as a cycle of mitigation, preparedness, response and recovery. Mitigation
+      reduces the likelihood or impact of hazards, for example elevating equipment above flood levels. Preparedness builds
+      plans, training and resources. Response addresses the immediate event. Recovery restores operations and the community,
+      ideally incorporating lessons to reduce future risk.
+    - An all-hazards approach plans for common functions needed across many emergencies, such as warning, evacuation, sheltering,
+      accounting for people and communication, rather than writing separate plans for every possible event. Hazard-specific
+      annexes then address unique needs, such as severe weather, extended power outages or medical emergencies.
+    - Commercial facilities have particular challenges. Visitors may be unfamiliar with the building, crowds can be large,
+      staff turnover may be high, and people with disabilities or limited English proficiency need to be considered. Plans
+      should be practical for the people who will actually be present.
+    - Hazard information comes from many sources, including the National Weather Service, local emergency management agencies
+      and FEMA. Weather-ready programs and local hazard mitigation plans help facilities understand regional risks.
+    key_terms:
+    - term: Mitigation
+      definition: Actions taken to reduce the likelihood or impact of hazards.
+    - term: All-hazards approach
+      definition: Planning for functions common to many emergencies, with hazard-specific annexes.
+    - term: Annex
+      definition: A supplement to a plan addressing a specific hazard or function.
+    see_also:
+    - /emergency
+    - /resilience
+    - /scenarios
+  - slug: plans-and-coordination
+    title: Plans, roles and coordination
+    body:
+    - An emergency action plan (EAP) describes how to report emergencies, evacuation procedures and routes, procedures for
+      employees who remain to operate critical functions, accounting for employees after evacuation, rescue and medical duties,
+      and contacts for more information. OSHA requires EAPs for many workplaces, and the plan should be communicated to employees.
+    - Roles should be clearly assigned and backed up. Typical roles include an incident lead, floor or zone wardens, staff
+      who assist people needing help, a communication lead and liaisons with responders and tenants. Shift schedules mean
+      that roles must be covered at all hours of operation.
+    - The National Incident Management System (NIMS) provides a common approach for organizations to work together during
+      incidents. Its Incident Command System (ICS) is a standardized, scalable structure with functions such as command, operations,
+      planning, logistics and finance/administration. Understanding ICS helps facility staff integrate with fire, police and
+      emergency medical services when they arrive.
+    - Communication plans cover how to warn occupants, how to reach staff, how to update tenants and guests, and how to provide
+      information to families and the media. Redundant methods, such as public address systems, mass notification tools and
+      in-person messengers, reduce dependence on any single channel.
+    key_terms:
+    - term: Emergency action plan (EAP)
+      definition: A written plan describing actions employers and employees take to ensure safety during emergencies.
+    - term: NIMS
+      definition: 'National Incident Management System: a common national approach to incident management.'
+    - term: Incident Command System (ICS)
+      definition: A standardized, scalable structure for managing incidents.
+    see_also:
+    - /emergency
+    - /regulations
+    - /public-safety
+  - slug: exercises-and-recovery
+    title: Exercises and recovery
+    body:
+    - Exercises test plans and build confidence. A tabletop exercise is a discussion-based session in which participants talk
+      through a scenario and their decisions. Drills practice a specific function, such as evacuation or shelter-in-place.
+      Functional and full-scale exercises test coordination in more realistic conditions. FEMA's Homeland Security Exercise
+      and Evaluation Program (HSEEP) provides a common methodology.
+    - Good exercises have clear objectives, realistic but non-sensitive scenarios, involvement of the right people and an
+      honest after-action review. The after-action report records strengths and areas for improvement, and an improvement
+      plan assigns owners and deadlines.
+    - Recovery begins during response. Facilities should plan for damage assessment, safe re-entry, restoration of utilities
+      and building systems, communication about reopening, and support for employees. Coordination with insurers, contractors
+      and suppliers can speed recovery.
+    - Preparedness connects to business continuity. While emergency plans focus on life safety and immediate response, continuity
+      plans address how essential business functions continue or resume. Organizations benefit from aligning the two so that
+      roles, contacts and priorities are consistent.
+    key_terms:
+    - term: Tabletop exercise
+      definition: A discussion-based exercise in which participants talk through a scenario.
+    - term: After-action report
+      definition: A document capturing exercise or incident observations, strengths and improvements.
+    - term: HSEEP
+      definition: Homeland Security Exercise and Evaluation Program, a methodology for exercise design and evaluation.
+    see_also:
+    - /scenarios
+    - /continuity
+    - /emergency
+  quiz:
+  - q: Which is the correct order of the emergency management cycle as commonly described?
+    options:
+    - Response, mitigation, recovery, preparedness
+    - Mitigation, preparedness, response, recovery
+    - Recovery, response, preparedness, mitigation
+    - Preparedness, recovery, mitigation, response
+    answer: 1
+    explain: The cycle is commonly described as mitigation, preparedness, response and recovery.
+  - q: What is the Incident Command System?
+    options:
+    - A fire alarm brand
+    - A payment system
+    - A weather service
+    - A standardized, scalable incident management structure
+    answer: 3
+    explain: ICS, part of NIMS, provides a common structure for incident management.
+  - q: Which element is typically included in an emergency action plan?
+    options:
+    - Marketing budget
+    - Rent schedule
+    - Procedures to account for employees after evacuation
+    - Energy benchmarking
+    answer: 2
+    explain: Accounting for employees is a standard EAP element.
+  - q: What is a tabletop exercise?
+    options:
+    - A full evacuation of the building
+    - A discussion-based walk-through of a scenario
+    - A furniture inspection
+    - A sprinkler test
+    answer: 1
+    explain: Tabletop exercises are discussion-based.
+  - q: Why use redundant communication methods?
+    options:
+    - To reduce dependence on any single channel
+    - To increase noise
+    - To satisfy PCI DSS
+    - To lower energy use
+    answer: 0
+    explain: Multiple channels ensure messages get through if one fails.
+  - q: What should follow an exercise?
+    options:
+    - Nothing
+    - Deleting the plan
+    - Publishing sensitive details
+    - An after-action review and improvement plan
+    answer: 3
+    explain: After-action reviews and improvement plans turn lessons into change.
+  sources:
+  - fema
+  - fema-nims
+  - ready-business
+  - osha-eap
+  related:
+  - RELATED_TO guidance:emergency-management-lifecycle
+  - RELATED_TO safety:emergency-action-plans
+  - RELATED_TO regulation:nims
+  - RELATED_TO guidance:tabletop-exercises
+  last_verified: 2026-12-19
+- slug: business-continuity
+  name: Business Continuity for Commercial Facilities
+  category: Security and resilience
+  level: intermediate
+  summary: How organizations keep essential functions running or restore them quickly after disruption, using business impact
+    analysis, recovery objectives, continuity strategies and exercises aligned with ISO 22301 concepts.
+  details:
+    objectives:
+    - Explain the business continuity lifecycle and its relationship to emergency and incident management
+    - Conduct a basic business impact analysis and define RTO, RPO and MTPD
+    - Select continuity strategies for people, facilities, technology and suppliers
+    - Plan exercises and maintain a continuity program over time
+    prerequisites:
+    - emergency-preparedness
+    estimated_minutes: '85'
+    further_reading:
+    - iso-22301
+    - nist-sp-800-34
+    - ready-business
+    - fema-preparedness
+    diagram: lifecycle
+  modules:
+  - slug: continuity-lifecycle
+    title: The continuity lifecycle
+    body:
+    - Business continuity is an organization's capability to continue delivering products or services at acceptable levels
+      during and after a disruption. ISO 22301 specifies requirements for a business continuity management system, emphasizing
+      leadership commitment, understanding the organization's context, planning, operation, performance evaluation and continual
+      improvement.
+    - 'A continuity program usually follows a lifecycle: establish governance and scope, analyze impacts and risks, develop
+      strategies, write plans, exercise them, and review and improve. The lifecycle repeats as the organization, its facilities
+      and its suppliers change.'
+    - Continuity complements emergency management and incident response. Emergency plans protect life safety; incident response
+      addresses a specific event such as a cyber incident; continuity ensures that essential functions, such as guest services,
+      sales or event delivery, continue or resume within acceptable time frames.
+    - Commercial facilities face disruptions from severe weather, utility outages, cyber incidents, supplier failures, public
+      health events and damage to buildings. A continuity approach that focuses on the effects of disruption, such as loss
+      of a facility, loss of technology, loss of staff or loss of a supplier, prepares the organization for many causes at
+      once.
+    key_terms:
+    - term: Business continuity
+      definition: The capability to continue delivering products or services at acceptable levels after a disruption.
+    - term: BCMS
+      definition: Business continuity management system, as specified in ISO 22301.
+    - term: Impact-based planning
+      definition: Planning for the effects of disruption rather than for each specific cause.
+    see_also:
+    - /continuity
+    - /regulations
+    - /resilience
+  - slug: bia-and-objectives
+    title: Business impact analysis and recovery objectives
+    body:
+    - A business impact analysis (BIA) identifies an organization's activities, the resources they depend on, and how impacts
+      grow over time if they are disrupted. Impacts can be financial, operational, legal, reputational and related to customers
+      and employees. The BIA results in priorities for recovery.
+    - Key time-based measures come from the BIA. The maximum tolerable period of disruption (MTPD) is the time after which
+      impacts become unacceptable. The recovery time objective (RTO) is the target time to resume an activity, set shorter
+      than the MTPD. The recovery point objective (RPO) is the maximum acceptable amount of data loss, expressed as a point
+      in time to which data must be restored.
+    - Dependencies are central. A hotel's check-in process may depend on the property management system, network connectivity,
+      payment processing, key card encoding, staff and power. Mapping these dependencies reveals single points of failure
+      and informs both continuity strategies and technology recovery priorities.
+    - BIA results should be validated by leadership, because setting recovery priorities involves trade-offs and investment.
+      They should also be reviewed periodically and whenever significant changes occur, such as new systems, new locations
+      or new suppliers.
+    key_terms:
+    - term: BIA
+      definition: 'Business impact analysis: assessment of the effects of disrupting activities over time.'
+    - term: RTO
+      definition: 'Recovery time objective: target time to resume an activity after disruption.'
+    - term: RPO
+      definition: 'Recovery point objective: the maximum acceptable data loss measured as a point in time.'
+    - term: MTPD
+      definition: 'Maximum tolerable period of disruption: time after which impacts become unacceptable.'
+    see_also:
+    - /continuity
+    - /cyber-defense/business-impact-analysis
+    - /simulation
+  - slug: strategies-and-exercises
+    title: Strategies, plans and exercises
+    body:
+    - Continuity strategies address people, premises, technology, information, suppliers and equipment. Examples include cross-training
+      staff, alternate work locations, manual workarounds, redundant network connections, backup power, data backups with
+      tested restoration, multiple suppliers for critical goods and mutual-aid agreements. Strategies are chosen to meet RTOs
+      and RPOs at acceptable cost.
+    - Plans document how to activate the response, who does what, contact lists, recovery procedures and communication templates.
+      NIST SP 800-34 provides guidance on contingency planning for information systems, which is a key part of overall continuity.
+      Plans should be concise and usable under stress.
+    - Exercises range from plan walkthroughs and tabletop discussions to technical recovery tests and full simulations. Testing
+      backups by actually restoring data, and testing manual procedures with staff who will use them, reveals gaps that documentation
+      reviews miss.
+    - 'Continuity is maintained through governance: assigning owners, reviewing plans after changes, tracking corrective actions
+      and reporting to leadership. Simple metrics, such as the percentage of critical activities with tested plans, help show
+      progress.'
+    key_terms:
+    - term: Continuity strategy
+      definition: An approach chosen to maintain or recover an activity within its recovery objectives.
+    - term: Mutual aid
+      definition: Agreements between organizations to share resources during disruptions.
+    - term: Recovery test
+      definition: An exercise that verifies systems or processes can actually be restored.
+    see_also:
+    - /continuity
+    - /scenarios
+    - /cyber-defense/recovery-testing
+  quiz:
+  - q: Which ISO standard specifies requirements for a business continuity management system?
+    options:
+    - ISO 27001
+    - ISO 41001
+    - ISO 9001
+    - ISO 22301
+    answer: 3
+    explain: ISO 22301 covers business continuity management systems.
+  - q: What is the RPO?
+    options:
+    - The target time to resume an activity
+    - The time after which impacts become unacceptable
+    - The maximum acceptable data loss expressed as a point in time
+    - A type of insurance
+    answer: 2
+    explain: The recovery point objective defines acceptable data loss.
+  - q: How should the RTO relate to the MTPD?
+    options:
+    - RTO should be longer than MTPD
+    - RTO should be shorter than MTPD
+    - They must be identical
+    - They are unrelated
+    answer: 1
+    explain: Recovery must happen before impacts become intolerable, so the RTO is set inside the MTPD.
+  - q: What is the main output of a BIA?
+    options:
+    - Recovery priorities based on how impacts grow over time
+    - A marketing plan
+    - A floor plan
+    - An energy benchmark
+    answer: 0
+    explain: The BIA identifies impacts and priorities for recovery.
+  - q: Which NIST publication provides contingency planning guidance for information systems?
+    options:
+    - SP 800-82
+    - SP 800-53
+    - SP 800-61
+    - SP 800-34
+    answer: 3
+    explain: NIST SP 800-34 covers contingency planning for information systems.
+  - q: Which is the best way to verify a backup strategy?
+    options:
+    - Read the backup policy
+    - Count the backup tapes
+    - Actually restore data in a test
+    - Ask the vendor
+    answer: 2
+    explain: Restoration tests confirm that backups work.
+  sources:
+  - iso-22301
+  - nist-sp-800-34
+  - ready-business
+  - fema-preparedness
+  related:
+  - GOVERNED_BY regulation:iso-22301
+  - RELATED_TO process:business-continuity-planning
+  - RELATED_TO guidance:bia-practice
+  - SIMULATED_BY simulation:business-continuity
+  last_verified: 2026-12-19
+- slug: network-science-and-infrastructure-resilience
+  name: Network Science and Infrastructure Resilience
+  category: Security and resilience
+  level: researcher
+  summary: An introduction to network science concepts used to study infrastructure resilience, including degree, betweenness,
+    percolation, redundancy and cascading failure, illustrated only with abstract and synthetic networks.
+  details:
+    objectives:
+    - Represent infrastructure dependencies as nodes and edges in an abstract network model
+    - Compute and interpret degree and betweenness centrality on synthetic examples
+    - Explain percolation, redundancy and cascading failure and how they relate to resilience
+    - Design and interpret simulation experiments using seeds, sensitivity analysis and uncertainty bands
+    prerequisites:
+    - infrastructure-interdependencies
+    - business-continuity
+    estimated_minutes: '120'
+    further_reading:
+    - openalex
+    - nist-ncst
+    - applied-insight-synthetic
+    - cisa-sectors
+    diagram: network
+  modules:
+  - slug: networks-as-models
+    title: Networks as models of dependency
+    body:
+    - Network science studies systems as nodes connected by edges. In infrastructure research, nodes might represent abstract
+      components, such as facilities, utilities or services, and edges represent dependencies or flows, such as power supply,
+      data connectivity or delivery routes. Edges can be directed, showing which node depends on which, and weighted, showing
+      capacity or strength.
+    - Representing a system as a network makes structure visible and computable. Questions such as 'which components are most
+      connected?', 'which components lie on many paths between others?' and 'how does connectivity change when components
+      fail?' become analyzable. Critical infrastructure studies also emphasize interdependencies between sectors, such as
+      commercial facilities depending on energy, water, communications and transportation.
+    - Models are simplifications. A network model captures selected relationships and omits many details, such as operator
+      actions, repair processes and physical constraints. Its value lies in building intuition and comparing designs, not
+      in predicting the behaviour of any real system. In this atlas all network examples are synthetic and do not represent
+      real facilities.
+    - Common synthetic network types include random networks, in which edges are placed at random; scale-free networks, in
+      which a few hubs have many connections; and small-world networks, which combine local clustering with a few long-range
+      links. Different structures respond very differently to random failures and to the removal of highly connected nodes.
+    key_terms:
+    - term: Node
+      definition: An element of a network, such as an abstract component or service.
+    - term: Edge
+      definition: A connection between two nodes, representing a relationship, dependency or flow.
+    - term: Directed network
+      definition: A network in which edges have a direction, such as from supplier to dependent.
+    - term: Scale-free network
+      definition: A network whose degree distribution is heavy-tailed, with a few highly connected hubs.
+    see_also:
+    - /network-dynamics
+    - /graph
+    - /cross-sector
+  - slug: centrality-and-percolation
+    title: Centrality, percolation and robustness
+    body:
+    - Degree centrality counts a node's connections. In a dependency network, a node with high out-degree supports many others,
+      while one with high in-degree depends on many inputs. Betweenness centrality measures how often a node lies on shortest
+      paths between other pairs of nodes; nodes with high betweenness act as bridges, and their loss can fragment the network
+      even if their degree is modest.
+    - 'Percolation theory studies how connectivity changes as nodes or edges are removed. As components fail, the largest
+      connected component shrinks; in many networks there is a critical threshold at which it breaks apart rapidly. Random
+      networks and scale-free networks behave differently: scale-free networks tend to be robust to random failures but vulnerable
+      to targeted removal of hubs.'
+    - Redundancy, meaning alternative paths or backup components, increases robustness by allowing flow to reroute. However,
+      redundancy can be undermined by hidden common dependencies, such as two supposedly independent paths that pass through
+      the same node. Network analysis helps reveal these shared dependencies on synthetic models.
+    - Robustness curves plot a performance measure, such as the fraction of nodes in the largest connected component or the
+      fraction of demand served, against the fraction of components removed. Comparing curves for different network designs
+      and failure strategies helps researchers understand structural strengths and weaknesses in the abstract.
+    key_terms:
+    - term: Degree centrality
+      definition: The number of edges connected to a node.
+    - term: Betweenness centrality
+      definition: The share of shortest paths between node pairs that pass through a node.
+    - term: Percolation
+      definition: The study of how connectivity changes as nodes or edges are removed, often with a critical threshold.
+    - term: Redundancy
+      definition: Alternative components or paths that allow a system to keep functioning when some fail.
+    see_also:
+    - /network-dynamics
+    - /simulation
+    - /models
+  - slug: cascades-and-simulation
+    title: Cascading failure, resilience curves and simulation practice
+    body:
+    - A cascading failure occurs when the failure of one component causes others to fail, for example because load shifts
+      onto them beyond their capacity or because they depend on the failed component. Simple threshold and load-redistribution
+      models show how small initial failures can sometimes spread widely, especially in tightly coupled systems with little
+      spare capacity.
+    - 'Resilience is broader than robustness. A resilience curve plots system performance over time through a disruption:
+      an initial drop, a period of degraded operation and a recovery. The area between normal and actual performance summarizes
+      the loss. Strategies can aim to reduce the drop (robustness), keep partial service (graceful degradation) or speed recovery
+      (restoration capacity).'
+    - 'Simulation experiments on synthetic networks often use Monte Carlo methods: running many randomized trials and summarizing
+      outcomes as distributions. Recording the random seed makes results reproducible. Sensitivity analysis varies key parameters,
+      such as capacity margins or failure probabilities, to see which assumptions drive results, and uncertainty bands show
+      the spread of outcomes rather than a single number.'
+    - Responsible interpretation is essential. Synthetic results show structural tendencies, not predictions about real facilities.
+      Researchers should report model assumptions, parameters and limitations, avoid presenting simulated outputs as observed
+      data, and, when working with real infrastructure data, follow responsible disclosure and data-protection practices.
+      In this atlas, network models are educational and use synthetic data only.
+    key_terms:
+    - term: Cascading failure
+      definition: A process in which one failure triggers further failures through dependencies or load redistribution.
+    - term: Resilience curve
+      definition: A plot of system performance over time through disruption and recovery.
+    - term: Monte Carlo simulation
+      definition: Running many randomized trials to estimate the distribution of outcomes.
+    - term: Sensitivity analysis
+      definition: Varying model inputs to see which assumptions most affect results.
+    see_also:
+    - /simulation
+    - /scenarios
+    - /research
+  quiz:
+  - q: What does betweenness centrality measure?
+    options:
+    - The number of a node's connections
+    - A node's physical size
+    - The age of a node
+    - How often a node lies on shortest paths between other node pairs
+    answer: 3
+    explain: Betweenness captures a node's role as a bridge on shortest paths.
+  - q: 'Scale-free networks are typically:'
+    options:
+    - Vulnerable to random failures but robust to targeted attacks
+    - Immune to all failures
+    - Robust to random failures but vulnerable to targeted removal of hubs
+    - Identical to random networks
+    answer: 2
+    explain: Hubs make scale-free networks robust to random loss but sensitive to targeted removal.
+  - q: What does percolation theory study?
+    options:
+    - Water flow in pipes only
+    - How connectivity changes as nodes or edges are removed
+    - Building energy use
+    - Payment processing
+    answer: 1
+    explain: Percolation examines connectivity under removal and critical thresholds.
+  - q: Why record the random seed in a Monte Carlo experiment?
+    options:
+    - To make results reproducible
+    - To increase accuracy automatically
+    - To encrypt the data
+    - To remove uncertainty
+    answer: 0
+    explain: The seed lets others reproduce the same sequence of random draws.
+  - q: What can undermine redundancy?
+    options:
+    - Independent paths
+    - Regular testing
+    - Spare capacity
+    - Hidden common dependencies shared by supposedly independent paths
+    answer: 3
+    explain: Common dependencies can cause redundant paths to fail together.
+  - q: How should synthetic network simulation results be presented?
+    options:
+    - As predictions of real facility behaviour
+    - As observed data
+    - As structural tendencies with stated assumptions and limitations
+    - Without parameters
+    answer: 2
+    explain: Synthetic results illustrate tendencies and must be reported with assumptions.
+  sources:
+  - openalex
+  - nist-ncst
+  - applied-insight-synthetic
+  - cisa-sectors
+  related:
+  - SIMULATED_BY simulation:network-resilience
+  - RELATED_TO simulation:supply-chain-resilience
+  - RELATED_TO course:infrastructure-interdependencies
+  - RELATED_TO guidance:organizational-resilience
+  last_verified: 2026-12-19

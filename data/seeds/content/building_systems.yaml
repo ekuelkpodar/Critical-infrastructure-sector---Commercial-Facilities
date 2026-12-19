@@ -1,0 +1,1481 @@
+table: building_systems
+items:
+  # ---------------------------------------------------------------- Envelope and structure
+  - slug: building-envelope
+    name: Building Envelope
+    category: Envelope and structure
+    summary: The walls, windows, doors, insulation and air barriers that separate conditioned indoor space from the outdoors and shape how much energy a building needs.
+    details:
+      layer: envelope
+      plain_language: The envelope is the building's skin. It keeps out rain, wind and outdoor heat or cold, and lets in daylight. A tighter, better-insulated skin means the heating and cooling equipment does less work.
+      what_it_does: Controls the flow of heat, air, moisture and light between inside and outside through opaque walls, fenestration (windows, curtain walls, skylights), insulation, air and vapor barriers, and entrances.
+      why_it_matters: Envelope performance sets the baseline heating and cooling load for decades, influences occupant comfort near perimeter zones, and protects the structure from water damage that can lead to mold and deterioration.
+      use_cases:
+        - Curtain-wall office towers balancing daylight against solar heat gain
+        - Big-box retail stores with large roof areas and loading-dock openings
+        - Hotels managing comfort and condensation at guestroom windows
+        - Deep energy retrofits that add insulation or replace glazing
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, entertainment-and-media]
+      lifecycle: Designed with energy code compliance in mind, verified through envelope commissioning and air-leakage testing where required, maintained through periodic sealant, flashing and glazing inspections, and upgraded during major renovations or recladding.
+      maintenance_responsibilities:
+        - Periodic inspection of sealants, gaskets, flashing and expansion joints
+        - Water-intrusion investigation and repair
+        - Door hardware and weatherstripping upkeep at entrances
+        - Facade condition assessments where local ordinances require them
+      reliability_considerations: Failures are usually gradual (leaks, condensation, thermal bridging) rather than sudden, so condition assessments and moisture monitoring help catch deterioration before it damages interiors or structure.
+      defensive_security_principles:
+        - Treat motorized shading, operable window and dynamic-glazing controllers as building technology assets in the inventory
+        - Place envelope-related controllers on a separated building network rather than the guest or corporate network
+        - Govern vendor remote access to facade and shading control platforms through approved, logged channels
+      standards:
+        - ASHRAE 90.1 (Energy Standard for Sites and Buildings Except Low-Rise Residential Buildings)
+        - International Energy Conservation Code (IECC)
+        - International Building Code (IBC)
+        - LEED rating system (envelope-related energy credits)
+      emerging_innovations:
+        - Electrochromic and other dynamic glazing
+        - Prefabricated high-performance facade panels
+        - Envelope digital twins combining thermal imaging and sensor data
+    sources: [ashrae-standards, icc-codes, doe-bto, eia-cbecs]
+    related: ["GOVERNED_BY regulation:ashrae-90-1", "GOVERNED_BY regulation:international-energy-conservation-code", "RELATED_TO system:hvac", "RELATED_TO system:roofing-systems", "SUPPORTS process:energy-management-process"]
+    last_verified: 2026-12-19
+
+  - slug: structural-systems
+    name: Structural Systems
+    category: Envelope and structure
+    summary: The foundations, frames, floors and lateral systems that carry gravity, wind and seismic loads and keep a building standing safely.
+    details:
+      layer: structural
+      plain_language: The structure is the building's skeleton. Columns, beams, slabs and foundations hold up the weight of the building, its people and its equipment, and resist wind and earthquakes.
+      what_it_does: Transfers dead loads, live loads (occupants, furnishings, equipment), snow, wind and seismic forces safely to the ground through foundations, columns, beams, slabs, shear walls and bracing.
+      why_it_matters: Structural capacity limits how spaces can be reused, where heavy equipment can go, and how a facility performs in natural hazards. Assembly venues and long-span roofs carry unique loading from crowds, rigging and suspended equipment.
+      use_cases:
+        - Long-span roofs over arenas, convention halls and big-box stores
+        - Rigging and suspended loads in theaters and live-music venues
+        - Adaptive reuse of office buildings into other uses
+        - Rooftop equipment additions such as solar arrays or cooling towers
+      associated_subsectors: [public-assembly, sports-leagues, real-estate, retail, entertainment-and-media]
+      lifecycle: Designed to the adopted building code by licensed engineers, inspected during construction, periodically assessed for condition (especially parking structures and facades), evaluated before changes in use or added loads, and strengthened during seismic or wind retrofits.
+      maintenance_responsibilities:
+        - Periodic condition assessments by qualified engineers
+        - Engineering review before adding rooftop equipment, rigging or heavy storage
+        - Monitoring and repair of concrete deterioration in parking structures
+        - Post-event inspection after earthquakes, high winds or heavy snow
+      reliability_considerations: Structures are designed with safety margins, but deterioration, unreviewed load changes and extreme events erode them; governance over load changes and post-event inspection are the main levers.
+      defensive_security_principles:
+        - Treat structural health monitoring sensors and data loggers as inventoried building technology assets
+        - Restrict write access to monitoring platforms and log configuration changes
+        - Protect engineering drawings and structural assessments as sensitive documents with need-to-know access
+      standards:
+        - International Building Code (IBC)
+        - ASCE 7 (Minimum Design Loads and Associated Criteria for Buildings and Other Structures)
+        - ANSI E1.21 (temporary structures used for outdoor entertainment events)
+      emerging_innovations:
+        - Structural health monitoring with wireless sensors
+        - Mass timber construction in commercial buildings
+        - Performance-based seismic design
+    sources: [icc-codes, nist-ncst, fema]
+    related: ["GOVERNED_BY regulation:international-building-code", "RELATED_TO system:building-envelope", "RELATED_TO system:roofing-systems", "SUPPORTS process:design-and-construction", "RELATED_TO safety:temporary-structure-safety"]
+    last_verified: 2026-12-19
+
+  - slug: roofing-systems
+    name: Roofing Systems
+    category: Envelope and structure
+    summary: The membranes, insulation, drainage and supporting decks that keep weather out from above and often host mechanical equipment and solar arrays.
+    details:
+      layer: envelope
+      plain_language: The roof keeps rain and snow out and holds a lot of the building's heat in. On many commercial buildings the roof is also where air conditioners, exhaust fans and solar panels sit.
+      what_it_does: Sheds water through membranes, slopes, drains and scuppers; provides insulation and sometimes reflective or vegetated surfaces; and supports rooftop equipment, walkways and fall-protection anchorage.
+      why_it_matters: Roof leaks can disrupt operations, damage inventory and finishes, and promote mold. Large low-slope roofs on retail and warehouse buildings are significant contributors to cooling load and are prime locations for solar generation.
+      use_cases:
+        - Low-slope membrane roofs on big-box stores and shopping centers
+        - Cool roofs reducing cooling demand
+        - Vegetated roofs managing stormwater
+        - Roof-mounted solar PV on retail and office buildings
+      associated_subsectors: [retail, real-estate, lodging, public-assembly]
+      lifecycle: Selected during design, installed with manufacturer warranty requirements, inspected at least seasonally and after storms, repaired as needed, and replaced at the end of service life, ideally coordinated with solar or insulation upgrades.
+      maintenance_responsibilities:
+        - Seasonal and post-storm inspections
+        - Clearing drains, gutters and scuppers
+        - Managing roof access and fall protection for contractors
+        - Coordinating penetrations so new equipment does not void warranties
+      reliability_considerations: Blocked drains and ponding water are common failure precursors; regular inspection and controlled roof access reduce damage from foot traffic and contractor work.
+      defensive_security_principles:
+        - Inventory roof-mounted connected equipment such as solar inverters, weather stations and leak sensors
+        - Keep rooftop equipment controllers on separated building networks
+        - Log and approve contractor roof access through a contractor-management process
+      standards:
+        - International Building Code (IBC)
+        - International Energy Conservation Code (IECC)
+        - ASHRAE 90.1 (roof insulation requirements)
+        - ENERGY STAR (reflective roof products)
+        - OSHA walking-working surfaces and fall protection requirements
+      emerging_innovations:
+        - Roof leak detection sensor grids
+        - Drone-based roof condition surveys
+        - Combined solar and vegetated roof designs
+    sources: [icc-codes, doe-bto, osha, ashrae-standards]
+    related: ["GOVERNED_BY regulation:international-building-code", "GOVERNED_BY regulation:osha-walking-working-surfaces", "RELATED_TO system:onsite-solar-pv", "RELATED_TO system:building-envelope", "SUPPORTS process:capital-planning"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Mechanical
+  - slug: hvac
+    name: Heating, Ventilation and Air Conditioning (HVAC)
+    category: Mechanical
+    summary: The combined equipment and controls that heat, cool, ventilate and dehumidify commercial spaces; usually the largest energy end use in a commercial building.
+    details:
+      layer: mechanical
+      plain_language: HVAC keeps people comfortable and healthy indoors. It heats in winter, cools in summer and brings in fresh outdoor air. It is often the biggest user of energy in a commercial building.
+      what_it_does: Generates heating and cooling (boilers, chillers, heat pumps, rooftop units), distributes it through air and water systems, introduces and filters outdoor air, and controls temperature and humidity zone by zone.
+      why_it_matters: HVAC determines comfort, indoor air quality and a large share of operating cost and emissions. Outages can close a store, cancel an event or make hotel rooms unrentable, and HVAC is central to building performance standards.
+      use_cases:
+        - Packaged rooftop units in strip centers and big-box stores
+        - Central chilled-water plants in office towers and hotels
+        - Large-volume air systems for arenas and convention halls
+        - Dedicated humidity control for natatoriums and ice rinks
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, entertainment-and-media, gaming]
+      lifecycle: Sized during design to ASHRAE and code requirements, commissioned at turnover, maintained under preventive maintenance programs, retro-commissioned periodically, and replaced or electrified at end of life.
+      maintenance_responsibilities:
+        - Filter changes, coil cleaning and belt inspection
+        - Refrigerant handling by certified technicians
+        - Calibration of sensors and control sequences
+        - Seasonal start-up and shutdown procedures
+      reliability_considerations: Redundancy (N+1 equipment), preventive maintenance and monitoring of fault trends keep critical spaces such as data rooms, kitchens and gaming floors conditioned; single points of failure in central plants deserve continuity planning.
+      defensive_security_principles:
+        - Maintain an inventory of HVAC controllers, gateways and supervisory software
+        - Separate HVAC control networks from guest, payment and corporate networks
+        - Require approved, logged and time-limited vendor remote access
+        - Apply patch and firmware governance through change management with rollback plans
+        - Log setpoint and schedule changes for review
+      standards:
+        - ASHRAE 90.1 (energy efficiency)
+        - ASHRAE 62.1 (ventilation for acceptable indoor air quality)
+        - ASHRAE Standard 55 (thermal environmental conditions for human occupancy)
+        - EPA Section 608 refrigerant management requirements
+        - International Mechanical Code
+      emerging_innovations:
+        - Commercial heat pump electrification
+        - Fault detection and diagnostics analytics
+        - Grid-interactive efficient building controls
+    sources: [ashrae-standards, eia-cbecs, doe-bto, epa-section-608]
+    related: ["GOVERNED_BY regulation:ashrae-90-1", "GOVERNED_BY regulation:ashrae-62-1", "PROTECTED_BY control:building-network-separation", "SUPPORTS process:energy-management-process", "RELATED_TO system:building-management-system"]
+    last_verified: 2026-12-19
+
+  - slug: air-handling-units
+    name: Air Handling Units
+    category: Mechanical
+    summary: Large cabinets of fans, filters, coils and dampers that condition and move air through ductwork to occupied zones.
+    details:
+      layer: mechanical
+      plain_language: An air handler is a big box with a fan inside. It pulls in a mix of outdoor and return air, cleans it through filters, heats or cools it, and pushes it through ducts to rooms.
+      what_it_does: Mixes outdoor and return air through dampers, filters it, conditions it over heating and cooling coils, optionally humidifies or dehumidifies, and delivers it through supply fans to terminal units and diffusers.
+      why_it_matters: Air handlers control ventilation rates, filtration level and much of the fan energy in a building. In assembly spaces they must respond to large swings in occupancy.
+      use_cases:
+        - Variable air volume systems in office buildings
+        - Dedicated outdoor air systems in hotels
+        - Large air handlers serving arena bowls and exhibit halls
+        - Kitchen makeup air for restaurants and food courts
+      associated_subsectors: [real-estate, public-assembly, sports-leagues, lodging, retail, gaming]
+      lifecycle: Selected and sized in design, factory or field tested, commissioned with control sequences, maintained on preventive schedules, and rebuilt or replaced as fans, coils and casings age.
+      maintenance_responsibilities:
+        - Filter replacement and pressure-drop monitoring
+        - Coil and drain pan cleaning to prevent microbial growth
+        - Damper and actuator testing
+        - Fan bearing, belt and motor inspection
+      reliability_considerations: Failed dampers, clogged filters and drifting sensors degrade performance silently; trend monitoring and periodic functional testing reveal faults early.
+      defensive_security_principles:
+        - Inventory unit controllers and variable-frequency drives with network interfaces
+        - Restrict configuration changes to authorized roles and log them
+        - Segment air-handler controllers on the building automation network
+      standards:
+        - ASHRAE 62.1 (ventilation)
+        - ASHRAE 90.1 (fan power and economizer requirements)
+        - ASHRAE Standard 52.2 (filter efficiency testing, MERV ratings)
+      emerging_innovations:
+        - Demand-controlled ventilation using occupancy and carbon dioxide sensing
+        - Fan arrays replacing single large fans
+        - Automated fault detection on economizers
+    sources: [ashrae-standards, doe-bto, epa-iaq]
+    related: ["BELONGS_TO system:hvac", "GOVERNED_BY regulation:ashrae-62-1", "RELATED_TO system:ventilation", "MEASURED_BY system:indoor-air-quality-monitoring", "SUPPORTS process:preventive-maintenance"]
+    last_verified: 2026-12-19
+
+  - slug: ventilation
+    name: Ventilation Systems
+    category: Mechanical
+    summary: Systems that bring outdoor air in and exhaust stale or contaminated air to keep indoor air healthy.
+    details:
+      layer: mechanical
+      plain_language: Ventilation swaps stale indoor air for fresh outdoor air. It dilutes odors, moisture and airborne contaminants so people stay healthy and alert.
+      what_it_does: Supplies outdoor air at rates based on occupancy and floor area, exhausts air from restrooms, kitchens, garages and other sources, and maintains appropriate pressure relationships between spaces.
+      why_it_matters: Adequate ventilation supports occupant health and is a code requirement; it also carries energy cost because outdoor air must be heated, cooled or dehumidified. Public health events have increased attention to ventilation in crowded venues.
+      use_cases:
+        - Restaurant kitchen exhaust and makeup air
+        - Parking garage exhaust based on carbon monoxide detection
+        - Demand-controlled ventilation in theaters and meeting rooms
+        - Energy recovery ventilators in hotels
+      associated_subsectors: [real-estate, lodging, public-assembly, entertainment-and-media, retail, gaming, sports-leagues]
+      lifecycle: Ventilation rates are set in design, verified during commissioning and test-and-balance, reviewed when space use changes, and maintained through damper, fan and sensor upkeep.
+      maintenance_responsibilities:
+        - Test and balance after renovations or use changes
+        - Exhaust fan and grease duct cleaning
+        - Calibration of carbon dioxide and carbon monoxide sensors
+        - Verification of outdoor air intake cleanliness
+      reliability_considerations: Ventilation shortfalls are invisible to occupants until comfort or health complaints arise, so measured verification and sensor calibration matter.
+      defensive_security_principles:
+        - Restrict who can change ventilation schedules and minimum outdoor air setpoints
+        - Log ventilation setting changes and review anomalies
+        - Keep ventilation controls on a separated building network
+      standards:
+        - ASHRAE 62.1 (Ventilation and Acceptable Indoor Air Quality)
+        - ASHRAE Standard 241 (Control of Infectious Aerosols)
+        - International Mechanical Code
+      emerging_innovations:
+        - Demand-controlled ventilation
+        - Real-time ventilation verification dashboards
+        - Energy recovery with improved effectiveness
+    sources: [ashrae-standards, epa-iaq, icc-codes]
+    related: ["GOVERNED_BY regulation:ashrae-62-1", "BELONGS_TO system:hvac", "MEASURED_BY system:indoor-air-quality-monitoring", "SUPPORTS safety:indoor-air-quality-management", "SUPPORTS safety:public-health-preparedness"]
+    last_verified: 2026-12-19
+
+  - slug: heating-plant
+    name: Heating Plant
+    category: Mechanical
+    summary: Boilers, furnaces, heat pumps and heat exchangers that produce hot water, steam or warm air for space heating and domestic hot water.
+    details:
+      layer: mechanical
+      plain_language: The heating plant makes heat for the building. It can burn natural gas in a boiler, use electricity in a heat pump, or take steam from a district system.
+      what_it_does: Produces heat and distributes it through hot-water loops, steam, or warm air; often also supports domestic hot water for kitchens, laundries and guestrooms.
+      why_it_matters: Heating is critical for occupant safety in cold climates and for pipe freeze protection. Hotels, resorts and fitness facilities depend heavily on hot water. Heating plants are a focus of decarbonization efforts.
+      use_cases:
+        - Condensing boilers in office buildings
+        - Central hot water for hotel guestrooms and laundry
+        - Pool and spa heating at resorts and water parks
+        - Heat pump conversions in electrification retrofits
+      associated_subsectors: [lodging, real-estate, public-assembly, entertainment-and-media, sports-leagues]
+      lifecycle: Designed for peak heating load, commissioned, inspected under jurisdictional boiler programs, maintained seasonally, and replaced or electrified at end of life.
+      maintenance_responsibilities:
+        - Combustion analysis and burner tuning
+        - Jurisdictional boiler and pressure vessel inspections
+        - Water treatment for hydronic and steam systems
+        - Testing of safety controls and low-water cutoffs
+      reliability_considerations: Redundant boilers and freeze-protection plans reduce the risk of loss of heat; fuel supply interruptions and electrical dependence of controls should be part of continuity planning.
+      defensive_security_principles:
+        - Inventory boiler and heat pump controllers with network connectivity
+        - Prevent remote changes to combustion safety settings; safety controls stay local
+        - Govern vendor remote monitoring access with approval and logging
+      standards:
+        - ASME Boiler and Pressure Vessel Code
+        - ASHRAE 90.1 (equipment efficiency)
+        - International Mechanical Code and International Fuel Gas Code
+      emerging_innovations:
+        - Air-to-water and water-to-water heat pumps
+        - Heat recovery chillers serving simultaneous heating and cooling
+        - Thermal energy storage
+    sources: [ashrae-standards, doe-bto, icc-codes]
+    related: ["BELONGS_TO system:hvac", "GOVERNED_BY regulation:ashrae-90-1", "RELATED_TO system:potable-water-systems", "SUPPORTS process:energy-management-process", "PROTECTED_BY control:building-technology-lifecycle"]
+    last_verified: 2026-12-19
+
+  - slug: cooling-plant
+    name: Cooling Plant
+    category: Mechanical
+    summary: Chillers, cooling towers, pumps and condensers that produce chilled water or refrigerant cooling for larger commercial buildings.
+    details:
+      layer: mechanical
+      plain_language: The cooling plant makes cold water that air handlers use to cool the building. Big buildings often have chillers in a basement or on the roof and cooling towers that release heat outdoors.
+      what_it_does: Removes heat from chilled-water loops using vapor-compression or absorption chillers and rejects it through cooling towers or air-cooled condensers, with pumps and controls sequencing equipment to load.
+      why_it_matters: Cooling plants are major electrical loads that drive peak demand charges; their availability is essential for occupied buildings in hot weather, for casino floors that operate around the clock, and for server rooms.
+      use_cases:
+        - Central chiller plants in office towers and casino resorts
+        - Campus plants serving multiple buildings
+        - Thermal energy storage shifting cooling to off-peak hours
+        - Ice plants for hockey arenas
+      associated_subsectors: [real-estate, gaming, lodging, public-assembly, sports-leagues]
+      lifecycle: Designed for peak cooling load with redundancy, commissioned, operated with optimized sequencing, maintained with water treatment and refrigerant management, and replaced with higher-efficiency or lower-global-warming-potential equipment.
+      maintenance_responsibilities:
+        - Cooling tower water treatment and Legionella risk management
+        - Refrigerant leak inspection by certified technicians
+        - Tube cleaning and oil analysis
+        - Pump and valve maintenance
+      reliability_considerations: N+1 chiller arrangements, monitored water treatment and documented manual operating procedures help maintain cooling during equipment faults.
+      defensive_security_principles:
+        - Inventory plant controllers and chiller network interfaces
+        - Separate plant controls from enterprise networks and restrict remote access
+        - Maintain documented manual operating procedures for fallback
+        - Log sequence and setpoint changes
+      standards:
+        - ASHRAE 90.1 (chiller efficiency)
+        - ASHRAE Standard 188 (Legionellosis risk management for building water systems)
+        - EPA Section 608 refrigerant management requirements
+        - ASHRAE Standard 15 (Safety Standard for Refrigeration Systems)
+      emerging_innovations:
+        - Plant optimization software
+        - Low-global-warming-potential refrigerants
+        - Thermal energy storage paired with demand response
+    sources: [ashrae-standards, epa-section-608, doe-bto]
+    related: ["BELONGS_TO system:hvac", "GOVERNED_BY regulation:epa-section-608", "PROTECTED_BY control:manual-fallback-operations", "MEASURED_BY system:submetering", "SUPPORTS process:energy-management-process"]
+    last_verified: 2026-12-19
+
+  - slug: commercial-refrigeration
+    name: Commercial Refrigeration
+    category: Mechanical
+    summary: Display cases, walk-in coolers and freezers and their compressor racks that keep food and beverages at safe temperatures.
+    details:
+      layer: mechanical
+      plain_language: Commercial refrigeration keeps food cold in supermarkets, restaurants, hotels and stadium concessions. If it fails, food can spoil and become unsafe.
+      what_it_does: Maintains product temperatures using compressor racks, condensers, evaporators and display cases, with controllers managing defrost cycles and alarms.
+      why_it_matters: Refrigeration is often the largest energy use in supermarkets and protects food safety. Refrigerant leaks have climate impacts and are regulated.
+      use_cases:
+        - Supermarket display cases and rack systems
+        - Walk-in coolers in hotel and stadium kitchens
+        - Convenience-store reach-in cases
+        - Ice and beverage systems at venues
+      associated_subsectors: [retail, lodging, sports-leagues, public-assembly, gaming]
+      lifecycle: Designed with case layouts and rack capacity, commissioned, monitored continuously for temperature, maintained for leaks and coil cleanliness, and transitioned to lower-impact refrigerants over time.
+      maintenance_responsibilities:
+        - Temperature logging for food safety programs
+        - Refrigerant leak inspection and repair by certified technicians
+        - Condenser and evaporator coil cleaning
+        - Door gasket and case lighting upkeep
+      reliability_considerations: Temperature alarms with clear escalation, backup power for critical cases and documented product-protection procedures limit loss during outages.
+      defensive_security_principles:
+        - Inventory refrigeration controllers and remote monitoring gateways
+        - Isolate refrigeration monitoring from point-of-sale and guest networks
+        - Govern service-provider remote access and review it periodically
+      standards:
+        - EPA Section 608 refrigerant management requirements
+        - ASHRAE Standard 15 (refrigeration safety)
+        - FDA Food Code (temperature control for food safety)
+        - ENERGY STAR (commercial refrigeration equipment)
+      emerging_innovations:
+        - Natural refrigerant systems such as carbon dioxide transcritical racks
+        - Cloud-based temperature monitoring with predictive alerts
+        - Night curtains and doors on open cases
+    sources: [epa-section-608, ashrae-standards, doe-bto]
+    related: ["GOVERNED_BY regulation:epa-section-608", "GOVERNED_BY regulation:fda-food-code", "SUPPORTS safety:food-safety-management", "SUPPORTS process:store-operations", "RELATED_TO system:backup-power"]
+    last_verified: 2026-12-19
+
+  - slug: indoor-air-quality-monitoring
+    name: Indoor Air Quality Monitoring
+    category: Mechanical
+    summary: Sensors and dashboards that measure carbon dioxide, particulates, volatile organic compounds, humidity and temperature to verify healthy indoor air.
+    details:
+      layer: environmental
+      plain_language: IAQ monitoring uses sensors to check how healthy the indoor air is. It can show when a room is too stuffy, too humid or has too many fine particles.
+      what_it_does: Measures indicators such as carbon dioxide (a proxy for ventilation adequacy), fine particulate matter, total volatile organic compounds, humidity and temperature, and reports them to building operators and sometimes occupants.
+      why_it_matters: Measured data lets operators verify ventilation and filtration, respond to complaints with evidence and communicate conditions to tenants and guests.
+      use_cases:
+        - Tenant-facing IAQ displays in office lobbies
+        - Demand-controlled ventilation in meeting rooms and theaters
+        - Monitoring during renovation to manage dust
+        - Wellness certification documentation
+      associated_subsectors: [real-estate, lodging, public-assembly, entertainment-and-media, gaming]
+      lifecycle: Sensors are selected for accuracy and placement, commissioned with calibration, recalibrated or replaced on manufacturer schedules, and retired securely when their platforms are decommissioned.
+      maintenance_responsibilities:
+        - Sensor calibration and replacement
+        - Data quality review for drift
+        - Alarm threshold review with indoor environmental quality goals
+      reliability_considerations: Low-cost sensors drift; calibration programs and cross-checks against reference instruments maintain trust in the data.
+      defensive_security_principles:
+        - Inventory wireless IAQ sensors and their cloud platforms
+        - Place sensors on an IoT network segment separated from corporate systems
+        - Review cloud platform access and retention settings
+        - Securely wipe or decommission sensors at end of life
+      standards:
+        - ASHRAE 62.1 (ventilation and indoor air quality)
+        - EPA indoor air quality guidance for buildings
+        - WELL Building Standard (air concept)
+      emerging_innovations:
+        - Low-cost sensor networks with calibration analytics
+        - Occupant-facing IAQ apps
+        - Integration with demand-controlled ventilation
+    sources: [epa-iaq, ashrae-standards, doe-bto]
+    related: ["SUPPORTS safety:indoor-air-quality-management", "RELATED_TO system:ventilation", "PROTECTED_BY control:network-segmentation", "RELATED_TO technology:iot-platforms", "GOVERNED_BY regulation:ashrae-62-1"]
+    last_verified: 2026-12-19
+
+  - slug: thermal-comfort-controls
+    name: Thermal Comfort Controls
+    category: Mechanical
+    summary: Thermostats, zone controllers and occupant interfaces that let spaces be kept at comfortable temperatures efficiently.
+    details:
+      layer: mechanical
+      plain_language: These are the thermostats and room controls people interact with. They tell the HVAC system how warm or cool each space should be and when it is occupied.
+      what_it_does: Senses zone temperature (and sometimes humidity and occupancy), applies schedules and setpoints, and commands terminal units, valves and dampers; in hotels, guestroom energy management adjusts setpoints when rooms are unoccupied.
+      why_it_matters: Comfort complaints are among the most common tenant and guest issues. Good zone control saves energy through setbacks while preserving satisfaction.
+      use_cases:
+        - Guestroom energy management in hotels
+        - Tenant override requests in office buildings
+        - Occupancy-based setback in conference rooms
+        - Zone control in retail sales floors and back-of-house areas
+      associated_subsectors: [lodging, real-estate, retail, public-assembly]
+      lifecycle: Selected and located during design, programmed with schedules at commissioning, recalibrated periodically, reprogrammed when occupancy patterns change, and replaced as platforms age.
+      maintenance_responsibilities:
+        - Sensor calibration and relocation when space layouts change
+        - Schedule reviews aligned with operating hours and events
+        - Battery replacement in wireless devices
+      reliability_considerations: Poorly located sensors and outdated schedules are common causes of discomfort and waste; periodic reviews keep controls aligned with use.
+      defensive_security_principles:
+        - Inventory networked and wireless thermostats and gateways
+        - Restrict guest-facing interfaces to comfort functions only
+        - Keep thermostat networks separate from guest Wi-Fi
+        - Apply firmware updates through change management
+      standards:
+        - ASHRAE Standard 55 (thermal environmental conditions for human occupancy)
+        - ASHRAE 90.1 (control requirements)
+        - ASHRAE Standard 135 (BACnet) for interoperability
+      emerging_innovations:
+        - Occupant feedback apps feeding control adjustments
+        - Personal comfort systems
+        - Learning thermostats in small commercial buildings
+    sources: [ashrae-standards, doe-bto]
+    related: ["BELONGS_TO system:hvac", "RELATED_TO system:building-automation-controllers", "PROTECTED_BY control:guest-network-isolation", "SUPPORTS process:property-management-operations"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Electrical and energy
+  - slug: electrical-distribution
+    name: Electrical Distribution
+    category: Electrical and energy
+    summary: Service entrance, switchgear, transformers, panelboards and branch circuits that deliver utility power safely throughout a building.
+    details:
+      layer: electrical
+      plain_language: The electrical distribution system takes power from the utility and divides it into smaller and smaller circuits until it reaches lights, outlets and equipment, with breakers that protect against overloads.
+      what_it_does: Receives utility service, steps voltage up or down through transformers, distributes power through switchgear, switchboards and panelboards, and protects circuits with overcurrent devices and grounding.
+      why_it_matters: Every other building system depends on electricity. Electrical faults can cause fires and outages, and electrical work carries arc-flash and shock hazards that require trained, qualified personnel.
+      use_cases:
+        - Medium-voltage service for arenas, casinos and malls
+        - Tenant metering and distribution in multi-tenant buildings
+        - Temporary power distribution at festivals and events
+        - Broadcast-grade power for production studios
+      associated_subsectors: [real-estate, retail, lodging, gaming, public-assembly, sports-leagues, outdoor-events, entertainment-and-media]
+      lifecycle: Designed to the adopted electrical code, inspected at installation, maintained through periodic testing and thermographic surveys, studied for arc-flash hazard, and upgraded for new loads such as EV charging and electrification.
+      maintenance_responsibilities:
+        - Infrared thermography and torque checks on connections
+        - Breaker testing and switchgear maintenance
+        - Arc-flash hazard analysis updates and labeling
+        - Load studies before adding major equipment
+      reliability_considerations: Dual utility feeds, maintenance of switchgear and coordinated protective devices reduce outage risk; electrical rooms are often single points of failure worth protecting from water and unauthorized access.
+      defensive_security_principles:
+        - Inventory networked power meters, protective relays and monitoring gateways
+        - Keep electrical monitoring on a separated building network
+        - Restrict physical access to electrical rooms to qualified, authorized personnel
+        - Govern remote access for power monitoring vendors
+      standards:
+        - NFPA 70 (National Electrical Code)
+        - NFPA 70B (electrical equipment maintenance)
+        - NFPA 70E (electrical safety in the workplace)
+      emerging_innovations:
+        - Digital switchgear with embedded monitoring
+        - Microgrid-ready distribution designs
+        - DC distribution for lighting and electronics
+    sources: [nfpa, osha, doe-bto]
+    related: ["GOVERNED_BY regulation:nfpa-70", "SUPPORTS safety:electrical-safety", "RELATED_TO system:backup-power", "MEASURED_BY system:submetering", "PROTECTED_BY control:physical-protection-of-it-spaces"]
+    last_verified: 2026-12-19
+
+  - slug: lighting-and-controls
+    name: Lighting and Lighting Controls
+    category: Electrical and energy
+    summary: Interior, exterior and display lighting along with the occupancy sensors, daylight sensors, dimmers and schedules that control it.
+    details:
+      layer: electrical
+      plain_language: Lighting lets people see, shop, work and enjoy events. Lighting controls switch lights off when nobody is there and dim them when daylight is available, saving energy.
+      what_it_does: Provides general, task, accent, theatrical and exterior illumination; controls output through schedules, occupancy and vacancy sensors, daylight harvesting and networked lighting control systems.
+      why_it_matters: Lighting affects safety, wayfinding, merchandising and guest experience. LED retrofits and controls are among the most common energy efficiency measures in commercial buildings.
+      use_cases:
+        - Merchandise display lighting in retail
+        - Sports lighting in stadiums and arenas
+        - Theatrical and architectural lighting in venues and casinos
+        - Parking lot and garage lighting
+      associated_subsectors: [retail, sports-leagues, entertainment-and-media, gaming, real-estate, lodging, public-assembly]
+      lifecycle: Designed to illuminance and energy-code requirements, commissioned with control settings, maintained through lamp and driver replacement and sensor adjustment, and upgraded as LED and networked controls improve.
+      maintenance_responsibilities:
+        - Sensor calibration and time-schedule updates
+        - Driver and fixture replacement
+        - Exterior lighting checks for safety and wayfinding
+      reliability_considerations: Networked lighting systems should fail to a safe lit state; separation from emergency lighting circuits keeps egress illumination independent.
+      defensive_security_principles:
+        - Inventory networked lighting gateways and controllers
+        - Segment lighting control networks and restrict administrative access
+        - Change-manage firmware updates on lighting controllers
+        - Ensure a control-system fault defaults to safe illumination
+      standards:
+        - ASHRAE 90.1 (lighting power and controls)
+        - International Energy Conservation Code (IECC)
+        - Illuminating Engineering Society (IES) recommended practices
+        - DesignLights Consortium networked lighting controls specification
+      emerging_innovations:
+        - Networked lighting controls with embedded occupancy analytics
+        - Tunable-white and circadian lighting
+        - Power over Ethernet lighting
+    sources: [ashrae-standards, doe-bto, icc-codes]
+    related: ["GOVERNED_BY regulation:ashrae-90-1", "RELATED_TO system:emergency-lighting-egress", "SUPPORTS process:energy-management-process", "PROTECTED_BY control:network-segmentation"]
+    last_verified: 2026-12-19
+
+  - slug: backup-power
+    name: Backup and Emergency Power
+    category: Electrical and energy
+    summary: Generators, uninterruptible power supplies and transfer switches that keep life-safety and critical loads running during a utility outage.
+    details:
+      layer: electrical
+      plain_language: Backup power steps in when the utility power goes out. Generators and battery systems keep emergency lights, fire alarms, elevators and important equipment running.
+      what_it_does: Detects loss of normal power and transfers designated loads to generators or stored energy through automatic transfer switches; UPS units bridge short interruptions for IT and control systems.
+      why_it_matters: Codes require emergency power for life-safety loads in many occupancies. Beyond code, backup power supports business continuity for refrigeration, gaming floors, broadcast operations and data rooms.
+      use_cases:
+        - Emergency generators for egress lighting and fire pumps
+        - UPS systems for point-of-sale and network equipment
+        - Standby power for refrigeration in supermarkets
+        - Portable generators for outdoor events
+      associated_subsectors: [lodging, gaming, retail, public-assembly, sports-leagues, entertainment-and-media, outdoor-events, real-estate]
+      lifecycle: Sized for designated emergency, legally required standby and optional standby loads; commissioned with load testing; exercised and tested on regular schedules; fuel quality maintained; and replaced as equipment ages.
+      maintenance_responsibilities:
+        - Scheduled generator exercising and load bank testing
+        - Fuel quality testing and tank management
+        - Transfer switch testing
+        - UPS battery inspection and replacement
+      reliability_considerations: Untested generators, degraded fuel and aged UPS batteries are common causes of backup failure; documented test programs and fuel resupply agreements are key continuity measures.
+      defensive_security_principles:
+        - Inventory generator controllers, transfer switch monitoring and UPS network cards
+        - Keep monitoring interfaces on separated networks with changed default credentials
+        - Restrict remote commands that could start, stop or transfer loads
+        - Include backup power in recovery testing
+      standards:
+        - NFPA 110 (Standard for Emergency and Standby Power Systems)
+        - NFPA 111 (Stored Electrical Energy Emergency and Standby Power Systems)
+        - NFPA 70 (National Electrical Code)
+        - NFPA 101 (Life Safety Code)
+      emerging_innovations:
+        - Battery storage replacing or supplementing diesel generators
+        - Renewable diesel and alternative fuels
+        - Microgrid controllers coordinating multiple sources
+    sources: [nfpa, fema, ready-business]
+    related: ["GOVERNED_BY regulation:nfpa-70", "SUPPORTS guidance:power-outage-preparedness", "SUPPORTS process:business-continuity-planning", "RELATED_TO system:battery-energy-storage", "PROTECTED_BY control:recovery-testing"]
+    last_verified: 2026-12-19
+
+  - slug: onsite-solar-pv
+    name: On-site Solar Photovoltaics
+    category: Electrical and energy
+    summary: Rooftop, carport or ground-mounted solar arrays and inverters that generate electricity on a commercial property.
+    details:
+      layer: energy
+      plain_language: Solar panels turn sunlight into electricity. Commercial buildings put them on roofs or over parking lots to cut utility bills and emissions.
+      what_it_does: Converts sunlight to direct current in PV modules and to alternating current in inverters, interconnects with building distribution and the utility grid, and reports production through monitoring platforms.
+      why_it_matters: Large flat retail and warehouse roofs and surface parking lots are well suited to solar. On-site generation supports sustainability goals and, paired with storage, can support resilience.
+      use_cases:
+        - Rooftop arrays on big-box stores and shopping centers
+        - Solar carports at office parks and stadiums
+        - Arrays on convention center roofs
+        - Community solar arrangements on commercial property
+      associated_subsectors: [retail, real-estate, sports-leagues, public-assembly]
+      lifecycle: Feasibility study, structural review, utility interconnection approval, installation and commissioning, ongoing performance monitoring and cleaning, inverter replacement mid-life, and end-of-life module recycling.
+      maintenance_responsibilities:
+        - Performance monitoring against expected production
+        - Inverter maintenance and replacement
+        - Module cleaning and vegetation management
+        - Roof coordination during re-roofing
+      reliability_considerations: Standard grid-tied systems shut down during utility outages for safety; resilience requires storage and islanding capability designed for that purpose.
+      defensive_security_principles:
+        - Inventory inverters, monitoring gateways and cloud accounts
+        - Govern remote firmware updates and settings changes on inverters
+        - Separate solar monitoring from enterprise networks
+        - Review third-party and installer remote access periodically
+      standards:
+        - IEEE 1547 (interconnection and interoperability of distributed energy resources)
+        - UL 1741 (inverters and interconnection equipment)
+        - NFPA 70 (National Electrical Code)
+        - International Fire Code (rooftop access and pathways)
+      emerging_innovations:
+        - Building-integrated photovoltaics
+        - Smart inverters providing grid support functions
+        - Solar-plus-storage microgrids
+    sources: [doe-bto, nfpa, icc-codes]
+    related: ["GOVERNED_BY regulation:nfpa-70", "RELATED_TO system:battery-energy-storage", "RELATED_TO system:roofing-systems", "SUPPORTS process:sustainability-reporting", "PROTECTED_BY control:remote-access-security"]
+    last_verified: 2026-12-19
+
+  - slug: battery-energy-storage
+    name: Battery Energy Storage Systems
+    category: Electrical and energy
+    summary: Stationary battery systems that store electricity for demand management, backup power and integration of on-site solar.
+    details:
+      layer: energy
+      plain_language: A battery energy storage system is a large battery bank. It charges when power is cheap or the sun is shining and discharges when power is expensive or the grid is down.
+      what_it_does: Stores electrical energy in battery modules managed by a battery management system and power conversion equipment, dispatching energy to shave peak demand, shift load, provide backup or support grid programs.
+      why_it_matters: Storage can reduce demand charges and support resilience, but lithium-ion systems introduce fire and thermal-runaway hazards that require specific siting, protection and emergency planning.
+      use_cases:
+        - Peak demand reduction at retail stores
+        - Backup for critical loads at hotels and venues
+        - Pairing with rooftop solar
+        - Mobile storage at outdoor events
+      associated_subsectors: [retail, real-estate, lodging, public-assembly, outdoor-events]
+      lifecycle: Hazard assessment and permitting, installation to listed configurations, commissioning with fire-service coordination, continuous monitoring, capacity testing, and decommissioning with proper battery recycling.
+      maintenance_responsibilities:
+        - Battery management system alarm review
+        - Thermal management and ventilation checks
+        - Coordination with the fire department on emergency response plans
+        - Capacity and state-of-health testing
+      reliability_considerations: Battery management systems and thermal controls are critical safety layers; monitoring alarms must reach trained responders, and systems should fail safe.
+      defensive_security_principles:
+        - Inventory battery management systems, power conversion controllers and cloud dispatch accounts
+        - Separate storage control networks and strictly govern remote dispatch access
+        - Keep safety protections independent of network-connected dispatch functions
+        - Log and review dispatch and configuration changes
+      standards:
+        - NFPA 855 (Standard for the Installation of Stationary Energy Storage Systems)
+        - UL 9540 (energy storage systems and equipment)
+        - UL 9540A (test method for thermal runaway fire propagation)
+        - IEEE 1547 (interconnection)
+        - International Fire Code
+      emerging_innovations:
+        - Alternative chemistries such as lithium iron phosphate
+        - Vehicle-to-building integration
+        - Aggregation into virtual power plants
+    sources: [nfpa, doe-bto, icc-codes]
+    related: ["GOVERNED_BY regulation:international-fire-code", "RELATED_TO system:onsite-solar-pv", "RELATED_TO system:backup-power", "SUPPORTS safety:fire-prevention-program", "PROTECTED_BY control:building-network-separation"]
+    last_verified: 2026-12-19
+
+  - slug: power-quality-management
+    name: Power Quality Management
+    category: Electrical and energy
+    summary: Monitoring and conditioning equipment that keeps voltage, frequency and waveform within limits so sensitive equipment runs reliably.
+    details:
+      layer: electrical
+      plain_language: Power quality is about how clean and steady the electricity is. Sags, spikes and electrical noise can damage equipment or cause it to reset, so buildings use monitors, filters and surge protection.
+      what_it_does: Measures voltage, current, harmonics and transients; mitigates issues with surge protective devices, harmonic filters, power factor correction, voltage regulators and UPS systems.
+      why_it_matters: Broadcast production, gaming machines, lighting dimming systems and IT equipment are sensitive to power disturbances; poor power quality causes nuisance outages and premature equipment failure.
+      use_cases:
+        - Broadcast and production facilities
+        - Casino gaming floors with many electronic devices
+        - Large LED video displays in arenas
+        - Data rooms serving hotels and offices
+      associated_subsectors: [entertainment-and-media, gaming, sports-leagues, real-estate]
+      lifecycle: Baseline power quality survey, mitigation design, installation, continuous monitoring, periodic analysis after equipment changes, and replacement of surge devices after major events.
+      maintenance_responsibilities:
+        - Power quality meter data review
+        - Surge protective device inspection
+        - Harmonic studies when adding variable-frequency drives or LED loads
+      reliability_considerations: Monitoring data helps distinguish utility events from internal problems and guides targeted mitigation.
+      defensive_security_principles:
+        - Inventory power quality meters and their software
+        - Protect metering data integrity with restricted write access
+        - Keep meters on the separated building network
+      standards:
+        - IEEE 519 (harmonic control in electric power systems)
+        - IEEE 1159 (recommended practice for monitoring electric power quality)
+        - NFPA 70 (National Electrical Code)
+        - UL 1449 (surge protective devices)
+      emerging_innovations:
+        - Cloud analytics for disturbance classification
+        - Active harmonic filters
+        - Integration with digital twins of electrical systems
+    sources: [doe-bto, nfpa]
+    related: ["RELATED_TO system:electrical-distribution", "RELATED_TO system:backup-power", "MEASURED_BY system:submetering", "SUPPORTS process:preventive-maintenance"]
+    last_verified: 2026-12-19
+
+  - slug: ev-charging
+    name: Electric Vehicle Charging
+    category: Electrical and energy
+    summary: Level 2 and DC fast chargers, their electrical infrastructure and network software serving customers, tenants, guests and fleets.
+    details:
+      layer: energy
+      plain_language: EV chargers let drivers recharge electric cars while they shop, stay, work or attend events. They need strong electrical service and usually connect to a software network for payment and management.
+      what_it_does: Delivers alternating-current (Level 2) or direct-current fast charging, manages access and payment through network software, and may manage load to avoid exceeding building electrical capacity.
+      why_it_matters: Charging is becoming an amenity and a revenue source for retail, lodging, office and venue properties, and it significantly affects electrical capacity planning and demand charges.
+      use_cases:
+        - Destination charging at hotels and resorts
+        - Fast charging at retail centers and convenience stores
+        - Workplace charging at office buildings
+        - Parking-structure charging at stadiums and arenas
+      associated_subsectors: [retail, lodging, real-estate, sports-leagues, public-assembly]
+      lifecycle: Electrical capacity assessment, utility coordination, installation and commissioning, network service subscription, uptime monitoring, hardware replacement and software updates over time.
+      maintenance_responsibilities:
+        - Uptime monitoring and repair coordination
+        - Cable and connector inspection
+        - Accessibility of charging spaces
+        - Network software subscription management
+      reliability_considerations: Charger uptime depends on both hardware and network connectivity; service agreements and monitoring keep chargers available.
+      defensive_security_principles:
+        - Inventory chargers, network management accounts and payment components
+        - Separate charger networks from corporate and payment card environments unless scoped appropriately
+        - Govern the charge-network vendor's remote access and firmware updates
+        - Review data collected about drivers under privacy governance
+      standards:
+        - NFPA 70 (National Electrical Code, EV charging provisions)
+        - SAE J1772 (EV conductive charge coupler)
+        - Open Charge Point Protocol (OCPP)
+        - ADA 2010 Standards for Accessible Design (accessible routes and parking considerations)
+        - PCI DSS where card payments are accepted
+      emerging_innovations:
+        - Managed and bidirectional charging
+        - Plug-and-charge authentication
+        - Integration with on-site solar and storage
+    sources: [doe-bto, nfpa, pci-ssc, ada-2010-standards]
+    related: ["GOVERNED_BY regulation:nfpa-70", "GOVERNED_BY regulation:pci-dss", "RELATED_TO system:electrical-distribution", "RELATED_TO technology:payment-processing", "PROTECTED_BY control:network-segmentation"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Water
+  - slug: potable-water-systems
+    name: Potable Water Systems
+    category: Water
+    summary: Service connections, backflow preventers, pumps, storage, water heaters and piping that deliver safe drinking and domestic water.
+    details:
+      layer: plumbing
+      plain_language: Potable water is water safe to drink. These systems bring it in from the utility, keep it clean, heat it where needed and deliver it to sinks, showers, kitchens and fountains.
+      what_it_does: Delivers water from the utility through meters and backflow prevention, boosts pressure in tall buildings, heats and recirculates domestic hot water, and distributes it to fixtures and equipment.
+      why_it_matters: Water quality affects public health; buildings with complex plumbing, low use periods or warm water storage must manage risks such as Legionella. Water outages can force closure of hotels, restaurants and venues.
+      use_cases:
+        - Hotel guestroom hot water
+        - Restaurant and concession kitchens
+        - Booster pumps in high-rise office towers
+        - Water-system recommissioning after seasonal or extended closures
+      associated_subsectors: [lodging, real-estate, public-assembly, sports-leagues, retail, gaming, entertainment-and-media]
+      lifecycle: Designed to plumbing code, disinfected and tested at startup, managed under a water management program, flushed after low-use periods, and repiped or upgraded during renovations.
+      maintenance_responsibilities:
+        - Water management program covering temperature, disinfectant residual and flushing
+        - Backflow preventer testing as local authorities require
+        - Water heater and recirculation pump maintenance
+        - Recommissioning after extended closures
+      reliability_considerations: Seasonal venues and buildings with variable occupancy are vulnerable to water stagnation; documented flushing and recommissioning procedures reduce health risk.
+      defensive_security_principles:
+        - Inventory booster pump controllers and water monitoring devices
+        - Restrict remote changes to water heater and mixing valve setpoints
+        - Keep water system monitoring on a separated building network
+      standards:
+        - ASHRAE Standard 188 (Legionellosis risk management)
+        - International Plumbing Code
+        - CDC water management program toolkit
+      emerging_innovations:
+        - Continuous water quality sensors
+        - Automated flushing valves
+        - Leak detection with automatic shutoff
+    sources: [ashrae-standards, icc-codes, epa]
+    related: ["RELATED_TO system:plumbing-and-drainage", "MEASURED_BY system:water-metering-monitoring", "SUPPORTS safety:public-health-preparedness", "RELATED_TO system:heating-plant"]
+    last_verified: 2026-12-19
+
+  - slug: plumbing-and-drainage
+    name: Plumbing and Drainage
+    category: Water
+    summary: Fixtures, sanitary and storm drainage, vents, grease interceptors and sump systems that remove wastewater and stormwater from buildings.
+    details:
+      layer: plumbing
+      plain_language: Plumbing carries water to fixtures and drainage carries used water and rainwater away. Venues and malls need many restrooms and drains to serve large crowds.
+      what_it_does: Provides restroom and kitchen fixtures, conveys sanitary waste and stormwater to municipal systems, vents piping, captures fats, oils and grease, and pumps water from low areas.
+      why_it_matters: Restroom capacity and reliability strongly shape guest experience at assembly venues; drainage failures and backups cause closures and property damage.
+      use_cases:
+        - High-capacity restroom cores in stadiums and arenas
+        - Grease interceptors serving food courts and restaurants
+        - Sump and ejector pumps in below-grade spaces
+        - Roof drainage on large commercial roofs
+      associated_subsectors: [public-assembly, sports-leagues, retail, lodging, entertainment-and-media, real-estate]
+      lifecycle: Designed to plumbing code fixture counts, inspected at installation, maintained through drain cleaning and interceptor pumping, and renovated to add capacity or efficiency.
+      maintenance_responsibilities:
+        - Grease interceptor pumping and inspection
+        - Drain line cleaning and camera inspection
+        - Sump pump testing and alarm checks
+        - Fixture repair and accessibility compliance
+      reliability_considerations: Sump pumps and ejectors need backup power and alarms; drain maintenance before peak events prevents backups.
+      defensive_security_principles:
+        - Inventory networked pump controllers and leak alarms
+        - Route alarm notifications through monitored building systems with tested escalation
+        - Restrict administrative access to pump controllers
+      standards:
+        - International Plumbing Code
+        - ADA 2010 Standards for Accessible Design (accessible fixtures)
+        - EPA WaterSense (efficient fixtures)
+      emerging_innovations:
+        - Smart restroom usage sensors guiding cleaning
+        - Leak and flood detection networks
+        - Low-flow and waterless fixtures
+    sources: [icc-codes, ada-2010-standards, epa-watersense]
+    related: ["GOVERNED_BY regulation:international-building-code", "GOVERNED_BY regulation:ada-2010-standards", "RELATED_TO system:water-conservation-fixtures", "SUPPORTS process:janitorial-services"]
+    last_verified: 2026-12-19
+
+  - slug: water-conservation-fixtures
+    name: Water Conservation Fixtures
+    category: Water
+    summary: Low-flow faucets, showerheads, toilets, urinals and efficient equipment that reduce water use without compromising service.
+    details:
+      layer: sustainability
+      plain_language: Water-saving fixtures use less water per flush or per minute while still working well. They lower utility bills and reduce strain on local water supplies.
+      what_it_does: Limits flow and flush volumes through efficient fixtures, sensor-operated controls and efficient commercial kitchen and laundry equipment.
+      why_it_matters: Hotels, venues and restaurants are water-intensive. Efficient fixtures lower water and sewer charges and support sustainability goals and certifications.
+      use_cases:
+        - Guestroom showerhead and toilet upgrades in hotels
+        - High-efficiency urinals in stadium restrooms
+        - Efficient dishwashers and pre-rinse spray valves in kitchens
+        - Ozone or water-recycling laundry systems
+      associated_subsectors: [lodging, sports-leagues, public-assembly, retail, real-estate]
+      lifecycle: Specified during design or retrofit, verified at installation, monitored through water metering, and maintained to prevent leaks and sensor faults.
+      maintenance_responsibilities:
+        - Sensor and flush valve adjustment
+        - Leak checks on fixtures and valves
+        - Guest and staff feedback review on performance
+      reliability_considerations: Poorly maintained sensor fixtures can waste water or frustrate users; routine checks keep savings durable.
+      defensive_security_principles:
+        - Inventory connected fixtures and restroom sensors with network interfaces
+        - Place connected fixtures on IoT segments separate from corporate systems
+      standards:
+        - EPA WaterSense
+        - ENERGY STAR (commercial kitchen and laundry equipment)
+        - International Plumbing Code
+        - LEED rating system (water efficiency credits)
+      emerging_innovations:
+        - Connected fixtures reporting usage and leaks
+        - Greywater-ready fixture designs
+        - Water benchmarking in building performance programs
+    sources: [epa-watersense, epa-energy-star-pm, usgbc-leed]
+    related: ["MEASURED_BY system:water-metering-monitoring", "SUPPORTS process:sustainability-reporting", "RELATED_TO system:plumbing-and-drainage", "RELATED_TO system:water-reuse-systems"]
+    last_verified: 2026-12-19
+
+  - slug: water-metering-monitoring
+    name: Water Metering and Monitoring
+    category: Water
+    summary: Utility and sub-meters, leak detectors and analytics that track water use and flag abnormal consumption.
+    details:
+      layer: sustainability
+      plain_language: Water meters measure how much water is used. Extra meters on cooling towers, irrigation or kitchens, plus leak sensors, help find waste and problems quickly.
+      what_it_does: Measures consumption at the utility service and at major end uses, collects interval data, detects leaks and abnormal flow, and feeds benchmarking and tenant billing.
+      why_it_matters: Hidden leaks and cooling-tower overflows waste water and money; metering data supports benchmarking, building performance requirements and sustainability reporting.
+      use_cases:
+        - Cooling tower makeup metering
+        - Irrigation metering at resorts and office parks
+        - Tenant water billing in multi-tenant buildings
+        - Leak alerts in hotel guestroom stacks
+      associated_subsectors: [real-estate, lodging, retail, public-assembly, sports-leagues]
+      lifecycle: Meter selection and installation, integration with data platforms, calibration or replacement on schedule, and data validation for reporting.
+      maintenance_responsibilities:
+        - Meter accuracy verification
+        - Leak sensor testing and battery replacement
+        - Data validation before benchmarking submissions
+      reliability_considerations: Data gaps and meter failures undermine reporting; validation routines catch them.
+      defensive_security_principles:
+        - Inventory meters, gateways and cloud analytics accounts
+        - Protect metering data integrity because it supports billing and reporting
+        - Segment metering gateways from corporate networks
+      standards:
+        - ENERGY STAR Portfolio Manager (water benchmarking)
+        - EPA WaterSense guidance for commercial buildings
+        - LEED rating system (water metering)
+      emerging_innovations:
+        - Ultrasonic smart meters
+        - Machine-learning leak detection
+        - Automatic shutoff valves triggered by leak sensors
+    sources: [epa-energy-star-pm, epa-watersense, usgbc-leed]
+    related: ["GOVERNED_BY regulation:energy-star-portfolio-manager", "SUPPORTS process:sustainability-reporting", "RELATED_TO system:submetering", "RELATED_TO technology:iot-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: water-reuse-systems
+    name: Water Reuse Systems
+    category: Water
+    summary: Rainwater harvesting, greywater and condensate recovery systems that treat and reuse non-potable water on site.
+    details:
+      layer: sustainability
+      plain_language: Water reuse systems collect water that would otherwise go down the drain, such as rainwater or air-conditioner condensate, and use it again for things like irrigation or toilet flushing.
+      what_it_does: Collects rainwater, condensate or greywater, filters and disinfects it to the required quality, stores it and distributes it through separate, labeled non-potable piping.
+      why_it_matters: Reuse reduces demand on municipal supplies and stormwater runoff, especially for large properties with irrigation or cooling towers; it requires careful cross-connection control and water-quality management.
+      use_cases:
+        - Condensate recovery for cooling tower makeup
+        - Rainwater harvesting for landscape irrigation at resorts and office parks
+        - Greywater toilet flushing in high-performance buildings
+        - Stormwater capture at stadium sites
+      associated_subsectors: [real-estate, lodging, sports-leagues, public-assembly]
+      lifecycle: Feasibility and permitting, design to local health requirements, commissioning with water-quality testing, ongoing treatment monitoring and filter maintenance, and periodic re-permitting.
+      maintenance_responsibilities:
+        - Water-quality testing and disinfection monitoring
+        - Filter and pump maintenance
+        - Cross-connection and labeling inspections
+      reliability_considerations: Reuse systems should have automatic potable makeup with backflow protection so service continues if treatment is offline.
+      defensive_security_principles:
+        - Inventory treatment controllers and monitoring devices
+        - Restrict changes to treatment setpoints and log them
+        - Separate treatment controls from enterprise networks
+      standards:
+        - International Plumbing Code (non-potable water systems)
+        - NSF/ANSI 350 (onsite residential and commercial water reuse treatment systems)
+        - LEED rating system (water efficiency)
+      emerging_innovations:
+        - Building-scale blackwater treatment
+        - Real-time water-quality sensors
+        - District-scale reuse networks
+    sources: [epa-watersense, usgbc-leed, icc-codes]
+    related: ["RELATED_TO system:water-conservation-fixtures", "MEASURED_BY system:water-metering-monitoring", "SUPPORTS process:sustainability-reporting", "SUPPORTS guidance:climate-adaptation"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Vertical transportation
+  - slug: elevators
+    name: Elevators
+    category: Vertical transportation
+    summary: Traction and hydraulic elevators, their controllers and dispatch systems that move people and goods between floors.
+    details:
+      layer: vertical-transport
+      plain_language: Elevators carry people and freight up and down. In tall buildings and venues they are essential for accessibility and for moving crowds, luggage and supplies.
+      what_it_does: Moves cars in hoistways using traction machines or hydraulic systems, with controllers, dispatch logic, door operators and safety devices; some elevators serve firefighters or occupant evacuation under code-defined conditions.
+      why_it_matters: Elevators are essential for accessibility and for operating high-rise buildings, hotels and venues. Outages strand people, block deliveries and can make floors inaccessible to people with disabilities.
+      use_cases:
+        - Destination dispatch in office towers
+        - Guest and service elevators in hotels
+        - Freight elevators for retail stock and event load-in
+        - Accessible routes in stadiums and arenas
+      associated_subsectors: [real-estate, lodging, public-assembly, sports-leagues, retail, gaming]
+      lifecycle: Designed to code, inspected and accepted by the authority having jurisdiction, maintained under maintenance control programs by licensed mechanics, periodically inspected and tested, and modernized when controllers or machines age.
+      maintenance_responsibilities:
+        - Maintenance control program performed by qualified elevator mechanics
+        - Periodic inspections and safety tests required by the jurisdiction
+        - Entrapment response procedures and communication checks
+        - Firefighter service and recall function testing
+      reliability_considerations: Preventive maintenance, remote condition monitoring and documented entrapment response reduce downtime and safety risk.
+      defensive_security_principles:
+        - Inventory elevator controllers, dispatch servers and remote monitoring links
+        - Keep elevator control networks separated, with the manufacturer's remote access governed and logged
+        - Coordinate any integration with access control through formal change management
+        - Ensure safety functions never depend on enterprise network availability
+      standards:
+        - ASME A17.1/CSA B44 (Safety Code for Elevators and Escalators)
+        - ASME A17.3 (safety code for existing elevators and escalators)
+        - International Building Code
+        - ADA 2010 Standards for Accessible Design
+      emerging_innovations:
+        - Destination dispatch with mobile credentials
+        - IoT-based predictive maintenance
+        - Regenerative drives returning energy to the building
+    sources: [icc-codes, ada-2010-standards, us-access-board]
+    related: ["GOVERNED_BY regulation:ada-2010-standards", "GOVERNED_BY regulation:international-building-code", "SUPPORTS safety:elevator-escalator-safety", "PROTECTED_BY control:building-network-separation", "SUPPORTS process:accessibility-management"]
+    last_verified: 2026-12-19
+
+  - slug: escalators-moving-walkways
+    name: Escalators and Moving Walkways
+    category: Vertical transportation
+    summary: Continuous people movers that carry large volumes of pedestrians between levels or along long concourses.
+    details:
+      layer: vertical-transport
+      plain_language: Escalators and moving walkways keep people moving steadily between floors or along long hallways in malls, convention centers and stadiums.
+      what_it_does: Moves steps or pallets continuously with drive machines, handrails and safety devices such as comb-plate, skirt and emergency stop switches.
+      why_it_matters: They are critical for crowd flow at events and in malls; outages create congestion, and incidents often involve falls or entrapment at steps and handrails.
+      use_cases:
+        - Multi-level enclosed malls
+        - Stadium concourse transitions
+        - Convention center exhibit levels
+        - Transit-connected mixed-use developments
+      associated_subsectors: [retail, public-assembly, sports-leagues, real-estate]
+      lifecycle: Designed to code, accepted by inspectors, maintained by qualified mechanics, periodically inspected, and modernized or replaced when components wear.
+      maintenance_responsibilities:
+        - Safety device testing
+        - Step, chain and handrail inspection
+        - Cleaning comb plates and step treads
+        - Crowd management planning for event egress
+      reliability_considerations: Planning for stopped units, staff positioning during peak flows and maintenance scheduling around events reduce safety and congestion risk.
+      defensive_security_principles:
+        - Inventory networked escalator controllers and monitoring links
+        - Restrict remote operation features and log configuration changes
+      standards:
+        - ASME A17.1/CSA B44 (Safety Code for Elevators and Escalators)
+        - International Building Code
+      emerging_innovations:
+        - Variable-speed operation based on traffic
+        - Remote condition monitoring
+        - Handrail sanitization systems
+    sources: [icc-codes, osha]
+    related: ["SUPPORTS safety:elevator-escalator-safety", "SUPPORTS safety:crowd-management-principles", "RELATED_TO system:elevators", "SUPPORTS process:preventive-maintenance"]
+    last_verified: 2026-12-19
+
+  - slug: accessibility-lifts
+    name: Accessibility Lifts
+    category: Vertical transportation
+    summary: Platform lifts and limited-use elevators that provide accessible routes over short level changes such as stages, mezzanines and raised seating areas.
+    details:
+      layer: vertical-transport
+      plain_language: Accessibility lifts help wheelchair users and others reach stages, platforms or small level changes where a full elevator or ramp is not practical.
+      what_it_does: Raises and lowers a platform or small car over a short travel distance, with controls usable by people with disabilities and safety devices appropriate to the equipment class.
+      why_it_matters: They are often the only accessible route to stages, seating platforms and historic spaces; an out-of-service lift can make a facility inaccessible to some visitors.
+      use_cases:
+        - Stage access in theaters and auditoriums
+        - Accessible seating platforms in arenas
+        - Mezzanine access in older retail buildings
+        - Historic buildings converted to museums or venues
+      associated_subsectors: [entertainment-and-media, public-assembly, sports-leagues, retail]
+      lifecycle: Selected where permitted by accessibility standards, installed and inspected, maintained and tested regularly, and replaced or supplemented by ramps or elevators during renovations.
+      maintenance_responsibilities:
+        - Routine operational checks before events
+        - Periodic inspection and maintenance
+        - Staff training on operation and assistance
+      reliability_considerations: Pre-event checks and an alternate accessible plan reduce the impact of outages on visitors.
+      defensive_security_principles:
+        - Inventory any networked lift controllers
+        - Keep safety functions local and independent of networks
+      standards:
+        - ADA 2010 Standards for Accessible Design
+        - ASME A18.1 (Safety Standard for Platform Lifts and Stairway Chairlifts)
+        - ASME A17.1/CSA B44 (limited-use/limited-application elevators)
+      emerging_innovations:
+        - Compact vertical platform lifts for retrofits
+        - Remote status monitoring
+    sources: [ada-2010-standards, us-access-board, ada-gov]
+    related: ["GOVERNED_BY regulation:ada-2010-standards", "GOVERNED_BY regulation:ada-title-iii", "SUPPORTS process:accessibility-management", "RELATED_TO system:elevators"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Building automation
+  - slug: building-management-system
+    name: Building Management System (BMS)
+    category: Building automation
+    summary: The supervisory software and servers that monitor and coordinate HVAC, lighting and other building systems from a central interface.
+    details:
+      layer: digital
+      plain_language: A BMS is the building's control room software. Operators use it to see temperatures, alarms and equipment status and to adjust schedules across the whole building.
+      what_it_does: Collects data from field controllers, displays graphics and alarms, stores trends, runs schedules and supervisory logic, and integrates with energy, maintenance and analytics platforms using protocols such as BACnet.
+      why_it_matters: The BMS is central to comfort, energy performance and fault response. Because it connects many devices, it is also a key focus of building technology cybersecurity governance.
+      use_cases:
+        - Central monitoring of office tower HVAC
+        - Portfolio-wide alarm management for retail chains
+        - Event-day sequencing in arenas and convention centers
+        - Integration with work-order systems
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming, entertainment-and-media]
+      lifecycle: Specified with integration and security requirements, commissioned with point-to-point verification, operated with trend review, patched and upgraded through change management, and migrated when platforms reach end of support.
+      maintenance_responsibilities:
+        - Alarm rationalization and response
+        - Software updates under change management
+        - Backup of configurations and graphics
+        - User account reviews
+      reliability_considerations: A BMS outage should not stop field controllers from running local sequences; configuration backups and documented manual procedures support recovery.
+      defensive_security_principles:
+        - Maintain a complete inventory of BMS servers, workstations, integrations and accounts
+        - Separate the building network from corporate, guest and payment networks with controlled interfaces
+        - Use individual accounts, least privilege and multifactor authentication for remote users
+        - Govern vendor remote access with approval, time limits and logging
+        - Centralize BMS logs and review configuration changes
+        - Securely decommission retired servers and wipe stored configurations
+      standards:
+        - ASHRAE Standard 135 (BACnet)
+        - NIST SP 800-82 (Guide to Operational Technology Security)
+        - ISA/IEC 62443 series
+        - ASHRAE Guideline 36 (high-performance sequences of operation)
+      emerging_innovations:
+        - Cloud-hosted and analytics-enabled BMS platforms
+        - BACnet Secure Connect
+        - Semantic data models such as Brick and Project Haystack
+    sources: [ashrae-standards, nist-sp-800-82r3, isa-62443, cisa-ics]
+    related: ["GOVERNED_BY regulation:nist-sp-800-82", "GOVERNED_BY regulation:isa-iec-62443", "PROTECTED_BY control:building-network-separation", "PROTECTED_BY control:building-technology-inventory", "SUPPORTS process:energy-management-process", "RELATED_TO technology:smart-building-platforms"]
+    last_verified: 2026-12-19
+
+  - slug: building-automation-controllers
+    name: Building Automation Controllers
+    category: Building automation
+    summary: Field and supervisory controllers that run control sequences for equipment such as air handlers, chillers and terminal units.
+    details:
+      layer: digital
+      plain_language: Controllers are small computers mounted near equipment. They read sensors and run programs that turn fans, pumps and valves up or down to keep conditions right.
+      what_it_does: Executes control logic locally, reads sensor inputs, commands actuators, communicates with supervisory systems over building protocols, and continues operating if the supervisory system is unavailable.
+      why_it_matters: Controllers determine how equipment actually behaves; their programming quality drives energy and comfort, and their long service lives make lifecycle and security governance important.
+      use_cases:
+        - Variable air volume box controllers in offices
+        - Chiller plant sequencing controllers
+        - Lighting and refrigeration controllers in retail
+        - Ice-making and dehumidification controls in arenas
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+      lifecycle: Selected for protocol compatibility, programmed and commissioned, backed up, updated under change management, and replaced when vendor support ends.
+      maintenance_responsibilities:
+        - Program backups and version control
+        - Firmware governance with testing and rollback
+        - Sequence verification during retro-commissioning
+      reliability_considerations: Distributed control means a single controller failure affects a limited area; spare parts and program backups shorten recovery.
+      defensive_security_principles:
+        - Inventory controllers with firmware versions and network addresses
+        - Change default credentials and disable unused services
+        - Place controllers on separated building networks with restricted management paths
+        - Apply firmware updates through change management with rollback plans
+        - Plan replacement before end of vendor support
+      standards:
+        - ASHRAE Standard 135 (BACnet)
+        - ISA/IEC 62443 series
+        - NIST SP 800-82 (Guide to Operational Technology Security)
+      emerging_innovations:
+        - IP-native controllers with secure communications
+        - Open programming environments
+        - Edge analytics on controllers
+    sources: [ashrae-standards, isa-62443, nist-sp-800-82r3]
+    related: ["BELONGS_TO system:building-management-system", "PROTECTED_BY control:secure-configuration", "PROTECTED_BY control:building-technology-lifecycle", "RELATED_TO system:sensors-and-actuators", "GOVERNED_BY regulation:isa-iec-62443"]
+    last_verified: 2026-12-19
+
+  - slug: energy-management-system
+    name: Energy Management System (EMS)
+    category: Building automation
+    summary: Software and metering that track, analyze and optimize energy consumption and demand across a building or portfolio.
+    details:
+      layer: energy
+      plain_language: An energy management system shows where and when a building uses energy, so managers can find waste, reduce peak demand and track progress on goals.
+      what_it_does: Aggregates utility and interval meter data, normalizes for weather and occupancy, benchmarks performance, detects anomalies, supports demand response and reports to stakeholders and regulators.
+      why_it_matters: Energy is a major controllable operating cost, and many jurisdictions require benchmarking or building performance standards; an EMS turns raw data into decisions.
+      use_cases:
+        - Portfolio benchmarking for retail chains and REITs
+        - Demand response participation at malls and arenas
+        - Measurement and verification of efficiency projects
+        - Tenant energy dashboards
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming]
+      lifecycle: Defined with metering plans and data governance, integrated with meters and BMS, validated, used continuously for reporting, and updated as portfolios change.
+      maintenance_responsibilities:
+        - Meter-to-platform data validation
+        - Account and integration reviews
+        - Updating baselines after major changes
+      reliability_considerations: Data gaps and mismapped meters produce misleading results; regular validation sustains trust.
+      defensive_security_principles:
+        - Inventory EMS integrations, API keys and cloud accounts
+        - Use least-privilege, read-only data connections where possible
+        - Require approval and logging for any control functions such as demand response dispatch
+        - Review third-party data sharing under vendor assurance
+      standards:
+        - ISO 50001 (energy management systems)
+        - ENERGY STAR Portfolio Manager
+        - ASHRAE Guideline 14 (measurement of energy, demand and water savings)
+      emerging_innovations:
+        - Automated demand response and grid-interactive controls
+        - Machine-learning baselines
+        - Carbon accounting integrated with energy data
+    sources: [epa-energy-star-pm, doe-better-buildings, ashrae-standards]
+    related: ["SUPPORTS process:energy-management-process", "GOVERNED_BY regulation:building-performance-standards", "MEASURED_BY system:submetering", "RELATED_TO system:building-management-system", "PROTECTED_BY control:least-privilege"]
+    last_verified: 2026-12-19
+
+  - slug: sensors-and-actuators
+    name: Sensors and Actuators
+    category: Building automation
+    summary: The field devices that measure conditions (temperature, pressure, flow, occupancy) and move equipment (valves, dampers, relays).
+    details:
+      layer: digital
+      plain_language: Sensors are the building's senses and actuators are its muscles. Sensors measure things like temperature; actuators open valves or move dampers in response.
+      what_it_does: Converts physical conditions into signals for controllers and converts controller commands into mechanical motion or switching, using wired, wireless or networked connections.
+      why_it_matters: Control quality is only as good as sensor accuracy and actuator response; drifted sensors and stuck actuators waste energy and cause comfort problems.
+      use_cases:
+        - Occupancy sensing in meeting rooms and restrooms
+        - Duct pressure and flow measurement
+        - Damper and valve actuation in air handlers
+        - Leak detection in mechanical rooms
+      associated_subsectors: [real-estate, retail, lodging, public-assembly, sports-leagues, gaming, entertainment-and-media]
+      lifecycle: Selected for accuracy and environment, installed and calibrated, periodically verified, and replaced as they drift or fail; wireless devices require battery and network management.
+      maintenance_responsibilities:
+        - Calibration and functional testing
+        - Battery management for wireless devices
+        - Replacement of failed or drifting devices
+      reliability_considerations: Automated fault detection can identify sensors that report implausible values and actuators that do not respond.
+      defensive_security_principles:
+        - Inventory networked and wireless sensor gateways
+        - Use secure onboarding for wireless devices and separate IoT segments
+        - Decommission devices securely and remove them from management platforms
+      standards:
+        - ASHRAE Standard 135 (BACnet)
+        - ISA/IEC 62443 series (component security)
+      emerging_innovations:
+        - Wireless and energy-harvesting sensors
+        - Multi-sensor devices combining occupancy, light and air quality
+        - Self-calibrating sensors
+    sources: [ashrae-standards, doe-bto, isa-62443]
+    related: ["BELONGS_TO system:building-automation-controllers", "RELATED_TO technology:iot-platforms", "PROTECTED_BY control:building-technology-inventory", "SUPPORTS process:preventive-maintenance"]
+    last_verified: 2026-12-19
+
+  - slug: submetering
+    name: Energy Submetering
+    category: Building automation
+    summary: Meters downstream of the utility meter that measure energy use by tenant, floor, system or end use.
+    details:
+      layer: energy
+      plain_language: Submeters measure electricity, gas or thermal energy for parts of a building, such as one tenant or the chiller plant, so use can be understood and billed fairly.
+      what_it_does: Measures consumption and demand at panels, equipment or tenant spaces, communicates interval data to energy platforms, and supports allocation, billing and diagnostics.
+      why_it_matters: Submetering makes energy use visible and actionable, supports tenant billing and green lease provisions, and helps verify savings from projects.
+      use_cases:
+        - Tenant electricity billing in malls and office buildings
+        - Kitchen and refrigeration metering in hotels and supermarkets
+        - Event-specific energy tracking in convention centers
+        - Plant efficiency monitoring
+      associated_subsectors: [real-estate, retail, lodging, public-assembly]
+      lifecycle: Metering plan developed, meters installed and commissioned, data integrated and validated, meters tested or replaced periodically, and plans updated as tenancy changes.
+      maintenance_responsibilities:
+        - Data validation and meter mapping updates
+        - Communication troubleshooting
+        - Accuracy checks for billing-grade meters
+      reliability_considerations: Billing disputes and reporting errors arise from mismapped or failed meters; validation and documentation prevent them.
+      defensive_security_principles:
+        - Inventory meters and data gateways
+        - Protect metering data integrity because it supports billing
+        - Restrict write access to meter configurations
+      standards:
+        - ANSI C12 series (electricity metering)
+        - ASHRAE 90.1 (energy monitoring provisions)
+        - ENERGY STAR Portfolio Manager
+        - LEED rating system (advanced energy metering)
+      emerging_innovations:
+        - Non-intrusive load monitoring
+        - Wireless clamp-on meters
+        - Real-time tenant energy portals
+    sources: [ashrae-standards, epa-energy-star-pm, doe-better-buildings]
+    related: ["SUPPORTS process:cam-reconciliation", "SUPPORTS process:energy-management-process", "RELATED_TO system:energy-management-system", "SUPPORTS process:sustainability-reporting"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Life safety
+  - slug: fire-detection-alarm
+    name: Fire Detection and Alarm Systems
+    category: Life safety
+    summary: Smoke and heat detectors, manual pull stations, control panels and notification appliances that detect fire and alert occupants and responders.
+    details:
+      layer: life-safety
+      plain_language: A fire alarm system notices signs of fire, such as smoke or heat, and warns everyone with horns, strobes and announcements. It can also call the fire department automatically.
+      what_it_does: Detects fire through automatic and manual initiating devices, processes signals at a fire alarm control unit, activates notification appliances, transmits signals to a supervising station, and initiates related functions such as elevator recall and smoke control.
+      why_it_matters: Early warning is fundamental to safe evacuation, especially in large assembly spaces and hotels where occupants may be asleep or unfamiliar with the building.
+      use_cases:
+        - Hotels where guests may be asleep
+        - Large assembly venues requiring staged or voice evacuation
+        - Shopping malls with many tenant spaces
+        - Theaters with special effects that require detection management
+      associated_subsectors: [lodging, public-assembly, retail, entertainment-and-media, sports-leagues, gaming, real-estate]
+      lifecycle: Designed by qualified professionals to adopted codes, accepted through acceptance testing witnessed by the authority having jurisdiction, inspected, tested and maintained on scheduled frequencies, and modernized when equipment is obsolete.
+      maintenance_responsibilities:
+        - Scheduled inspection, testing and maintenance by qualified personnel
+        - Recordkeeping of test results and deficiencies
+        - Impairment notification and fire watch procedures when systems are out of service
+        - Coordination with renovations so detection remains appropriate
+      reliability_considerations: Nuisance alarms erode occupant response, while impairments create risk; disciplined testing, impairment management and alarm response procedures maintain trust in the system.
+      defensive_security_principles:
+        - Keep fire alarm systems independent from enterprise networks; any monitoring integration should be one-way or tightly controlled
+        - Inventory networked fire alarm interfaces and communicators
+        - Restrict programming access to qualified, authorized technicians and document changes
+      standards:
+        - NFPA 72 (National Fire Alarm and Signaling Code)
+        - NFPA 101 (Life Safety Code)
+        - International Fire Code
+        - International Building Code
+      emerging_innovations:
+        - Multi-criteria detectors reducing nuisance alarms
+        - Addressable systems with improved diagnostics
+        - Integration with mass notification systems
+    sources: [nfpa, icc-codes, usfa]
+    related: ["GOVERNED_BY regulation:nfpa-72", "GOVERNED_BY regulation:nfpa-101", "SUPPORTS safety:fire-alarm-response", "SUPPORTS safety:fire-protection-inspection-testing", "RELATED_TO system:emergency-communication-systems"]
+    last_verified: 2026-12-19
+
+  - slug: fire-suppression-sprinklers
+    name: Fire Suppression and Sprinkler Systems
+    category: Life safety
+    summary: Automatic sprinklers, standpipes, fire pumps and special suppression systems that control or extinguish fires.
+    details:
+      layer: life-safety
+      plain_language: Sprinklers spray water on a fire automatically when heat reaches them, usually controlling it before it spreads. Kitchens and special rooms may use other extinguishing systems.
+      what_it_does: Delivers water or other agents through wet, dry, pre-action or deluge sprinkler systems, standpipes for firefighter use, fire pumps that maintain pressure, and special systems such as kitchen hood suppression.
+      why_it_matters: Automatic sprinklers are one of the most effective fire protection measures; impairments, obstructed heads and storage changes can undermine them.
+      use_cases:
+        - Hotels and resorts
+        - High-piled storage in big-box retail and warehouse clubs
+        - Kitchen hood suppression in restaurants and concessions
+        - Stage and backstage protection in theaters
+      associated_subsectors: [lodging, retail, public-assembly, entertainment-and-media, sports-leagues, gaming, real-estate]
+      lifecycle: Designed to installation standards based on hazard classification, accepted by the authority having jurisdiction, inspected, tested and maintained on scheduled frequencies, reviewed when occupancy or storage changes, and modified during renovations.
+      maintenance_responsibilities:
+        - Inspection, testing and maintenance per the applicable NFPA standard
+        - Impairment management and notifications
+        - Keeping clearance below sprinklers and protecting heads from damage
+        - Re-evaluation when storage arrangements or occupancy change
+      reliability_considerations: Closed valves, freezing in dry areas and unmanaged impairments are leading causes of failure to operate; valve supervision and impairment programs address them.
+      defensive_security_principles:
+        - Inventory monitored valves, fire pump controllers and any networked interfaces
+        - Keep supervisory monitoring on dedicated, independent paths
+        - Restrict and log access to fire pump controller settings
+      standards:
+        - NFPA 13 (Standard for the Installation of Sprinkler Systems)
+        - NFPA 25 (Inspection, Testing and Maintenance of Water-Based Fire Protection Systems)
+        - NFPA 14 (standpipe and hose systems)
+        - NFPA 20 (stationary fire pumps)
+        - NFPA 96 (commercial cooking operations ventilation control and fire protection)
+      emerging_innovations:
+        - Wireless valve and pressure monitoring
+        - Fluorine-free suppression agents
+        - Digital inspection recordkeeping
+    sources: [nfpa, icc-codes, usfa]
+    related: ["GOVERNED_BY regulation:nfpa-13", "GOVERNED_BY regulation:nfpa-25", "SUPPORTS safety:sprinkler-impairment-management", "SUPPORTS safety:fire-protection-inspection-testing", "RELATED_TO system:fire-detection-alarm"]
+    last_verified: 2026-12-19
+
+  - slug: emergency-communication-systems
+    name: Emergency Communication Systems
+    category: Life safety
+    summary: Voice evacuation, mass notification and two-way communication systems that tell occupants what is happening and what to do.
+    details:
+      layer: life-safety
+      plain_language: These systems give clear instructions during emergencies through loudspeakers, screens, text messages and intercoms, so people know whether to leave, move or stay put.
+      what_it_does: Delivers live or pre-recorded voice messages, visual and textual alerts, and two-way communication for areas of refuge and elevator lobbies; may integrate with digital signage and mobile notification.
+      why_it_matters: Large venues, hotels and malls need intelligible, targeted messaging for diverse emergencies, from fire to severe weather, and to support accessible communication.
+      use_cases:
+        - Voice evacuation in arenas and convention centers
+        - Severe-weather shelter messaging at outdoor venues
+        - Two-way communication at areas of refuge
+        - Mass notification through digital signage
+      associated_subsectors: [public-assembly, sports-leagues, lodging, retail, outdoor-events, entertainment-and-media, gaming]
+      lifecycle: Designed with risk analysis and intelligibility goals, accepted and tested, maintained with periodic testing, message libraries reviewed, and integrated systems updated through change management.
+      maintenance_responsibilities:
+        - Periodic testing and intelligibility checks
+        - Pre-scripted message review and approval
+        - Staff training on message initiation authority
+      reliability_considerations: Redundant paths, survivability of circuits and clear authority to initiate messages are key to dependable communication.
+      defensive_security_principles:
+        - Govern who may initiate notifications, with role-based access and multifactor authentication for remote consoles
+        - Inventory integration points with signage, paging and mobile systems
+        - Log message activations and review them after events and tests
+        - Protect integrations from unauthorized message injection through segmentation and access control
+      standards:
+        - NFPA 72 (National Fire Alarm and Signaling Code, emergency communications systems)
+        - NFPA 101 (Life Safety Code)
+        - ADA 2010 Standards for Accessible Design (visual notification)
+      emerging_innovations:
+        - Multichannel alerting combining audio, signage and mobile
+        - Geotargeted venue notifications
+        - Accessible alerting for people with hearing or vision disabilities
+    sources: [nfpa, fema, cisa-crowded-places]
+    related: ["GOVERNED_BY regulation:nfpa-72", "SUPPORTS guidance:emergency-communications", "RELATED_TO technology:digital-signage", "SUPPORTS safety:emergency-action-plans", "PROTECTED_BY control:identity-access-management"]
+    last_verified: 2026-12-19
+
+  - slug: emergency-lighting-egress
+    name: Emergency Lighting and Egress Systems
+    category: Life safety
+    summary: Exit signs, emergency luminaires and egress path illumination that keep escape routes visible during outages and emergencies.
+    details:
+      layer: life-safety
+      plain_language: Emergency lights and exit signs stay on when the power goes out, so people can see the way out of the building.
+      what_it_does: Illuminates exit access, exits and exit discharge using battery units, central inverters or generator-backed circuits, and marks exits with illuminated or photoluminescent signage.
+      why_it_matters: Visible, unobstructed egress paths are a cornerstone of life safety, particularly in dark venues such as theaters, casinos and arenas.
+      use_cases:
+        - Aisle and exit illumination in theaters and arenas
+        - Stairwell lighting in high-rise buildings
+        - Exit signage in hotels and casinos
+        - Temporary egress lighting at outdoor events
+      associated_subsectors: [entertainment-and-media, public-assembly, sports-leagues, gaming, lodging, retail, outdoor-events, real-estate]
+      lifecycle: Designed to code, accepted at installation, tested on scheduled frequencies, batteries replaced, and updated when layouts change.
+      maintenance_responsibilities:
+        - Periodic functional and duration testing with records
+        - Battery and lamp replacement
+        - Verifying exit signs remain visible after layout or decor changes
+      reliability_considerations: Self-testing units and documented testing programs reduce the risk of dead batteries going unnoticed.
+      defensive_security_principles:
+        - Keep emergency lighting independent from networked lighting controls, or verify that control faults default to illumination
+        - Inventory any centrally monitored emergency lighting systems
+      standards:
+        - NFPA 101 (Life Safety Code)
+        - NFPA 70 (National Electrical Code)
+        - UL 924 (emergency lighting and power equipment)
+        - International Building Code and International Fire Code
+      emerging_innovations:
+        - Self-diagnostic and centrally monitored emergency lighting
+        - Dynamic exit signage
+        - Photoluminescent egress markings
+    sources: [nfpa, icc-codes, osha]
+    related: ["GOVERNED_BY regulation:nfpa-101", "SUPPORTS safety:means-of-egress", "RELATED_TO system:backup-power", "RELATED_TO system:lighting-and-controls"]
+    last_verified: 2026-12-19
+
+  - slug: smoke-control
+    name: Smoke Control Systems
+    category: Life safety
+    summary: Engineered systems of fans, dampers and controls that manage smoke movement to protect egress routes and support firefighting.
+    details:
+      layer: life-safety
+      plain_language: Smoke is often more dangerous than flames. Smoke control systems use fans and dampers to keep smoke out of stairs and escape routes or pull it out of large open spaces.
+      what_it_does: Pressurizes stairwells and elevator shafts, exhausts smoke from atria, malls and arenas, and closes dampers to compartmentalize, operated automatically by fire alarm signals and manually from firefighter control panels.
+      why_it_matters: Large open spaces such as atria, enclosed malls and arenas can fill with smoke quickly; smoke control preserves tenable conditions for evacuation.
+      use_cases:
+        - Atrium smoke exhaust in hotels and office towers
+        - Enclosed mall smoke management
+        - Stairwell pressurization in high-rises
+        - Arena and convention hall smoke exhaust
+      associated_subsectors: [retail, lodging, real-estate, public-assembly, sports-leagues, gaming]
+      lifecycle: Engineered with a rational analysis, accepted through special inspection, tested periodically, re-evaluated during renovations, and maintained with the HVAC components it shares.
+      maintenance_responsibilities:
+        - Periodic functional testing including dedicated and non-dedicated systems
+        - Firefighter control panel verification
+        - Coordination of HVAC changes with smoke control design
+      reliability_considerations: Shared HVAC components can be modified unknowingly; change management and periodic testing preserve smoke control functionality.
+      defensive_security_principles:
+        - Treat smoke control sequences as safety-critical configuration under strict change management
+        - Ensure life-safety priority overrides do not depend on enterprise networks
+        - Restrict and log access to the controllers that implement smoke control
+      standards:
+        - NFPA 92 (Standard for Smoke Control Systems)
+        - International Building Code
+        - International Fire Code
+        - UL 864 (control units for fire alarm systems, including smoke control)
+      emerging_innovations:
+        - Computational fluid dynamics in smoke control design
+        - Automated weekly self-testing of dedicated systems
+    sources: [nfpa, icc-codes, nist-ncst]
+    related: ["GOVERNED_BY regulation:international-building-code", "RELATED_TO system:fire-detection-alarm", "RELATED_TO system:air-handling-units", "PROTECTED_BY control:change-management", "SUPPORTS safety:means-of-egress"]
+    last_verified: 2026-12-19
+
+  # ---------------------------------------------------------------- Security systems (conceptual only)
+  - slug: access-control-systems
+    name: Access Control Systems
+    category: Security systems
+    summary: Electronic systems that manage who is authorized to enter which areas and when, using credentials, policies and audit records.
+    details:
+      layer: security
+      plain_language: Access control decides who can open which doors. Instead of metal keys, people use cards, mobile credentials or codes, and the system keeps a record of access.
+      what_it_does: Manages identities, credentials and access rights; makes authorization decisions at controlled openings; records events for audit; and integrates with HR, visitor management and building systems under governance.
+      why_it_matters: Access control protects people, sensitive back-of-house areas and IT spaces, but it also collects personal data and must support safe egress, accessibility and privacy obligations.
+      use_cases:
+        - Tenant credentialing in office buildings
+        - Employee-only and back-of-house areas in hotels and venues
+        - Protecting IT and electrical rooms
+        - Hotel guestroom electronic locks
+      associated_subsectors: [real-estate, lodging, gaming, retail, public-assembly, sports-leagues, entertainment-and-media]
+      lifecycle: Governed by an access policy, designed with life-safety and accessibility coordination, commissioned, operated with joiner-mover-leaver processes and periodic access reviews, updated under change management, and decommissioned with secure data disposal.
+      maintenance_responsibilities:
+        - Periodic access rights reviews and prompt removal of departed users
+        - Credential lifecycle management
+        - Software and firmware updates under change management
+        - Audit log retention per policy
+      reliability_considerations: Doors must always allow code-compliant egress; outages should have documented fallback procedures that maintain both safety and protection.
+      defensive_security_principles:
+        - Inventory access control servers, panels, readers and integrations
+        - Apply least privilege to administrators and role-based access rights
+        - Segment access control networks and govern vendor remote access
+        - Integrate with identity processes so access is removed when roles change
+        - Collect only necessary personal data and set retention periods under privacy governance
+        - Securely decommission retired panels and credentials
+      standards:
+        - NFPA 101 (Life Safety Code, egress requirements for locking arrangements)
+        - ADA 2010 Standards for Accessible Design
+        - NIST SP 800-53 (access control family, as a governance reference)
+        - ASIS International physical security guidelines
+      emerging_innovations:
+        - Mobile and wallet credentials
+        - Cloud-hosted access control
+        - Privacy-preserving identity verification
+    sources: [asis, nfpa, nist-sp-800-53, nist-privacy-framework]
+    related: ["PROTECTED_BY control:identity-access-management", "PROTECTED_BY control:least-privilege", "SUPPORTS safety:visitor-management", "GOVERNED_BY regulation:nfpa-101", "RELATED_TO guidance:security-governance", "RELATED_TO guidance:biometric-data-governance"]
+    last_verified: 2026-12-19
+
+  - slug: video-surveillance-systems
+    name: Video Surveillance Systems
+    category: Security systems
+    summary: Camera, recording and video management systems used to support safety, operations and investigations under clear governance and privacy rules.
+    details:
+      layer: security
+      plain_language: Video systems record images that can help staff respond to incidents and investigate problems. Because they capture people, they need clear rules about who can watch, how long video is kept and how privacy is protected.
+      what_it_does: Captures, transmits, stores and manages video through cameras, recorders and video management software, with role-based viewing, retention policies and export controls.
+      why_it_matters: Video supports safety, loss prevention, gaming integrity and operational awareness, but it raises privacy, data protection and civil-liberties considerations, especially when combined with analytics.
+      use_cases:
+        - Operational monitoring of crowd flow at venues
+        - Gaming regulatory compliance in casinos
+        - Investigations of incidents in retail and hospitality
+        - Parking area safety
+      associated_subsectors: [retail, gaming, lodging, public-assembly, sports-leagues, real-estate, entertainment-and-media]
+      lifecycle: Governed by a video policy defining purpose, signage, access and retention; procured with security requirements; operated with access reviews and audit logs; updated under change management; and decommissioned with secure wiping of storage.
+      maintenance_responsibilities:
+        - Retention and deletion according to policy and legal requirements
+        - Access reviews and audit of video exports
+        - Firmware and software updates under change management
+        - Privacy impact review before adding analytics
+      reliability_considerations: Storage capacity, recorder health and time synchronization affect evidentiary value; monitoring of system health supports reliability.
+      defensive_security_principles:
+        - Inventory cameras, recorders, video management software and cloud accounts
+        - Separate video networks from guest and corporate networks
+        - Change default credentials and govern vendor remote access
+        - Restrict viewing and export rights by role and log all exports
+        - Apply data minimization, retention limits and privacy-by-design for analytics
+        - Securely wipe storage at decommissioning
+      standards:
+        - NIST Privacy Framework
+        - NIST SP 800-53 (as a governance reference)
+        - Gaming regulator minimum internal control standards where applicable
+        - State biometric privacy laws where facial analytics are considered
+      emerging_innovations:
+        - Cloud video management
+        - Privacy-preserving analytics such as automatic redaction
+        - Aggregate occupancy analytics that avoid identifying individuals
+    sources: [nist-privacy-framework, asis, nigc, nist-sp-800-53]
+    related: ["RELATED_TO guidance:video-data-governance", "PROTECTED_BY control:data-minimization-retention", "PROTECTED_BY control:privacy-by-design", "GOVERNED_BY regulation:nigc-mics", "RELATED_TO technology:computer-vision-analytics"]
+    last_verified: 2026-12-19

@@ -1,0 +1,1410 @@
+table: glossary_terms
+items:
+- slug: hvac
+  name: HVAC
+  category: Building systems
+  summary: 'Heating, ventilation and air conditioning: the systems that condition and move air in buildings.'
+  details:
+    definition: The combined systems that heat, cool, ventilate, filter and control humidity of indoor air, including central
+      plants, air distribution and terminal equipment.
+    plain_language: HVAC keeps the air inside a building at a comfortable temperature and brings in fresh air.
+    see_also:
+    - /building-systems/hvac
+    - /energy
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: air-handling-unit
+  name: Air-handling unit (AHU)
+  category: Building systems
+  summary: Equipment that conditions and circulates air through ductwork to building spaces.
+  details:
+    definition: A packaged or built-up assembly of fans, filters, heating and cooling coils, dampers and sometimes humidifiers
+      and energy recovery that conditions and distributes air.
+    plain_language: An AHU is a big box with fans and coils that cleans, heats or cools air and pushes it through ducts.
+    see_also:
+    - /building-systems/air-handling-units
+    - /building-systems/hvac
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: variable-air-volume
+  name: Variable air volume (VAV)
+  category: Building systems
+  summary: An air distribution approach that varies airflow to each zone to meet its needs.
+  details:
+    definition: An HVAC system type in which terminal units with dampers modulate the volume of supply air delivered to each
+      zone, typically at a constant supply temperature, to maintain zone conditions.
+    plain_language: A VAV box opens or closes a damper to send more or less air to a room depending on how warm or cool it
+      is.
+    see_also:
+    - /building-systems/hvac
+    - /building-systems/thermal-comfort-controls
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: chiller
+  name: Chiller
+  category: Building systems
+  summary: A machine that removes heat from water used to cool buildings.
+  details:
+    definition: Refrigeration equipment that produces chilled water for cooling coils, using vapor-compression or absorption
+      cycles and rejecting heat to air or to a condenser water loop.
+    plain_language: A chiller makes cold water that is pumped around the building to cool the air.
+    see_also:
+    - /building-systems/cooling-plant
+    - /energy
+  sources:
+  - ashrae-standards
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: cooling-tower
+  name: Cooling tower
+  category: Building systems
+  summary: Equipment that rejects heat from a building's cooling system to the outdoors by evaporation.
+  details:
+    definition: A heat-rejection device that cools condenser water by evaporating a portion of it into an airstream; it requires
+      water treatment and management of water quality.
+    plain_language: A cooling tower gets rid of heat from the cooling system by letting some water evaporate outside.
+    see_also:
+    - /building-systems/cooling-plant
+    - /water
+  sources:
+  - ashrae-standards
+  - epa-watersense
+  last_verified: 2026-12-19
+- slug: boiler
+  name: Boiler
+  category: Building systems
+  summary: Equipment that heats water or produces steam for space heating or hot water.
+  details:
+    definition: A closed vessel in which water is heated by combustion or electricity to supply hot water or steam for heating
+      and process uses.
+    plain_language: A boiler heats water that is used to warm the building or supply hot taps.
+    see_also:
+    - /building-systems/heating-plant
+    - /energy
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: economizer
+  name: Economizer
+  category: Building systems
+  summary: A control strategy that uses cool outdoor air or water to reduce mechanical cooling.
+  details:
+    definition: An air-side or water-side arrangement and control sequence that uses favorable outdoor conditions to provide
+      cooling without, or with reduced, compressor operation.
+    plain_language: When it is cool outside, an economizer brings in outside air to cool the building for free.
+    see_also:
+    - /building-systems/hvac
+    - /energy
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: building-management-system
+  name: Building management system (BMS)
+  category: Building systems
+  summary: Supervisory software and controllers that monitor and control building equipment.
+  details:
+    definition: A computer-based control system that provides centralized monitoring, scheduling, trending, alarming and control
+      of building services such as HVAC and lighting.
+    plain_language: The BMS is the building's control center, letting staff see and adjust equipment from one place.
+    see_also:
+    - /building-systems/building-management-system
+    - /building-security
+  sources:
+  - ashrae-standards
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: building-automation-system
+  name: Building automation system (BAS)
+  category: Building systems
+  summary: The network of controllers, sensors and actuators that automatically runs building equipment.
+  details:
+    definition: The set of programmable controllers, field devices, networks and software that automatically control building
+      systems; often used interchangeably with BMS.
+    plain_language: A BAS lets the building run its equipment automatically according to schedules and conditions.
+    see_also:
+    - /building-systems/building-automation-controllers
+    - /building-systems/building-management-system
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: bacnet
+  name: BACnet
+  category: Building systems
+  summary: A standard communication protocol for building automation and control networks.
+  details:
+    definition: A data communication protocol for building automation and control networks published as ASHRAE Standard 135
+      (also ISO 16484-5), defining objects and services for interoperable device communication.
+    plain_language: BACnet is a common language that lets building controllers from different makers talk to each other.
+    see_also:
+    - /building-systems/building-automation-controllers
+    - /building-security
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: modbus
+  name: Modbus
+  category: Building systems
+  summary: A simple, widely used industrial communication protocol often used by meters and plant equipment.
+  details:
+    definition: A register-based serial and TCP/IP communication protocol originally developed for programmable logic controllers,
+      commonly used for meters, drives and equipment integration; its basic form lacks authentication.
+    plain_language: Modbus is an older, simple way for machines like meters to share numbers with control systems.
+    see_also:
+    - /building-systems/building-automation-controllers
+    - /building-systems/submetering
+  sources:
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: sensor
+  name: Sensor
+  category: Building systems
+  summary: A device that measures a physical condition such as temperature, humidity or occupancy.
+  details:
+    definition: A field device that converts a physical quantity into a signal that a controller or data system can read.
+    plain_language: A sensor notices something, like how warm a room is, and reports it.
+    see_also:
+    - /building-systems/sensors-and-actuators
+    - /technology/iot-platforms
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: actuator
+  name: Actuator
+  category: Building systems
+  summary: A device that moves or changes equipment, such as a valve or damper motor.
+  details:
+    definition: A field device that converts a control signal into physical action, for example positioning a valve, damper
+      or switch.
+    plain_language: An actuator does what the controller tells it, like opening a valve.
+    see_also:
+    - /building-systems/sensors-and-actuators
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: setpoint
+  name: Setpoint
+  category: Building systems
+  summary: The target value a control system tries to maintain.
+  details:
+    definition: The desired value of a controlled variable, such as a space temperature or duct pressure, used by a control
+      loop.
+    plain_language: A setpoint is the number you ask the system to aim for, like 72 degrees.
+    see_also:
+    - /building-systems/thermal-comfort-controls
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: submetering
+  name: Submetering
+  category: Building systems
+  summary: Measuring energy or water use of parts of a building separately from the main utility meter.
+  details:
+    definition: Installation of meters downstream of the utility meter to measure consumption by tenant, floor, system or
+      equipment for allocation and analysis.
+    plain_language: Submeters show which part of a building is using the electricity or water.
+    see_also:
+    - /building-systems/submetering
+    - /energy
+  sources:
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: demand-controlled-ventilation
+  name: Demand-controlled ventilation
+  category: Building systems
+  summary: Adjusting outdoor air ventilation based on actual occupancy.
+  details:
+    definition: A control strategy that varies outdoor air intake in response to measured occupancy indicators, such as carbon
+      dioxide concentration or people counts, while meeting ventilation requirements.
+    plain_language: The building brings in more fresh air when more people are present and less when spaces are empty.
+    see_also:
+    - /building-systems/ventilation
+    - /building-systems/indoor-air-quality-monitoring
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: sequence-of-operations
+  name: Sequence of operations
+  category: Building systems
+  summary: A written description of how building equipment should be controlled.
+  details:
+    definition: A document describing the intended control logic of systems in all operating modes, used to program, commission
+      and troubleshoot controls.
+    plain_language: It is the instruction manual, in words, for how equipment should behave.
+    see_also:
+    - /building-systems/building-automation-controllers
+  sources:
+  - ashrae-standards
+  last_verified: 2026-12-19
+- slug: commissioning
+  name: Commissioning
+  category: Building systems
+  summary: A quality process verifying that building systems are designed, installed and operate as intended.
+  details:
+    definition: A systematic, documented process of verifying that facility systems meet the owner's project requirements
+      through design, construction, testing and handover.
+    plain_language: Commissioning checks that everything in a new building actually works the way it was supposed to.
+    see_also:
+    - /lifecycle
+    - /facility-management
+  sources:
+  - ashrae-standards
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: retro-commissioning
+  name: Retro-commissioning
+  category: Building systems
+  summary: Commissioning an existing building that was never commissioned, to find and fix operating problems.
+  details:
+    definition: A process applied to existing buildings to investigate, document and correct operational deficiencies and
+      optimize system performance.
+    plain_language: Retro-commissioning is a tune-up for an older building's systems.
+    see_also:
+    - /energy
+    - /facility-management
+  sources:
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: fault-detection-and-diagnostics
+  name: Fault detection and diagnostics (FDD)
+  category: Building systems
+  summary: Software that finds and explains equipment and control problems from building data.
+  details:
+    definition: Analytics that compare measured system behaviour with expected behaviour, using rules or models, to detect
+      faults and suggest probable causes.
+    plain_language: FDD watches equipment data and flags things that look wrong, with a guess at why.
+    see_also:
+    - /technology/smart-building-platforms
+    - /energy
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: variable-frequency-drive
+  name: Variable frequency drive (VFD)
+  category: Building systems
+  summary: An electronic device that varies motor speed to match demand.
+  details:
+    definition: A power electronic controller that adjusts the frequency and voltage supplied to an AC motor, allowing fans
+      and pumps to run at variable speed and reducing energy use at part load.
+    plain_language: A VFD lets fans and pumps slow down when full speed is not needed, saving energy.
+    see_also:
+    - /building-systems/hvac
+    - /energy
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: demand-response
+  name: Demand response
+  category: Energy and sustainability
+  summary: Reducing or shifting electricity use in response to grid conditions or price signals.
+  details:
+    definition: Changes in electricity use by customers from their normal patterns in response to price changes or incentive
+      payments designed to reduce use at times of high prices or grid stress.
+    plain_language: When the power grid is strained, buildings agree to use less electricity for a while, often for a payment.
+    see_also:
+    - /energy
+    - /simulation
+  sources:
+  - doe-bto
+  - eia
+  last_verified: 2026-12-19
+- slug: load-shifting
+  name: Load shifting
+  category: Energy and sustainability
+  summary: Moving energy use to a different time of day.
+  details:
+    definition: Rescheduling energy consumption to other periods, for example by pre-cooling, using thermal or battery storage,
+      or changing equipment schedules, without reducing total service.
+    plain_language: Load shifting means doing energy-hungry things at cheaper or cleaner times.
+    see_also:
+    - /energy
+    - /building-systems/battery-energy-storage
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: demand-charge
+  name: Demand charge
+  category: Energy and sustainability
+  summary: A utility charge based on a customer's highest rate of power use in a billing period.
+  details:
+    definition: A component of commercial electricity tariffs calculated from peak demand, usually measured in kilowatts over
+      a defined interval during the billing period.
+    plain_language: Part of the electric bill depends on the single busiest moment of the month, not just total use.
+    see_also:
+    - /energy
+  sources:
+  - eia
+  last_verified: 2026-12-19
+- slug: on-site-solar
+  name: On-site solar
+  category: Energy and sustainability
+  summary: Solar panels installed on a property to generate electricity used there.
+  details:
+    definition: Photovoltaic generation installed on a building's roof, carports or grounds, typically connected behind the
+      utility meter and subject to interconnection and fire code requirements.
+    plain_language: On-site solar is solar panels on the building or its parking lot that make some of its electricity.
+    see_also:
+    - /building-systems/onsite-solar-pv
+    - /energy
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: battery-energy-storage-system
+  name: Battery energy storage system (BESS)
+  category: Energy and sustainability
+  summary: Batteries and controls that store electricity for later use.
+  details:
+    definition: An assembly of battery modules, power conversion equipment and controls used for peak reduction, backup power,
+      load shifting or solar integration; installations are subject to fire codes and product safety standards.
+    plain_language: A BESS is a large battery that stores electricity to use later or during an outage.
+    see_also:
+    - /building-systems/battery-energy-storage
+    - /energy
+  sources:
+  - doe-bto
+  - nfpa
+  last_verified: 2026-12-19
+- slug: heat-pump
+  name: Heat pump
+  category: Energy and sustainability
+  summary: Electric equipment that moves heat to provide heating or cooling.
+  details:
+    definition: A refrigeration-cycle device that transfers heat from a source (air, ground or water) to a sink, able to deliver
+      more thermal energy than the electrical energy it uses.
+    plain_language: A heat pump moves warmth from one place to another, working like an air conditioner that can run in reverse.
+    see_also:
+    - /energy
+    - /building-systems/heating-plant
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: electrification
+  name: Building electrification
+  category: Energy and sustainability
+  summary: Replacing fossil-fuel equipment in buildings with electric alternatives.
+  details:
+    definition: The conversion of space heating, water heating, cooking and other end uses from on-site combustion to electric
+      technologies such as heat pumps and induction equipment.
+    plain_language: Electrification means switching gas-burning equipment to electric equipment.
+    see_also:
+    - /energy
+    - /environment
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: refrigerant
+  name: Refrigerant
+  category: Energy and sustainability
+  summary: A fluid used in cooling and refrigeration equipment to move heat.
+  details:
+    definition: A working fluid in vapor-compression systems that absorbs and releases heat as it changes phase; many refrigerants
+      are regulated because of ozone depletion or global warming potential.
+    plain_language: Refrigerant is the special fluid inside air conditioners and fridges that carries heat away.
+    see_also:
+    - /building-systems/commercial-refrigeration
+    - /environment
+  sources:
+  - epa-section-608
+  last_verified: 2026-12-19
+- slug: global-warming-potential
+  name: Global warming potential (GWP)
+  category: Energy and sustainability
+  summary: A measure of how strongly a gas warms the climate compared with carbon dioxide.
+  details:
+    definition: The heat-trapping effect of a unit mass of a gas relative to the same mass of carbon dioxide over a specified
+      period, commonly 100 years.
+    plain_language: GWP tells you how many times worse a gas is for warming than carbon dioxide.
+    see_also:
+    - /environment
+    - /building-systems/commercial-refrigeration
+  sources:
+  - epa
+  - epa-section-608
+  last_verified: 2026-12-19
+- slug: leed
+  name: LEED
+  category: Energy and sustainability
+  summary: A green building rating system from the U.S. Green Building Council.
+  details:
+    definition: Leadership in Energy and Environmental Design, a points-based rating system covering energy, water, materials,
+      indoor environmental quality and site, with certification levels awarded by the U.S. Green Building Council.
+    plain_language: LEED is a well-known green building certification with levels based on points earned.
+    see_also:
+    - /environment
+  sources:
+  - usgbc-leed
+  last_verified: 2026-12-19
+- slug: energy-star-score
+  name: ENERGY STAR score
+  category: Energy and sustainability
+  summary: A 1–100 rating comparing a building's energy performance with similar buildings nationally.
+  details:
+    definition: A percentile-style score calculated in EPA's ENERGY STAR Portfolio Manager for eligible property types, normalized
+      for factors such as climate and operations; 75 or higher can qualify for certification.
+    plain_language: A score of 50 is about average; higher means the building uses less energy than similar ones.
+    see_also:
+    - /energy
+    - /regulations
+  sources:
+  - epa-energy-star-pm
+  last_verified: 2026-12-19
+- slug: benchmarking
+  name: Energy benchmarking
+  category: Energy and sustainability
+  summary: Tracking and comparing a building's energy use with its past performance or with similar buildings.
+  details:
+    definition: The practice of measuring a building's energy (and often water) use over time and comparing it with peers
+      or its own baseline, often required by local disclosure laws.
+    plain_language: Benchmarking is keeping score of a building's energy use so it can be compared.
+    see_also:
+    - /energy
+    - /regulations
+  sources:
+  - epa-energy-star-pm
+  last_verified: 2026-12-19
+- slug: building-performance-standard
+  name: Building performance standard (BPS)
+  category: Energy and sustainability
+  summary: A law requiring existing buildings to meet energy or emissions targets over time.
+  details:
+    definition: A policy that sets performance requirements, such as energy use intensity or greenhouse gas limits, for existing
+      buildings with compliance deadlines; specifics vary by jurisdiction.
+    plain_language: A BPS says existing buildings must become more efficient by certain dates.
+    see_also:
+    - /regulations
+    - /environment
+  sources:
+  - doe-bto
+  - epa-energy-star-pm
+  last_verified: 2026-12-19
+- slug: interval-data
+  name: Interval data
+  category: Energy and sustainability
+  summary: Meter readings recorded at short, regular intervals such as every 15 minutes.
+  details:
+    definition: Time-series consumption data from advanced meters that reveals load shape, peaks, baseload and response to
+      schedules and weather.
+    plain_language: Interval data shows energy use hour by hour instead of one number per month.
+    see_also:
+    - /energy
+    - /data
+  sources:
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: measurement-and-verification
+  name: Measurement and verification (M&V)
+  category: Energy and sustainability
+  summary: Methods for determining actual savings from energy projects.
+  details:
+    definition: The process of quantifying savings by comparing measured post-project use with a baseline adjusted for weather,
+      occupancy and other variables.
+    plain_language: M&V checks whether an energy project really saved what it promised.
+    see_also:
+    - /energy
+    - /simulation
+  sources:
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: greenhouse-gas-scopes
+  name: Greenhouse gas emission scopes
+  category: Energy and sustainability
+  summary: 'Categories used to report emissions: direct, purchased energy and value chain.'
+  details:
+    definition: A classification of emissions into Scope 1 (direct emissions from owned sources, including refrigerant leaks),
+      Scope 2 (purchased electricity, steam, heat and cooling) and Scope 3 (other indirect value-chain emissions).
+    plain_language: Scopes sort emissions by whether you make them directly, buy them as energy, or they happen elsewhere
+      in your supply chain.
+    see_also:
+    - /environment
+  sources:
+  - epa
+  last_verified: 2026-12-19
+- slug: internet-of-things
+  name: Internet of Things (IoT)
+  category: Technology
+  summary: Network-connected physical devices that collect data or accept commands.
+  details:
+    definition: Sensors, actuators and other devices with network connectivity that exchange data with platforms and applications,
+      often through gateways and cloud services.
+    plain_language: IoT means everyday devices, like sensors or meters, connected to the internet.
+    see_also:
+    - /technology/iot-platforms
+    - /cyber/iot-device-weaknesses
+  sources:
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: edge-computing
+  name: Edge computing
+  category: Technology
+  summary: Processing data close to where it is produced instead of in a distant data center.
+  details:
+    definition: A computing approach in which data is processed on local gateways or servers near devices to reduce latency,
+      bandwidth and dependence on cloud connectivity.
+    plain_language: Edge computing does the thinking inside the building rather than sending everything to the cloud.
+    see_also:
+    - /technology/iot-platforms
+    - /technology/cloud-infrastructure
+  sources:
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: digital-twin
+  name: Digital twin
+  category: Technology
+  summary: A digital representation of a physical asset connected to its data.
+  details:
+    definition: A virtual model of an asset, system or facility linked to operational data and used to monitor, analyze, predict
+      or optimize its behaviour.
+    plain_language: A digital twin is a live computer copy of a building or machine.
+    see_also:
+    - /technology/digital-twins
+    - /emerging-tech
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: cmms
+  name: Computerized maintenance management system (CMMS)
+  category: Technology
+  summary: Software for planning, tracking and recording maintenance work.
+  details:
+    definition: An application that manages assets, work orders, preventive maintenance schedules, parts inventory and maintenance
+      history.
+    plain_language: A CMMS is the to-do list and history book for fixing and maintaining equipment.
+    see_also:
+    - /technology/cmms
+    - /facility-management
+  sources:
+  - ifma
+  last_verified: 2026-12-19
+- slug: cafm
+  name: Computer-aided facility management (CAFM)
+  category: Technology
+  summary: Software that supports space, asset and facility service management, often with floor plans.
+  details:
+    definition: Applications that combine drawings or spatial data with facility information to support space planning, moves,
+      asset tracking and services.
+    plain_language: CAFM software helps manage buildings using digital floor plans.
+    see_also:
+    - /technology/cafm-software
+    - /facility-management
+  sources:
+  - ifma
+  last_verified: 2026-12-19
+- slug: iwms
+  name: Integrated workplace management system (IWMS)
+  category: Technology
+  summary: An enterprise platform combining real estate, space, maintenance, projects and sustainability management.
+  details:
+    definition: A software suite integrating real estate and lease management, capital projects, space management, maintenance
+      and environmental sustainability on a common data model.
+    plain_language: An IWMS brings many building management tools together in one system.
+    see_also:
+    - /technology/iwms
+    - /facility-management
+  sources:
+  - ifma
+  last_verified: 2026-12-19
+- slug: property-management-system
+  name: Property management system (PMS)
+  category: Technology
+  summary: In lodging, the core software for reservations, check-in, rooms and guest accounts.
+  details:
+    definition: The central operational application of a hotel, managing reservations, room inventory, check-in and check-out,
+      housekeeping status and guest folios, integrated with other systems.
+    plain_language: A hotel's PMS keeps track of who is staying in which room and what they owe.
+    see_also:
+    - /technology/property-management-system
+    - /subsectors/lodging
+  sources:
+  - ahla
+  last_verified: 2026-12-19
+- slug: point-of-sale
+  name: Point of sale (POS)
+  category: Technology
+  summary: The system where customer transactions are completed.
+  details:
+    definition: Hardware and software used to record sales, accept payments and update inventory, often connected to payment
+      processors and back-office systems.
+    plain_language: POS is the checkout system, like a cash register and card reader.
+    see_also:
+    - /technology/point-of-sale
+    - /cyber/payment-card-data-theft
+  sources:
+  - pci-ssc
+  last_verified: 2026-12-19
+- slug: crm
+  name: Customer relationship management (CRM)
+  category: Technology
+  summary: Software that manages interactions and data about customers.
+  details:
+    definition: Applications that store customer profiles, interaction history, preferences and marketing data to support
+      sales, service and loyalty programs.
+    plain_language: A CRM remembers customers and their history with the business.
+    see_also:
+    - /technology/crm
+    - /privacy
+  sources:
+  - nist-privacy-framework
+  last_verified: 2026-12-19
+- slug: predictive-maintenance
+  name: Predictive maintenance
+  category: Technology
+  summary: Maintenance timed by forecasts of when equipment is likely to fail.
+  details:
+    definition: A strategy that uses condition monitoring data, trends and models to estimate failure likelihood and schedule
+      intervention before functional failure.
+    plain_language: Predictive maintenance fixes equipment just before it is expected to break.
+    see_also:
+    - /technology/predictive-maintenance-analytics
+    - /facility-management
+  sources:
+  - doe-better-buildings
+  last_verified: 2026-12-19
+- slug: mtbf
+  name: Mean time between failures (MTBF)
+  category: Technology
+  summary: Average operating time between failures of repairable equipment.
+  details:
+    definition: A reliability metric equal to total operating time divided by the number of failures over a period for repairable
+      items.
+    plain_language: MTBF tells you how long, on average, equipment runs before breaking down.
+    see_also:
+    - /calculators
+    - /facility-management
+  sources:
+  - iso-41001
+  last_verified: 2026-12-19
+- slug: mttr
+  name: Mean time to repair (MTTR)
+  category: Technology
+  summary: Average time needed to restore equipment after a failure.
+  details:
+    definition: A maintainability metric equal to total repair (restoration) time divided by the number of repairs, including
+      diagnosis, parts and testing.
+    plain_language: MTTR is how long it usually takes to fix something once it breaks.
+    see_also:
+    - /calculators
+    - /facility-management
+  sources:
+  - iso-41001
+  last_verified: 2026-12-19
+- slug: availability
+  name: Availability
+  category: Technology
+  summary: The proportion of time a system is able to perform its function.
+  details:
+    definition: The fraction of required time a system is operational; inherent availability can be estimated as MTBF / (MTBF
+      + MTTR).
+    plain_language: Availability is the percentage of time something works when you need it.
+    see_also:
+    - /calculators
+    - /resilience
+  sources:
+  - iso-41001
+  last_verified: 2026-12-19
+- slug: operational-technology
+  name: Operational technology (OT)
+  category: Technology
+  summary: Hardware and software that monitor and control physical equipment.
+  details:
+    definition: Programmable systems and devices that interact with the physical environment, such as building automation,
+      industrial control and safety systems.
+    plain_language: OT is the computer equipment that runs machines and buildings rather than office work.
+    see_also:
+    - /technology/operational-technology
+    - /building-security
+  sources:
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: building-information-modeling
+  name: Building information modeling (BIM)
+  category: Technology
+  summary: Creating and managing structured digital models of buildings.
+  details:
+    definition: A process supported by tools that produce object-based digital representations of a facility's physical and
+      functional characteristics, used across design, construction and operations.
+    plain_language: BIM is a detailed 3D digital model of a building with information about its parts.
+    see_also:
+    - /lifecycle
+    - /technology/digital-twins
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: semantic-tagging
+  name: Semantic tagging
+  category: Technology
+  summary: Adding consistent, machine-readable labels to building data points.
+  details:
+    definition: Applying a structured vocabulary or ontology to describe what each data point measures and how equipment and
+      spaces relate, enabling software interoperability.
+    plain_language: Semantic tags are standard labels that tell software what each sensor reading means.
+    see_also:
+    - /technology/smart-building-platforms
+    - /data
+  sources:
+  - doe-bto
+  last_verified: 2026-12-19
+- slug: multifactor-authentication
+  name: Multifactor authentication (MFA)
+  category: Cybersecurity
+  summary: Verifying identity with two or more independent factors.
+  details:
+    definition: 'An authentication method requiring factors from at least two categories: something you know, something you
+      have and something you are.'
+    plain_language: MFA asks for a password plus another proof, like a code on your phone.
+    see_also:
+    - /cyber-defense/multifactor-authentication
+    - /cyber
+  sources:
+  - cisa-cpg
+  - nist-csf-2
+  last_verified: 2026-12-19
+- slug: least-privilege
+  name: Least privilege
+  category: Cybersecurity
+  summary: Giving users and systems only the access they need.
+  details:
+    definition: A security principle that restricts access rights for users, accounts and processes to the minimum necessary
+      to perform authorized functions.
+    plain_language: People get only the access they need for their job, nothing more.
+    see_also:
+    - /cyber-defense/least-privilege
+  sources:
+  - nist-sp-800-53
+  last_verified: 2026-12-19
+- slug: network-segmentation
+  name: Network segmentation
+  category: Cybersecurity
+  summary: Dividing a network into separate zones with controlled communication between them.
+  details:
+    definition: Partitioning networks into segments, using firewalls, VLANs or other mechanisms, so that traffic between segments
+      is restricted to what is required.
+    plain_language: Segmentation puts walls inside a network so a problem in one part does not spread everywhere.
+    see_also:
+    - /cyber-defense/network-segmentation
+    - /cyber-defense/building-network-separation
+  sources:
+  - cisa-cpg
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: zero-trust
+  name: Zero trust
+  category: Cybersecurity
+  summary: A security model that verifies every access request rather than trusting network location.
+  details:
+    definition: An architecture approach in which no user, device or network is implicitly trusted; access is granted per
+      request based on identity, device state and policy, with continuous verification.
+    plain_language: Zero trust means always checking who is asking for access, even inside the company network.
+    see_also:
+    - /cyber-defense/identity-access-management
+    - /cyber-defense
+  sources:
+  - nist-csf-2
+  - nist-sp-800-53
+  last_verified: 2026-12-19
+- slug: endpoint-detection-and-response
+  name: Endpoint detection and response (EDR)
+  category: Cybersecurity
+  summary: Tools that monitor computers and servers for malicious activity and support response.
+  details:
+    definition: Security software that records endpoint activity, detects suspicious behaviour, and provides investigation
+      and containment capabilities.
+    plain_language: EDR watches computers for signs of trouble and helps stop it.
+    see_also:
+    - /cyber-defense/endpoint-protection
+  sources:
+  - cisa-cpg
+  last_verified: 2026-12-19
+- slug: siem
+  name: Security information and event management (SIEM)
+  category: Cybersecurity
+  summary: A system that collects and analyzes security logs from many sources.
+  details:
+    definition: A platform that aggregates, correlates and analyzes log and event data to support detection, investigation
+      and reporting.
+    plain_language: A SIEM gathers security records in one place so analysts can spot problems.
+    see_also:
+    - /cyber-defense/centralized-logging
+    - /cyber-defense/security-monitoring
+  sources:
+  - nist-sp-800-53
+  last_verified: 2026-12-19
+- slug: tokenization
+  name: Tokenization
+  category: Cybersecurity
+  summary: Replacing sensitive data such as card numbers with non-sensitive substitutes.
+  details:
+    definition: A data protection technique in which a sensitive value is replaced by a token with no exploitable meaning,
+      with the mapping held in a secured system.
+    plain_language: Tokenization swaps a real card number for a stand-in code that is useless to thieves.
+    see_also:
+    - /cyber-defense/payment-data-protection
+  sources:
+  - pci-ssc
+  last_verified: 2026-12-19
+- slug: encryption
+  name: Encryption
+  category: Cybersecurity
+  summary: Transforming data so only authorized parties with a key can read it.
+  details:
+    definition: The cryptographic conversion of plaintext into ciphertext to protect confidentiality of data at rest and in
+      transit.
+    plain_language: Encryption scrambles information so only someone with the right key can unscramble it.
+    see_also:
+    - /cyber-defense/encryption-at-rest
+    - /cyber-defense/encryption-in-transit
+  sources:
+  - nist-sp-800-53
+  last_verified: 2026-12-19
+- slug: vulnerability-management
+  name: Vulnerability management
+  category: Cybersecurity
+  summary: The ongoing process of finding, prioritizing and fixing security weaknesses.
+  details:
+    definition: A continuous cycle of identifying, assessing, prioritizing, remediating and verifying vulnerabilities in systems
+      and software.
+    plain_language: Vulnerability management means regularly finding and fixing weak spots before they are misused.
+    see_also:
+    - /cyber-defense/vulnerability-management
+    - /cyber-defense/patch-management
+  sources:
+  - cisa-kev
+  - cisa-cpg
+  last_verified: 2026-12-19
+- slug: phishing
+  name: Phishing
+  category: Cybersecurity
+  summary: Deceptive messages that try to trick people into revealing information or taking harmful actions.
+  details:
+    definition: A social engineering technique using fraudulent emails, texts or websites impersonating trusted parties to
+      obtain credentials, payments or malware installation.
+    plain_language: Phishing is a fake message pretending to be someone you trust.
+    see_also:
+    - /cyber/phishing-social-engineering
+    - /cyber-defense/security-awareness-training
+  sources:
+  - cisa-stopransomware
+  - ftc
+  last_verified: 2026-12-19
+- slug: ransomware
+  name: Ransomware
+  category: Cybersecurity
+  summary: Malicious activity that encrypts or steals data and demands payment.
+  details:
+    definition: A form of extortion in which attackers deny access to systems or data, often by encryption, and may threaten
+      to publish stolen data unless paid.
+    plain_language: Ransomware locks up a company's files and demands money to unlock them.
+    see_also:
+    - /cyber/ransomware
+    - /cyber-defense/backup-management
+  sources:
+  - cisa-stopransomware
+  last_verified: 2026-12-19
+- slug: business-email-compromise
+  name: Business email compromise (BEC)
+  category: Cybersecurity
+  summary: Email fraud that impersonates executives or suppliers to redirect payments.
+  details:
+    definition: A scheme in which criminals use compromised or spoofed email accounts to induce employees to transfer funds
+      or sensitive data.
+    plain_language: BEC is when a scammer pretends by email to be your boss or a supplier to get money sent to them.
+    see_also:
+    - /cyber/business-email-compromise
+    - /cyber-defense/email-security
+  sources:
+  - cisa-stopransomware
+  - ftc
+  last_verified: 2026-12-19
+- slug: third-party-risk
+  name: Third-party risk
+  category: Cybersecurity
+  summary: Risk arising from vendors and partners that access systems or data.
+  details:
+    definition: Exposure to cybersecurity, privacy, operational and compliance risks through suppliers, service providers,
+      integrators and other external parties.
+    plain_language: Third-party risk is the danger that a vendor's problem becomes your problem.
+    see_also:
+    - /cyber/third-party-compromise
+    - /cyber-defense/vendor-assurance
+  sources:
+  - nist-sp-800-161
+  last_verified: 2026-12-19
+- slug: software-bill-of-materials
+  name: Software bill of materials (SBOM)
+  category: Cybersecurity
+  summary: A list of the software components contained in a product.
+  details:
+    definition: A formal, machine-readable inventory of software components and dependencies in a product, supporting vulnerability
+      and supply chain risk management.
+    plain_language: An SBOM is an ingredients list for software.
+    see_also:
+    - /cyber/software-supply-chain-compromise
+    - /cyber-defense/secure-procurement
+  sources:
+  - nist-ssdf
+  - nist-sp-800-161
+  last_verified: 2026-12-19
+- slug: cybersecurity-performance-goals
+  name: Cybersecurity Performance Goals (CPGs)
+  category: Cybersecurity
+  summary: CISA's prioritized baseline of cybersecurity practices for critical infrastructure.
+  details:
+    definition: 'The Cross-Sector Cybersecurity Performance Goals published by CISA: a voluntary, prioritized subset of practices
+      with high impact for reducing risk.'
+    plain_language: The CPGs are CISA's short list of the most important security basics.
+    see_also:
+    - /cyber-defense
+    - /regulations
+  sources:
+  - cisa-cpg
+  last_verified: 2026-12-19
+- slug: nist-cybersecurity-framework
+  name: NIST Cybersecurity Framework (CSF)
+  category: Cybersecurity
+  summary: A voluntary framework organizing cybersecurity outcomes into six functions.
+  details:
+    definition: NIST's framework for managing cybersecurity risk; version 2.0 organizes outcomes into Govern, Identify, Protect,
+      Detect, Respond and Recover.
+    plain_language: The CSF is a common checklist structure for organizing a cybersecurity program.
+    see_also:
+    - /cyber-defense
+    - /regulations
+  sources:
+  - nist-csf-2
+  last_verified: 2026-12-19
+- slug: patch-management
+  name: Patch management
+  category: Cybersecurity
+  summary: Applying software updates in a controlled, timely way.
+  details:
+    definition: The process of identifying, testing, approving and deploying software and firmware updates, with prioritization
+      for known exploited vulnerabilities.
+    plain_language: Patch management is keeping software updated safely and on time.
+    see_also:
+    - /cyber-defense/patch-management
+  sources:
+  - cisa-kev
+  - nist-sp-800-53
+  last_verified: 2026-12-19
+- slug: incident-response-plan
+  name: Incident response plan
+  category: Cybersecurity
+  summary: A documented approach for handling cybersecurity incidents.
+  details:
+    definition: A plan defining roles, communication, escalation, containment, eradication, recovery and post-incident activities
+      for security incidents.
+    plain_language: An incident response plan says who does what when something goes wrong with security.
+    see_also:
+    - /cyber-defense/incident-response-plan
+    - /continuity
+  sources:
+  - nist-sp-800-61
+  last_verified: 2026-12-19
+- slug: known-exploited-vulnerabilities
+  name: Known Exploited Vulnerabilities (KEV) catalog
+  category: Cybersecurity
+  summary: CISA's list of vulnerabilities known to be exploited, used to prioritize patching.
+  details:
+    definition: An authoritative catalog maintained by CISA of vulnerabilities with evidence of active exploitation, intended
+      to help organizations prioritize remediation.
+    plain_language: The KEV list shows which security holes criminals are really using, so you fix those first.
+    see_also:
+    - /cyber-defense/vulnerability-management
+  sources:
+  - cisa-kev
+  last_verified: 2026-12-19
+- slug: means-of-egress
+  name: Means of egress
+  category: Safety and emergency management
+  summary: The continuous, unobstructed path out of a building to a public way.
+  details:
+    definition: A continuous and unobstructed way of travel from any point in a building or structure to a public way, consisting
+      of exit access, exit and exit discharge, as defined in model codes.
+    plain_language: Means of egress is the safe way out of a building.
+    see_also:
+    - /fire-life-safety
+    - /building-systems/emergency-lighting-egress
+  sources:
+  - nfpa
+  - icc-codes
+  last_verified: 2026-12-19
+- slug: occupant-load
+  name: Occupant load
+  category: Safety and emergency management
+  summary: The number of people a space is designed to hold for egress purposes.
+  details:
+    definition: The number of persons for which the means of egress of a building or portion is designed, typically calculated
+      from floor area and occupancy load factors in codes.
+    plain_language: Occupant load is the maximum number of people a room is planned for so everyone can get out safely.
+    see_also:
+    - /fire-life-safety
+    - /public-safety
+  sources:
+  - nfpa
+  - icc-codes
+  last_verified: 2026-12-19
+- slug: authority-having-jurisdiction
+  name: Authority having jurisdiction (AHJ)
+  category: Safety and emergency management
+  summary: The organization or official responsible for enforcing code requirements.
+  details:
+    definition: An organization, office or individual responsible for enforcing requirements of a code or standard, or for
+      approving equipment, materials, installations or procedures.
+    plain_language: The AHJ is usually the local fire marshal or building official who checks that rules are followed.
+    see_also:
+    - /fire-life-safety
+    - /regulations
+  sources:
+  - nfpa
+  last_verified: 2026-12-19
+- slug: fire-watch
+  name: Fire watch
+  category: Safety and emergency management
+  summary: Trained people assigned to watch for fire when protection systems are impaired or hazards exist.
+  details:
+    definition: The assignment of qualified persons to monitor an area for fire, use available equipment and notify the fire
+      department, typically during system impairments or hot work.
+    plain_language: A fire watch is someone walking around looking for fire when the alarms or sprinklers are not working.
+    see_also:
+    - /fire-life-safety
+  sources:
+  - nfpa
+  - osha
+  last_verified: 2026-12-19
+- slug: nims
+  name: National Incident Management System (NIMS)
+  category: Safety and emergency management
+  summary: A national framework for organizations to work together in incidents.
+  details:
+    definition: A FEMA-maintained systematic approach providing common doctrine, terminology and structures for incident management
+      across jurisdictions and disciplines.
+    plain_language: NIMS gives everyone responding to an emergency the same playbook and vocabulary.
+    see_also:
+    - /emergency
+    - /regulations
+  sources:
+  - fema-nims
+  last_verified: 2026-12-19
+- slug: incident-command-system
+  name: Incident Command System (ICS)
+  category: Safety and emergency management
+  summary: A standardized, scalable structure for managing incidents.
+  details:
+    definition: A component of NIMS that defines command, operations, planning, logistics and finance/administration functions
+      and a modular organization that expands or contracts with incident needs.
+    plain_language: ICS is a clear chain of command that grows or shrinks depending on how big the emergency is.
+    see_also:
+    - /emergency
+    - /public-safety
+  sources:
+  - fema-nims
+  last_verified: 2026-12-19
+- slug: emergency-action-plan
+  name: Emergency action plan (EAP)
+  category: Safety and emergency management
+  summary: A written plan for employee actions during workplace emergencies.
+  details:
+    definition: A plan, required by OSHA for many employers, covering emergency reporting, evacuation procedures and routes,
+      employees who remain for critical operations, accounting for employees and rescue duties.
+    plain_language: An EAP tells staff how to report an emergency, how to get out and how to check everyone is safe.
+    see_also:
+    - /emergency
+    - /fire-life-safety
+  sources:
+  - osha-eap
+  last_verified: 2026-12-19
+- slug: tabletop-exercise
+  name: Tabletop exercise
+  category: Safety and emergency management
+  summary: A discussion-based exercise walking through a scenario.
+  details:
+    definition: An exercise in which participants discuss their roles and responses to a hypothetical scenario in an informal
+      setting to evaluate plans and identify gaps.
+    plain_language: A tabletop exercise is a practice run done by talking through an imaginary emergency.
+    see_also:
+    - /scenarios
+    - /emergency
+  sources:
+  - fema-preparedness
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: business-impact-analysis
+  name: Business impact analysis (BIA)
+  category: Safety and emergency management
+  summary: An assessment of how disruptions affect business activities over time.
+  details:
+    definition: A process of analyzing the impact over time of a disruption on an organization's activities, used to set recovery
+      priorities and objectives.
+    plain_language: A BIA works out which activities matter most and how fast they must be restored.
+    see_also:
+    - /continuity
+    - /cyber-defense/business-impact-analysis
+  sources:
+  - iso-22301
+  last_verified: 2026-12-19
+- slug: recovery-time-objective
+  name: Recovery time objective (RTO)
+  category: Safety and emergency management
+  summary: The target time to resume an activity after a disruption.
+  details:
+    definition: The period following a disruption within which an activity, product, service or resource must be resumed or
+      recovered.
+    plain_language: RTO is how quickly something needs to be working again.
+    see_also:
+    - /continuity
+  sources:
+  - iso-22301
+  - nist-sp-800-34
+  last_verified: 2026-12-19
+- slug: recovery-point-objective
+  name: Recovery point objective (RPO)
+  category: Safety and emergency management
+  summary: The maximum acceptable amount of data loss, measured in time.
+  details:
+    definition: The point to which information used by an activity must be restored to enable the activity to operate on resumption.
+    plain_language: RPO is how much recent data you can afford to lose, like the last hour of transactions.
+    see_also:
+    - /continuity
+    - /cyber-defense/backup-management
+  sources:
+  - iso-22301
+  - nist-sp-800-34
+  last_verified: 2026-12-19
+- slug: maximum-tolerable-period-of-disruption
+  name: Maximum tolerable period of disruption (MTPD)
+  category: Safety and emergency management
+  summary: The time after which a disruption's impacts become unacceptable.
+  details:
+    definition: The time it would take for adverse impacts resulting from not providing a product or service or performing
+      an activity to become unacceptable.
+    plain_language: MTPD is the longest a function can be down before the damage is too great.
+    see_also:
+    - /continuity
+  sources:
+  - iso-22301
+  last_verified: 2026-12-19
+- slug: continuity-of-operations
+  name: Continuity of operations
+  category: Safety and emergency management
+  summary: Keeping essential functions running during and after disruption.
+  details:
+    definition: An effort to ensure that essential functions continue to be performed during a wide range of emergencies,
+      through planning for people, facilities, systems and records.
+    plain_language: Continuity of operations means the most important work keeps going even when things go wrong.
+    see_also:
+    - /continuity
+    - /resilience
+  sources:
+  - fema-preparedness
+  - iso-22301
+  last_verified: 2026-12-19
+- slug: all-hazards
+  name: All-hazards approach
+  category: Safety and emergency management
+  summary: Planning that covers a broad range of natural, technological and human-caused hazards.
+  details:
+    definition: An integrated planning approach focusing on capabilities and functions common to many types of emergencies,
+      supplemented by hazard-specific annexes.
+    plain_language: All-hazards planning prepares for many kinds of emergencies at once.
+    see_also:
+    - /emergency
+    - /resilience
+  sources:
+  - fema
+  last_verified: 2026-12-19
+- slug: fire-protection-impairment
+  name: Fire protection impairment
+  category: Safety and emergency management
+  summary: A condition in which a fire protection system cannot work as designed.
+  details:
+    definition: A shutdown or condition of a fire protection system or part thereof that prevents it from performing its intended
+      function, requiring notification and interim measures.
+    plain_language: An impairment means part of the fire protection is out of action, so extra precautions are needed.
+    see_also:
+    - /fire-life-safety
+  sources:
+  - nfpa
+  last_verified: 2026-12-19
+- slug: after-action-report
+  name: After-action report
+  category: Safety and emergency management
+  summary: A document capturing lessons from an exercise or incident.
+  details:
+    definition: A report summarizing what happened, strengths, areas for improvement and recommended corrective actions, often
+      paired with an improvement plan.
+    plain_language: An after-action report writes down what went well and what to fix next time.
+    see_also:
+    - /scenarios
+    - /incidents
+  sources:
+  - fema-preparedness
+  last_verified: 2026-12-19
+- slug: monte-carlo-simulation
+  name: Monte Carlo simulation
+  category: Simulation and network science
+  summary: Running many randomized trials to estimate a range of possible outcomes.
+  details:
+    definition: A computational method that repeatedly samples random inputs from specified distributions to estimate the
+      distribution of model outputs.
+    plain_language: Monte Carlo runs a model thousands of times with different random inputs to see the range of results.
+    see_also:
+    - /simulation
+    - /models
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: random-seed
+  name: Random seed
+  category: Simulation and network science
+  summary: A starting value that makes a sequence of random numbers reproducible.
+  details:
+    definition: The initial value supplied to a pseudo-random number generator; using the same seed reproduces the same random
+      sequence and thus the same simulation results.
+    plain_language: A seed lets someone rerun a random simulation and get exactly the same answer.
+    see_also:
+    - /simulation
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: sensitivity-analysis
+  name: Sensitivity analysis
+  category: Simulation and network science
+  summary: Testing how model results change when inputs change.
+  details:
+    definition: Systematic variation of model inputs or parameters to determine which assumptions most influence outputs.
+    plain_language: 'Sensitivity analysis asks: if this guess were different, how much would the answer change?'
+    see_also:
+    - /simulation
+    - /models
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: uncertainty-band
+  name: Uncertainty band
+  category: Simulation and network science
+  summary: A shaded range showing the spread of plausible model outcomes.
+  details:
+    definition: An interval around a central estimate, such as percentiles from Monte Carlo runs, that communicates uncertainty
+      in model outputs.
+    plain_language: An uncertainty band shows the likely range instead of pretending there is one exact answer.
+    see_also:
+    - /simulation
+    - /models
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: queueing-model
+  name: Queueing model
+  category: Simulation and network science
+  summary: A mathematical model of waiting lines and service.
+  details:
+    definition: A model describing arrivals, waiting and service in systems such as check-in desks or entry lanes, characterized
+      by arrival rate, service rate and number of servers.
+    plain_language: A queueing model helps predict how long lines will get and how long people will wait.
+    see_also:
+    - /simulation
+    - /models
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: littles-law
+  name: Little's law
+  category: Simulation and network science
+  summary: The average number in a system equals arrival rate times average time in the system.
+  details:
+    definition: A general queueing result, L = λW, stating that in a stable system the long-run average number of items in
+      the system equals the average arrival rate multiplied by the average time each item spends in the system.
+    plain_language: If 10 people arrive per minute and each stays 3 minutes, about 30 people are inside on average.
+    see_also:
+    - /simulation
+    - /calculators
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: utilization
+  name: Utilization
+  category: Simulation and network science
+  summary: The fraction of time a server or resource is busy.
+  details:
+    definition: In queueing, the ratio of arrival rate to total service capacity (ρ = λ / cμ); as utilization approaches 1,
+      waiting times grow sharply.
+    plain_language: Utilization is how busy a resource is; near 100 percent busy, lines grow very fast.
+    see_also:
+    - /simulation
+    - /calculators
+  sources:
+  - applied-insight-synthetic
+  last_verified: 2026-12-19
+- slug: percolation
+  name: Percolation
+  category: Simulation and network science
+  summary: How network connectivity changes as nodes or links are removed.
+  details:
+    definition: A theory describing the emergence or collapse of large connected components in networks as nodes or edges
+      are retained or removed, often showing a critical threshold.
+    plain_language: Percolation studies the point at which removing pieces breaks a network into disconnected parts.
+    see_also:
+    - /network-dynamics
+    - /simulation
+  sources:
+  - openalex
+  last_verified: 2026-12-19
+- slug: betweenness-centrality
+  name: Betweenness centrality
+  category: Simulation and network science
+  summary: How often a node lies on shortest paths between other nodes.
+  details:
+    definition: A network measure equal to the fraction of shortest paths between all pairs of nodes that pass through a given
+      node.
+    plain_language: A node with high betweenness is a bridge many routes depend on.
+    see_also:
+    - /network-dynamics
+    - /graph
+  sources:
+  - openalex
+  last_verified: 2026-12-19
+- slug: degree-centrality
+  name: Degree centrality
+  category: Simulation and network science
+  summary: The number of connections a node has.
+  details:
+    definition: A network measure counting the edges incident to a node, sometimes normalized by the maximum possible; directed
+      networks distinguish in-degree and out-degree.
+    plain_language: Degree is simply how many links a node has.
+    see_also:
+    - /network-dynamics
+    - /graph
+  sources:
+  - openalex
+  last_verified: 2026-12-19
+- slug: cascading-failure
+  name: Cascading failure
+  category: Simulation and network science
+  summary: A chain reaction in which one failure triggers others.
+  details:
+    definition: A process in an interconnected system where the failure of a component causes dependent or overloaded components
+      to fail in turn.
+    plain_language: 'A cascading failure is like dominoes: one thing breaking makes others break.'
+    see_also:
+    - /network-dynamics
+    - /cross-sector
+  sources:
+  - openalex
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: resilience-curve
+  name: Resilience curve
+  category: Simulation and network science
+  summary: A plot of system performance through disruption and recovery.
+  details:
+    definition: A time-series representation of a performance measure showing the drop at disruption, degraded operation and
+      recovery, often summarized by the area of lost performance.
+    plain_language: A resilience curve shows how far performance falls and how quickly it bounces back.
+    see_also:
+    - /resilience
+    - /simulation
+  sources:
+  - nist-ncst
+  - openalex
+  last_verified: 2026-12-19

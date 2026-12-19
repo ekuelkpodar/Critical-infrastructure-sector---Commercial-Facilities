@@ -1,0 +1,194 @@
+table: learning_paths
+items:
+- slug: students
+  name: Path for students
+  category: Learning path
+  summary: A beginner-friendly route from what critical infrastructure is to how commercial facilities work, are run and are
+    protected. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Undergraduate and graduate students, career changers and anyone new to commercial facilities or critical infrastructure.
+    courses:
+    - introduction-to-critical-infrastructure
+    - introduction-to-commercial-facilities
+    - eight-commercial-facilities-subsectors
+    - building-science-fundamentals
+    - commercial-facilities-economics
+    - smart-buildings
+    - fire-and-life-safety
+    - emergency-preparedness
+    - commercial-facilities-cybersecurity
+    outcomes:
+    - Explain the scope of the Commercial Facilities Sector and its eight subsectors
+    - Describe how buildings and their core systems work at an introductory level
+    - Recognize the basics of safety, emergency preparedness and cybersecurity in the sector
+    - Identify further courses and sources for deeper study
+  sources:
+  - cisa-commercial-facilities
+  - applied-insight-editorial
+  last_verified: 2026-12-19
+- slug: facility-managers
+  name: Path for facility managers
+  category: Learning path
+  summary: 'Operational knowledge for people who run buildings: maintenance, automation, energy, safety, continuity and building
+    technology security. Completing a path is self-directed study; it is not an accredited certification.'
+  details:
+    audience: Facility and property managers, building engineers, operations supervisors and facility services providers.
+    courses:
+    - introduction-to-facility-management
+    - building-science-fundamentals
+    - commercial-property-management
+    - building-automation-systems
+    - predictive-maintenance
+    - commercial-building-energy
+    - fire-and-life-safety
+    - emergency-preparedness
+    - business-continuity
+    - building-technology-security
+    outcomes:
+    - Plan maintenance programs using reliability metrics and condition data
+    - Use building automation and energy data to improve performance
+    - Maintain fire and life safety systems and emergency plans in partnership with authorities
+    - Coordinate continuity and building technology security with IT and vendors
+  sources:
+  - ifma
+  - iso-41001
+  - applied-insight-editorial
+  last_verified: 2026-12-19
+- slug: engineers
+  name: Path for engineers
+  category: Learning path
+  summary: A technical route through building systems, automation, energy, IoT, digital twins and sustainable technologies,
+    with security and safety built in. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Mechanical, electrical, controls and building systems engineers, commissioning agents and technical students.
+    courses:
+    - building-science-fundamentals
+    - smart-buildings
+    - building-automation-systems
+    - commercial-building-energy
+    - iot-and-connected-buildings
+    - digital-twins
+    - predictive-maintenance
+    - sustainable-building-technologies
+    - building-technology-security
+    - fire-and-life-safety
+    outcomes:
+    - Explain control sequences, protocols and system architectures used in commercial buildings
+    - Evaluate energy, electrification and on-site energy options using measured data
+    - Design connected systems with network separation, lifecycle management and privacy in mind
+    - Integrate life safety requirements and authority review into technical work
+  sources:
+  - ashrae-standards
+  - doe-bto
+  - applied-insight-editorial
+  last_verified: 2026-12-19
+- slug: cybersecurity-professionals
+  name: Path for cybersecurity professionals
+  category: Learning path
+  summary: Defensive cybersecurity, privacy and resilience for commercial facilities, including the operational technology
+    inside buildings. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Security analysts, IT and network administrators, risk and compliance staff, and security leaders working with
+      commercial facilities.
+    courses:
+    - introduction-to-commercial-facilities
+    - commercial-facilities-cybersecurity
+    - smart-buildings
+    - building-automation-systems
+    - building-technology-security
+    - iot-and-connected-buildings
+    - privacy-and-data-protection
+    - physical-security-governance
+    - business-continuity
+    outcomes:
+    - Apply the six NIST CSF 2.0 functions to commercial facility operations
+    - Secure building technology through inventory, network separation and managed remote access
+    - Integrate privacy, physical security and continuity with cybersecurity governance
+    - Prioritize baseline controls using CISA and NIST resources
+  sources:
+  - nist-csf-2
+  - cisa-cpg
+  - nist-sp-800-82r3
+  last_verified: 2026-12-19
+- slug: researchers
+  name: Path for researchers
+  category: Learning path
+  summary: Concepts and methods for studying commercial facilities as complex, interdependent infrastructure, from interdependencies
+    to network science and simulation. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Graduate students, academic researchers and analysts studying infrastructure, complex systems and resilience.
+    courses:
+    - introduction-to-critical-infrastructure
+    - eight-commercial-facilities-subsectors
+    - infrastructure-interdependencies
+    - commercial-facilities-economics
+    - commercial-building-energy
+    - digital-twins
+    - ai-in-facility-management
+    - business-continuity
+    - network-science-and-infrastructure-resilience
+    outcomes:
+    - Model infrastructure dependencies as abstract networks and interpret centrality and percolation measures
+    - Design reproducible simulation experiments with seeds, sensitivity analysis and uncertainty bands
+    - Use public statistical sources appropriately and state limitations
+    - Distinguish synthetic results from observed evidence
+  sources:
+  - openalex
+  - applied-insight-synthetic
+  - cisa-sectors
+  last_verified: 2026-12-19
+- slug: executives
+  name: Path for executives
+  category: Learning path
+  summary: A strategic overview of the sector's economics, operations, technology trends and risk governance for leaders making
+    investment and oversight decisions. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Owners, executives, board members and senior managers of commercial real estate, hospitality, retail, venue
+      and entertainment organizations.
+    courses:
+    - introduction-to-commercial-facilities
+    - commercial-facilities-economics
+    - commercial-real-estate
+    - smart-buildings
+    - ai-in-facility-management
+    - sustainable-building-technologies
+    - commercial-facilities-cybersecurity
+    - physical-security-governance
+    - business-continuity
+    outcomes:
+    - Interpret sector economics and technology trends for strategic decisions
+    - Oversee cybersecurity, physical security and continuity as governed risk programs
+    - Evaluate claims about AI, smart building and sustainability investments
+    - Set clear roles and accountability across owners, operators, tenants and vendors
+  sources:
+  - cisa-commercial-facilities
+  - nist-csf-2
+  - iso-22301
+  last_verified: 2026-12-19
+- slug: policymakers
+  name: Path for policymakers
+  category: Learning path
+  summary: How the Commercial Facilities Sector is organized, regulated and protected, and how codes, standards, partnerships
+    and resilience policy fit together. Completing a path is self-directed study; it is not an accredited certification.
+  details:
+    audience: Public officials, legislative and agency staff, emergency managers and policy analysts.
+    courses:
+    - introduction-to-critical-infrastructure
+    - introduction-to-commercial-facilities
+    - eight-commercial-facilities-subsectors
+    - infrastructure-interdependencies
+    - commercial-building-energy
+    - fire-and-life-safety
+    - emergency-preparedness
+    - privacy-and-data-protection
+    - network-science-and-infrastructure-resilience
+    outcomes:
+    - Explain the public-private partnership model for the sector and the role of CISA
+    - Describe how model codes, energy policies and privacy laws are adopted and applied
+    - Connect emergency preparedness and interdependency analysis to community resilience
+    - Identify evidence sources and their limitations for policy analysis
+  sources:
+  - cisa-sectors
+  - cisa-commercial-facilities
+  - fema
+  last_verified: 2026-12-19

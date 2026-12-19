@@ -1,0 +1,260 @@
+table: industry_categories
+# Supporting industries ("ecosystem"). These industries serve Commercial Facilities but are classified outside
+# the subsector NAICS footprint (or overlap it). Their statistics are shown separately and must NOT be added to
+# subsector totals: doing so would double count, because their revenue is largely a cost to facility operators.
+items:
+  - slug: facilities-support-services
+    name: Facilities support services
+    category: Building operations
+    summary: Firms that provide bundled, contracted operating services inside a client's facility, such as maintenance, cleaning, reception and mailroom, under one contract.
+    crosswalk:
+      - {system: NAICS2022, code: "561210", title: Facilities Support Services, note: "Establishments providing a combination of support services within a client's facilities; single services (for example only janitorial) are classified elsewhere."}
+    details:
+      role: Integrated facility management (IFM) and operations-and-maintenance contractors take on day-to-day building operations for owners and occupiers, often with staff on site and service-level agreements.
+      examples:
+        - Integrated facility management contracts for office portfolios
+        - On-site operations and maintenance teams at venues and convention centers
+        - Bundled maintenance, cleaning and front-of-house services for corporate campuses
+      relationship_to_sector: These firms support facilities in every subsector and often operate their building systems day to day. Their employment and revenue are a separate supporting industry and must not be added to subsector totals; their access to building systems makes them an important part of third-party and vendor risk management.
+    sources: [census-naics, ifma]
+    related: ["SUPPORTS subsector:real-estate", "SUPPORTS subsector:public-assembly", "PROVIDES process:property-management-operations", "EMPLOYS occupation:facilities-managers", "control:vendor-assurance"]
+    last_verified: 2026-12-19
+  - slug: janitorial-and-building-services
+    name: Janitorial and building services
+    category: Building operations
+    summary: Contracted cleaning, pest control, landscaping and other services to buildings that keep commercial properties clean, healthy and presentable.
+    crosswalk:
+      - {system: NAICS2022, code: "561720", title: Janitorial Services, note: "Cleaning of building interiors and related services."}
+      - {system: NAICS2022, code: "561710", title: Exterminating and Pest Control Services, note: "Pest control is critical for food retail, food service and lodging."}
+      - {system: NAICS2022, code: "561730", title: Landscaping Services, note: "Grounds care for office parks, shopping centers, resorts and venues."}
+      - {system: NAICS2022, code: "561790", title: Other Services to Buildings and Dwellings, note: "Includes services such as exterior and window cleaning."}
+    details:
+      role: Provide routine and specialised cleaning, sanitation, pest management and grounds care, either as an alternative to in-house staff or alongside it.
+      examples:
+        - Nightly office and retail cleaning contracts
+        - Event-day and post-event cleaning crews at stadiums and arenas
+        - Pest management programs for supermarkets and hotels
+        - Grounds care for shopping centers and office parks
+      relationship_to_sector: An essential operating input for nearly all commercial facilities and closely tied to public-health preparedness. Industry statistics describe the service providers, not the facilities, and must be kept separate from subsector totals.
+    sources: [census-naics, bls-oews]
+    related: ["industry:561720", "PROVIDES process:janitorial-services", "EMPLOYS occupation:janitors-and-cleaners", "SUPPORTS subsector:retail", "SUPPORTS subsector:lodging"]
+    last_verified: 2026-12-19
+  - slug: security-services
+    name: Security services
+    category: Protective services
+    summary: Contract security officer, patrol, armored transport and security systems installation and monitoring services used by commercial facilities.
+    crosswalk:
+      - {system: NAICS2022, code: "561612", title: Security Guards and Patrol Services, note: "Contract guard and patrol services."}
+      - {system: NAICS2022, code: "561621", title: Security Systems Services (except Locksmiths), note: "Installation, servicing and monitoring of security and alarm systems."}
+      - {system: NAICS2022, code: "561613", title: Armored Car Services, note: "Cash transport for retail, gaming and venues."}
+    details:
+      role: Supply staffed security, monitoring and security technology services under contract, complementing in-house security and loss-prevention teams.
+      examples:
+        - Contract security officers at office buildings, shopping centers and venues
+        - Event staffing for crowd management and entry operations
+        - Alarm and video system installation and remote monitoring
+        - Armored cash collection
+      relationship_to_sector: A major supporting industry for every subsector, especially high-occupancy venues and events. Security service providers are third parties with privileged access to sites and systems; their statistics are separate from subsector totals. The Atlas describes these services only at a general, category level.
+    sources: [census-naics, asis, bls-oews]
+    related: ["industry:561612", "EMPLOYS occupation:security-officers", "SUPPORTS subsector:public-assembly", "SUPPORTS subsector:sports-leagues", "control:vendor-assurance", "guidance:security-operations-governance"]
+    last_verified: 2026-12-19
+  - slug: property-management-services
+    name: Property management services
+    category: Real estate services
+    summary: Firms that manage commercial and residential properties for owners, handling leasing administration, rent collection, maintenance coordination and reporting.
+    crosswalk:
+      - {system: NAICS2022, code: "531312", title: Nonresidential Property Managers, note: "Managers of office, retail, industrial and other nonresidential property."}
+      - {system: NAICS2022, code: "531311", title: Residential Property Managers, note: "Relevant to multifamily communities, which the Atlas treats within Real Estate."}
+    details:
+      role: Act as the owner's operating agent, running buildings day to day under a management agreement and reporting financial and operating performance.
+      examples:
+        - Third-party management of multi-tenant office buildings
+        - Shopping center management
+        - Multifamily community management
+      relationship_to_sector: Property managers sit inside NAICS 531 and therefore overlap the Real Estate subsector footprint; the Atlas shows them as a supporting service so their role is visible, but their statistics are already part of NAICS 531 and must not be added again.
+    sources: [census-naics, boma]
+    related: ["industry:531312", "PROVIDES process:property-management-operations", "PROVIDES process:rent-collection", "EMPLOYS occupation:property-managers", "SUPPORTS subsector:real-estate"]
+    last_verified: 2026-12-19
+  - slug: real-estate-brokerage
+    name: Real estate brokerage and appraisal
+    category: Real estate services
+    summary: Brokers, agents and appraisers who arrange leases and sales of commercial property and estimate its value.
+    crosswalk:
+      - {system: NAICS2022, code: "531210", title: Offices of Real Estate Agents and Brokers, note: "Commercial and residential agents and brokers."}
+      - {system: NAICS2022, code: "531320", title: Offices of Real Estate Appraisers, note: "Valuation services used in financing and transactions."}
+    details:
+      role: Match space users with owners, advise on transactions and provide the valuations that lenders and investors depend on.
+      examples:
+        - Tenant and landlord representation in office and retail leasing
+        - Investment sales brokerage
+        - Appraisals for commercial mortgages
+      relationship_to_sector: Part of NAICS 531, so already within the Real Estate footprint; shown as a supporting service for clarity and not added again to totals.
+    sources: [census-naics]
+    related: ["EMPLOYS occupation:real-estate-agents", "PROVIDES process:leasing", "PROVIDES process:property-valuation", "SUPPORTS subsector:real-estate"]
+    last_verified: 2026-12-19
+  - slug: nonresidential-lessors
+    name: Nonresidential building lessors
+    category: Real estate ownership
+    summary: Owners that lease out office buildings, shopping centers, hotels-as-real-estate, self-storage and other commercial property, including many real estate investment trusts.
+    crosswalk:
+      - {system: NAICS2022, code: "531120", title: Lessors of Nonresidential Buildings (except Miniwarehouses), note: "Owners leasing office, retail and other nonresidential buildings."}
+      - {system: NAICS2022, code: "531130", title: Lessors of Miniwarehouses and Self-Storage Units, note: "Self-storage operators."}
+      - {system: NAICS2022, code: "531190", title: Lessors of Other Real Estate Property, note: "Includes ground leases and other real estate."}
+    details:
+      role: Own and lease commercial real estate, providing the physical space in which most retail, office and many entertainment activities occur. Equity REITs are generally classified according to their primary activity, often within these lessor industries.
+      examples:
+        - Office building owners
+        - Shopping center owners
+        - Self-storage operators
+        - Publicly traded and private REITs
+      relationship_to_sector: These owners are the core of the Real Estate subsector and are within NAICS 531; the category is shown so ownership and leasing roles are visible. Values must not be added again to Real Estate totals.
+    sources: [census-naics, nareit]
+    related: ["industry:531120", "industry:531130", "SUPPORTS subsector:real-estate", "SUPPORTS subsector:retail", "process:leasing"]
+    last_verified: 2026-12-19
+  - slug: hotel-management-and-franchising
+    name: Hotel management and franchising
+    category: Hospitality services
+    summary: Brand franchisors and hotel management companies that license brands, reservation systems and standards to hotel owners or operate hotels on their behalf.
+    crosswalk:
+      - {system: NAICS2022, code: "533110", title: Lessors of Nonfinancial Intangible Assets (except Copyrighted Works), note: "Includes franchisors that license brand names and trademarks; not specific to lodging."}
+      - {system: NAICS2022, code: "551114", title: "Corporate, Subsidiary, and Regional Managing Offices", note: "Headquarters functions of hotel and other companies."}
+      - {system: NAICS2022, code: "721110", title: Hotels (except Casino Hotels) and Motels, note: "Third-party companies that operate hotels under management contracts are generally classified with the hotels they operate."}
+    details:
+      role: Separate the ownership of hotel real estate from brand and operations. Franchisors supply brand standards, distribution and loyalty programs; management companies run properties for owners under contract.
+      examples:
+        - Brand franchise agreements with independent owners
+        - Third-party hotel management contracts
+        - Central reservation and loyalty programs operated by brand companies
+      relationship_to_sector: Shapes how lodging properties are owned and operated and concentrates shared technology (reservation, loyalty, property management) across many hotels. Franchising and headquarters statistics cover many industries and must not be added to Lodging totals.
+    sources: [census-naics, ahla, ftc]
+    related: ["SUPPORTS subsector:lodging", "PROVIDES process:franchise-brand-standards", "technology:reservation-systems", "technology:loyalty-platforms", "control:third-party-inventory"]
+    last_verified: 2026-12-19
+  - slug: promoters-and-ticketing
+    name: Promoters, agents and ticketing
+    category: Events and entertainment services
+    summary: Promoters who organise and market events, talent agents and managers, and ticket agencies that distribute admission to concerts, sports and attractions.
+    crosswalk:
+      - {system: NAICS2022, code: "711310", title: "Promoters of Performing Arts, Sports, and Similar Events with Facilities", note: "Includes operators of arenas, stadiums and theaters that promote events; overlaps venue-based subsectors."}
+      - {system: NAICS2022, code: "711320", title: "Promoters of Performing Arts, Sports, and Similar Events without Facilities", note: "Promoters using facilities owned by others."}
+      - {system: NAICS2022, code: "711410", title: "Agents and Managers for Artists, Athletes, Entertainers, and Other Public Figures", note: "Talent representation."}
+      - {system: NAICS2022, code: "561599", title: All Other Travel Arrangement and Reservation Services, note: "Includes ticket offices and ticket agencies."}
+    details:
+      role: Create and sell the events that fill venues, from tours and festivals to sporting events, and manage the distribution of tickets across primary and resale channels.
+      examples:
+        - Concert and touring promotion
+        - Festival production
+        - Primary ticketing and resale platforms
+        - Athlete and artist representation
+      relationship_to_sector: Drives attendance at Entertainment and Media, Sports Leagues, Public Assembly and Outdoor Events facilities. NAICS 711310 overlaps the subsector footprint (NAICS 7113 is counted for Outdoor Events), so values must not be added again to subsector totals.
+    sources: [census-naics, iavm, ftc]
+    related: ["industry:7113", "SUPPORTS subsector:outdoor-events", "SUPPORTS subsector:entertainment-and-media", "PROVIDES process:ticket-sales-and-distribution", "technology:ticketing-platforms"]
+    last_verified: 2026-12-19
+  - slug: convention-and-trade-show-organizers
+    name: Convention and trade show organizers
+    category: Events and entertainment services
+    summary: Organisers of conventions, conferences and trade shows, and the convention and visitors bureaus that market destinations to meetings and visitors.
+    crosswalk:
+      - {system: NAICS2022, code: "561920", title: Convention and Trade Show Organizers, note: "Also counted in the Public Assembly footprint."}
+      - {system: NAICS2022, code: "561591", title: Convention and Visitors Bureaus, note: "Destination marketing organisations."}
+    details:
+      role: Plan and run business events that occupy convention centers, conference hotels and exhibition halls, and coordinate exhibitors, contractors and attendees.
+      examples:
+        - Industry trade shows and exhibitions
+        - Association annual conventions
+        - Destination marketing for meetings and events
+      relationship_to_sector: Primary demand generators for Public Assembly and conference Lodging facilities. NAICS 561920 is part of the Public Assembly footprint, so values must not be counted twice.
+    sources: [census-naics, iavm]
+    related: ["industry:561920", "SUPPORTS subsector:public-assembly", "SUPPORTS subsector:lodging", "EMPLOYS occupation:event-planners", "PROVIDES process:event-planning"]
+    last_verified: 2026-12-19
+  - slug: food-service-contractors
+    name: Food service contractors and caterers
+    category: Hospitality services
+    summary: Contractors that operate concessions, restaurants and catering inside venues, convention centers, offices and attractions.
+    crosswalk:
+      - {system: NAICS2022, code: "722310", title: Food Service Contractors, note: "Includes concession operators at sports and entertainment venues under contract."}
+      - {system: NAICS2022, code: "722320", title: Caterers, note: "Event catering."}
+      - {system: NAICS2022, code: "722330", title: Mobile Food Services, note: "Food trucks and carts common at outdoor events."}
+    details:
+      role: Run food and beverage operations under contract for venue owners and event organisers, often a significant share of per-visitor spending at venues.
+      examples:
+        - Stadium and arena concessions
+        - Convention center catering
+        - Corporate dining in office buildings
+        - Food trucks at festivals
+      relationship_to_sector: Important revenue and service partners for Sports Leagues, Public Assembly, Outdoor Events and Real Estate facilities, and subject to food safety rules adopted from the FDA Food Code by states and localities. Their statistics are separate from subsector totals.
+    sources: [census-naics]
+    related: ["SUPPORTS subsector:sports-leagues", "SUPPORTS subsector:public-assembly", "PROVIDES process:vendor-and-concession-management", "safety:food-safety-management", "regulation:fda-food-code"]
+    last_verified: 2026-12-19
+  - slug: payment-processing-services
+    name: Payment processing services
+    category: Financial services
+    summary: Acquirers, processors and related providers that authorise, clear and settle card and electronic payments for merchants, hotels, venues and casinos.
+    crosswalk:
+      - {system: NAICS2022, code: "522320", title: "Financial Transactions Processing, Reserve, and Clearinghouse Activities", note: "Payment processing, clearing and settlement."}
+      - {system: NAICS2022, code: "522210", title: Credit Card Issuing, note: "Issuer side of card payments."}
+    details:
+      role: Connect merchants' point-of-sale, e-commerce and booking systems to card networks and banks so customers can pay electronically.
+      examples:
+        - Merchant acquiring and processing
+        - Payment gateways for online bookings and e-commerce
+        - Tokenisation and point-to-point encryption services
+      relationship_to_sector: A critical digital dependency for nearly all customer-facing commercial facilities, linking the sector to Financial Services. Payment card security requirements (PCI DSS) flow through these relationships. Statistics belong to the Financial Services sector and must not be added to subsector totals.
+    sources: [census-naics, pci-ssc]
+    related: ["sector:financial-services", "technology:payment-processing", "PROVIDES process:payment-acceptance", "GOVERNED_BY regulation:pci-dss", "threat:payment-card-data-theft"]
+    last_verified: 2026-12-19
+  - slug: commercial-construction
+    name: Commercial building construction
+    category: Construction and development
+    summary: General contractors and builders that construct, renovate and expand commercial and institutional buildings.
+    crosswalk:
+      - {system: NAICS2022, code: "236220", title: Commercial and Institutional Building Construction, note: "New construction, additions and renovations of commercial buildings."}
+      - {system: NAICS2022, code: "238160", title: Roofing Contractors, note: "Roof replacement is a recurring capital need for large low-rise retail and warehouse buildings."}
+    details:
+      role: Deliver new buildings, tenant improvements and renovations, translating design into finished space.
+      examples:
+        - New hotels, offices and retail centers
+        - Tenant fit-outs
+        - Venue and stadium renovations
+      relationship_to_sector: Supplies the physical stock of the sector and its renovations; construction spending data (Census Value of Construction Put in Place) is a leading indicator for the sector. Construction statistics are separate from subsector totals.
+    sources: [census-naics, census-construction-spending]
+    related: ["PROVIDES process:design-and-construction", "PROVIDES process:renovation-and-repositioning", "regulation:international-building-code", "safety:hot-work-permits", "SUPPORTS subsector:real-estate"]
+    last_verified: 2026-12-19
+  - slug: building-equipment-contractors
+    name: Building equipment contractors
+    category: Construction and development
+    summary: Specialty trade contractors that install and service HVAC, plumbing, electrical, elevator and other building equipment.
+    crosswalk:
+      - {system: NAICS2022, code: "238220", title: "Plumbing, Heating, and Air-Conditioning Contractors", note: "HVAC and plumbing installation and service."}
+      - {system: NAICS2022, code: "238210", title: Electrical Contractors and Other Wiring Installation Contractors, note: "Includes some low-voltage, fire alarm and building control wiring."}
+      - {system: NAICS2022, code: "238290", title: Other Building Equipment Contractors, note: "Includes elevator and escalator installation."}
+    details:
+      role: Install, maintain and upgrade the systems that make buildings habitable, safe and efficient, often under ongoing service agreements.
+      examples:
+        - HVAC replacement and service contracts
+        - Electrical upgrades and EV charger installation
+        - Elevator modernisation and maintenance
+        - Controls and building automation integration
+      relationship_to_sector: Essential to building reliability and energy performance. Contractors frequently have remote access to building automation systems, making them a focus for vendor and remote-access governance. Statistics are separate from subsector totals.
+    sources: [census-naics, bls-oews]
+    related: ["EMPLOYS occupation:hvac-mechanics", "EMPLOYS occupation:electricians", "system:hvac", "system:elevators", "control:remote-access-security", "process:contractor-management"]
+    last_verified: 2026-12-19
+  - slug: architecture-and-engineering
+    name: Architecture, engineering and inspection services
+    category: Construction and development
+    summary: Architects, engineers, landscape architects and building inspectors who design commercial facilities and verify them against codes.
+    crosswalk:
+      - {system: NAICS2022, code: "541310", title: Architectural Services, note: "Building design."}
+      - {system: NAICS2022, code: "541330", title: Engineering Services, note: "Structural, mechanical, electrical, fire protection and other engineering."}
+      - {system: NAICS2022, code: "541320", title: Landscape Architectural Services, note: "Site design for campuses, centers and venues."}
+      - {system: NAICS2022, code: "541350", title: Building Inspection Services, note: "Private building inspection."}
+    details:
+      role: Design buildings and systems, apply building, fire, energy and accessibility codes, commission systems and assess existing buildings.
+      examples:
+        - Design of hotels, arenas and mixed-use developments
+        - Mechanical, electrical and fire protection engineering
+        - Commissioning and retro-commissioning
+        - Accessibility and code consulting
+      relationship_to_sector: Embeds safety, accessibility, energy and resilience into facilities before they open, and supports renovations. Professional services statistics are separate from subsector totals.
+    sources: [census-naics]
+    related: ["PROVIDES process:design-and-construction", "PROVIDES process:commissioning", "regulation:ada-2010-standards", "regulation:international-energy-conservation-code", "regulation:nfpa-101"]
+    last_verified: 2026-12-19

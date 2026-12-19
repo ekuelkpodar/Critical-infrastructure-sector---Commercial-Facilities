@@ -1,0 +1,206 @@
+# Source registry, dataset registry and metric definitions for the Commercial Facilities Intelligence Atlas.
+# URLs were checked for availability on 2026-12-19 where the network policy of the authoring environment allowed;
+# see DATA_SOURCES.md for access method, licence and status of each source.
+sources:
+  # ---------------------------------------------------------------- CISA and sector governance
+  - {slug: cisa-sectors, name: Critical Infrastructure Sectors, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-commercial-facilities, name: Commercial Facilities Sector, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/critical-infrastructure-security-and-resilience/critical-infrastructure-sectors/commercial-facilities-sector", license: U.S. Government work (public domain), access_method: manual, notes: "Lists the eight subsectors: Entertainment and Media, Gaming, Lodging, Outdoor Events, Public Assembly, Real Estate, Retail, Sports Leagues. The page refused automated requests from the authoring environment (HTTP 403) on 2026-12-19; the taxonomy follows the sector page and the 2015 Sector-Specific Plan."}
+  - {slug: cisa-cf-ssp, name: Commercial Facilities Sector-Specific Plan (2015), publisher: Cybersecurity and Infrastructure Security Agency / Department of Homeland Security, url: "https://www.cisa.gov/resources-tools/resources/commercial-facilities-sector-specific-plan-2015", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-cpg, name: Cross-Sector Cybersecurity Performance Goals, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-stopransomware, name: StopRansomware Guide, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/stopransomware", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-kev, name: Known Exploited Vulnerabilities Catalog, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-crowded-places, name: Security of Soft Targets and Crowded Places, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/physical-security/soft-targets-and-crowded-places", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cisa-ics, name: Industrial Control Systems resources, publisher: Cybersecurity and Infrastructure Security Agency, url: "https://www.cisa.gov/topics/industrial-control-systems", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: dhs, name: U.S. Department of Homeland Security, publisher: U.S. Department of Homeland Security, url: "https://www.dhs.gov/", license: U.S. Government work (public domain), access_method: manual}
+  # ---------------------------------------------------------------- statistics
+  - {slug: census-naics, name: North American Industry Classification System (2022), publisher: U.S. Census Bureau, url: "https://www.census.gov/naics/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: census-cbp, name: County Business Patterns, publisher: U.S. Census Bureau, url: "https://www.census.gov/programs-surveys/cbp.html", license: U.S. Government work (public domain), access_method: bulk_download, notes: "U.S. and state complete files downloaded from www2.census.gov/programs-surveys/cbp/datasets/ (no key)."}
+  - {slug: census-susb, name: Statistics of U.S. Businesses, publisher: U.S. Census Bureau, url: "https://www.census.gov/programs-surveys/susb.html", license: U.S. Government work (public domain), access_method: bulk_download, notes: "Firm and establishment counts by state and NAICS; files at www2.census.gov/programs-surveys/susb/datasets/."}
+  - {slug: census-ecn, name: Economic Census, publisher: U.S. Census Bureau, url: "https://www.census.gov/programs-surveys/economic-census.html", license: U.S. Government work (public domain), access_method: api_key_required, notes: "Census Data API tables require a free key (ATLAS_CENSUS_API_KEY). Not ingested."}
+  - {slug: census-construction-spending, name: Construction Spending (Value of Construction Put in Place), publisher: U.S. Census Bureau, url: "https://www.census.gov/construction/c30/c30index.html", license: U.S. Government work (public domain), access_method: bulk_download, notes: "Private construction, seasonally adjusted annual rate, from the published privsatime.xlsx table."}
+  - {slug: census-retail, name: Monthly and Annual Retail Trade, publisher: U.S. Census Bureau, url: "https://www.census.gov/retail/index.html", license: U.S. Government work (public domain), access_method: manual, notes: "Not ingested; the time-series API requires a key."}
+  - {slug: bls-qcew, name: Quarterly Census of Employment and Wages, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/cew/", license: U.S. Government work (public domain), access_method: api, notes: "QCEW open data CSV slices (data.bls.gov/cew/data/api/{year}/a/industry/{code}.csv), no key."}
+  - {slug: bls-ces, name: Current Employment Statistics, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/ces/", license: U.S. Government work (public domain), access_method: api, notes: "BLS Public Data API v2 used without a registration key (limited daily queries, 10-year window)."}
+  - {slug: bls-oews, name: Occupational Employment and Wage Statistics, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/oes/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: bls-soc, name: Standard Occupational Classification (2018), publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/soc/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: bea-gdp-industry, name: GDP by Industry, publisher: U.S. Bureau of Economic Analysis, url: "https://www.bea.gov/data/gdp/gdp-industry", license: U.S. Government work (public domain), access_method: api_key_required, notes: "The BEA API requires a free UserID (ATLAS_BEA_API_KEY). Adapter written; not run in the authoring environment."}
+  - {slug: eia-cbecs, name: Commercial Buildings Energy Consumption Survey (CBECS), publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/consumption/commercial/", license: U.S. Government work (public domain), access_method: bulk_download, notes: "2018 CBECS detailed tables (xlsx). National, Census region and Census division estimates only - CBECS does not publish state estimates."}
+  - {slug: eia, name: U.S. Energy Information Administration Open Data, publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/opendata/", license: U.S. Government work (public domain), access_method: api_key_required}
+  - {slug: fred, name: Federal Reserve Economic Data (FRED), publisher: Federal Reserve Bank of St. Louis, url: "https://fred.stlouisfed.org/", license: "Series carry their own source terms", access_method: blocked, notes: "Requests to fred.stlouisfed.org were refused by the authoring environment's network policy on 2026-12-19; the API also needs a key. Adapter written, not run."}
+  - {slug: federal-reserve, name: Board of Governors of the Federal Reserve System, publisher: Federal Reserve Board, url: "https://www.federalreserve.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fdic, name: Federal Deposit Insurance Corporation, publisher: FDIC, url: "https://www.fdic.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: bts, name: Bureau of Transportation Statistics, publisher: U.S. Department of Transportation, url: "https://www.bts.gov/", license: U.S. Government work (public domain), access_method: manual}
+  # ---------------------------------------------------------------- energy, environment, buildings
+  - {slug: epa-energy-star-pm, name: ENERGY STAR Portfolio Manager, publisher: U.S. Environmental Protection Agency, url: "https://www.energystar.gov/buildings/benchmark", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-section-608, name: "Section 608 of the Clean Air Act: Stationary Refrigeration and Air Conditioning", publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/section608", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-watersense, name: WaterSense, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/watersense", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa-iaq, name: Indoor Air Quality, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/indoor-air-quality-iaq", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: epa, name: U.S. Environmental Protection Agency, publisher: U.S. Environmental Protection Agency, url: "https://www.epa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-bto, name: Building Technologies Office, publisher: U.S. Department of Energy, url: "https://www.energy.gov/eere/buildings/building-technologies-office", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: doe-better-buildings, name: Better Buildings Solution Center, publisher: U.S. Department of Energy, url: "https://betterbuildingssolutioncenter.energy.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ashrae-standards, name: ASHRAE Standards and Guidelines, publisher: ASHRAE, url: "https://www.ashrae.org/technical-resources/standards-and-guidelines", license: Copyrighted standards (summarised only), access_method: manual}
+  - {slug: usgbc-leed, name: LEED rating system, publisher: U.S. Green Building Council, url: "https://www.usgbc.org/leed", license: Copyrighted (summarised only), access_method: manual}
+  # ---------------------------------------------------------------- safety, emergency management, accessibility
+  - {slug: osha, name: Occupational Safety and Health Administration, publisher: U.S. Department of Labor, url: "https://www.osha.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: osha-eap, name: "Emergency Action Plans and Evacuation (eTool)", publisher: Occupational Safety and Health Administration, url: "https://www.osha.gov/etools/evacuation-plans-procedures", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: osha-workplace-violence, name: Workplace Violence, publisher: Occupational Safety and Health Administration, url: "https://www.osha.gov/workplace-violence", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: osha-crowd-management, name: Crowd Management Safety Guidelines for Retailers, publisher: Occupational Safety and Health Administration, url: "https://www.osha.gov/sites/default/files/publications/OSHAcrowdcontrol.pdf", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema, name: Federal Emergency Management Agency, publisher: FEMA, url: "https://www.fema.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-nims, name: National Incident Management System, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/nims", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fema-preparedness, name: National Preparedness, publisher: Federal Emergency Management Agency, url: "https://www.fema.gov/emergency-managers/national-preparedness", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ready-business, name: Ready Business, publisher: Federal Emergency Management Agency (Ready.gov), url: "https://www.ready.gov/business", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: usfa, name: U.S. Fire Administration, publisher: Federal Emergency Management Agency, url: "https://www.usfa.fema.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: noaa, name: National Oceanic and Atmospheric Administration, publisher: NOAA, url: "https://www.noaa.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nws-weather-ready, name: Weather-Ready Nation, publisher: National Weather Service (NOAA), url: "https://www.weather.gov/wrn/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-ncst, name: Disaster and Failure Studies (National Construction Safety Team), publisher: National Institute of Standards and Technology, url: "https://www.nist.gov/disaster-failure-studies", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ada-gov, name: ADA.gov, publisher: U.S. Department of Justice, Civil Rights Division, url: "https://www.ada.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ada-2010-standards, name: 2010 ADA Standards for Accessible Design, publisher: U.S. Department of Justice, url: "https://www.ada.gov/law-and-regs/design-standards/2010-stds/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: us-access-board, name: U.S. Access Board, publisher: U.S. Access Board, url: "https://www.access-board.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nfpa, name: National Fire Protection Association codes and standards, publisher: NFPA, url: "https://www.nfpa.org/", license: Copyrighted codes (summarised only; free read-only access offered by NFPA), access_method: manual}
+  - {slug: icc-codes, name: International Codes (I-Codes), publisher: International Code Council, url: "https://codes.iccsafe.org/", license: Copyrighted model codes (summarised only), access_method: manual}
+  # ---------------------------------------------------------------- cybersecurity, privacy and governance frameworks
+  - {slug: nist-csf-2, name: Cybersecurity Framework 2.0, publisher: National Institute of Standards and Technology, url: "https://www.nist.gov/cyberframework", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-53, name: "SP 800-53 Rev. 5, Security and Privacy Controls for Information Systems and Organizations", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-82r3, name: "SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-61, name: "SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-34, name: "SP 800-34 Rev. 1, Contingency Planning Guide for Federal Information Systems", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-sp-800-161, name: "SP 800-161 Rev. 1, Cybersecurity Supply Chain Risk Management Practices", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/161/r1/upd1/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-ssdf, name: "SP 800-218, Secure Software Development Framework (SSDF)", publisher: National Institute of Standards and Technology, url: "https://csrc.nist.gov/pubs/sp/800/218/final", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: nist-privacy-framework, name: NIST Privacy Framework, publisher: National Institute of Standards and Technology, url: "https://www.nist.gov/privacy-framework", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: cis-controls, name: CIS Critical Security Controls, publisher: Center for Internet Security, url: "https://www.cisecurity.org/controls", license: "CC BY-NC-ND 4.0 (summarised only)", access_method: manual}
+  - {slug: iso-27001, name: ISO/IEC 27001, publisher: ISO/IEC, url: "https://www.iso.org/standard/27001", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: iso-22301, name: ISO 22301, publisher: ISO, url: "https://www.iso.org/standard/75106.html", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: iso-41001, name: ISO 41001 Facility management - Management systems, publisher: ISO, url: "https://www.iso.org/standard/68021.html", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: isa-62443, name: ISA/IEC 62443 series, publisher: International Society of Automation / IEC, url: "https://www.isa.org/standards-and-publications/isa-standards/isa-iec-62443-series-of-standards", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: pci-ssc, name: PCI Security Standards Council (PCI DSS), publisher: PCI Security Standards Council, url: "https://www.pcisecuritystandards.org/", license: Copyrighted standard (summarised only), access_method: manual}
+  - {slug: ftc-data-security, name: Data Security business guidance, publisher: Federal Trade Commission, url: "https://www.ftc.gov/business-guidance/privacy-security/data-security", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: ftc, name: Federal Trade Commission, publisher: Federal Trade Commission, url: "https://www.ftc.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: sec-edgar, name: EDGAR company filings, publisher: U.S. Securities and Exchange Commission, url: "https://www.sec.gov/edgar", license: U.S. Government work (public domain), access_method: api}
+  # ---------------------------------------------------------------- gaming
+  - {slug: nigc, name: National Indian Gaming Commission, publisher: NIGC, url: "https://www.nigc.gov/", license: U.S. Government work (public domain), access_method: manual}
+  - {slug: fincen, name: Financial Crimes Enforcement Network, publisher: U.S. Department of the Treasury, url: "https://www.fincen.gov/", license: U.S. Government work (public domain), access_method: manual}
+  # ---------------------------------------------------------------- industry bodies (evaluated; summarised, never redistributed)
+  - {slug: boma, name: BOMA International, publisher: Building Owners and Managers Association International, url: "https://boma.org/", license: "Member content; not redistributed", access_method: manual}
+  - {slug: ifma, name: International Facility Management Association, publisher: IFMA, url: "https://www.ifma.org/", license: "Member content; not redistributed", access_method: manual}
+  - {slug: icsc, name: Innovating Commerce Serving Communities (ICSC), publisher: ICSC, url: "https://www.icsc.com/", license: "Member content; not redistributed", access_method: manual}
+  - {slug: nrf, name: National Retail Federation, publisher: NRF, url: "https://nrf.com/", license: "Published reports carry their own terms; not redistributed", access_method: manual}
+  - {slug: ahla, name: American Hotel and Lodging Association, publisher: AHLA, url: "https://www.ahla.com/", license: "Not redistributed", access_method: manual}
+  - {slug: aga-gaming, name: American Gaming Association, publisher: AGA, url: "https://www.americangaming.org/", license: "Not redistributed", access_method: manual}
+  - {slug: iavm, name: International Association of Venue Managers, publisher: IAVM, url: "https://www.iavm.org/", license: "Member content; not redistributed", access_method: manual}
+  - {slug: uli, name: Urban Land Institute, publisher: ULI, url: "https://uli.org/", license: "Not redistributed", access_method: manual}
+  - {slug: nareit, name: Nareit, publisher: Nareit, url: "https://www.reit.com/", license: "Not redistributed", access_method: manual}
+  - {slug: iaapa, name: International Association of Amusement Parks and Attractions, publisher: IAAPA, url: "https://www.iaapa.org/", license: "Not redistributed", access_method: manual}
+  - {slug: asis, name: ASIS International, publisher: ASIS International, url: "https://www.asisonline.org/", license: "Copyrighted standards (summarised only)", access_method: manual}
+  # ---------------------------------------------------------------- research and platform
+  - {slug: openalex, name: OpenAlex, publisher: OurResearch, url: "https://openalex.org/", license: CC0, access_method: api, notes: "Keyless requests share a small daily budget per IP address; set ATLAS_OPENALEX_API_KEY for reliable use."}
+  - {slug: crossref, name: Crossref REST API, publisher: Crossref, url: "https://www.crossref.org/", license: "Metadata facts are not copyrightable; see Crossref terms", access_method: api}
+  - {slug: us-atlas, name: "us-atlas (U.S. Census Bureau cartographic boundary files, pre-built TopoJSON)", publisher: Mike Bostock / U.S. Census Bureau, url: "https://github.com/topojson/us-atlas", license: ISC (data public domain), access_method: bulk_download}
+  - {slug: applied-insight-editorial, name: Applied Insight editorial content, publisher: Applied Insight, url: "", license: Educational content written for this platform, access_method: manual, notes: "Explanatory text written for the Atlas. Not a statistical source."}
+  - {slug: applied-insight-synthetic, name: Applied Insight synthetic data, publisher: Applied Insight, url: "", license: Fictional data, access_method: generated, notes: "Fictional networks and parameters used only by the Simulation Laboratory and demonstrations."}
+
+datasets:
+  - slug: census-cbp-commercial
+    source: census-cbp
+    name: County Business Patterns - Commercial Facilities industries
+    description: Establishments, mid-March employment and annual payroll for the NAICS industries in the Commercial Facilities crosswalk, nation and states.
+    methodology: Parsed from the Census Bureau bulk "complete" files (all legal forms of organization). Payroll converted from thousands of dollars. Cells CBP does not publish are stored as suppressed, never as zero.
+    limitations: Establishments with paid employees only; excludes most government and self-employed activity. CBP 2017-2023 all publish NAICS 2017 codes, so retail and broadcasting codes restructured in NAICS 2022 are shown as not available (5161 is carried from its identical NAICS 2017 code 5151, with a note). Counts establishments, not buildings or firms.
+    coverage: United States 2019, 2021, 2022, 2023; states 2023
+    update_frequency: Annual (about 18 months after the reference year)
+  - slug: bls-qcew-commercial
+    source: bls-qcew
+    name: Quarterly Census of Employment and Wages - Commercial Facilities industries
+    description: Annual-average establishments, employment, total wages, average annual pay and employment location quotients, private ownership, nation and states.
+    methodology: BLS open-data CSV by industry and year; private ownership only; sub-state areas discarded at parse time.
+    limitations: Covers employers subject to unemployment insurance. Undisclosed cells are stored as suppressed. A separate program from CBP; the two are never combined.
+    coverage: United States and states; 2019, 2020, 2022, 2024
+    update_frequency: Quarterly; annual averages about nine months after year end
+  - slug: bls-ces-commercial
+    source: bls-ces
+    name: Current Employment Statistics - Commercial Facilities supersectors
+    description: Monthly seasonally adjusted national employment for retail trade, accommodation, arts/entertainment/recreation components and real estate.
+    methodology: BLS Public Data API v2; values converted from thousands of persons.
+    limitations: National only; recent months are preliminary and revised. Industry aggregates are broader than the CISA subsectors.
+    coverage: United States, last ten years, monthly
+    update_frequency: Monthly
+  - slug: eia-cbecs-2018
+    source: eia-cbecs
+    name: Commercial Buildings Energy Consumption Survey 2018 - tables B1 and C1
+    description: Number of buildings, floorspace, workers, operating hours and energy consumption by major fuel, by principal building activity (national) and by Census region and division (all buildings).
+    methodology: Parsed from EIA's published xlsx tables; values converted from thousands or millions to units.
+    limitations: CBECS covers the whole U.S. commercial building stock (over 1,000 sq ft), including schools, hospitals, warehouses and religious buildings. It is not the Commercial Facilities Sector. Published tables do not cross activity with geography. Withheld (Q) values are stored as suppressed.
+    coverage: United States, Census regions and divisions; survey year 2018
+    update_frequency: Roughly every four to five years
+  - slug: census-c30-commercial
+    source: census-construction-spending
+    name: Value of Construction Put in Place - private commercial categories
+    description: Monthly private construction spending at a seasonally adjusted annual rate for lodging, office, commercial, retail, amusement and recreation categories.
+    methodology: Parsed from the Census privsatime.xlsx table; columns are matched by header text so a layout change fails loudly.
+    limitations: National only. Preliminary months are revised. Measures construction activity, not the value of the building stock.
+    coverage: United States, monthly from January 2015
+    update_frequency: Monthly
+  - slug: census-susb-commercial
+    source: census-susb
+    name: Statistics of U.S. Businesses - firms and establishments
+    description: Employer firms and establishments for the primary crosswalk industries, nation and states.
+    methodology: Parsed from the SUSB detailed-size file (all enterprise sizes).
+    limitations: A multi-state firm is counted once in each state, so state firm counts do not add to the national total. NAICS 2017 basis.
+    coverage: United States and states, 2021
+    update_frequency: Annual
+  - slug: openalex-commercial-facilities-works
+    source: openalex
+    name: OpenAlex works on commercial facilities topics
+    description: Metadata of highly cited scholarly works returned by fixed topic queries.
+    methodology: Fixed queries ranked by citation count; metadata only.
+    limitations: Automated selection, not a systematic review and not an endorsement.
+    coverage: Works published from 2005
+    update_frequency: On demand
+  - slug: bea-gdp-commercial
+    source: bea-gdp-industry
+    name: BEA GDP by industry - value added (adapter ready; needs a key)
+    description: Value added for retail trade, real estate, accommodation and arts/entertainment industries.
+    methodology: BEA API GDPbyIndustry table 1.
+    limitations: Requires a free BEA API key; not loaded in this build.
+    coverage: United States, annual
+    update_frequency: Quarterly and annual
+  - slug: fred-commercial
+    source: fred
+    name: FRED series (adapter ready; needs a key, blocked here)
+    description: Selected retail sales series republished by FRED.
+    methodology: FRED API observations.
+    limitations: Requires an API key; the FRED host was refused by this environment's network policy. Not loaded.
+    coverage: United States, monthly
+    update_frequency: Monthly
+metrics:
+  # CBP (establishments with paid employees)
+  - {slug: establishments, name: "Establishments (CBP)", definition: "Number of establishments with paid employees in the week of March 12 (County Business Patterns). An establishment is a single physical location where business is conducted.", unit: establishments, domain: economic, limitations: "Not buildings and not firms. A firm can operate many establishments.", methodology: "Parsed from the Census Bureau CBP bulk complete file (all legal forms of organization), nation and states."}
+  - {slug: employment, name: "Employment (CBP)", definition: "Paid employees in the pay period including March 12 (County Business Patterns).", unit: employees, domain: employment, methodology: "Parsed from the Census Bureau CBP bulk complete file (all legal forms of organization), nation and states.", limitations: "Mid-March payroll count; excludes self-employed and most government. Seasonal industries (lodging, outdoor events) are understated or overstated depending on March activity. Not comparable with QCEW employment."}
+  - {slug: annual-payroll, name: "Annual payroll (CBP)", definition: "Total annual payroll of establishments, current dollars (County Business Patterns).", unit: USD, domain: economic, methodology: "Parsed from the Census Bureau CBP bulk complete file (all legal forms of organization), nation and states. Published in $1,000 and converted to dollars.", limitations: "Current dollars, not adjusted for inflation; covers wages and salaries before deductions."}
+  # QCEW
+  - {slug: qcew-establishments, name: "Establishments (QCEW)", definition: "Annual average number of establishments covered by unemployment insurance, private ownership.", unit: establishments, domain: economic, limitations: "A different program from CBP; never compared as one series.", methodology: "BLS QCEW annual averages for private ownership (own_code 5), from the open-data industry files; nation and states only."}
+  - {slug: qcew-employment, name: "Employment (QCEW)", definition: "Annual average monthly employment, private ownership.", unit: employees, domain: employment, methodology: "BLS QCEW annual averages for private ownership (own_code 5), from the open-data industry files; nation and states only.", limitations: "Average of 12 monthly counts of UI-covered jobs; differs from CBP by design. Undisclosed cells are stored as suppressed."}
+  - {slug: qcew-total-wages, name: "Total annual wages (QCEW)", definition: "Total wages paid during the year, private ownership, current dollars.", unit: USD, domain: economic, methodology: "BLS QCEW annual averages for private ownership (own_code 5), from the open-data industry files; nation and states only.", limitations: "Current dollars; includes bonuses and some deferred compensation; undisclosed cells stored as suppressed."}
+  - {slug: qcew-avg-annual-pay, name: "Average annual pay (QCEW)", definition: "Total annual wages divided by annual average employment, current dollars.", unit: USD, domain: economic, methodology: "BLS QCEW annual averages for private ownership (own_code 5), from the open-data industry files; nation and states only.", limitations: "Total wages divided by average employment; mixes full- and part-time jobs, so it is not an hourly wage or a full-time salary."}
+  - {slug: qcew-employment-lq, name: "Employment location quotient (QCEW)", definition: "Industry's share of a state's private employment divided by its share of national private employment, as published by BLS. 1.0 means the same concentration as the nation.", unit: ratio, domain: employment, methodology: "BLS QCEW annual averages for private ownership (own_code 5), from the open-data industry files; nation and states only. Location quotients as published by BLS.", limitations: "A relative concentration measure, not a size measure: a small state can have a high quotient with few jobs."}
+  # CES
+  - {slug: ces-employment, name: "Employment (CES, seasonally adjusted)", definition: "All employees on nonfarm payrolls, seasonally adjusted (Current Employment Statistics).", unit: employees, domain: employment, methodology: "BLS Current Employment Statistics, seasonally adjusted national series, thousands converted to persons.", limitations: "Survey estimate revised for two months and benchmarked annually; national only."}
+  # SUSB
+  - {slug: susb-firms, name: "Employer firms (SUSB)", definition: "Number of employer firms (Statistics of U.S. Businesses). A firm is a business organisation under common ownership or control.", unit: firms, domain: economic, methodology: "Census SUSB detailed-size file, all enterprise sizes (ENTRSIZE 01).", limitations: "Counts firms (companies), not establishments or buildings. State counts do not add to the national total because a multi-state firm is counted in each state."}
+  - {slug: susb-establishments, name: "Establishments (SUSB)", definition: "Number of establishments of employer firms (Statistics of U.S. Businesses).", unit: establishments, domain: economic, methodology: "Census SUSB detailed-size file, all enterprise sizes (ENTRSIZE 01).", limitations: "Establishments of employer firms; uses the NAICS vintage of the SUSB year."}
+  # CBECS
+  - {slug: cbecs-buildings, name: "Commercial buildings (CBECS)", definition: "Number of commercial buildings over 1,000 square feet (EIA CBECS).", unit: buildings, domain: building, limitations: "The whole commercial building stock, not the CISA sector. Published in thousands.", methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft."}
+  - {slug: cbecs-floorspace, name: "Floorspace (CBECS)", definition: "Total floorspace of commercial buildings (EIA CBECS).", unit: square feet, domain: building, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-workers, name: "Workers in buildings (CBECS)", definition: "Number of workers in commercial buildings during the main shift (EIA CBECS).", unit: workers, domain: building, limitations: "Counts people working in buildings; not an employment statistic comparable with CBP or QCEW.", methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft."}
+  - {slug: cbecs-mean-floorspace-per-building, name: "Mean floorspace per building (CBECS)", definition: "Mean square feet per building (EIA CBECS).", unit: square feet, domain: building, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-mean-floorspace-per-worker, name: "Mean floorspace per worker (CBECS)", definition: "Mean square feet per worker (EIA CBECS).", unit: square feet, domain: building, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-mean-operating-hours, name: "Mean operating hours (CBECS)", definition: "Mean weekly operating hours (EIA CBECS).", unit: hours per week, domain: building, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-energy-major-fuels, name: "Energy consumption, major fuels (CBECS)", definition: "Site consumption of electricity, natural gas, fuel oil and district heat, trillion Btu (EIA CBECS).", unit: trillion Btu, domain: energy, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft. Site energy (electricity counted at 3,412 Btu per kWh).", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. Major fuels only: electricity, natural gas, fuel oil and district heat."}
+  - {slug: cbecs-energy-electricity-site, name: "Electricity consumption, site (CBECS)", definition: "Site electricity consumption, trillion Btu (EIA CBECS).", unit: trillion Btu, domain: energy, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-energy-natural-gas, name: "Natural gas consumption (CBECS)", definition: "Natural gas consumption, trillion Btu (EIA CBECS).", unit: trillion Btu, domain: energy, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-energy-fuel-oil, name: "Fuel oil consumption (CBECS)", definition: "Fuel oil consumption, trillion Btu (EIA CBECS).", unit: trillion Btu, domain: energy, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  - {slug: cbecs-energy-district-heat, name: "District heat consumption (CBECS)", definition: "District steam and hot water consumption, trillion Btu (EIA CBECS).", unit: trillion Btu, domain: energy, methodology: "EIA CBECS 2018 published table estimates, converted from the table units; sample survey of buildings over 1,000 sq ft.", limitations: "A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector."}
+  # Construction
+  - {slug: construction-spending, name: "Private construction spending (C30)", definition: "Value of private construction put in place, seasonally adjusted annual rate, current dollars (Census C30).", unit: USD, domain: construction, methodology: "Census C30 Value of Construction Put in Place, private, seasonally adjusted annual rate; millions converted to dollars.", limitations: "A monthly annualised rate, not the amount spent in that month; recent months are preliminary and revised. The 'Commercial' category includes farm buildings and warehouses."}
+  # Key-gated (not loaded)
+  - {slug: bea-value-added, name: "Value added (BEA)", definition: "Gross output minus intermediate inputs, current dollars (BEA GDP by industry).", unit: USD, domain: economic, methodology: "BEA GDP by industry API (requires a key); not yet run.", limitations: "Not loaded."}
+  - {slug: retail-sales, name: "Retail sales (FRED)", definition: "Monthly retail sales as republished by FRED.", unit: USD, domain: economic, methodology: "FRED series (requires a key); not yet run.", limitations: "Not loaded."}

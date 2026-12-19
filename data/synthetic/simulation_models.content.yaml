@@ -1,0 +1,320 @@
+table: simulation_models
+items:
+- slug: supply-chain-resilience
+  name: Supply chain resilience
+  category: Monte Carlo
+  summary: How safety stock, supplier diversification, alternate surge capacity and rehearsed recovery plans change the fill rate of a fictional
+    store network when its primary supplier is disrupted.
+  classification: synthetic
+  details:
+    method: Monte Carlo
+    how_it_works: Each run draws whether a disruption happens, when it starts, how deep it is and how long it lasts (lognormal). Stores order
+      to cover demand and rebuild safety stock; deliveries arrive after the lead time.
+    assumptions:
+    - Disruptions are random and exogenous; the model never chooses what to disrupt.
+    - Demand is independent day to day; no substitution between products.
+    - One product family in abstract units (average demand = 100 per day).
+    outputs:
+    - Fill rate
+    - Stockout days
+    - Probability of any stockout
+    - Lost sales
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:demand-forecasting
+  - SUPPORTS process:inventory-replenishment
+  - SUPPORTS process:business-continuity-planning
+  last_verified: '2026-12-19'
+- slug: retail-inventory
+  name: Retail inventory dynamics
+  category: System dynamics
+  summary: Why store orders swing more than shelf demand around a promotion (the bullwhip effect), and how sharing promotion plans and paying
+    attention to orders in transit damp it.
+  classification: synthetic
+  details:
+    method: System dynamics
+    how_it_works: 'Stock-and-flow model: forecast (exponential smoothing), inventory, supply line and orders, integrated in quarter-day steps.
+      Deterministic.'
+    assumptions:
+    - A single store and distribution center with a fixed delivery delay.
+    - Promotion lift is a rectangular pulse.
+    - No capacity limit at the distribution center.
+    outputs:
+    - Order amplification
+    - Inventory swing
+    - Service level
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:demand-forecasting
+  - SUPPORTS process:inventory-replenishment
+  - SUPPORTS process:pricing-and-promotions
+  last_verified: '2026-12-19'
+- slug: hotel-revenue
+  name: Hotel revenue management
+  category: Monte Carlo
+  summary: How rate, overbooking and channel diversification interact with seasonality, cancellations and demand shocks for a fictional hotel,
+    reported as occupancy, ADR and RevPAR.
+  classification: synthetic
+  details:
+    method: Monte Carlo
+    how_it_works: Nightly unconstrained demand with seasonality, weekend effect and noise; price elasticity scales demand; bookings capped at
+      rooms plus overbooking; shows are binomial; guests who cannot be housed incur a walk cost.
+    assumptions:
+    - A single room type and a single rate.
+    - Elasticity is constant across the season.
+    - Currency units are illustrative.
+    outputs:
+    - Occupancy
+    - ADR
+    - RevPAR net of walk costs
+    - Guests walked
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:revenue-management
+  - SUPPORTS process:hotel-reservations
+  last_verified: '2026-12-19'
+- slug: building-energy
+  name: Building energy performance
+  category: Degree-day energy balance
+  summary: How envelope, HVAC efficiency, lighting, controls and on-site solar change the energy use intensity and cost of a fictional commercial
+    building across weather years.
+  classification: synthetic
+  details:
+    method: Degree-day energy balance
+    how_it_works: Monthly degree-day heating and cooling loads from an envelope heat-loss coefficient; lighting and plug loads from power density
+      and operating hours; weather years drawn at random.
+    assumptions:
+    - A simplified single-zone model; not an energy audit or code compliance calculation.
+    - Internal gains are represented by a fixed cooling multiplier.
+    - Prices are illustrative inputs.
+    outputs:
+    - Site EUI
+    - Annual energy cost
+    - End-use shares
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:energy-management-process
+  - SUPPORTS process:sustainability-reporting
+  last_verified: '2026-12-19'
+- slug: preventive-maintenance
+  name: Preventive maintenance and reliability
+  category: Monte Carlo reliability
+  summary: How the preventive maintenance interval, PM effectiveness, condition monitoring and spare parts change availability and cost for a
+    fictional fleet of building equipment.
+  classification: synthetic
+  details:
+    method: Monte Carlo reliability
+    how_it_works: Each asset ages daily with a Weibull hazard; failures take it out of service for a random repair time; PM visits restore part
+      of its age; condition monitoring catches some failures before they happen.
+    assumptions:
+    - Assets are independent and identical.
+    - Costs are relative units.
+    - Repair resources are not constrained.
+    outputs:
+    - Availability
+    - Failures
+    - PM visits
+    - Maintenance cost
+    - MTBF
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:preventive-maintenance
+  - SUPPORTS process:work-order-management
+  last_verified: '2026-12-19'
+- slug: business-continuity
+  name: Business continuity and recovery
+  category: Monte Carlo resilience curve
+  summary: How tested plans, alternate sites, activation speed and reliable backups change lost operating days and the chance of recovering within
+    the recovery time objective for a fictional facility.
+  classification: synthetic
+  details:
+    method: Monte Carlo resilience curve
+    how_it_works: Outage duration is lognormal, lengthened when backups fail to restore cleanly; capacity drops to the lost-share or the alternate-site
+      level, then ramps back; results are summarised as a resilience curve.
+    assumptions:
+    - One critical function; impacts on other functions are not modelled.
+    - Insurance only changes the financial view, not the operational one.
+    outputs:
+    - Lost operating days
+    - Probability within RTO
+    - Probability beyond MTPD
+    - Resilience index
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:business-continuity-planning
+  - SUPPORTS process:emergency-planning-process
+  - SUPPORTS process:insurance-and-risk-transfer
+  last_verified: '2026-12-19'
+- slug: network-resilience
+  name: Synthetic dependency network resilience
+  category: Network science
+  summary: How added redundancy keeps fictional facilities served when dependency links (suppliers, distribution, shared service providers) are
+    interrupted at random.
+  classification: synthetic
+  details:
+    method: Network science
+    how_it_works: A layered synthetic network (suppliers, distribution centers, service providers, facilities) is built from the seed; random
+      fractions of links are removed and the share of facilities still reachable from any supplier is measured.
+    assumptions:
+    - Entirely synthetic; the model cannot import real networks.
+    - Interruptions are random only; there is no targeting or optimisation of disruption.
+    - Reachability is binary; capacity is not modelled.
+    outputs:
+    - Facilities served at 30% interruption
+    - Improvement from redundancy
+    - Average degree
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:contractor-management
+  last_verified: '2026-12-19'
+- slug: cre-market
+  name: Commercial real estate market dynamics
+  category: Stock-flow system dynamics
+  summary: How a demand shift, construction lag, developer response and adaptive reuse drive vacancy, rent and net operating income in a fictional
+    office market.
+  classification: synthetic
+  details:
+    method: Stock-flow system dynamics
+    how_it_works: 'Quarterly stock-flow model: space demand grows with trend and noise; rents respond to the gap between vacancy and its natural
+      rate; new construction starts when rents exceed replacement and delivers after a lag.'
+    assumptions:
+    - A single homogeneous market; no submarkets or quality tiers.
+    - Rents and NOI are indices; no real market is represented.
+    outputs:
+    - Peak vacancy
+    - Final rent index
+    - Final NOI index
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:leasing
+  - SUPPORTS process:property-valuation
+  - SUPPORTS process:renovation-and-repositioning
+  last_verified: '2026-12-19'
+- slug: service-queueing
+  name: Guest service queueing
+  category: Discrete-event simulation
+  summary: How staffed positions, self-service options and staggered arrival times change waiting at a fictional check-in, ticketing or checkout
+    point.
+  classification: synthetic
+  details:
+    method: Discrete-event simulation
+    how_it_works: 'SimPy discrete-event model: guests arrive as a time-varying Poisson process with a peak in the first hour, choose staffed or
+      self-service positions, and are served for exponential times.'
+    assumptions:
+    - Generic guest service only; not a security screening model.
+    - Guests do not abandon the queue.
+    - Service times are exponential.
+    outputs:
+    - Average wait
+    - 95th-percentile wait
+    - Peak queue
+    - Utilisation
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:guest-check-in-out
+  - SUPPORTS process:ticket-sales-and-distribution
+  - SUPPORTS process:event-planning
+  last_verified: '2026-12-19'
+- slug: sustainability-transition
+  name: Portfolio sustainability transition
+  category: Monte Carlo pathway
+  summary: How retrofit pace, electrification, grid decarbonisation and on-site renewables move a fictional building portfolio toward an emissions
+    target, and at what relative cost.
+  classification: synthetic
+  details:
+    method: Monte Carlo pathway
+    how_it_works: Each year a random number of buildings is retrofitted; some electrify heating; emissions combine fuel and electricity shares
+      with efficiency, grid and renewables factors; costs decline over time with uncertainty.
+    assumptions:
+    - Emissions and costs are indices; baseline split 60% electricity, 40% fuel.
+    - Heat pumps are assumed to use about a third of the energy of combustion heating.
+    - Not a compliance calculation for any building performance standard.
+    outputs:
+    - Emissions index in the target year
+    - Probability target met
+    - Cumulative cost
+    interpretation: Compare scenarios with the same seed and read the uncertainty band, not a single number. Results describe a fictional system
+      and are not predictions.
+    safeguards:
+    - Fictional system with abstract or index units.
+    - All parameters are bounded and validated.
+    - Same parameters and seed give the same result.
+    - Sensitivity analysis varies defensive or managerial levers only.
+  sources:
+  - applied-insight-synthetic
+  related:
+  - SUPPORTS process:sustainability-reporting
+  - SUPPORTS process:capital-planning
+  last_verified: '2026-12-19'
