@@ -20,5 +20,5 @@ export async function apiOrNull<T = any>(path: string): Promise<T | null> {
   try { return await api<T>(path); } catch (e) { if (e instanceof ApiError && e.status === 404) return null; throw e; }
 }
 
-export const SITE = { name: "Chemical Intelligence Atlas", org: "Applied Insight", tagline: "Understanding, Visualizing and Protecting America's Chemical Critical Infrastructure",
+export const SITE = { name: "Commercial Facilities Intelligence Atlas", org: "Applied Insight", tagline: "Understanding, Visualizing and Protecting America's Commercial Facilities Infrastructure", sector: "Sector 02 of 16",
   url: process.env.ATLAS_PUBLIC_URL ?? "http://localhost:3000" };

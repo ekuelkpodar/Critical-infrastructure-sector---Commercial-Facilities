@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Badge, Button, Callout, Card, DefinitionList, Field, Loading, cx, inputClass } from "@atlas/ui";
 import { ConfirmButton } from "@/components/ConfirmButton";
@@ -9,12 +9,15 @@ import { apiSend } from "@/lib/client";
 const ROLE: Record<string, string> = { registered_learner: "Registered learner", organization_assessment_user: "Organisation assessment user", research_contributor: "Research contributor", reviewer: "Reviewer", administrator: "Administrator" };
 
 export function Account() {
+  // Render the same placeholder as the server on the first client pass; the session may resolve before this segment hydrates.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const { me, setMe, logout } = useApp();
   const [tab, setTab] = useState<"login" | "register">("login");
   const [form, setForm] = useState({ email: "", password: "", display_name: "", purpose: "registered_learner" });
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  if (me === null) return <Loading label="Checking session" rows={1} />;
+  if (me === null || !mounted) return <Loading label="Checking session" rows={1} />;
 
   async function submit(e: React.FormEvent) {
     e.preventDefault(); setBusy(true); setError(null);

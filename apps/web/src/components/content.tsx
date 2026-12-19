@@ -18,14 +18,22 @@ export async function detailMetadata(table: string, slug: string): Promise<Metad
 }
 
 const REL_LABEL: Record<string, [string, string]> = {
-  MITIGATED_BY: ["Mitigated by", "Helps mitigate"], PROTECTED_BY: ["Protected by", "Protects"], GUIDED_BY: ["Guided by", "Guides"], REGULATED_BY: ["Addressed by", "Addresses"],
-  BELONGS_TO: ["Part of", "Includes"], CLASSIFIED_AS: ["Classified as", "Includes"], USED_IN: ["Used in", "Uses"], SUPPLIES_CATEGORY: ["Supplies", "Supplied by"],
-  DEPENDS_ON_CATEGORY: ["Depends on", "Supports"], RELATED_TO: ["Related", "Related"], REPORTED_BY: ["Reported by", "Reports"], DOCUMENTED_IN: ["Documented in", "Documents"],
+  MITIGATED_BY: ["Mitigated by", "Helps mitigate"], PROTECTED_BY: ["Protected by", "Protects"], REGULATED_BY: ["Addressed by", "Addresses"],
+  GOVERNED_BY: ["Governed by", "Governs"], IMPLEMENTS: ["Implements", "Implemented by"], BELONGS_TO: ["Part of", "Includes"],
+  CLASSIFIED_AS: ["Classified as", "Includes"], USES: ["Uses", "Used by"], OPERATES_IN: ["Operates in", "Includes"], SUPPORTS: ["Supports", "Supported by"],
+  SUPPLIES_CATEGORY: ["Supplies", "Supplied by"], DEPENDS_ON_CATEGORY: ["Depends on", "Supports"], RELATED_TO: ["Related", "Related"],
+  DOCUMENTED_BY: ["Documented by", "Documents"], ASSOCIATED_WITH: ["Associated with", "Associated with"], EMPLOYS: ["Employs", "Works in"],
+  REQUIRES: ["Requires", "Required by"], CONTAINS: ["Contains", "Part of"], SIMULATED_BY: ["Simulated by", "Simulates"],
+  EXPLAINED_BY: ["Explained by", "Explains"], MEASURED_BY: ["Measured by", "Measures"], PROVIDES: ["Provides", "Provided by"], STUDIED_BY: ["Studied by", "Studies"],
 };
 const TYPE_PLURAL: Record<string, string> = {
-  Chemical: "Chemicals", ChemicalFamily: "Chemical families", RawMaterial: "Raw materials", Technology: "Technologies", HazardCategory: "Threat categories", SecurityControl: "Security controls",
-  SafetyControl: "Safety and preparedness topics", FacilityType: "Facility types", Regulation: "Regulations and programs", Standard: "Standards and guidance", Incident: "Incident case studies",
-  Organization: "Organizations", LearningModule: "Courses and simulations", Industry: "Industries", IndustrySubsector: "Industry categories", CriticalInfrastructureSector: "Infrastructure sectors", Dataset: "Datasets",
+  CommercialFacilitySubsector: "Subsectors", FacilityArchetype: "Facility archetypes", BuildingType: "Building types", BuildingSystem: "Building systems",
+  Technology: "Technologies", BusinessProcess: "Operations and processes", ThreatCategory: "Threat categories", SecurityControl: "Security controls",
+  SafetyControl: "Public safety topics", GuidanceTopic: "Guidance topics", Regulation: "Regulations and codes", Standard: "Standards and guidance",
+  Incident: "Incident case studies", Organization: "Organizations", OrganizationCategory: "Organization types", Occupation: "Occupations",
+  LearningModule: "Courses", LearningPath: "Learning paths", GlossaryTerm: "Glossary terms", SimulationModel: "Simulations",
+  Industry: "Industries", IndustrySubsector: "Industries", EcosystemCategory: "Ecosystem categories", CriticalInfrastructureSector: "Infrastructure sectors",
+  Dataset: "Datasets", AssessmentTemplate: "Assessments",
 };
 
 /** Related records come from the knowledge graph, so every link resolves to a published record. */
@@ -47,7 +55,7 @@ export function RelatedPanel({ related, title = "Connected in the knowledge grap
             <h3 className="text-xs font-semibold uppercase tracking-wide text-muted">{TYPE_PLURAL[type] ?? type}</h3>
             <ul className="mt-1 text-sm">
               {rs.slice(0, 12).map((r) => (
-                <li key={r.key}><Link href={r.route!} className="link">{r.label}</Link>{r.rel !== "RELATED_TO" && <span className="text-xs text-muted"> · {(REL_LABEL[r.rel] ?? [humanize(r.rel.toLowerCase()), humanize(r.rel.toLowerCase())])[r.direction === "out" ? 0 : 1].toLowerCase()}</span>}</li>
+                <li key={`${r.key}|${r.rel}|${r.direction}`}><Link href={r.route!} className="link">{r.label}</Link>{r.rel !== "RELATED_TO" && <span className="text-xs text-muted"> · {(REL_LABEL[r.rel] ?? [humanize(r.rel.toLowerCase()), humanize(r.rel.toLowerCase())])[r.direction === "out" ? 0 : 1].toLowerCase()}</span>}</li>
               ))}
               {rs.length > 12 && <li className="text-xs text-muted">and {rs.length - 12} more</li>}
             </ul>

@@ -19,7 +19,7 @@ export function ContentBrowser({ items, facets = [{ key: "category", label: "Cat
     return items.filter((i) => {
       for (const f of facets) { const want = sel[f.key]; if (!want) continue; const v = (i as any)[f.key]; if (Array.isArray(v) ? !v.includes(want) : String(v ?? "") !== want) return false; }
       if (!ql) return true;
-      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""} ${(i as any).cas ?? ""} ${(i as any).molecular_formula ?? ""} ${((i as any).synonyms ?? []).join(" ")}`.toLowerCase().includes(ql);
+      return `${i.name} ${i.summary ?? ""} ${i.category ?? ""} ${((i as any).naics ?? []).join(" ")} ${((i as any).subsectors ?? []).join(" ")}`.toLowerCase().includes(ql);
     });
   }, [items, q, sel, facets]);
   return (

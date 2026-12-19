@@ -1,163 +1,222 @@
 "use client";
-import { useMemo } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { AtlasRow, Observation } from "@atlas/types";
-import { Badge, Button, Callout, Card, CardTitle, DataTable, EmptyState, ErrorState, Loading, ProvenanceDetails, Select, formatValue, suppressionLabel } from "@atlas/ui";
-import { ChoroplethMap, downloadBlob, toCsv } from "@atlas/visualizations";
+import { Badge, Button, Callout, Card, CardTitle, DataTable, DefinitionList, EmptyState, ErrorState, Loading, Select, formatValue, suppressionLabel } from "@atlas/ui";
+import { downloadBlob, toCsv } from "@atlas/visualizations";
 import { LineChart } from "@/components/charts";
-import { useApi } from "@/lib/client";
+import { AtlasMap, type MapCell, type MapScale } from "@/components/intelligence/AtlasMap";
+import { FIPS_BY_ABBREV, ProvenanceLine, STATES, subsectorName } from "@/components/intelligence/shared";
+import { type ApiState, useApi } from "@/lib/client";
 import { useUrlState } from "@/lib/urlstate";
 
-type Layer = { metric: string; name: string; unit: string; domain: string; definition: string; limitations: string | null; periods: string[]; entities: { key: string; label: string }[]; derived?: boolean };
-type Options = { layers: Layer[]; derived: Layer[]; geography: string; planned_layers: string[] };
-type Data = { metric: any; period: string; entity: { key: string; label: string }; rows: AtlasRow[]; national: AtlasRow | null; coverage: string | null; provenance: any; derived: boolean; diverging: boolean };
+type Entity = { key: string; label: string };
+type Layer = { metric: string; name: string; unit: string; domain: string; definition?: string; limitations?: string | null; periods: string[]; entities: Entity[]; levels?: string[]; base_metric?: string };
+type Options = { layers: Layer[]; derived: Layer[]; default: { metric: string; entity: string }; geography: string; normalization: string; planned_layers: string[] };
+type Row = AtlasRow & { members?: string[] };
+type Data = { metric: any; period: string; level: string; entity: Entity; rows: Row[]; national: Row | null; coverage?: string | null; provenance: any; derived: boolean; diverging: boolean; midpoint?: number | null };
+
+const LEVEL_LABEL: Record<string, string> = { state: "States", division: "Census divisions", region: "Census regions" };
+const DOMAINS: [string, string][] = [["employment", "Employment"], ["economic", "Establishments, firms and pay"], ["building", "Buildings (CBECS)"], ["energy", "Energy (CBECS)"]];
 
 export function AtlasExplorer() {
-  const [s, set] = useUrlState({ metric: "establishments", entity: "naics:325", period: "", base: "", state: "" });
+  const [s, set] = useUrlState({ metric: "", entity: "", period: "", level: "", base: "", region: "US" });
   const opts = useApi<Options>("/atlas/options");
-  const cbp = opts.data?.layers.find((l) => l.metric === "establishments");
-  const isChange = s.metric === "establishment-change";
-  const layer = isChange ? (cbp ? { ...opts.data!.derived[0], periods: cbp.periods, entities: cbp.entities } : undefined) : opts.data?.layers.find((l) => l.metric === s.metric);
-  const period = layer ? (layer.periods.includes(s.period) ? s.period : layer.periods[layer.periods.length - 1]) : "";
-  const base = layer && isChange ? (layer.periods.includes(s.base) && s.base < period ? s.base : layer.periods[0]) : "";
-  const entity = layer ? (layer.entities.some((e) => e.key === s.entity) ? s.entity : layer.entities[0]?.key ?? "naics:325") : s.entity;
-  const ready = !!layer && !!period && (!isChange || base < period);
-  const data = useApi<Data>(ready ? `/atlas/data?metric=${s.metric}&entity=${encodeURIComponent(entity)}&period=${period}${isChange ? `&base_period=${base}` : ""}` : null);
-  const region = useApi<any>(s.state ? `/atlas/region/${s.state}` : null);
+  const o = opts.data;
+  const derived = useMemo(() => (o?.derived ?? []).map((d) => ({ ...d, levels: ["state"], definition: d.definition ?? `Percentage change between two years, computed by the Atlas from published ${d.base_metric} values. Shown only where both years are disclosed.` })), [o]);
+  const all: Layer[] = useMemo(() => [...(o?.layers ?? []), ...derived], [o, derived]);
+  const layer = all.find((l) => l.metric === s.metric) ?? all.find((l) => l.metric === o?.default.metric) ?? all[0];
+  const isDerived = !!layer?.base_metric;
+  const levels = layer?.levels?.length ? layer.levels : ["state"];
+  const level = levels.includes(s.level) ? s.level : levels.includes("state") ? "state" : levels[0];
+  const entity = layer ? (layer.entities.find((e) => e.key === s.entity) ?? layer.entities.find((e) => e.key === o?.default.entity) ?? layer.entities[0]) : undefined;
+  const periods = layer?.periods ?? [];
+  const period = periods.includes(s.period) ? s.period : periods[periods.length - 1];
+  const base = isDerived ? (periods.includes(s.base) && s.base < period ? s.base : periods.find((p) => p < period)) : undefined;
+  const ready = !!layer && !!entity && !!period && (!isDerived || !!base);
+  const data = useApi<Data>(ready ? `/atlas/data?metric=${layer!.metric}&entity=${encodeURIComponent(entity!.key)}&period=${period}&level=${level}${isDerived ? `&base_period=${base}` : ""}` : null);
+  const region = useApi<any>(s.region ? `/atlas/region/${encodeURIComponent(s.region)}` : null);
+  const d = data.data;
+  const unit: string = d?.metric?.unit ?? layer?.unit ?? "";
 
-  const ranked = useMemo(() => (data.data ? [...data.data.rows].filter((r) => r.value !== null).sort((a, b) => (b.value as number) - (a.value as number)) : []), [data.data]);
-  const missing = data.data ? data.data.rows.filter((r) => r.value === null).length : 0;
-  const unit = data.data?.metric.unit ?? layer?.unit ?? "";
+  // Per-state cells. At division or region level every member state carries its group's value, labelled as the group's.
+  const { cells, breakValues } = useMemo(() => {
+    const cells = new Map<string, MapCell>();
+    const vals: number[] = [];
+    for (const r of d?.rows ?? []) {
+      if (r.value !== null) vals.push(r.value);
+      if (d!.level === "state") cells.set(r.code, { value: r.value, status: r.suppression_status, detail: r.detail });
+      else for (const a of r.members ?? []) { const f = FIPS_BY_ABBREV[a]; if (f) cells.set(f, { value: r.value, status: r.suppression_status, group: r.name, groupCode: r.code, detail: r.detail }); }
+    }
+    return { cells, breakValues: vals };
+  }, [d]);
+  const scale: MapScale = d?.diverging ? { kind: "diverging", midpoint: d.midpoint ?? 0 } : { kind: "sequential" };
+  const fmt = (v: number | null) => (v === null ? "—" : unit === "ratio" ? v.toFixed(2) : formatValue(v, unit, { compact: false }));
+  const groupOfState = (fips: string) => cells.get(fips)?.groupCode;
+  const selectFromMap = (fips: string) => set({ region: level === "state" ? fips : groupOfState(fips) ?? fips });
 
   if (opts.loading) return <Loading label="Loading map layers" />;
-  if (opts.error || !opts.data) return <ErrorState message={opts.error ?? "No layers available"} onRetry={opts.reload} />;
-  const allLayers = [...opts.data.layers, ...(cbp ? opts.data.derived : [])];
-  if (!allLayers.length) return <EmptyState title="No geographic data is loaded">Run the ingestion commands in the README to load state-level statistics.</EmptyState>;
-  const groups = [["economic", "Economy"], ["environmental", "Environment (TRI)"]] as const;
+  if (opts.error || !o) return <ErrorState message={opts.error ?? "No layers available"} onRetry={opts.reload} />;
+  if (!all.length || !layer) return <EmptyState title="No geographic data is loaded">Load state-level statistics with the ingestion commands described in Data and Methodology.</EmptyState>;
 
   function exportCsv() {
-    if (!data.data) return;
-    const d = data.data;
-    downloadBlob(`atlas-${s.metric}-${d.period.replace("/", "-")}.csv`, new Blob([toCsv(["state_fips", "state", "value", "unit", "suppression_status", "source_flag", "period", "industry", "source"],
-      d.rows.map((r) => [r.code, r.name, r.value, unit, r.suppression_status, r.quality_flag, d.period, d.entity.label, d.provenance?.source?.name]))], { type: "text/csv" }));
+    if (!d) return;
+    downloadBlob(`atlas-${layer!.metric}-${d.level}-${d.period.replace("/", "-")}.csv`, new Blob([toCsv(["code", "name", "level", "members", "value", "unit", "suppression_status", "source_flag", "period", "entity", "source", "dataset_version"],
+      d.rows.map((r) => [r.code, r.name, d.level, (r.members ?? []).join(" "), r.value, unit, r.suppression_status, r.quality_flag, d.period, d.entity.label, d.provenance?.source?.name, d.provenance?.version?.label]))], { type: "text/csv" }));
   }
+  const selectedForMap = s.region.startsWith("D-") || s.region.startsWith("R-") ? { group: s.region } : { fips: s.region };
+  const missing = d ? d.rows.filter((r) => r.value === null) : [];
 
   return (
     <div className="space-y-5">
       <Card className="no-print">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <label className="flex flex-col gap-1 text-xs font-medium text-muted">Layer
-            <select className="w-full rounded-md border border-line bg-surface px-2.5 py-1.5 text-sm font-normal text-fg" value={s.metric} onChange={(e) => set({ metric: e.target.value, period: "", base: "" })}>
-              {groups.map(([dom, label]) => <optgroup key={dom} label={label}>{allLayers.filter((l) => l.domain === dom).map((l) => <option key={l.metric} value={l.metric}>{l.name}</option>)}</optgroup>)}
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+          <label className="flex flex-col gap-1 text-xs font-medium text-muted lg:col-span-2">Layer
+            <select className="w-full rounded-md border border-line bg-surface px-2.5 py-1.5 text-sm font-normal text-fg" value={layer.metric} onChange={(e) => set({ metric: e.target.value, period: "", base: "", level: "", entity: "" })}>
+              {DOMAINS.map(([dom, label]) => { const ls = o.layers.filter((l) => l.domain === dom); return ls.length ? <optgroup key={dom} label={label}>{ls.map((l) => <option key={l.metric} value={l.metric}>{l.name}</option>)}</optgroup> : null; })}
+              {o.layers.some((l) => !DOMAINS.some(([dm]) => dm === l.domain)) && <optgroup label="Other">{o.layers.filter((l) => !DOMAINS.some(([dm]) => dm === l.domain)).map((l) => <option key={l.metric} value={l.metric}>{l.name}</option>)}</optgroup>}
+              {derived.length > 0 && <optgroup label="Change between two years (computed)">{derived.map((l) => <option key={l.metric} value={l.metric}>{l.name}</option>)}</optgroup>}
             </select>
           </label>
-          <Select label="Industry" value={entity} onChange={(v) => set({ entity: v })} options={(layer?.entities ?? []).map((e) => ({ value: e.key, label: `${e.key.replace("naics:", "")} ${e.label}` }))} />
-          {isChange && <Select label="From year" value={base} onChange={(v) => set({ base: v })} options={(layer?.periods ?? []).filter((p) => p < period).map((p) => ({ value: p, label: p }))} />}
-          <Select label={isChange ? "To year" : "Year"} value={period} onChange={(v) => set({ period: v })} options={(layer?.periods ?? []).filter((p) => !isChange || p > (layer?.periods[0] ?? "")).map((p) => ({ value: p, label: p }))} />
+          {layer.entities.length > 1 ? <Select label="Industry or activity" value={entity?.key ?? ""} onChange={(v) => set({ entity: v })} options={layer.entities.map((e) => ({ value: e.key, label: e.key.startsWith("naics:") ? `${e.key.slice(6)} ${e.label}` : e.label }))} />
+            : <div className="text-xs font-medium text-muted">Industry or activity<p className="mt-1.5 text-sm font-normal text-fg">{entity?.label}</p></div>}
+          {levels.length > 1 ? <Select label="Geography" value={level} onChange={(v) => set({ level: v, region: "US" })} options={levels.map((l) => ({ value: l, label: LEVEL_LABEL[l] ?? l }))} />
+            : <div className="text-xs font-medium text-muted">Geography<p className="mt-1.5 text-sm font-normal text-fg">{LEVEL_LABEL[level] ?? level} only</p></div>}
+          <div className="flex gap-2">
+            {isDerived && <Select className="flex-1" label="Base year" value={base ?? ""} onChange={(v) => set({ base: v })} options={periods.filter((p) => p < period).map((p) => ({ value: p, label: p }))} />}
+            <Select className="flex-1" label={isDerived ? "Compare year" : "Year"} value={period} onChange={(v) => set({ period: v })} options={(isDerived ? periods.slice(1) : periods).map((p) => ({ value: p, label: p }))} />
+          </div>
         </div>
-        {layer && <p className="mt-3 text-sm text-muted"><span className="font-medium text-fg">{layer.name}.</span> {layer.definition} {layer.limitations}</p>}
+        <p className="mt-3 text-sm text-muted"><span className="font-medium text-fg">{layer.name}.</span> {layer.definition} {layer.limitations}</p>
+        {isDerived && <p className="mt-1 text-xs text-muted">A change layer needs a base year: the map shows the percentage change from the base year to the compare year.</p>}
       </Card>
 
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_360px]">
+      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_380px]">
         <Card>
-          <CardTitle sub={data.data ? `${data.data.entity.label} · ${data.data.period.replace("/", " to ")} · select a state for detail` : undefined}
-            action={<Button size="sm" onClick={exportCsv} disabled={!data.data}>Download CSV</Button>}>{data.data?.metric.name ?? layer?.name ?? "Map"}</CardTitle>
-          {data.loading && !data.data ? <Loading label="Loading map data" rows={2} /> : data.error ? <ErrorState message={data.error} onRetry={data.reload} />
-            : data.data && <ChoroplethMap rows={data.data.rows} unit={unit} diverging={data.data.diverging} title={`${data.data.metric.name}, ${data.data.entity.label}, ${data.data.period}`} selected={s.state || null} onSelect={(code) => set({ state: code === s.state ? "" : code })} />}
-          {data.data && (
-            <p className="mt-2 text-xs text-muted">
-              {data.data.national?.value != null && <>United States: <span className="num font-medium text-fg">{formatValue(data.data.national.value, unit)} {unit !== "USD" && unit !== "percent" ? unit : ""}</span>. </>}
-              {missing > 0 && <>{missing} of {data.data.rows.length} states have no published value (withheld by the source, suppressed for small cells, or not reported) and are drawn in grey — not as zero. </>}
-              Source: {data.data.provenance?.source?.publisher}, {data.data.provenance?.dataset?.name}.
-            </p>
-          )}
-        </Card>
-
-        <Card aria-live="polite">
-          {!s.state ? (
+          <CardTitle sub={d ? `${d.entity.label} · ${LEVEL_LABEL[d.level] ?? d.level} · ${d.period.replace("/", " to ")}${unit ? ` · ${unit}` : ""}` : undefined}
+            action={d ? <Button size="sm" onClick={exportCsv}>Download CSV</Button> : undefined}>{d?.metric?.name ?? layer.name}</CardTitle>
+          {data.loading && !d ? <Loading rows={3} label="Loading layer" /> : data.error ? <ErrorState message={data.error} onRetry={data.reload} /> : d ? (
             <>
-              <CardTitle sub="Top ten states with a published value">Ranking</CardTitle>
-              {ranked.length ? <ol className="space-y-1 text-sm">{ranked.slice(0, 10).map((r, i) => (
-                <li key={r.code}><button type="button" className="flex w-full items-baseline gap-2 rounded px-1 py-0.5 text-left hover:bg-surface-2" onClick={() => set({ state: r.code })}>
-                  <span className="num w-5 text-xs text-muted">{i + 1}</span><span className="flex-1">{r.name}</span><span className="num font-medium">{formatValue(r.value, unit)}</span>
-                </button></li>))}</ol> : <p className="text-sm text-muted">No published values for this selection.</p>}
-              <p className="mt-3 text-xs text-muted">Rankings describe where economic activity is recorded. They say nothing about risk, safety or security.</p>
+              <AtlasMap cells={cells} breakValues={breakValues} scale={scale} unit={unit} title={`${d.metric?.name ?? layer.name}, ${d.entity.label}, ${d.period}`} selected={selectedForMap} onSelect={selectFromMap} />
+              {d.level !== "state" && <Callout title={`Values belong to the ${d.level === "division" ? "Census division" : "Census region"}, not the state`}>Each state is shaded with the value of the {d.level} it belongs to. The source publishes this statistic only for {LEVEL_LABEL[d.level]?.toLowerCase()}; it cannot be split into states.</Callout>}
+              {d.diverging && <p className="mt-2 text-xs text-muted">{d.midpoint === 1 ? "Diverging scale centred on 1.0: above 1.0 the industry is more concentrated in the state than in the nation, below 1.0 less." : "Diverging scale centred on zero: growth in one direction, decline in the other."}</p>}
+              {d.national && <p className="mt-2 text-sm">United States: <span className="num font-semibold">{fmt(d.national.value)}</span>{unit && unit !== "USD" && unit !== "percent" && unit !== "ratio" ? ` ${unit}` : ""}{d.national.detail && <span className="text-muted"> ({d.national.detail})</span>}</p>}
+              {missing.length > 0 && <p className="mt-1 text-xs text-caution">{missing.length} {d.level === "state" ? "states" : "areas"} have no published value ({Array.from(new Set(missing.map((r) => suppressionLabel(r.suppression_status) || "not available"))).join("; ").toLowerCase()}). They are not zero.</p>}
             </>
-          ) : region.loading ? <Loading label="Loading state" rows={2} /> : region.error || !region.data ? <ErrorState message={region.error ?? "Not found"} onRetry={region.reload} /> : (
-            <RegionPanel data={region.data} onClose={() => set({ state: "" })} />
-          )}
+          ) : null}
+          <label className="no-print mt-3 flex max-w-sm flex-col gap-1 text-xs font-medium text-muted">Profile of
+            <select className="w-full rounded-md border border-line bg-surface px-2.5 py-1.5 text-sm font-normal text-fg" value={s.region} onChange={(e) => set({ region: e.target.value })}>
+              <option value="US">United States</option>
+              {d && d.level !== "state" && <optgroup label={LEVEL_LABEL[d.level]}>{d.rows.map((r) => <option key={r.code} value={r.code}>{r.name}</option>)}</optgroup>}
+              <optgroup label="States">{STATES.map(([f, , n]) => <option key={f} value={f}>{n}</option>)}</optgroup>
+            </select>
+          </label>
         </Card>
+        <RegionPanel region={region} onSelect={(code) => set({ region: code })} />
       </div>
 
-      {data.data && (
+      {d && (
         <Card>
-          <CardTitle sub="The same data as the map, for screen readers, sorting and checking. Empty cells are missing values.">Data table</CardTitle>
-          <DataTable caption={`${data.data.metric.name} by state`} rows={data.data.rows} pageSize={51} dense initialSort={{ key: "value", dir: "desc" }} columns={[
-            { key: "name", header: "State", cell: (r) => <button type="button" className="link" onClick={() => set({ state: r.code })}>{r.name}</button>, value: (r) => r.name },
-            { key: "value", header: `${data.data.metric.name} (${unit})`, align: "right", cell: (r) => r.value === null ? <span className="text-muted">{suppressionLabel(r.suppression_status) || "Not available"}</span> : formatValue(r.value, unit, { compact: false }), value: (r) => r.value },
-            ...(data.data.derived ? [{ key: "detail", header: "Detail" }] : []),
+          <CardTitle sub="Sortable. Withheld and unavailable values are labelled, never shown as zero.">Values by {d.level === "state" ? "state" : d.level}</CardTitle>
+          <DataTable caption={`${d.metric?.name ?? layer.name} by ${d.level}`} rows={d.rows} pageSize={d.level === "state" ? 51 : 15} dense initialSort={{ key: "value", dir: "desc" }} columns={[
+            { key: "name", header: d.level === "state" ? "State" : "Area", cell: (r) => <button type="button" className="link text-left" onClick={() => set({ region: r.code })}>{r.name}</button>, value: (r) => r.name },
+            ...(d.level !== "state" ? [{ key: "members", header: "Member states", cell: (r: Row) => (r.members ?? []).join(", "), value: (r: Row) => (r.members ?? []).join(" ") }] : []),
+            { key: "value", header: d.metric?.name ?? "Value", align: "right" as const, cell: (r: Row) => r.value === null ? <span className="text-muted">{suppressionLabel(r.suppression_status) || "Not available"}</span> : fmt(r.value), value: (r: Row) => r.value },
+            { key: "detail", header: "Detail", cell: (r: Row) => r.detail ? <span className="text-xs text-muted">{r.detail}</span> : null, value: (r: Row) => r.detail },
             { key: "quality_flag", header: "Source flag" },
           ]} />
         </Card>
       )}
 
-      {data.data?.provenance?.source && (
+      <div className="grid gap-5 lg:grid-cols-2">
         <Card>
-          <CardTitle>About this layer</CardTitle>
-          <div className="grid gap-4 text-sm md:grid-cols-2">
-            <div className="space-y-2">
-              <p><span className="font-medium">Definition. </span>{data.data.metric.definition}</p>
-              {data.data.coverage && <p><span className="font-medium">Coverage. </span>{data.data.coverage}</p>}
-              <p><span className="font-medium">Source. </span><a className="link" href={data.data.provenance.source.url} target="_blank" rel="noreferrer noopener">{data.data.provenance.source.name}</a>, {data.data.provenance.source.publisher}. Retrieved {data.data.provenance.version.retrieved_at}; last verified {data.data.provenance.version.last_verified ?? "not yet"}.</p>
+          <CardTitle>Provenance</CardTitle>
+          {d?.provenance ? (
+            <div className="space-y-2 text-sm">
+              <ProvenanceLine p={d.provenance} />
+              <DefinitionList items={[
+                ["Definition", d.metric?.definition], ["Period", d.period.replace("/", " to ")], ["Coverage", d.coverage ?? d.provenance.dataset?.coverage],
+                ["Methodology", d.provenance.dataset?.methodology], ["Limitations", [d.metric?.limitations, d.provenance.dataset?.limitations].filter(Boolean).join(" ") || null],
+                ["Last verified", d.provenance.version?.last_verified ?? "Not yet verified"], ["Computed by the Atlas", d.derived ? "Yes: percentage change between two published values" : null],
+              ]} />
+              <p><Link className="link" href={`/data?dataset=${d.provenance.dataset?.slug ?? ""}`}>Dataset record in Data and Methodology</Link></p>
             </div>
-            <div className="space-y-2">
-              {data.data.provenance.dataset.methodology && <p><span className="font-medium">Methodology. </span>{data.data.provenance.dataset.methodology}</p>}
-              <p><span className="font-medium">Limitations. </span>{[data.data.metric.limitations, data.data.provenance.dataset.limitations].filter(Boolean).join(" ")}</p>
-            </div>
+          ) : <p className="text-sm text-muted">Choose a layer to see its source.</p>}
+        </Card>
+        <Card>
+          <CardTitle>Geography and normalisation</CardTitle>
+          <div className="space-y-2 text-sm">
+            <p>{o.geography}</p>
+            <p>{o.normalization}</p>
+            {o.planned_layers.length > 0 && <div><h3 className="text-sm font-semibold">Planned layers</h3><ul className="mt-1 flex flex-wrap gap-1.5">{o.planned_layers.map((p) => <li key={p}><Badge tone="caution">Planned · {p}</Badge></li>)}</ul><p className="mt-1 text-xs text-muted">Not available yet; nothing is shown for them.</p></div>}
           </div>
         </Card>
-      )}
-
-      <Callout title="Disclosure controls on this map">
-        {opts.data.geography} Values the source withholds stay withheld, and environmental cells built from fewer than three reporting facilities are suppressed by the Atlas. Layers planned but not yet available: {opts.data.planned_layers.join("; ")}.
-      </Callout>
+      </div>
     </div>
   );
 }
 
-function RegionPanel({ data, onClose }: { data: any; onClose: () => void }) {
-  const head: Observation[] = data.headline;
-  const hist = data.history.filter((h: any) => ["establishments", "employment"].includes(h.metric));
+function ObsList({ rows, caption }: { rows: Observation[]; caption: string }) {
+  const sources = Array.from(new Map(rows.map((o) => [o.dataset.slug, o])).values());
   return (
     <div>
-      <div className="mb-2 flex items-start justify-between gap-2">
-        <div><h2 className="text-base font-semibold">{data.region.name}</h2><p className="text-xs text-muted">{data.region.census_region} census region · chemical manufacturing (NAICS 325)</p></div>
-        <Button size="sm" variant="ghost" onClick={onClose}>Back to ranking</Button>
-      </div>
-      <dl className="divide-y divide-line text-sm">
-        {head.map((o) => (
-          <div key={o.id} className="flex items-baseline justify-between gap-3 py-1.5">
-            <dt className="text-muted">{o.metric.name} <span className="text-xs">({o.period})</span></dt>
-            <dd className="num text-right font-medium">{o.value === null ? <span className="font-normal text-muted">{suppressionLabel(o.suppression_status) || "Not available"}</span> : <>{formatValue(o.value, o.unit)} {o.unit !== "USD" ? <span className="text-xs font-normal text-muted">{o.unit}</span> : null}</>}</dd>
-          </div>
-        ))}
-      </dl>
-      {data.composition.length > 0 && (
-        <div className="mt-4">
-          <h3 className="text-sm font-semibold">Establishments by industry group ({data.composition[0].period})</h3>
-          <ul className="mt-1 space-y-0.5 text-sm">
-            {data.composition.map((c: any) => (
-              <li key={c.entity_key} className="flex items-baseline justify-between gap-3"><Link className="link min-w-0 truncate" href={`/industries/${c.entity_key.replace("naics:", "")}`}>{c.label}</Link>
-                <span className="num">{c.value === null ? <span className="text-muted">withheld</span> : c.value.toLocaleString()}</span></li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {hist.map((h: any) => h.series.filter((p: any) => p.value !== null).length > 1 && (
-        <div key={h.metric} className="mt-4"><LineChart title={`${h.name}, ${data.region.name}`} unit={h.unit} height={150} series={[{ name: h.name, data: h.series.map((p: any) => [p.period, p.value]) }]} /></div>
-      ))}
-      {head[0] && <details className="mt-3 text-sm"><summary className="cursor-pointer font-medium text-accent">Definition and source</summary><div className="mt-2"><ProvenanceDetails o={head.find((o) => o.metric.slug === "establishments") ?? head[0]} /></div></details>}
-      <p className="mt-3 text-xs text-muted">{data.note}</p>
+      <table className="w-full text-sm">
+        <caption className="sr-only">{caption}</caption>
+        <tbody>{rows.map((o) => (
+          <tr key={o.id} className="border-t border-line align-top">
+            <th scope="row" className="py-1 pr-2 text-left font-normal">{o.metric.name}<span className="block text-xs text-muted">{o.entity.label ?? o.entity.key} · {o.period}</span></th>
+            <td className="num py-1 text-right">{o.value === null ? <span className="text-muted">{suppressionLabel(o.suppression_status) || "Not available"}</span> : o.unit === "ratio" ? o.value.toFixed(2) : formatValue(o.value, o.unit, { compact: false })}{o.value !== null && o.unit !== "USD" && o.unit !== "ratio" && <span className="block text-xs text-muted">{o.unit}</span>}</td>
+          </tr>
+        ))}</tbody>
+      </table>
+      <div className="mt-1 space-y-0.5">{sources.map((o) => <ProvenanceLine key={o.dataset.slug} p={o} />)}</div>
     </div>
+  );
+}
+
+function HistoryChart({ history, regionName }: { history: any[]; regionName: string }) {
+  const [i, setI] = useState(0);
+  const h = history[Math.min(i, history.length - 1)];
+  return (
+    <section>
+      <h3 className="mb-1 text-sm font-semibold">Over time</h3>
+      {history.length > 1 && <Select label="Series" value={String(i)} onChange={(v) => setI(Number(v))} options={history.map((x, n) => ({ value: String(n), label: `${x.name} · ${x.entity}` }))} />}
+      <LineChart height={180} title={`${h.name}, ${h.entity}, ${regionName}`} unit={h.unit === "ratio" ? "" : h.unit} zeroBased={h.unit !== "USD" && h.unit !== "ratio"} series={[{ name: `${h.name} (${h.entity})`, data: h.series.map((p: any) => [p.period, p.value]) }]} />
+    </section>
+  );
+}
+
+function RegionPanel({ region, onSelect }: { region: ApiState<any>; onSelect: (code: string) => void }) {
+  const r = region.data;
+  return (
+    <Card aria-live="polite" className="min-w-0">
+      {region.loading && !r ? <Loading rows={3} label="Loading profile" /> : region.error ? <ErrorState message={region.error} onRetry={region.reload} /> : r ? (
+        <div className="space-y-4">
+          <div>
+            <p className="text-xs text-muted">{r.region.level === "nation" ? "Nation" : r.region.level === "state" ? "State" : r.region.level === "division" ? "Census division" : "Census region"}</p>
+            <h2 className="text-lg font-semibold">{r.region.name}</h2>
+            {r.region.level === "state" && <p className="mt-1 text-xs text-muted">
+              {r.region.census_division && <button type="button" className="link" onClick={() => onSelect(`D-${r.region.census_division}`)}>{r.region.census_division} division</button>}
+              {r.region.census_region && <> · <button type="button" className="link" onClick={() => onSelect(`R-${r.region.census_region}`)}>{r.region.census_region} region</button></>}</p>}
+            {r.region.members?.length > 0 && <p className="mt-1 text-xs text-muted">Member states: {r.region.members.map((a: string, i: number) => <span key={a}>{i > 0 && ", "}<button type="button" className="link" onClick={() => onSelect(FIPS_BY_ABBREV[a])}>{a}</button></span>)}</p>}
+            {r.region.code !== "US" && <button type="button" className="link mt-1 text-xs" onClick={() => onSelect("US")}>Back to the United States</button>}
+          </div>
+          {r.headline.length > 0 && <section><h3 className="text-sm font-semibold">Headline statistics</h3><ObsList rows={r.headline} caption={`Headline statistics, ${r.region.name}`} /></section>}
+          {r.history.length > 0 && <HistoryChart key={r.region.code} history={r.history} regionName={r.region.name} />}
+          {r.footprints.length > 0 && <section><h3 className="text-sm font-semibold">Subsector footprints</h3><p className="mb-1 text-xs text-muted">Sum of each subsector&rsquo;s primary NAICS codes. One program per table; a dash means a component is withheld.</p>
+            {r.footprints.map((f: any) => (
+              <table key={`${f.program}-${f.measure}`} className="mb-3 w-full text-sm">
+                <caption className="mb-1 text-left text-xs font-medium text-muted">{f.program_label}, {f.measure} ({f.period})</caption>
+                <tbody>{f.subsectors.map((x: any) => <tr key={x.subsector} className="border-t border-line"><th scope="row" className="py-1 pr-2 text-left font-normal">{subsectorName(x.subsector)}</th><td className="num py-1 text-right">{x.value === null ? <span className="text-muted" title={x.missing?.length ? `Withheld components: ${x.missing.join(", ")}` : undefined}>—</span> : formatValue(x.value, f.unit, { compact: false })}</td></tr>)}</tbody>
+              </table>
+            ))}</section>}
+          {r.buildings.length > 0 && <section><h3 className="text-sm font-semibold">Commercial buildings (CBECS 2018)</h3><p className="text-xs text-muted">All commercial buildings: the whole stock, not the CISA sector. Activities: <Link className="link" href="/energy">Buildings and Energy</Link>.</p>
+            <ObsList rows={r.buildings.filter((o: Observation) => o.entity.key === "cbecs:all-buildings")} caption={`CBECS 2018, ${r.region.name}`} /></section>}
+          {r.region.level === "state" && r.region.census_division && <p className="text-xs text-muted">CBECS publishes building statistics only for regions and divisions. <button type="button" className="link" onClick={() => onSelect(`D-${r.region.census_division}`)}>See the {r.region.census_division} division</button>.</p>}
+          {!r.headline.length && !r.footprints.length && !r.buildings.length && <p className="text-sm text-muted">No statistics are published for this area in the loaded datasets.</p>}
+          <p className="text-xs text-muted">{r.note}</p>
+        </div>
+      ) : <p className="text-sm text-muted">Select a state on the map or in the list to see its profile.</p>}
+    </Card>
   );
 }

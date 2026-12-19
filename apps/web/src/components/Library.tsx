@@ -17,7 +17,7 @@ export async function Library({ href, title, description, table, qs = "", noun, 
       <PageHeader title={title} description={description} crumbs={crumbsFor(href)} badges={<><Badge>{items.length} {noun}</Badge>{badges}</>} />
       {notice}
       {before?.(items)}
-      <section aria-label={`All ${noun}`}><ContentBrowser items={items} noun={noun} facets={facets} metaKeys={metaKeys} initial={initial} /></section>
+      <section aria-label={`All ${noun}`}><ContentBrowser key={JSON.stringify(initial ?? {})} items={items} noun={noun} facets={facets} metaKeys={metaKeys} initial={initial} /></section>
       {after}
     </div>
   );

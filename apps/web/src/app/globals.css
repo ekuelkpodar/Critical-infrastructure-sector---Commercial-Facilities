@@ -2,7 +2,8 @@
 @source "../../../../packages/ui/src";
 @source "../../../../packages/visualizations/src";
 
-/* Design tokens. Colour carries meaning: teal = positive, amber = caution, red = genuine warning. */
+/* Design tokens. Palette: navy (navigation), slate (text and lines), teal (interactive accent), cyan (highlight),
+   emerald (positive), amber (caution) and an accessible red for genuine warnings. All text pairs meet WCAG 2.2 AA. */
 :root {
   color-scheme: light;
   --bg: #f4f6f9;
@@ -11,11 +12,13 @@
   --fg: #0f1b2d;
   --muted: #4d5b73;
   --line: #d6dde8;
-  --accent: #1757ac;
-  --accent-soft: #e3eefc;
+  --accent: #0f766e;
+  --accent-soft: #dcf3ef;
   --accent-fg: #ffffff;
-  --nav: #0b1a30;
-  --nav-2: #13294a;
+  --highlight: #0e7490;
+  --highlight-soft: #dff4f9;
+  --nav: #0a1b2e;
+  --nav-2: #12304a;
   --nav-fg: #d6dfec;
   --nav-muted: #93a3bd;
   --positive: #04705a;
@@ -41,9 +44,11 @@
   --fg: #e7edf6;
   --muted: #9dabc2;
   --line: #27354f;
-  --accent: #84b9f3;
-  --accent-soft: #17305a;
-  --accent-fg: #06101f;
+  --accent: #5eead4;
+  --accent-soft: #0f3a37;
+  --accent-fg: #04201c;
+  --highlight: #67d4ec;
+  --highlight-soft: #0d3340;
   --nav: #070d18;
   --nav-2: #101c31;
   --nav-fg: #d6dfec;
@@ -73,6 +78,8 @@
   --color-accent: var(--accent);
   --color-accent-soft: var(--accent-soft);
   --color-accent-fg: var(--accent-fg);
+  --color-highlight: var(--highlight);
+  --color-highlight-soft: var(--highlight-soft);
   --color-nav: var(--nav);
   --color-nav-2: var(--nav-2);
   --color-nav-fg: var(--nav-fg);

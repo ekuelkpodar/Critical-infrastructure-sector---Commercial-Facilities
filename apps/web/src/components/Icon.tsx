@@ -1,13 +1,15 @@
 import {
-  Activity, BarChart3, BookOpen, Building2, ClipboardCheck, Cpu, Database, Factory, FileText, FlaskConical, Fuel, GitBranch, GraduationCap, HardHat,
-  History, Landmark, Layers, LayoutDashboard, Leaf, LifeBuoy, Lock, Map, MessagesSquare, Mountain, Network, Pill, Rocket, Scale, Share2, ShieldAlert,
-  ShieldCheck, Ship, Siren, Sparkles, Sprout, TrendingUp, Waypoints, Wind, Circle, type LucideIcon,
+  Activity, BarChart3, BedDouble, BookA, BookOpen, Box, Building, Building2, Calculator, Circle, ClipboardCheck, Clapperboard, CloudLightning,
+  Construction, Cpu, Database, Dices, EyeOff, FileText, GitBranch, GraduationCap, HardHat, History, Landmark, LayoutDashboard, LayoutGrid,
+  LifeBuoy, Lock, Map, MessagesSquare, MonitorSmartphone, Network, RefreshCcw, Rocket, Route, Scale, Share2, ShieldAlert, ShieldCheck,
+  ShoppingBag, Siren, Tent, TrendingUp, Trophy, Users, Warehouse, Waypoints, Workflow, Zap, type LucideIcon,
 } from "lucide-react";
 
 const ICONS: Record<string, LucideIcon> = {
-  Activity, BarChart3, BookOpen, Building2, ClipboardCheck, Cpu, Database, Factory, FileText, FlaskConical, Fuel, GitBranch, GraduationCap, HardHat,
-  History, Landmark, Layers, LayoutDashboard, Leaf, LifeBuoy, Lock, Map, MessagesSquare, Mountain, Network, Pill, Rocket, Scale, Share2, ShieldAlert,
-  ShieldCheck, Ship, Siren, Sparkles, Sprout, TrendingUp, Waypoints, Wind,
+  Activity, BarChart3, BedDouble, BookA, BookOpen, Box, Building, Building2, Calculator, ClipboardCheck, Clapperboard, CloudLightning,
+  Construction, Cpu, Database, Dices, EyeOff, FileText, GitBranch, GraduationCap, HardHat, History, Landmark, LayoutDashboard, LayoutGrid,
+  LifeBuoy, Lock, Map, MessagesSquare, MonitorSmartphone, Network, RefreshCcw, Rocket, Route, Scale, Share2, ShieldAlert, ShieldCheck,
+  ShoppingBag, Siren, Tent, TrendingUp, Trophy, Users, Warehouse, Waypoints, Workflow, Zap,
 };
 
 export function Icon({ name, size = 16, className }: { name: string; size?: number; className?: string }) {

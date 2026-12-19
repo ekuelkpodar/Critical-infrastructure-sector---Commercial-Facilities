@@ -6,6 +6,8 @@ import { classBreaks, classIndex } from "../../../../packages/visualizations/src
 import { inkOn } from "../../../../packages/visualizations/src/options";
 import { toCsv } from "../../../../packages/visualizations/src/theme";
 import { EXTRA_LINKS, NAV, findModule } from "../lib/nav";
+import { classOf, mapBreaks } from "../components/intelligence/AtlasMap";
+import { monthRange } from "../components/intelligence/shared";
 
 describe("formatValue", () => {
   it("renders missing values as a dash, never as zero", () => {
@@ -54,6 +56,24 @@ describe("choropleth classes", () => {
   });
 });
 
+describe("atlas map classes", () => {
+  it("centres location-quotient classes on 1.0", () => {
+    const b = mapBreaks([0.6, 0.8, 0.9, 0.95, 1, 1.02, 1.1, 1.3, 1.6], { kind: "diverging", midpoint: 1 });
+    expect(b).toHaveLength(4);
+    expect(b[0] + b[3]).toBeCloseTo(2, 5);
+    expect(b[1] + b[2]).toBeCloseTo(2, 5);
+    expect(classOf(1, b)).toBe(2);
+  });
+  it("keeps sequential breaks increasing and handles no data", () => {
+    const b = mapBreaks([5, 1, 9, 3, 7, 2, 8], { kind: "sequential" });
+    expect([...b].sort((x, y) => x - y)).toEqual(b);
+    expect(mapBreaks([], { kind: "sequential" })).toEqual([]);
+  });
+  it("lists every month so unpublished months stay gaps", () => {
+    expect(monthRange("2025-11", "2026-02")).toEqual(["2025-11", "2025-12", "2026-01", "2026-02"]);
+  });
+});
+
 describe("chart helpers", () => {
   it("chooses readable ink for light and dark fills", () => {
     expect(inkOn("#f2a600")).toBe("#0b1a30");
@@ -66,22 +86,24 @@ describe("chart helpers", () => {
 
 describe("navigation", () => {
   const modules = NAV.flatMap((g) => g.modules);
-  it("has seven groups and thirty-six modules with unique routes", () => {
-    expect(NAV).toHaveLength(7);
-    expect(modules).toHaveLength(36);
-    expect(new Set(modules.map((m) => m.href)).size).toBe(36);
+  it("has nine groups and forty-eight modules with unique routes", () => {
+    expect(NAV).toHaveLength(9);
+    expect(modules).toHaveLength(48);
+    expect(new Set(modules.map((m) => m.href)).size).toBe(48);
   });
   it("links only to routes that exist (no dead navigation)", () => {
     const app = fileURLToPath(new URL("../app", import.meta.url));
     const routed = (href: string) => {
       if (existsSync(`${app}${href}/page.tsx`)) return true;
-      const parent = href.slice(0, href.lastIndexOf("/"));            // e.g. /segments/petrochemicals -> /segments/[slug]
+      const parent = href.slice(0, href.lastIndexOf("/"));            // e.g. /subsectors/lodging -> /subsectors/[slug]
       return ["[slug]", "[code]"].some((d) => existsSync(`${app}${parent}/${d}/page.tsx`));
     };
     for (const m of [...modules, ...EXTRA_LINKS]) expect(routed(m.href), m.href).toBe(true);
   });
   it("resolves detail pages to their module", () => {
-    expect(findModule("/chemicals/ammonia")?.module.href).toBe("/chemicals");
+    expect(findModule("/facilities/full-service-hotel")?.module.href).toBe("/facilities");
+    expect(findModule("/subsectors/lodging")?.module.href).toBe("/subsectors/lodging");
+    expect(findModule("/industries/721110")?.module.href).toBe("/industries");
     expect(findModule("/cyber-defense/network-segmentation")?.module.href).toBe("/cyber-defense");
     expect(findModule("/nope")).toBeNull();
   });

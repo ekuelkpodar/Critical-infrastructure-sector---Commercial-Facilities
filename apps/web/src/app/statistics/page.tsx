@@ -5,14 +5,15 @@ import { Badge, Callout, Loading } from "@atlas/ui";
 import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { StatExplorer } from "@/components/StatExplorer";
 
-export const metadata: Metadata = { title: "Production Statistics", description: "National production indicators for the chemical sector: fertilizer production and use by nutrient and the number of chemicals reported to EPA, each as dated observations." };
+export const metadata: Metadata = { title: "Statistics Explorer", description: "Every statistical series ingested by the Commercial Facilities Intelligence Atlas, by indicator, industry or activity, geography and period, with CSV export and full provenance." };
 
 export default function Page() {
   return (
     <div>
-      <PageHeader title="Production Statistics" crumbs={crumbsFor("/statistics")} badges={<Badge tone="accent">Public statistics</Badge>} description="National production indicators for the chemical sector: fertilizer production and use by nutrient and the number of chemicals reported to EPA, each as dated observations." />
-      <div className="mb-5"><Callout title="What is and is not here">Loaded: FAOSTAT fertilizer production and agricultural use by nutrient, and the count of chemicals reported under EPA Chemical Data Reporting. Not loaded: CDR production volumes, USGS mineral commodity data and Census product shipments. A reporting population is never presented as the whole industry.</Callout></div>
-      <Suspense fallback={<Loading />}><StatExplorer domains={["production"]} defaultMetric="fertilizer-production" /></Suspense>
+      <PageHeader title="Statistics Explorer" crumbs={crumbsFor("/statistics")} badges={<><Badge tone="accent">Public statistics</Badge><Badge>CSV export with provenance</Badge></>}
+        description="Every ingested series in one place: County Business Patterns, QCEW, SUSB, CBECS and Census construction spending. Pick an indicator, a geography and a period; every view has its own shareable URL and CSV download." />
+      <div className="mb-5"><Callout title="How to read these numbers">Each indicator comes from one program and keeps its own reference period. Establishments, firms and buildings are different units and are never combined. Withheld values are labelled, never shown as zero. Curated views: <Link className="link" href="/economy">Economic Intelligence</Link>, <Link className="link" href="/energy">Buildings and Energy</Link>, <Link className="link" href="/construction">Construction Activity</Link>.</Callout></div>
+      <Suspense fallback={<Loading />}><StatExplorer defaultMetric="qcew-employment" /></Suspense>
     </div>
   );
 }

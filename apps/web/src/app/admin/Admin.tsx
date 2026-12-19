@@ -1,11 +1,14 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Badge, Button, Card, CardTitle, EmptyState, ErrorState, Loading, cx } from "@atlas/ui";
 import { useApp } from "@/components/Providers";
 import { apiSend, useApi } from "@/lib/client";
 
 export function Admin() {
+  // Render the same placeholder as the server on the first client pass; the session may resolve before this segment hydrates.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
   const { me } = useApp();
   const staff = !!me?.authenticated && ["reviewer", "administrator"].includes(me.role);
   const admin = me?.role === "administrator";
@@ -13,7 +16,7 @@ export function Admin() {
   const users = useApi<{ roles: string[]; items: any[] }>(admin ? "/admin/users" : null);
   const audit = useApi<{ items: any[] }>(admin ? "/admin/audit?limit=60" : null);
   const [msg, setMsg] = useState<string | null>(null);
-  if (me === null) return <Loading label="Checking session" rows={1} />;
+  if (me === null || !mounted) return <Loading label="Checking session" rows={1} />;
   if (!staff) return <EmptyState title="Reviewer access required" action={<Link href="/account" className="rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-accent-fg">Go to account</Link>}>This area is for reviewers and administrators. Roles are granted by an administrator, or from the command line with <code>atlas set-role</code>.</EmptyState>;
 
   async function decide(id: number, approve: boolean) { setMsg(null); try { await apiSend("POST", `/admin/review/${id}`, { approve }); queue.reload(); audit.reload(); setMsg(approve ? "Approved and published." : "Rejected."); } catch (e: any) { setMsg(e.message); } }

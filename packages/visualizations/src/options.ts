@@ -138,16 +138,3 @@ function wrapLabel(name: string): string {
   return lines.join("\n");
 }
 
-export function radarOption(t: ChartTheme, o: { indicators: string[]; max: number; series: { name: string; values: (number | null)[]; slot?: number }[] }) {
-  return {
-    legend: legend(t, o.series.length > 1),
-    tooltip: tooltip(t, {}),
-    radar: { indicator: o.indicators.map((name) => ({ name, max: o.max, min: 0 })), radius: "54%", splitNumber: o.max,
-      axisName: { color: t.muted, fontSize: 10.5, lineHeight: 12, formatter: wrapLabel }, splitLine: { lineStyle: { color: t.line } }, axisLine: { lineStyle: { color: t.line } },
-      splitArea: { areaStyle: { color: ["transparent"] } } },
-    series: [{ type: "radar", symbolSize: 6, data: o.series.map((s, i) => {
-      const color = t.series[(s.slot ?? i) % t.series.length];
-      return { name: s.name, value: s.values.map((v) => v ?? 0), lineStyle: { width: 2, color }, itemStyle: { color }, areaStyle: { color, opacity: 0.14 } };
-    }) }],
-  };
-}

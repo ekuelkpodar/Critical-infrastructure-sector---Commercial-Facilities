@@ -165,3 +165,17 @@ def test_account_deletion_removes_personal_data(app):
         assert s.scalar(select(m.UserProfile).where(m.UserProfile.email == "gone@atlas-tests.org")) is None
         assert s.scalar(select(m.PrivateAssessment).where(m.PrivateAssessment.title == "mine")) is None
         assert s.scalar(select(m.SavedView).where(m.SavedView.token == token)) is None
+
+
+def test_collection_allowlist_matches_the_navigation():
+    """Every public module in the web navigation can be shared; private tools (assessment, assistant) cannot."""
+    import re
+    from pathlib import Path
+
+    from atlas_api.routers.private import is_public_path
+
+    nav = (Path(__file__).resolve().parents[2] / "apps/web/src/lib/nav.ts").read_text()
+    hrefs = set(re.findall(r'href: "(/[a-z0-9/-]*)"', nav)) | {"/subsectors/lodging"}
+    private = {"/assessment", "/assistant"}
+    assert [h for h in hrefs - private if not is_public_path(h)] == []
+    assert not any(is_public_path(h) for h in private | {"/account", "/admin", "/collections/x"})

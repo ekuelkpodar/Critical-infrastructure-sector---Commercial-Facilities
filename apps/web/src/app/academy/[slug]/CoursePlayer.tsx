@@ -4,7 +4,7 @@ import Link from "next/link";
 import { CheckCircle2, Circle, XCircle } from "lucide-react";
 import { Button, Card, cx } from "@atlas/ui";
 import { apiSend, useLocal } from "@/lib/client";
-import { PROGRESS_KEY, type Progress } from "../CourseGrid";
+import { PROGRESS_KEY, type Progress } from "@/components/security/progress";
 
 type Lesson = { slug: string; title: string; body: string[]; key_terms: { term: string; definition: string }[]; see_also: string[] };
 type Q = { id: number; question: string; options: string[] };

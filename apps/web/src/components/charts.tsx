@@ -1,6 +1,6 @@
 "use client";
 import { useRouter } from "next/navigation";
-import { EChart, type ChartTable, type Series, type TreeNode, barOption, lineOption, radarOption, sankeyOption, sunburstOption, treemapOption } from "@atlas/visualizations";
+import { EChart, type ChartTable, type Series, type TreeNode, barOption, lineOption, sankeyOption, sunburstOption, treemapOption } from "@atlas/visualizations";
 
 type Common = { title: string; description?: string; source?: string; height?: number };
 
@@ -43,9 +43,4 @@ export function SankeyChart({ nodes, links, onSelect, ...c }: Common & { nodes: 
   return <EChart {...c} deps={[nodes, links]} table={{ columns: ["From", "To", "What is exchanged"], rows: links.map((l) => [l.sourceLabel, l.targetLabel, l.label ?? ""]) }}
     onClick={(p) => onSelect?.(p.dataType === "edge" ? "edge" : "node", p.dataType === "edge" ? `${p.data.source}>${p.data.target}` : p.data.name)}
     option={(t) => sankeyOption(t, { nodes, links })} />;
-}
-
-export function RadarChart({ indicators, max, series, ...c }: Common & { indicators: string[]; max: number; series: { name: string; values: (number | null)[]; slot?: number }[] }) {
-  return <EChart {...c} deps={[indicators, series]} table={{ columns: ["Domain", ...series.map((s) => s.name)], rows: indicators.map((d, i) => [d, ...series.map((s) => s.values[i])]) }}
-    option={(t) => radarOption(t, { indicators, max, series })} />;
 }

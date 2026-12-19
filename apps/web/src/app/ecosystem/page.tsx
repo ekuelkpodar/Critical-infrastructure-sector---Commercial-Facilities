@@ -1,60 +1,47 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { Badge, Callout, Card, CardTitle, SourceList } from "@atlas/ui";
-import { SunburstChart } from "@/components/charts";
-import { LinkCard } from "@/components/content";
+import { Badge, Callout, Card, SourceList } from "@atlas/ui";
+import { getList } from "@/components/content";
 import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { api } from "@/lib/api";
-import { sourceLine } from "@/lib/series";
 
-export const metadata: Metadata = { title: "Industry Ecosystem", description: "The structure of the chemical sector: NAICS 325 manufacturing plus distribution, storage, transport and end users classified elsewhere." };
+export const metadata: Metadata = { title: "Supporting Industry Ecosystem", description: "The service providers, contractors, owners and intermediaries around Commercial Facilities, each cross-referenced to the NAICS codes that classify them." };
+
+type Eco = { slug: string; name: string; summary: string; route: string; crosswalk: { system: string; code: string; title: string; note: string | null }[] };
 
 export default async function Ecosystem() {
-  const d = await api<any>("/industries");
-  const by = (parent: string | null) => d.industries.filter((i: any) => i.parent === parent);
-  const tree = by("325").map((g: any, n: number) => ({
-    name: `${g.code} ${short(g.title)}`, slot: n, value: g.establishments ?? undefined,
-    children: by(g.code).map((c: any) => ({ name: `${c.code} ${short(c.title)}`, value: c.establishments ?? undefined })).filter((c: any) => c.value),
-  })).filter((g: any) => g.value);
-  // A parent's value must equal the sum of its drawn children, or ECharts leaves a gap; let children define it when present.
-  for (const g of tree) if (g.children.length) delete (g as any).value;
+  const [d, list] = await Promise.all([api<any>("/industries"), getList("industry_categories")]);
+  const known = new Set<string>(d.industries.map((i: any) => i.code));
+  const eco = new Map<string, Eco>(d.ecosystem.map((e: Eco) => [e.slug, e]));
+  const categories = list.categories.map((c) => c.name);
   return (
     <div className="space-y-6">
-      <PageHeader title="Industry Ecosystem" crumbs={crumbsFor("/ecosystem")} badges={<><Badge tone="accent">NAICS 2022</Badge><Badge>{d.industries.length} manufacturing categories</Badge><Badge>{d.ecosystem.length} wider ecosystem categories</Badge></>}
-        description="Chemical manufacturing (NAICS 325) is the statistical core of the sector. The wider ecosystem also includes wholesalers, storage, transport and industrial users that official statistics classify under other codes." />
-      <Callout title="NAICS 325 is not the whole sector">{d.note}</Callout>
-      <div className="grid gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        <Card>
-          <CardTitle sub={`Inner ring: industry groups. Outer ring: industries with published counts. Sized by establishments, ${d.establishments_period}. Select a segment to zoom.`}>Chemical manufacturing by industry group</CardTitle>
-          <SunburstChart title={`NAICS 325 structure by establishments, ${d.establishments_period}`} unit="establishments" height={430} data={tree} source={sourceLine(d.establishments_provenance)} />
-          <p className="mt-2 text-xs text-muted">Only categories with a published national count are drawn; some detailed industries are not in the loaded extract.</p>
-        </Card>
-        <Card>
-          <CardTitle sub="Seven industry groups under NAICS 325" action={<Link className="link text-sm" href="/industries">Full taxonomy</Link>}>Manufacturing groups</CardTitle>
-          <ul className="divide-y divide-line">
-            {by("325").map((g: any) => (
-              <li key={g.code} className="py-2.5">
-                <Link href={`/industries/${g.code}`} className="group flex items-baseline gap-3">
-                  <span className="num w-12 shrink-0 font-mono text-sm text-muted">{g.code}</span>
-                  <span className="min-w-0 flex-1"><span className="font-medium group-hover:text-accent">{g.title}</span><span className="line-clamp-2 block text-sm text-muted">{g.description}</span></span>
-                  <span className="num shrink-0 text-sm text-muted">{g.establishments != null ? g.establishments.toLocaleString() : "—"}</span>
-                </Link>
-              </li>
-            ))}
+      <PageHeader title="Supporting Industry Ecosystem" crumbs={crumbsFor("/industries", "Supporting ecosystem")}
+        badges={<><Badge tone="accent">NAICS 2022 cross-references</Badge><Badge>{list.count} categories</Badge><Badge>{categories.length} groups</Badge></>}
+        description="Commercial facilities depend on a wide ring of other businesses: facility services, security contractors, property managers, owners and lessors, promoters, food service contractors, payment processors, builders and designers." />
+      <Callout title="Supporting industries are counted separately">{d.note} Several of these categories sit inside codes already counted in a subsector footprint (for example property managers within NAICS 531), so their statistics must never be added to subsector totals. See <Link className="link" href="/industries#crosswalk">the crosswalk</Link> for what is counted.</Callout>
+      {categories.map((cat) => (
+        <section key={cat} aria-labelledby={`cat-${cat}`}>
+          <h2 id={`cat-${cat}`} className="text-lg font-semibold">{cat}</h2>
+          <ul className="mt-2 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
+            {list.items.filter((i) => i.category === cat).map((i) => {
+              const e = eco.get(i.slug);
+              return (
+                <li key={i.slug}>
+                  <Card className="flex h-full flex-col">
+                    <h3 className="font-semibold"><Link className="hover:text-accent" href={i.route}>{i.name}</Link></h3>
+                    {i.summary && <p className="mt-1 text-sm text-muted">{i.summary}</p>}
+                    {e?.crosswalk?.length ? <ul className="mt-auto flex flex-wrap gap-1.5 pt-3">{e.crosswalk.map((c) => <li key={c.code}>{known.has(c.code)
+                      ? <Link href={`/industries/${c.code}`} title={c.title}><Badge tone="accent">NAICS {c.code}</Badge></Link>
+                      : <Badge title={c.title}>NAICS {c.code}</Badge>}</li>)}</ul> : null}
+                  </Card>
+                </li>
+              );
+            })}
           </ul>
-        </Card>
-      </div>
-      <section aria-labelledby="wider">
-        <h2 id="wider" className="text-lg font-semibold">The wider chemical ecosystem</h2>
-        <p className="mb-3 mt-1 max-w-[80ch] text-sm text-muted">Categories that handle, move, store or depend on chemicals but are counted under other NAICS codes. Each profile lists the codes it is cross-referenced to.</p>
-        <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">
-          {d.ecosystem.map((e: any) => (
-            <li key={e.slug}><LinkCard href={e.route} title={e.name} meta={e.crosswalk.slice(0, 4).map((c: any) => <Badge key={c.code} title={c.title}>NAICS {c.code}</Badge>)}>{e.summary}</LinkCard></li>
-          ))}
-        </ul>
-      </section>
+        </section>
+      ))}
       <Card><SourceList sources={d.sources} /></Card>
     </div>
   );
 }
-const short = (t: string) => t.replace(/ Manufacturing$/, "").replace(/, and /g, " and ").replace(/^(.{34}).+$/, "$1…");

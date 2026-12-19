@@ -262,10 +262,10 @@ def delete_assessment(assessment_id: int, who: User, db: Db) -> dict:
 # ----------------------------------------------------------------------------- shareable public collections
 # Only public application routes can be placed in a collection. Private areas are excluded by construction.
 _PUBLIC_PATH = re.compile(
-    r"^/(overview|ecosystem|atlas|graph|cross-sector|compare|subsectors|facilities|building-types|building-systems|lifecycle|facility-management|"
-    r"organizations|industries|economy|real-estate|markets|workforce|supply-chain|energy|water|environment|construction|technology|emerging-tech|"
-    r"cyber|cyber-defense|building-security|physical-security|public-safety|fire-life-safety|emergency|incidents|privacy|regulations|continuity|"
-    r"resilience|simulation|network-dynamics|scenarios|research|models|academy|glossary|quizzes|learning-paths|calculators|processes|data)(/[A-Za-z0-9\-]+)*(\?[A-Za-z0-9\-_=&%:.,+]*)?$")
+    r"^/(overview|ecosystem|atlas|graph|cross-sector|subsectors|facilities|building-types|building-viewer|building-systems|processes|"
+    r"industries|economy|energy|construction|statistics|supply-chain|organizations|workforce|technology|emerging-tech|"
+    r"cyber|cyber-defense|physical-security|public-safety|emergency|continuity|resilience|privacy|incidents|regulations|"
+    r"simulation|calculators|research|academy|learning-paths|glossary|reports|data|browse|search)(/[A-Za-z0-9\-]+)*(\?[A-Za-z0-9\-_=&%:.,+]*)?$")
 
 
 def is_public_path(path: str) -> bool:
