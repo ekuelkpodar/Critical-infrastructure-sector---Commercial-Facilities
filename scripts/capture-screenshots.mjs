@@ -5,27 +5,49 @@ import { chromium } from "@playwright/test";
 const BASE = process.env.ATLAS_E2E_URL ?? "http://localhost:3000";
 const OUT = new URL("../docs/screenshots/", import.meta.url).pathname;
 const SHOTS = [
-  ["overview", "/overview", "dark"],
-  ["overview-light", "/overview", "light"],
+  ["home", "/", "dark"],
+  ["overview", "/overview", "light"],
+  ["overview-dark", "/overview", "dark"],
+  ["subsectors", "/subsectors", "light"],
+  ["subsector-lodging", "/subsectors/lodging", "dark"],
   ["atlas", "/atlas", "light"],
-  ["chemical", "/chemicals/ammonia", "dark"],
-  ["graph", "/graph?path=from-gas-to-food", "dark", async (page) => { await page.waitForTimeout(4000); }],
-  ["supply-chain", "/supply-chain", "dark"],
-  ["cyber-defense", "/cyber-defense", "light"],
-  ["process-safety", "/process-safety", "dark"],
-  ["simulation", "/simulation?model=supply-disruption&seed=42", "dark", async (page) => { await page.getByRole("button", { name: "Run simulation" }).click(); await page.getByText("Average service level").waitFor(); }],
-  ["assessment", "/assessment", "light", async (page) => {
-    await page.getByRole("button", { name: /^Governance/ }).click();
-    const levels = [3, 2, 4, 1];
-    for (let i = 0; i < 4; i++) await page.getByRole("radio", { name: new RegExp(`^${levels[i]} `) }).nth(i).click();
-    await page.getByText(/4 of 52 practices rated/).waitFor();
+  ["atlas-divisions", "/atlas?level=division&metric=cbecs-buildings&entity=cbecs:all-buildings", "dark"],
+  ["facility-archetype", "/facilities/regional-enclosed-mall", "light"],
+  ["building-viewer-3d", "/building-viewer?profile=stadium", "dark", async (page) => {
+    await page.locator("canvas").first().waitFor(); await page.waitForTimeout(3000);
+    await page.locator("canvas").first().evaluate((el) => el.scrollIntoView({ block: "center" }));
   }, false],
-  ["academy", "/academy", "light"],
-  ["regulations", "/regulations", "dark"],
+  ["building-viewer-2d", "/building-viewer?profile=mall&view=2d", "light", async (page) => {
+    await page.locator("[role=tabpanel] svg").first().evaluate((el) => el.scrollIntoView({ block: "center" }));
+  }, false],
+  ["graph", "/graph?path=protecting-payment-data", "dark", async (page) => {
+    await page.waitForTimeout(4000);
+    await page.getByText("Protecting payment data at the point of sale").last().evaluate((el) => el.scrollIntoView({ block: "start" }));
+  }, false],
+  ["economy", "/economy", "light"],
+  ["cyber-defense", "/cyber-defense", "dark"],
+  ["simulation", "/simulation?model=hotel-revenue&seed=42", "dark", async (page) => {
+    await page.getByRole("button", { name: "Run simulation" }).click();
+    await page.getByText("Average RevPAR net of walk costs", { exact: true }).first().waitFor();
+  }],
+  ["calculators", "/calculators?calc=revpar", "light"],
+  ["assessment", "/assessment", "light", async (page) => {
+    await page.getByRole("button", { name: /^Cybersecurity governance/ }).click();
+    const levels = ["3", "2", "4", "1", "3"];
+    for (let i = 0; i < levels.length; i++) await page.locator("fieldset").nth(i).getByRole("radio", { name: new RegExp(`^${levels[i]} `) }).check({ force: true });
+    await page.getByText(/5 rated, 0 not applicable, of 80 practices/).waitFor();
+  }, false],
+  ["assistant", "/assistant", "dark", async (page) => {
+    await page.getByLabel("Your question").fill("How do hotels protect guest payment card data?");
+    await page.getByRole("button", { name: "Ask" }).click();
+    await page.getByText(/Passages used/).waitFor();
+  }, false],
+  ["regulations", "/regulations", "light"],
 ];
 
 const browser = await chromium.launch({ channel: "chrome" });
-for (const [name, path, theme, act, top = true] of SHOTS) {
+const ONLY = process.argv.slice(2);
+for (const [name, path, theme, act, top = true] of SHOTS.filter(([n]) => !ONLY.length || ONLY.includes(n))) {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, colorScheme: theme });
   await ctx.addInitScript((t) => { localStorage.setItem("atlas.theme", t); localStorage.setItem("atlas.tour", "done"); }, theme);
   const page = await ctx.newPage();

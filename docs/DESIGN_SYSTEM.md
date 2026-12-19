@@ -4,13 +4,16 @@ The interface should feel like a calm research instrument: dense where data is, 
 
 ## Colour
 
+The Commercial Facilities palette is navy (navigation `#0a1b2e`), slate (text and lines), teal (accent), cyan (highlight), emerald (positive), amber (caution) and an accessible red (danger).
+
 All colour is a CSS variable with a light and a dark value (`data-theme` on `<html>`, remembered in `localStorage`, defaulting to the system preference).
 
 | Token | Use |
 |---|---|
 | `--bg`, `--surface`, `--surface-2`, `--line` | page, cards, inset areas, borders |
 | `--fg`, `--muted` | text (never use a series colour for text) |
-| `--accent` (+ `-soft`, `-fg`) | links, primary actions, selection |
+| `--accent` (+ `-soft`, `-fg`) | links, primary actions, selection — teal (`#0f766e` light, `#5eead4` dark) |
+| `--highlight` (+ `-soft`) | secondary emphasis — cyan (`#0e7490` light, `#67d4ec` dark) |
 | `--nav*` | the navy sidebar, same in both themes |
 | `--positive`, `--caution`, `--danger` (+ `-soft`) | **status only**: verified / caveat / lapsed or error. Always paired with an icon or label |
 | `--synthetic` | anything fictional or simulated. Every synthetic result wears this badge |
