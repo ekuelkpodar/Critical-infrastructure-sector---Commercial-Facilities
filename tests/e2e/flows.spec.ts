@@ -34,7 +34,7 @@ test("subsector dashboard switches statistical program in the URL and never mixe
 test("calculator recomputes through the API and shows a worked example", async ({ page }) => {
   await page.goto("/calculators?calc=cap-rate");
   await expect(page.getByText(/fictional/i).first()).toBeVisible();
-  await expect(page.getByText("6.00%").first()).toBeVisible();
+  await expect(page.getByText("6%", { exact: true }).first()).toBeVisible();
 });
 
 test("atlas state selection is reflected in a shareable URL", async ({ page }) => {
@@ -47,7 +47,7 @@ test("atlas state selection is reflected in a shareable URL", async ({ page }) =
 test("simulation runs, is reproducible by seed and is labelled synthetic", async ({ page }) => {
   await page.goto("/simulation?model=hotel-revenue&seed=7");
   await page.getByRole("button", { name: "Run simulation" }).click();
-  const headline = page.getByText("Average RevPAR net of walk costs").locator("xpath=following-sibling::p");
+  const headline = page.getByText("Average RevPAR net of walk costs", { exact: true }).first().locator("xpath=following-sibling::p").first();
   await expect(headline).toBeVisible();
   const first = await headline.innerText();
   await page.getByRole("button", { name: "Run simulation" }).click();

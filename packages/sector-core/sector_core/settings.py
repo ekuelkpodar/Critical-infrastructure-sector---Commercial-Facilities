@@ -26,6 +26,8 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     rate_limit_per_minute: int = 240
     auth_rate_limit_per_minute: int = 10
+    # Peers allowed to speak for a client (the Next.js web tier, a reverse proxy). Comma-separated IPs.
+    trusted_proxies: str = "127.0.0.1,::1"
     # First account registered with this e-mail becomes administrator (bootstrap only).
     bootstrap_admin_email: str = ""
 

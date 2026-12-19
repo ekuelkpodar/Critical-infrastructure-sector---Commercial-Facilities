@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import ipaddress
 import secrets
 import time
 from collections import defaultdict, deque
@@ -127,8 +128,42 @@ class SlidingWindow:
 limiter = SlidingWindow()
 
 
+def _trusted(peer: str) -> bool:
+    """True if the peer address falls in ATLAS_TRUSTED_PROXIES (IPs or CIDR ranges)."""
+    try:
+        addr = ipaddress.ip_address(peer)
+    except ValueError:
+        return False
+    for entry in get_settings().trusted_proxies.split(","):
+        try:
+            if entry.strip() and addr in ipaddress.ip_network(entry.strip(), strict=False):
+                return True
+        except ValueError:
+            continue
+    return False
+
+
 def client_ip(request: Request) -> str:
-    return request.client.host if request.client else "unknown"
+    """The address rate limits are keyed on.
+
+    Only a trusted proxy may speak for a client, and only through the right-most X-Forwarded-For entry (the one
+    the proxy nearest the API appended); anything further left is client-controlled and ignored.
+    """
+    peer = request.client.host if request.client else "unknown"
+    if not _trusted(peer):
+        return peer
+    forwarded = [p.strip() for p in request.headers.get("x-forwarded-for", "").split(",") if p.strip()]
+    return forwarded[-1] if forwarded else f"proxied:{peer}"
+
+
+def is_internal_render(request: Request) -> bool:
+    """A server-side fetch made by the web tier itself, as opposed to a browser request it rewrote to /api.
+
+    The Next.js rewrite always adds X-Forwarded-Host; the server's own fetches do not. Server renders are cached
+    by the web tier, so they are exempt from the general per-client limit (strict per-route limits still apply).
+    """
+    peer = request.client.host if request.client else ""
+    return _trusted(peer) and "x-forwarded-host" not in request.headers and "x-forwarded-for" not in request.headers
 
 
 def strict_limit(bucket: str, per_minute: int | None = None):

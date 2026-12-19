@@ -128,7 +128,7 @@ export function AtlasExplorer() {
         </Card>
       )}
 
-      <div className="grid gap-5 lg:grid-cols-2">
+      <div className="grid gap-5 lg:grid-cols-2 [&>*]:min-w-0">
         <Card>
           <CardTitle>Provenance</CardTitle>
           {d?.provenance ? (
@@ -148,7 +148,7 @@ export function AtlasExplorer() {
           <div className="space-y-2 text-sm">
             <p>{o.geography}</p>
             <p>{o.normalization}</p>
-            {o.planned_layers.length > 0 && <div><h3 className="text-sm font-semibold">Planned layers</h3><ul className="mt-1 flex flex-wrap gap-1.5">{o.planned_layers.map((p) => <li key={p}><Badge tone="caution">Planned · {p}</Badge></li>)}</ul><p className="mt-1 text-xs text-muted">Not available yet; nothing is shown for them.</p></div>}
+            {o.planned_layers.length > 0 && <div><h3 className="text-sm font-semibold">Planned layers</h3><ul className="mt-1 flex flex-wrap gap-1.5">{o.planned_layers.map((p) => <li key={p} className="max-w-full"><Badge tone="caution" className="!whitespace-normal">Planned · {p}</Badge></li>)}</ul><p className="mt-1 text-xs text-muted">Not available yet; nothing is shown for them.</p></div>}
           </div>
         </Card>
       </div>

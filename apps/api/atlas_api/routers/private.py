@@ -155,7 +155,7 @@ class ResponseIn(BaseModel):
     note: str | None = Field(None, max_length=500)
 
     @model_validator(mode="after")
-    def _na_has_no_level(self) -> "ResponseIn":
+    def _na_has_no_level(self) -> ResponseIn:
         if self.not_applicable and self.level is not None:
             raise ValueError("A practice marked not applicable cannot also have a rating.")
         return self

@@ -80,3 +80,25 @@ def test_validation_rejects_unknown_metric_and_fine_geography(seeded):
         valid, report = validate_records(s, [good, good, unknown, county, facility])
     assert len(valid) == 1, report
     assert report["rows_rejected"] == 4
+
+
+def _request(peer: str, headers: dict[str, str]):
+    from starlette.requests import Request
+    raw = [(k.lower().encode(), v.encode()) for k, v in headers.items()]
+    return Request({"type": "http", "method": "GET", "path": "/api/v1/overview", "headers": raw, "client": (peer, 50000)})
+
+
+def test_rate_limit_key_trusts_only_the_proxy_nearest_the_api():
+    from atlas_api.deps import client_ip, is_internal_render
+
+    # a browser request rewritten by the web tier: keyed on the right-most forwarded address, never the left (spoofable) one
+    r = _request("127.0.0.1", {"x-forwarded-host": "atlas.example", "x-forwarded-for": "6.6.6.6, 203.0.113.9"})
+    assert client_ip(r) == "203.0.113.9" and not is_internal_render(r)
+    # rewritten without a forwarded address: one shared bucket, still limited
+    r = _request("127.0.0.1", {"x-forwarded-host": "atlas.example"})
+    assert client_ip(r) == "proxied:127.0.0.1" and not is_internal_render(r)
+    # the web tier's own server render: exempt from the general limit (it is cached)
+    assert is_internal_render(_request("127.0.0.1", {}))
+    # an untrusted peer cannot speak for anyone and is never treated as an internal render
+    r = _request("198.51.100.7", {"x-forwarded-for": "10.0.0.1"})
+    assert client_ip(r) == "198.51.100.7" and not is_internal_render(_request("198.51.100.7", {}))

@@ -20,6 +20,7 @@ services:
     environment:
       ATLAS_DATABASE_URL: postgresql://atlas:${POSTGRES_PASSWORD:-atlas-local-dev}@db:5432/atlas
       ATLAS_CORS_ORIGINS: http://localhost:3000
+      ATLAS_TRUSTED_PROXIES: ${ATLAS_TRUSTED_PROXIES:-127.0.0.1,::1,172.16.0.0/12}   # the compose network
       ATLAS_SESSION_SECRET: ${ATLAS_SESSION_SECRET:-dev-only-change-me}
       ATLAS_BOOTSTRAP_ADMIN_EMAIL: ${ATLAS_BOOTSTRAP_ADMIN_EMAIL:-}
       ATLAS_ANTHROPIC_API_KEY: ${ATLAS_ANTHROPIC_API_KEY:-}

@@ -13,7 +13,7 @@ from fastapi.responses import JSONResponse
 
 from sector_core.settings import get_settings
 
-from .deps import client_ip, limiter
+from .deps import client_ip, is_internal_render, limiter
 from .routers import interactive, private, public
 
 
@@ -55,7 +55,7 @@ app.add_middleware(CORSMiddleware, allow_origins=[o.strip() for o in settings.co
 async def guard(request: Request, call_next):
     start = time.perf_counter()
     rid = uuid.uuid4().hex[:12]
-    if request.url.path.startswith("/api/") and not limiter.allow(f"all:{client_ip(request)}", settings.rate_limit_per_minute):
+    if request.url.path.startswith("/api/") and not is_internal_render(request) and not limiter.allow(f"all:{client_ip(request)}", settings.rate_limit_per_minute):
         return JSONResponse({"detail": "Rate limit exceeded"}, status_code=429, headers={"Retry-After": "60"})
     try:
         response = await call_next(request)
