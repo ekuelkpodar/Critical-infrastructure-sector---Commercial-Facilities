@@ -1,12 +1,14 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 
+import { ALL_MODULES, EXTRA_LINKS } from "../../apps/web/src/lib/nav";
+
 // Every navigation entry plus representative detail pages: each must render a heading and no error state.
-const ROUTES = ["/", "/overview", "/ecosystem", "/atlas", "/graph", "/cross-sector", "/industries", "/chemicals", "/fertilizer", "/segments/petrochemicals", "/segments/industrial-gases",
-  "/segments/specialty-chemicals", "/segments/pharmaceutical-chemicals", "/segments/polymers-materials", "/facilities", "/organizations", "/supply-chain", "/raw-materials", "/statistics", "/trade", "/economy",
-  "/environment", "/technology", "/cyber", "/cyber-defense", "/physical-security", "/process-safety", "/incidents", "/regulations", "/emergency", "/resilience", "/simulation", "/research",
-  "/emerging-tech", "/academy", "/reports", "/data", "/assistant", "/assessment", "/account", "/admin", "/search?q=ammonia", "/browse/security",
-  "/industries/3253", "/chemicals/ammonia", "/regulations/cfats", "/cyber-defense/network-segmentation", "/incidents/bp-texas-city-2005", "/process-safety/pha", "/academy/introduction-to-critical-infrastructure"];
+const DETAILS = ["/facilities/movie-theater", "/regulations/ada-title-iii", "/cyber-defense/cybersecurity-governance", "/incidents/target-payment-card-breach-2013",
+  "/public-safety/safety-management-system", "/building-systems/building-envelope", "/technology/property-management-system", "/processes/site-selection",
+  "/physical-security/security-governance", "/cyber/ransomware", "/organizations/dhs", "/industries/721110", "/academy/introduction-to-critical-infrastructure",
+  "/subsectors/retail?program=qcew"];
+const ROUTES = Array.from(new Set(["/", ...ALL_MODULES.map((m) => m.href), ...EXTRA_LINKS.map((m) => m.href), "/account", "/admin", "/search?q=hotel", "/browse/security", ...DETAILS]));
 
 for (const route of ROUTES) {
   test(`renders ${route}`, async ({ page }) => {
@@ -22,11 +24,11 @@ for (const route of ROUTES) {
 }
 
 test("unknown records show a not-found page, not an error", async ({ page }) => {
-  await page.goto("/chemicals/not-a-real-chemical");
+  await page.goto("/facilities/not-a-real-archetype");
   await expect(page.getByText(/not found|could not be found|doesn’t exist|does not exist/i).first()).toBeVisible();
 });
 
-for (const route of ["/overview", "/chemicals/ammonia", "/cyber-defense", "/regulations/cfats", "/assessment", "/academy/introduction-to-critical-infrastructure", "/data", "/atlas"]) {
+for (const route of ["/", "/overview", "/subsectors/lodging", "/facilities/movie-theater", "/building-viewer", "/cyber-defense", "/regulations/ada-title-iii", "/calculators", "/assessment", "/academy/introduction-to-critical-infrastructure", "/data", "/atlas"]) {
   for (const theme of ["light", "dark"] as const) {
     test(`no serious accessibility violations on ${route} (${theme})`, async ({ page }) => {
       await page.addInitScript((t) => localStorage.setItem("atlas.theme", t), theme);

@@ -12,12 +12,12 @@ TARGET = 3  # "Defined" is the illustrative baseline the roadmap works towards
 HORIZONS = ("30-day", "90-day", "Annual")
 # Where to read more for each domain (application routes).
 DOMAIN_LINKS = {
-    "governance": "/cyber-defense", "risk-management": "/resilience", "asset-management": "/facility-management",
+    "governance": "/cyber-defense", "risk-management": "/resilience", "asset-management": "/processes",
     "identity-access": "/cyber-defense", "data-protection": "/privacy", "network-security": "/cyber-defense",
-    "building-technology": "/building-security", "monitoring-detection": "/cyber-defense", "incident-response": "/cyber",
+    "building-technology": "/building-systems", "monitoring-detection": "/cyber-defense", "incident-response": "/cyber",
     "business-continuity": "/continuity", "third-party-risk": "/supply-chain", "physical-security": "/physical-security",
     "public-safety": "/public-safety", "emergency-preparedness": "/emergency", "workforce-training": "/academy",
-    "sustainability-resilience": "/environment",
+    "sustainability-resilience": "/energy",
 }
 
 

@@ -117,6 +117,26 @@ def test_footprint_adds_only_primary_codes_and_blanks_incomplete_totals(client):
     assert em["missing"] and em["value"] is None
 
 
+def test_subsector_dashboard_matches_the_footprint_and_keeps_programs_apart(client):
+    for program in ("cbp", "qcew"):
+        d = client.get(f"{V}/subsectors/lodging/dashboard", params={"program": program}).json()
+        assert d["program"] == program
+        f = client.get(V + "/footprint", params={"program": program, "measure": "establishments"}).json()
+        mine = next(s for s in f["subsectors"] if s["subsector"] == "lodging")
+        dash = next(s for s in d["footprint"]["establishments"]["subsectors"] if s["subsector"] == "lodging")
+        assert dash["value"] == mine["value"]
+        assert all(i["code"] for i in d["industries"]) and {i["subsector"] for i in d["industries"]} == {"lodging"}
+        periods = [t["period"] for t in d["trend"]]
+        assert periods == sorted(periods)
+        assert all((t["establishments"] is None) == bool(t["missing"]) for t in d["trend"])
+        # context categories (CBECS, C30) are shown beside the subsector, never added into it
+        assert "not subsector statistics" in d["context"]["note"]
+    arche = client.get(f"{V}/subsectors/lodging/dashboard").json()["archetypes"]
+    for a in arche[:5]:
+        assert "lodging" in client.get(f"{V}/content/facility_archetypes/{a['slug']}").json()["subsectors"]
+    assert client.get(f"{V}/subsectors/not-a-subsector/dashboard").status_code == 404
+
+
 def test_atlas_stops_at_state_level_and_suppressed_is_null_not_zero(client):
     opts = client.get(V + "/atlas/options").json()
     assert "below state level" in opts["geography"]

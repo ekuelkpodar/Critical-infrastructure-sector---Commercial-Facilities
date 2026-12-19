@@ -12,7 +12,7 @@ from sector_core.db import session_scope
 from sector_core.publication import ROLES, transition, utcnow
 from sector_core.settings import REPO_ROOT, get_settings
 
-app = typer.Typer(no_args_is_help=True, add_completion=False, help="Chemical Intelligence Atlas administration")
+app = typer.Typer(no_args_is_help=True, add_completion=False, help="Commercial Facilities Intelligence Atlas administration")
 
 
 @app.command()

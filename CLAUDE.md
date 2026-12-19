@@ -1,6 +1,6 @@
 # Working in this repository
 
-Chemical Intelligence Atlas: FastAPI + SQLAlchemy backend (uv workspace), Next.js frontend (pnpm workspace). Read `ARCHITECTURE.md` for the design and `IMPLEMENTATION_PLAN.md` for what is done, pending and blocked — keep that file current when you change scope.
+Commercial Facilities Intelligence Atlas (Applied Insight, CISA sector 02 of 16): FastAPI + SQLAlchemy backend (uv workspace), Next.js frontend (pnpm workspace). Read `ARCHITECTURE.md` for the design and `IMPLEMENTATION_PLAN.md` for what is done, pending and blocked — keep that file current when you change scope.
 
 ## Commands
 
@@ -20,12 +20,13 @@ uv run python scripts/generate_data_docs.py    # regenerate DATA_SOURCES.md / DA
 These come from the product's purpose and are enforced in code and tests. Do not weaken them to make a feature easier.
 
 1. **Never invent a statistic.** Numbers enter only through an ingestion adapter or a manually transcribed, cited snapshot. If data is missing, the UI says so (`not_available`, an em dash) — never 0, never an estimate. No placeholder data to make a page look complete.
-2. **Every observation keeps its own period, source and dataset version.** New data is a new version; never update observations in place. Do not merge different programs (for example Economic Census and CBP) into one series.
-3. **State is the finest geography.** No facility-level rows, coordinates, addresses, inventories, layouts, network details or security posture of real sites or organisations — not in the database, API, graph, search index, exports or assistant. The loader and `sector_core.disclosure` enforce this; extend the tests in `tests/api` if you add a data path.
+2. **Every observation keeps its own period, source and dataset version.** New data is a new version; never update observations in place. Do not merge different programs (for example CBP and QCEW) into one series, and never mix units (establishments, firms, buildings). CBECS is the whole commercial building stock, not the sector.
+2a. **Count through the crosswalk.** Subsector statistics are sums of NAICS codes marked `primary_for_counting` in `data/seeds/crosswalk.yaml` (at most one subsector per code, no nesting — tests enforce it). A total with any missing component is blank.
+3. **State is the finest geography.** No facility-level rows, coordinates, addresses, floor plans, security-equipment or access-point locations, guard deployment, real-time occupancy, inventories, network details or security posture of real sites or organisations — not in the database, API, graph, search index, exports or assistant. The loader and `sector_core.disclosure` enforce this; extend the tests in `tests/api` if you add a data path.
 4. **Public output = `status == "published"` and a public classification.** Use `public_filter(...)` on every public query. Fresh ingests are `validated` and wait in the review queue; only an administrator publishes.
 5. **Private assessments stay private.** Owner-only access, never in search, graph, exports, collections, assistant context, analytics or the audit log detail.
-6. **Safety and security content is defensive and educational.** No synthesis routes, hazardous combinations, exploit or bypass methods, incident-causing procedures, or anything that ranks or targets real facilities. Simulations run on fictional systems and sensitivity analysis varies defensive levers only.
-7. **Regulatory claims carry a status and a verification date.** CFATS is recorded as lapsed (authority expired 28 July 2023); re-verify before changing any legal-status text. Summarise standards; do not reproduce them.
+6. **Safety and security content is defensive and educational.** No exploit, scanning, credential-attack or bypass methods, ways to defeat screening, incident-causing procedures, or anything that ranks or targets real facilities. Archetypes and the building viewer are generic and fictional and never show security devices. Simulations run on fictional systems and sensitivity analysis varies defensive levers only.
+7. **Regulatory claims carry a status and a verification date.** Re-verify before changing any legal-status text (for example the SAFETY Act, ADA Title III, PCI DSS versions, state privacy laws). Summarise standards; do not reproduce them.
 8. **No dead controls.** A button either works or is not rendered. Planned features are listed as planned.
 9. Secrets live in `.env` (git-ignored). The app must stay fully usable with no API keys.
 

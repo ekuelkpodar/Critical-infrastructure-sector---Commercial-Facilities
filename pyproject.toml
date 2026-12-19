@@ -1,7 +1,7 @@
 [project]
-name = "chemical-intelligence-atlas"
+name = "commercial-facilities-intelligence-atlas"
 version = "0.1.0"
-description = "Chemical Intelligence Atlas monorepo (Python workspace root)"
+description = "Commercial Facilities Intelligence Atlas monorepo (Python workspace root)"
 requires-python = ">=3.11"
 dependencies = ["atlas-api"]
 

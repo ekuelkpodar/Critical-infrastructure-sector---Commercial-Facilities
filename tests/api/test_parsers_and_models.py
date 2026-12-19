@@ -266,3 +266,16 @@ def test_assessment_zero_is_a_real_answer_and_roadmap_has_three_horizons():
     assert [x["practice"] for x in r["roadmap"]["90-day"]] == ["A2"]
     assert [x["practice"] for x in r["roadmap"]["Annual"]] == ["A3"]     # Defined but evidence not confirmed
     assert r["domains"][0]["average"] == pytest.approx(5 / 3, abs=0.01)
+
+
+def test_assessment_domain_links_point_at_real_routes():
+    """Every 'read more' link from the maturity assessment must be a route in the web navigation (no dead links)."""
+    import re
+    from pathlib import Path
+
+    from atlas_analytics.assessment import DOMAIN_LINKS
+
+    nav = (Path(__file__).resolve().parents[2] / "apps/web/src/lib/nav.ts").read_text()
+    hrefs = set(re.findall(r'href: "(/[a-z0-9/-]*)"', nav))
+    missing = {k: v for k, v in DOMAIN_LINKS.items() if v not in hrefs}
+    assert not missing, missing
