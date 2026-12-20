@@ -99,7 +99,7 @@ The first end-to-end runs found three real defects, all fixed and covered by tes
 | 16 threat categories, 64 cyber controls by NIST CSF 2.0 function | ✅ |
 | 32 public-safety topics; 43 guidance topics (physical security, emergency, continuity, resilience, privacy) | ✅ |
 | 27 incident case studies with lessons and evidence status | ✅ |
-| 40 regulations and standards, each with legal status and verification date | ✅. Some dates were written from memory and need re-verifying against the primary sources: the OSHA rule dates, the BIPA 2024 amendment, the years the Bank Secrecy Act has covered casinos, and the 1996 Seminole Tribe decision |
+| 40 regulations and standards, each with legal status and verification date | ✅. All 40 re-checked against official sources on 2026-12-20 (last_verified updated). Corrections: 2027 editions of the IBC, IFC and NFPA 101; ASHRAE 90.1-2025; the 2026 FDA Food Code; NIST Privacy Framework 1.1 (final, December 2026); the SP 800-82 Rev. 4 draft; DOE as ENERGY STAR lead agency; the Fifth Circuit vacatur of the OSHA mental-illness recording provision; the publication date of the Bank Secrecy Act rule for casinos. Some older history dates rest on secondary sources only, because ecfr.gov, iso.org, ashrae.org, ilga.gov and ncsl.org blocked automated fetches. Re-check the OSHA recordkeeping rehearing and the 2027 IECC release |
 | Expert review of safety, security and regulatory content | ⬜ not done |
 
 ## Phase 7 — Simulation, calculators, assessment, assistant, research

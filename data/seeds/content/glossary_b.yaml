@@ -441,7 +441,7 @@ items:
   category: Energy and sustainability
   summary: A 1–100 rating comparing a building's energy performance with similar buildings nationally.
   details:
-    definition: A percentile-style score calculated in EPA's ENERGY STAR Portfolio Manager for eligible property types, normalized
+    definition: A percentile-style score calculated in ENERGY STAR Portfolio Manager for eligible property types, normalized
       for factors such as climate and operations; 75 or higher can qualify for certification.
     plain_language: A score of 50 is about average; higher means the building uses less energy than similar ones.
     see_also:

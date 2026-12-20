@@ -25,6 +25,7 @@ This is the first version of the Commercial Facilities Intelligence Atlas, secto
 - 8 subsectors, 87 facility archetypes and 19 building types.
 - 38 building systems, 34 technologies, 56 processes and 24 occupations.
 - 16 threat categories and 64 cyber controls (NIST CSF 2.0).
+- Regulations re-verified against official sources on 2026-12-20; 16 entries corrected for new editions, rulings and dates.
 - 32 public-safety topics, 43 guidance topics, 27 incidents and 40 regulations and standards, each with status and verification date.
 - 40 organisations and 15 cross-sector profiles.
 - 32 courses with 185 quiz questions, 7 learning paths and 200 glossary terms.

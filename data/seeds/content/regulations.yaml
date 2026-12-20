@@ -49,6 +49,7 @@ items:
       - {label: Title III takes effect, date: "1992-01-26", change_summary: "General Title III obligations for public accommodations became effective."}
       - {label: ADA Amendments Act, date: "2008-09-25", change_summary: "Congress broadened the interpretation of the definition of disability."}
       - {label: Revised Title III regulation, date: "2010-09-15", change_summary: "Department of Justice published revised regulations adopting the 2010 ADA Standards for Accessible Design."}
+      - {label: Part 36 amendments, date: "2016-12-02", change_summary: "Part 36 was amended by final rules published 11 August 2016 (ADA Amendments Act definitions) and 2 December 2016 (movie theater captioning and audio description)."}
     summary: Title III of the ADA prohibits disability discrimination by businesses open to the public - hotels, stores, theaters, stadiums, convention centers and more - and sets accessibility duties for commercial facilities.
     details:
       regulatory_category: Civil rights and accessibility
@@ -66,7 +67,7 @@ items:
       jurisdiction_note: Federal civil rights law enforced by the Department of Justice and through private lawsuits. Many states have their own accessibility laws and building code accessibility chapters that may be stricter. Tribal enterprises, religious organizations and private clubs have specific treatment under the ADA. Facility-specific obligations should be confirmed with qualified counsel and accessibility professionals.
     sources: [ada-gov, reg-ada-title-iii, reg-ecfr-28-36]
     related: ["RELATED_TO regulation:ada-2010-standards", "RELATED_TO safety:accessible-evacuation-planning", "RELATED_TO process:accessibility-management", "RELATED_TO org:doj-civil-rights", "RELATED_TO org:us-access-board"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: ada-2010-standards
     name: 2010 ADA Standards for Accessible Design
@@ -100,7 +101,7 @@ items:
       jurisdiction_note: Federal design standard enforced through the ADA rather than through local building permits; local building codes (often referencing ICC A117.1) apply separately and compliance with one does not guarantee compliance with the other. Confirm requirements with accessibility specialists and counsel.
     sources: [ada-2010-standards, us-access-board, reg-ecfr-28-36]
     related: ["IMPLEMENTS regulation:ada-title-iii", "RELATED_TO regulation:international-building-code", "RELATED_TO safety:accessible-evacuation-planning", "RELATED_TO system:accessibility-lifts", "RELATED_TO process:design-and-construction"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ occupational safety
   - slug: osh-act-general-duty
@@ -133,7 +134,7 @@ items:
       jurisdiction_note: Federal OSHA covers most private employers; about half of U.S. states and territories operate OSHA-approved State Plans that may have additional requirements. Tribal enterprises and specific industries may have distinct coverage questions; consult OSHA and counsel.
     sources: [reg-osh-act, osha]
     related: ["RELATED_TO regulation:osha-recordkeeping", "RELATED_TO safety:occupational-safety-program", "RELATED_TO safety:workplace-violence-prevention", "RELATED_TO org:osha"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: osha-walking-working-surfaces
     name: "OSHA Walking-Working Surfaces (29 CFR 1910 Subpart D)"
@@ -144,7 +145,7 @@ items:
     publication_date: "1971"
     revision_date: "2016-11-18"
     effective_date: "2017-01-17"
-    legal_status: In force as revised by OSHA's 2016 final rule, which updated general industry requirements for walking-working surfaces, ladders and fall protection; some provisions had phased compliance dates.
+    legal_status: In force as revised by OSHA's 2016 final rule, which updated general industry requirements for walking-working surfaces, ladders and fall protection; some provisions had phased compliance dates. In April 2026 OSHA proposed removing the 18 November 2036 deadline for retrofitting existing fixed ladders; the proposal was not final as of December 2026.
     official_url: "https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-D"
     versions:
       - {label: Original general industry standards, date: "1971", change_summary: "OSHA adopted initial general industry walking-working surface requirements."}
@@ -166,7 +167,7 @@ items:
       jurisdiction_note: Applies to workplaces under federal OSHA; State Plans adopt equivalent or stricter rules. The rule protects workers; visitor and premises liability are governed separately by state law and building codes.
     sources: [reg-ecfr-29-1910-d, osha]
     related: ["RELATED_TO regulation:osh-act-general-duty", "RELATED_TO safety:slip-trip-fall-prevention", "RELATED_TO process:janitorial-services", "RELATED_TO occupation:maintenance-workers"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: osha-emergency-action-plans
     name: "OSHA Emergency Action Plans (29 CFR 1910.38)"
@@ -198,7 +199,7 @@ items:
       jurisdiction_note: An OSHA worker-protection rule. Visitor and occupant emergency planning obligations also come from the locally adopted fire code, which the fire code official enforces. Confirm applicability with OSHA guidance and the authority having jurisdiction.
     sources: [reg-ecfr-29-1910-38, osha-eap]
     related: ["RELATED_TO safety:emergency-action-plans", "RELATED_TO regulation:osha-fire-prevention-plans", "RELATED_TO regulation:international-fire-code", "RELATED_TO process:emergency-planning-process"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: osha-fire-prevention-plans
     name: "OSHA Fire Prevention Plans (29 CFR 1910.39)"
@@ -229,7 +230,7 @@ items:
       jurisdiction_note: Worker-protection rule. Building-wide fire prevention requirements come primarily from the locally adopted fire code enforced by the fire code official.
     sources: [reg-ecfr-29-1910-39, osha]
     related: ["RELATED_TO safety:fire-prevention-program", "RELATED_TO regulation:osha-emergency-action-plans", "RELATED_TO regulation:international-fire-code", "RELATED_TO safety:hot-work-permits"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: osha-recordkeeping
     name: "OSHA Injury and Illness Recordkeeping (29 CFR Part 1904)"
@@ -240,13 +241,14 @@ items:
     publication_date: "2001-01-19"
     revision_date: "2023-07-21"
     effective_date: "2002-01-01"
-    legal_status: In force. Covered employers record work-related injuries and illnesses and report severe injuries; certain establishments must submit data electronically, with expanded submission requirements in effect since 1 January 2024. Some low-hazard industries are partially exempt from routine recordkeeping - check the current lists.
+    legal_status: In force. Covered employers record work-related injuries and illnesses and report severe injuries; certain establishments must submit data electronically, with expanded submission requirements in effect since 1 January 2024. Some low-hazard industries are partially exempt from routine recordkeeping - check the current lists. On 21 July 2026 the Fifth Circuit (Exxon Mobil Corp. v. OSHRC, No. 25-60108) vacated the provision requiring work-related mental illnesses to be recorded (29 CFR 1904.5(b)(2)(ix)); the Department of Labor sought rehearing, and the outcome should be checked.
     official_url: "https://www.ecfr.gov/current/title-29/part-1904"
     versions:
       - {label: Revised recordkeeping rule, date: "2001-01-19", change_summary: "OSHA published a revised Part 1904 with new forms and criteria."}
       - {label: Revised rule effective, date: "2002-01-01", change_summary: "The revised recordkeeping requirements took effect."}
-      - {label: Electronic submission rule, date: "2016", change_summary: "OSHA required certain establishments to submit injury and illness data electronically."}
+      - {label: Electronic submission rule, date: "2016-05-12", change_summary: "OSHA required certain establishments to submit injury and illness data electronically."}
       - {label: Expanded electronic submission, date: "2023-07-21", change_summary: "Final rule requiring certain larger establishments in designated industries to submit additional case data, effective 1 January 2024."}
+      - {label: Mental illness recording provision vacated, date: "2026-07-21", change_summary: "Fifth Circuit vacated 29 CFR 1904.5(b)(2)(ix) in Exxon Mobil Corp. v. OSHRC; rehearing was requested."}
     summary: OSHA's recordkeeping rule requires many employers to record work-related injuries and illnesses, report severe ones promptly and, for some, submit data electronically.
     details:
       regulatory_category: Occupational safety regulation (recordkeeping and reporting)
@@ -263,7 +265,7 @@ items:
       jurisdiction_note: Federal requirements apply in federal OSHA states; State Plans must have equivalent rules. Exemption lists are defined by NAICS industry in the regulation; verify against the current text.
     sources: [reg-ecfr-29-1904, osha]
     related: ["RELATED_TO regulation:osh-act-general-duty", "RELATED_TO safety:incident-reporting-and-learning", "RELATED_TO org:osha", "RELATED_TO org:bls"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ building and fire codes
   - slug: international-building-code
@@ -272,15 +274,16 @@ items:
     issuing_authority: International Code Council (ICC)
     jurisdiction: United States (model code; binding only where adopted by a state or local government)
     doc_type: model_code
-    publication_date: "2024"
+    publication_date: "2027"
     revision_date: null
     effective_date: null
-    legal_status: Current model edition is the 2024 IBC. It has legal force only where a state or local jurisdiction adopts it, often with amendments, and many jurisdictions enforce earlier editions - check the locally adopted edition.
+    legal_status: Current model edition is the 2027 IBC, released by ICC in late 2026; the 2024 IBC remains widely referenced. It has legal force only where a state or local jurisdiction adopts it, often with amendments, and many jurisdictions enforce earlier editions - check the locally adopted edition.
     official_url: "https://codes.iccsafe.org/"
     versions:
       - {label: First edition, date: "2000", change_summary: "ICC published the first International Building Code, consolidating earlier regional model codes."}
       - {label: 2021 edition, date: "2021", change_summary: "Triennial update of the model code."}
-      - {label: 2024 edition, date: "2024", change_summary: "Current triennial edition of the model code."}
+      - {label: 2024 edition, date: "2024", change_summary: "Triennial update of the model code."}
+      - {label: 2027 edition, date: "2027", change_summary: "Current triennial edition of the model code."}
     summary: The International Building Code is the most widely adopted model building code in the United States, setting requirements for construction, occupancy classification, fire resistance, egress, structure and accessibility.
     details:
       regulatory_category: Model building code
@@ -297,7 +300,7 @@ items:
       jurisdiction_note: A model code published by a private standards organization; it becomes law only when adopted by state or local legislation or regulation, and amendments are common. The building official is the authority having jurisdiction. Confirm adopted edition and amendments locally and consult qualified design professionals.
     sources: [icc-codes]
     related: ["RELATED_TO regulation:international-fire-code", "RELATED_TO regulation:international-energy-conservation-code", "RELATED_TO regulation:nfpa-101", "RELATED_TO org:icc", "RELATED_TO process:design-and-construction"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: international-fire-code
     name: International Fire Code (IFC)
@@ -305,15 +308,16 @@ items:
     issuing_authority: International Code Council (ICC)
     jurisdiction: United States (model code; binding only where adopted by a state or local government)
     doc_type: model_code
-    publication_date: "2024"
+    publication_date: "2027"
     revision_date: null
     effective_date: null
-    legal_status: Current model edition is the 2024 IFC. It is enforceable only where adopted by a state or local jurisdiction, frequently with amendments; adopted editions vary - check locally.
+    legal_status: Current model edition is the 2027 IFC, released by ICC in late 2026; the 2024 IFC remains widely referenced. It is enforceable only where adopted by a state or local jurisdiction, frequently with amendments; adopted editions vary - check locally.
     official_url: "https://codes.iccsafe.org/"
     versions:
       - {label: First edition, date: "2000", change_summary: "ICC published the first International Fire Code."}
       - {label: 2021 edition, date: "2021", change_summary: "Triennial update of the model code."}
-      - {label: 2024 edition, date: "2024", change_summary: "Current triennial edition of the model code."}
+      - {label: 2024 edition, date: "2024", change_summary: "Triennial update of the model code."}
+      - {label: 2027 edition, date: "2027", change_summary: "Current triennial edition of the model code."}
     summary: The International Fire Code is a model code that governs fire prevention, fire protection systems, emergency planning and hazardous operations in existing and new buildings where it is adopted.
     details:
       regulatory_category: Model fire code
@@ -330,7 +334,7 @@ items:
       jurisdiction_note: Some jurisdictions adopt NFPA 1 Fire Code instead of the IFC. The fire code official is the authority having jurisdiction; confirm the adopted code and edition locally.
     sources: [icc-codes]
     related: ["RELATED_TO regulation:international-building-code", "RELATED_TO regulation:nfpa-101", "RELATED_TO safety:fire-prevention-program", "RELATED_TO safety:crowd-management-principles", "RELATED_TO org:icc"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: international-energy-conservation-code
     name: International Energy Conservation Code (IECC)
@@ -341,7 +345,7 @@ items:
     publication_date: "2024"
     revision_date: null
     effective_date: null
-    legal_status: Current model edition is the 2024 IECC. It applies only where adopted by a state or local jurisdiction; adoption varies widely, and the commercial provisions allow compliance using ASHRAE Standard 90.1 - check the locally adopted edition.
+    legal_status: Current published model edition is the 2024 IECC; ICC lists the 2027 IECC for release in January 2027. It applies only where adopted by a state or local jurisdiction; adoption varies widely, and the commercial provisions allow compliance using ASHRAE Standard 90.1 - check the locally adopted edition.
     official_url: "https://codes.iccsafe.org/"
     versions:
       - {label: First IECC, date: "1998", change_summary: "ICC published the first International Energy Conservation Code, succeeding the Model Energy Code."}
@@ -362,7 +366,7 @@ items:
       jurisdiction_note: Federal law (the Energy Conservation and Production Act) requires states to review commercial energy codes against updated ASHRAE 90.1 editions following DOE determinations, but adoption itself is a state or local decision. DOE's Building Energy Codes Program tracks adoption status.
     sources: [icc-codes, reg-energycodes]
     related: ["RELATED_TO regulation:ashrae-90-1", "RELATED_TO regulation:international-building-code", "RELATED_TO system:hvac", "RELATED_TO system:lighting-and-controls", "RELATED_TO org:doe"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nfpa-101
     name: NFPA 101 Life Safety Code
@@ -370,15 +374,16 @@ items:
     issuing_authority: National Fire Protection Association (NFPA)
     jurisdiction: United States (model code; binding only where adopted by a jurisdiction or required by a regulator)
     doc_type: model_code
-    publication_date: "2024"
+    publication_date: "2027"
     revision_date: null
     effective_date: null
-    legal_status: The 2024 edition is the current NFPA edition. It is enforceable where adopted by state or local governments or incorporated by regulators; adopted editions vary and many jurisdictions use the International Codes instead - check locally.
+    legal_status: The 2027 edition is the current NFPA edition. It is enforceable where adopted by state or local governments or incorporated by regulators; adopted editions vary and many jurisdictions use the International Codes instead - check locally.
     official_url: "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101"
     versions:
       - {label: Renamed Life Safety Code, date: "1966", change_summary: "The NFPA Building Exits Code was retitled the Life Safety Code."}
       - {label: 2021 edition, date: "2021", change_summary: "Triennial revision."}
-      - {label: 2024 edition, date: "2024", change_summary: "Current triennial edition."}
+      - {label: 2024 edition, date: "2024", change_summary: "Triennial revision."}
+      - {label: 2027 edition, date: "2027", change_summary: "Current triennial edition."}
     summary: NFPA 101 is a model code focused on protecting occupants from fire, smoke and toxic fumes through egress, compartmentation, detection and suppression requirements tailored to each occupancy.
     details:
       regulatory_category: Model life safety code
@@ -394,7 +399,7 @@ items:
       jurisdiction_note: Copyrighted NFPA code (free read-only access is offered by NFPA). Legal force depends on adoption; the authority having jurisdiction interprets and enforces it. Confirm the adopted edition locally.
     sources: [reg-nfpa-101, nfpa]
     related: ["RELATED_TO regulation:nfpa-72", "RELATED_TO regulation:nfpa-13", "RELATED_TO regulation:international-fire-code", "RELATED_TO safety:means-of-egress", "RELATED_TO org:nfpa"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nfpa-72
     name: NFPA 72 National Fire Alarm and Signaling Code
@@ -427,7 +432,7 @@ items:
       jurisdiction_note: Copyrighted NFPA code; legal effect depends on adoption by reference in local codes. The fire code official is the authority having jurisdiction.
     sources: [reg-nfpa-72, nfpa]
     related: ["RELATED_TO system:fire-detection-alarm", "RELATED_TO system:emergency-communication-systems", "RELATED_TO safety:fire-alarm-response", "RELATED_TO regulation:nfpa-101"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nfpa-13
     name: NFPA 13 Standard for the Installation of Sprinkler Systems
@@ -459,7 +464,7 @@ items:
       jurisdiction_note: Copyrighted NFPA standard; legal effect depends on adoption by reference. Insurers may impose additional requirements by contract.
     sources: [reg-nfpa-13, nfpa]
     related: ["RELATED_TO regulation:nfpa-25", "RELATED_TO system:fire-suppression-sprinklers", "RELATED_TO safety:sprinkler-impairment-management", "RELATED_TO regulation:international-building-code"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nfpa-70
     name: NFPA 70 National Electrical Code (NEC)
@@ -491,7 +496,7 @@ items:
       jurisdiction_note: Copyrighted NFPA code; legal force through state or local adoption. Workplace electrical safety practices are addressed separately by OSHA standards and NFPA 70E.
     sources: [reg-nfpa-70, nfpa]
     related: ["RELATED_TO system:electrical-distribution", "RELATED_TO system:ev-charging", "RELATED_TO system:battery-energy-storage", "RELATED_TO safety:electrical-safety"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nfpa-25
     name: NFPA 25 Standard for the Inspection, Testing, and Maintenance of Water-Based Fire Protection Systems
@@ -524,7 +529,7 @@ items:
       jurisdiction_note: Copyrighted NFPA standard; legal effect depends on adoption by reference in the local fire code. Insurer requirements may add contractual obligations.
     sources: [reg-nfpa-25, nfpa]
     related: ["RELATED_TO regulation:nfpa-13", "RELATED_TO safety:fire-protection-inspection-testing", "RELATED_TO safety:sprinkler-impairment-management", "RELATED_TO process:preventive-maintenance"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ energy and environment
   - slug: ashrae-90-1
@@ -533,16 +538,17 @@ items:
     issuing_authority: ASHRAE (co-sponsored by the Illuminating Engineering Society)
     jurisdiction: United States (voluntary consensus standard; referenced by energy codes and federal law)
     doc_type: voluntary_standard
-    publication_date: "2022"
+    publication_date: "2025"
     revision_date: null
     effective_date: null
-    legal_status: Standard 90.1-2022 is the most recent edition the authors can confirm; ASHRAE revises it on a three-year cycle, so check the current edition. It becomes mandatory only through adoption in state or local energy codes.
+    legal_status: ANSI/ASHRAE/IES Standard 90.1-2025 is the current edition; adopted energy codes often reference earlier editions. It becomes mandatory only through adoption in state or local energy codes.
     official_url: "https://www.ashrae.org/technical-resources/bookstore/standard-90-1"
     versions:
       - {label: Standard 90-75, date: "1975", change_summary: "First ASHRAE energy conservation standard for new buildings."}
       - {label: Standard 90.1 designation, date: "1989", change_summary: "Commercial and high-rise residential provisions published as Standard 90.1."}
       - {label: 90.1-2019, date: "2019", change_summary: "Periodic revision."}
       - {label: 90.1-2022, date: "2022", change_summary: "Periodic revision."}
+      - {label: 90.1-2025, date: "2025", change_summary: "Current edition, consolidating addenda approved since the 2022 edition."}
     summary: ASHRAE 90.1 is the national reference standard for commercial building energy efficiency and the benchmark against which states evaluate their commercial energy codes.
     details:
       regulatory_category: Voluntary consensus energy standard (referenced by codes)
@@ -557,7 +563,7 @@ items:
       jurisdiction_note: Copyrighted standard. Under the Energy Conservation and Production Act, DOE issues determinations on new editions and states must certify that their commercial codes meet or exceed the determined edition; actual enforcement depends on state and local adoption.
     sources: [ashrae-standards, reg-energycodes]
     related: ["RELATED_TO regulation:international-energy-conservation-code", "RELATED_TO regulation:ashrae-62-1", "RELATED_TO system:hvac", "RELATED_TO org:ashrae", "RELATED_TO process:energy-management-process"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: ashrae-62-1
     name: "ANSI/ASHRAE Standard 62.1 - Ventilation and Acceptable Indoor Air Quality"
@@ -588,7 +594,7 @@ items:
       jurisdiction_note: Copyrighted standard. Legal force depends on adoption into mechanical codes or contracts; certain uses such as smoking areas in gaming venues may be subject to separate state and local law.
     sources: [reg-ashrae-62, ashrae-standards, epa-iaq]
     related: ["RELATED_TO system:ventilation", "RELATED_TO safety:indoor-air-quality-management", "RELATED_TO regulation:ashrae-90-1", "RELATED_TO org:ashrae"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: epa-section-608
     name: "Clean Air Act Section 608 Refrigerant Management Regulations (40 CFR Part 82 Subpart F)"
@@ -621,7 +627,7 @@ items:
       jurisdiction_note: Federal requirements; some states (for example California) have additional refrigerant management programs. Verify current requirements on EPA's Section 608 and HFC pages.
     sources: [epa-section-608, reg-ecfr-40-82-f]
     related: ["RELATED_TO system:commercial-refrigeration", "RELATED_TO system:cooling-plant", "RELATED_TO org:epa", "RELATED_TO occupation:hvac-mechanics"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: energy-star-portfolio-manager
     name: ENERGY STAR Portfolio Manager
@@ -632,11 +638,12 @@ items:
     publication_date: null
     revision_date: null
     effective_date: null
-    legal_status: Active voluntary EPA program and free online tool. Many state and local benchmarking and building performance laws require owners to report through Portfolio Manager.
+    legal_status: Active voluntary federal program and free online tool. Under an EPA-DOE memorandum of agreement effective 3 March 2026, DOE became the lead federal agency for ENERGY STAR; the transition plan, finalized 28 August 2026, targets moving ENERGY STAR IT systems to DOE before July 2027. Many state and local benchmarking and building performance laws require owners to report through Portfolio Manager.
     official_url: "https://www.energystar.gov/buildings/benchmark"
     versions:
       - {label: ENERGY STAR launched, date: "1992", change_summary: "EPA introduced the ENERGY STAR voluntary program."}
       - {label: Redesigned Portfolio Manager, date: "2013", change_summary: "EPA launched a redesigned, web-based version of Portfolio Manager."}
+      - {label: DOE named lead agency, date: "2026-03-03", change_summary: "An EPA-DOE memorandum of agreement made DOE the lead federal agency for ENERGY STAR, with a phased transition from EPA."}
     summary: Portfolio Manager is EPA's free tool for measuring and tracking building energy, water and emissions, and for earning ENERGY STAR scores and certification.
     details:
       regulatory_category: Voluntary benchmarking program (referenced by local law)
@@ -651,7 +658,7 @@ items:
       jurisdiction_note: Voluntary at the federal level; compliance obligations arise from state or local benchmarking ordinances, which differ in thresholds and deadlines.
     sources: [epa-energy-star-pm, doe-better-buildings]
     related: ["RELATED_TO regulation:building-performance-standards", "RELATED_TO process:sustainability-reporting", "RELATED_TO system:submetering", "RELATED_TO org:epa"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: building-performance-standards
     name: Building performance standards (state and local)
@@ -665,7 +672,7 @@ items:
     legal_status: Several cities and states have enacted building performance standards that set energy or emissions limits for existing buildings, with compliance periods phasing in over years; requirements, thresholds and dates differ by jurisdiction and are subject to amendment - check the specific law.
     official_url: null
     versions:
-      - {label: Washington D.C. BEPS enacted, date: "2018", change_summary: "Clean Energy DC Omnibus Amendment Act established Building Energy Performance Standards."}
+      - {label: Washington D.C. BEPS enacted, date: "2018", change_summary: "The CleanEnergy DC Omnibus Amendment Act of 2018 (D.C. Law 22-257, effective 22 March 2019) established Building Energy Performance Standards."}
       - {label: New York City Local Law 97, date: "2019", change_summary: "New York City enacted greenhouse gas emissions limits for large buildings as part of the Climate Mobilization Act."}
       - {label: Boston BERDO 2.0, date: "2021", change_summary: "Boston amended its benchmarking ordinance to add emissions performance standards."}
     summary: Building performance standards are laws requiring existing buildings above a size threshold to meet energy or emissions targets over time, going beyond benchmarking and disclosure.
@@ -683,7 +690,7 @@ items:
       jurisdiction_note: Purely state or local; there is no general federal building performance standard for private buildings. Each law has its own definitions and deadlines; consult the enacting jurisdiction and counsel.
     sources: [reg-dc-beps, doe-better-buildings, epa-energy-star-pm]
     related: ["RELATED_TO regulation:energy-star-portfolio-manager", "RELATED_TO process:capital-planning", "SIMULATED_BY simulation:sustainability-transition", "RELATED_TO guidance:climate-adaptation"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ privacy and consumer protection
   - slug: pci-dss
@@ -719,7 +726,7 @@ items:
       jurisdiction_note: Not a government regulation. Some state laws reference PCI DSS, and breach notification laws apply independently. Card brands and acquirers set enforcement, fines and validation rules.
     sources: [pci-ssc]
     related: ["RELATED_TO threat:payment-card-data-theft", "RELATED_TO threat:ecommerce-skimming", "RELATED_TO control:payment-data-protection", "RELATED_TO process:payment-acceptance", "RELATED_TO org:pci-ssc"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: ftc-act-section-5
     name: "Federal Trade Commission Act, Section 5 (Unfair or Deceptive Acts or Practices)"
@@ -751,7 +758,7 @@ items:
       jurisdiction_note: Federal enforcement by the FTC; there is no private right of action under Section 5. States have their own unfair and deceptive practices laws enforced by attorneys general. Consult counsel on specific practices.
     sources: [reg-usc-15-45, ftc, ftc-data-security]
     related: ["RELATED_TO regulation:state-breach-notification-laws", "RELATED_TO guidance:guest-and-customer-privacy", "RELATED_TO threat:privacy-exposure", "RELATED_TO org:ftc"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: state-breach-notification-laws
     name: State data breach notification laws
@@ -783,7 +790,7 @@ items:
       jurisdiction_note: A patchwork of state laws with no single federal general breach notification law for most businesses. Several states also impose data security requirements. Notification decisions require qualified counsel.
     sources: [reg-ncsl-breach, ftc-data-security]
     related: ["RELATED_TO control:breach-notification-process", "RELATED_TO guidance:data-breach-preparedness", "RELATED_TO regulation:ccpa-cpra", "RELATED_TO threat:payment-card-data-theft"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: ccpa-cpra
     name: California Consumer Privacy Act, as amended by the California Privacy Rights Act (CCPA/CPRA)
@@ -818,7 +825,7 @@ items:
       jurisdiction_note: California law with extraterritorial reach to businesses serving California residents. Many other states have enacted comprehensive privacy laws with different thresholds and rules. Consult counsel for applicability.
     sources: [reg-ca-oag-ccpa, reg-cppa, reg-cppa-2025-regs]
     related: ["RELATED_TO guidance:privacy-program-governance", "RELATED_TO guidance:guest-and-customer-privacy", "RELATED_TO regulation:state-breach-notification-laws", "RELATED_TO process:customer-data-management", "RELATED_TO threat:privacy-exposure"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: illinois-bipa
     name: Illinois Biometric Information Privacy Act (BIPA)
@@ -851,7 +858,7 @@ items:
       jurisdiction_note: Illinois law; Texas and Washington also have biometric privacy statutes, and comprehensive state privacy laws treat biometrics as sensitive data. Litigation risk is significant; consult counsel.
     sources: [reg-illinois-bipa]
     related: ["RELATED_TO guidance:biometric-data-governance", "RELATED_TO guidance:employee-privacy", "RELATED_TO technology:computer-vision-analytics", "RELATED_TO regulation:ccpa-cpra"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ gaming
   - slug: igra
@@ -883,7 +890,7 @@ items:
       jurisdiction_note: Tribal gaming is governed by tribal law, IGRA and compacts; state law applies only as provided in compacts. Commercial casinos are regulated by state gaming commissions instead. Consult tribal regulators and counsel.
     sources: [reg-usc-25-ch29, nigc]
     related: ["RELATED_TO regulation:nigc-mics", "RELATED_TO regulation:bank-secrecy-act-casinos", "RELATED_TO archetype:tribal-gaming-facility", "RELATED_TO org:nigc", "RELATED_TO process:gaming-regulatory-reporting"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nigc-mics
     name: "NIGC Minimum Internal Control Standards for Class II Gaming (25 CFR Part 543)"
@@ -915,7 +922,7 @@ items:
       jurisdiction_note: Applies to tribal Class II gaming; Class III controls are generally addressed through tribal ordinances and tribal-state compacts. Commercial casinos follow state gaming regulations.
     sources: [reg-ecfr-25-543, nigc]
     related: ["IMPLEMENTS regulation:igra", "RELATED_TO process:cage-and-cash-governance", "RELATED_TO technology:casino-management-systems", "RELATED_TO org:nigc"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: bank-secrecy-act-casinos
     name: "Bank Secrecy Act Rules for Casinos and Card Clubs (31 CFR Part 1021)"
@@ -923,7 +930,7 @@ items:
     issuing_authority: Financial Crimes Enforcement Network (U.S. Department of the Treasury)
     jurisdiction: United States (federal)
     doc_type: regulation
-    publication_date: "2011-03-01"
+    publication_date: "2010-10-26"
     revision_date: null
     effective_date: "2011-03-01"
     legal_status: In force. Casinos and card clubs above the revenue threshold are financial institutions under the Bank Secrecy Act and must maintain anti-money laundering programs, file currency transaction and suspicious activity reports, and keep records.
@@ -948,7 +955,7 @@ items:
       jurisdiction_note: Federal requirement administered by FinCEN, with examinations delegated to the IRS; state gaming regulators and tribal regulators impose additional requirements.
     sources: [reg-ecfr-31-1021, fincen]
     related: ["RELATED_TO process:cage-and-cash-governance", "RELATED_TO process:gaming-regulatory-reporting", "RELATED_TO org:fincen", "RELATED_TO regulation:igra"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   # ------------------------------------------------------------------ security and resilience programs
   - slug: safety-act
@@ -980,7 +987,7 @@ items:
       jurisdiction_note: Voluntary federal program; does not establish security requirements for facilities. Applications and liability questions require qualified counsel.
     sources: [reg-safetyact, reg-ecfr-6-25]
     related: ["RELATED_TO guidance:security-governance", "RELATED_TO org:dhs", "RELATED_TO archetype:open-air-stadium", "RELATED_TO guidance:layered-protection-principles"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nist-csf-2
     name: NIST Cybersecurity Framework (CSF) 2.0
@@ -1012,7 +1019,7 @@ items:
       jurisdiction_note: Voluntary for the private sector; regulators and contracts sometimes reference it. Not a certification scheme.
     sources: [nist-csf-2]
     related: ["RELATED_TO regulation:nist-sp-800-53", "RELATED_TO regulation:cisa-cpg", "RELATED_TO control:cybersecurity-governance", "RELATED_TO org:nist", "RELATED_TO regulation:iso-27001"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nist-sp-800-53
     name: "NIST SP 800-53 Rev. 5 - Security and Privacy Controls for Information Systems and Organizations"
@@ -1023,7 +1030,7 @@ items:
     publication_date: "2020-09-23"
     revision_date: null
     effective_date: null
-    legal_status: Revision 5 (September 2020) is current, with subsequent updated releases of the control catalog - check the current release. Mandatory for federal agencies under FISMA; voluntary for private commercial facility operators.
+    legal_status: Revision 5 (September 2020, updated December 2020) is current, with later control-catalog releases (most recently Release 5.2.0, August 2025). Mandatory for federal agencies under FISMA; voluntary for private commercial facility operators.
     official_url: "https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final"
     versions:
       - {label: Revision 4, date: "2013", change_summary: "Prior revision of the control catalog."}
@@ -1042,7 +1049,7 @@ items:
       jurisdiction_note: Required only for federal systems and where contracts impose it; otherwise a voluntary reference.
     sources: [nist-sp-800-53]
     related: ["RELATED_TO regulation:nist-csf-2", "RELATED_TO regulation:nist-sp-800-82", "RELATED_TO regulation:nist-privacy-framework", "RELATED_TO org:nist"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nist-sp-800-82
     name: "NIST SP 800-82 Rev. 3 - Guide to Operational Technology (OT) Security"
@@ -1053,7 +1060,7 @@ items:
     publication_date: "2023-09-28"
     revision_date: null
     effective_date: null
-    legal_status: Revision 3, published September 2023, is current. Voluntary guidance that explicitly covers building automation systems among OT environments.
+    legal_status: Revision 3, published September 2023, is the current final version; NIST released an initial public draft of Revision 4 in September 2026 (comments closed 30 November 2026). Voluntary guidance that explicitly covers building automation systems among OT environments.
     official_url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final"
     versions:
       - {label: Original guide, date: "2011", change_summary: "Guide to Industrial Control Systems (ICS) Security published."}
@@ -1074,7 +1081,7 @@ items:
       jurisdiction_note: Voluntary guidance; no legal mandate for private building owners.
     sources: [nist-sp-800-82r3, cisa-ics]
     related: ["RELATED_TO regulation:isa-iec-62443", "RELATED_TO system:building-management-system", "RELATED_TO threat:building-technology-compromise", "RELATED_TO guidance:cyber-physical-convergence"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nist-privacy-framework
     name: NIST Privacy Framework
@@ -1083,13 +1090,14 @@ items:
     jurisdiction: United States (voluntary; used internationally)
     doc_type: voluntary_standard
     publication_date: "2020-01-16"
-    revision_date: null
+    revision_date: "2026-12-08"
     effective_date: null
-    legal_status: Version 1.0 (January 2020) is the final published version the authors can confirm; NIST released a draft update (version 1.1) for comment in 2025 - check current status. Voluntary.
+    legal_status: Version 1.1 (NIST CSWP 40), finalized 8 December 2026, is current and supersedes Version 1.0 (January 2020). Voluntary.
     official_url: "https://www.nist.gov/privacy-framework"
     versions:
       - {label: Version 1.0, date: "2020-01-16", change_summary: "NIST Privacy Framework released."}
       - {label: Draft version 1.1, date: "2025", change_summary: "Draft update released for public comment, aligning with CSF 2.0."}
+      - {label: Version 1.1, date: "2026-12-08", change_summary: "Final update (NIST CSWP 40) aligning with CSF 2.0 and adding a section on enabling innovation through privacy risk management."}
     summary: The NIST Privacy Framework helps organizations identify and manage privacy risks from data processing, complementing the Cybersecurity Framework.
     details:
       regulatory_category: Voluntary privacy risk management framework
@@ -1105,7 +1113,7 @@ items:
       jurisdiction_note: Voluntary framework; it does not by itself satisfy any specific privacy law.
     sources: [nist-privacy-framework]
     related: ["RELATED_TO regulation:nist-csf-2", "RELATED_TO guidance:privacy-program-governance", "RELATED_TO regulation:ccpa-cpra", "RELATED_TO org:nist"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: cis-controls
     name: CIS Critical Security Controls
@@ -1136,7 +1144,7 @@ items:
       jurisdiction_note: Voluntary; some state laws and insurers reference recognized frameworks such as the CIS Controls.
     sources: [cis-controls]
     related: ["RELATED_TO regulation:nist-csf-2", "RELATED_TO regulation:cisa-cpg", "RELATED_TO control:asset-inventory", "RELATED_TO regulation:iso-27001"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: iso-27001
     name: "ISO/IEC 27001 - Information Security Management Systems"
@@ -1169,7 +1177,7 @@ items:
       jurisdiction_note: Copyrighted voluntary standard; certification is through accredited certification bodies and is often a contractual requirement.
     sources: [iso-27001]
     related: ["RELATED_TO regulation:iso-22301", "RELATED_TO regulation:nist-csf-2", "RELATED_TO control:independent-assurance", "RELATED_TO regulation:cis-controls"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: iso-22301
     name: "ISO 22301 - Business Continuity Management Systems"
@@ -1201,7 +1209,7 @@ items:
       jurisdiction_note: Copyrighted voluntary standard; certification through accredited bodies.
     sources: [iso-22301]
     related: ["RELATED_TO guidance:business-continuity-lifecycle", "RELATED_TO guidance:bia-practice", "RELATED_TO process:business-continuity-planning", "RELATED_TO regulation:iso-27001"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: isa-iec-62443
     name: ISA/IEC 62443 Series - Security for Industrial Automation and Control Systems
@@ -1231,7 +1239,7 @@ items:
       jurisdiction_note: Copyrighted voluntary standards; product certification schemes exist but are not legally required in the U.S.
     sources: [isa-62443]
     related: ["RELATED_TO regulation:nist-sp-800-82", "RELATED_TO system:building-automation-controllers", "RELATED_TO control:building-network-separation", "RELATED_TO technology:operational-technology"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: cisa-cpg
     name: CISA Cross-Sector Cybersecurity Performance Goals (CPGs)
@@ -1239,15 +1247,15 @@ items:
     issuing_authority: Cybersecurity and Infrastructure Security Agency
     jurisdiction: United States (voluntary guidance)
     doc_type: guidance
-    publication_date: "2025"
+    publication_date: "2025-12-11"
     revision_date: null
     effective_date: null
-    legal_status: Version 2.0 was released by CISA in December 2025, updating the original 2022 goals and aligning them with NIST CSF 2.0. Voluntary; CISA does not audit against them.
+    legal_status: Version 2.0 was released by CISA on 11 December 2025, updating the original 2022 goals and aligning them with NIST CSF 2.0. Voluntary.
     official_url: "https://www.cisa.gov/cross-sector-cybersecurity-performance-goals"
     versions:
       - {label: Initial CPGs, date: "2022", change_summary: "CISA released the first cross-sector performance goals in late 2022."}
       - {label: Version 1.0.1, date: "2023-03-21", change_summary: "Update reorganizing goals by NIST CSF function."}
-      - {label: Version 2.0, date: "2025", change_summary: "Released December 2025 with updated goals and a new emphasis on organizational leadership."}
+      - {label: Version 2.0, date: "2025-12-11", change_summary: "Released 11 December 2025 with updated goals and a new emphasis on organizational leadership."}
     summary: The CPGs are a concise set of high-impact cybersecurity practices that CISA recommends to critical infrastructure owners and operators, including commercial facilities.
     details:
       regulatory_category: Voluntary federal cybersecurity guidance
@@ -1262,7 +1270,7 @@ items:
       jurisdiction_note: Voluntary federal guidance with no enforcement mechanism.
     sources: [cisa-cpg, reg-cisa-cpg-2]
     related: ["RELATED_TO regulation:nist-csf-2", "RELATED_TO org:cisa", "RELATED_TO regulation:cis-controls", "RELATED_TO control:multifactor-authentication"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: nims
     name: National Incident Management System (NIMS)
@@ -1294,7 +1302,7 @@ items:
       jurisdiction_note: Mandatory for certain public grant recipients; voluntary for private businesses, though local event permits may require ICS-compatible plans.
     sources: [fema-nims]
     related: ["RELATED_TO guidance:coordination-with-responders", "RELATED_TO safety:event-safety-planning", "RELATED_TO org:fema", "RELATED_TO guidance:emergency-management-lifecycle"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"
 
   - slug: fda-food-code
     name: FDA Food Code
@@ -1302,16 +1310,17 @@ items:
     issuing_authority: U.S. Food and Drug Administration (U.S. Department of Health and Human Services)
     jurisdiction: United States (model code; binding only where adopted by state, local, tribal or territorial agencies)
     doc_type: model_code
-    publication_date: "2022"
-    revision_date: "2024-11-04"
+    publication_date: "2026-09-17"
+    revision_date: null
     effective_date: null
-    legal_status: The 2022 Food Code (current version dated 18 January 2023) is the latest full edition, updated by a Supplement published 4 November 2024. It is a model; enforceable rules are the food codes adopted by state, local, tribal and territorial agencies, which may use earlier editions.
+    legal_status: The 2026 Food Code, released 17 September 2026, is the latest full edition, replacing the 2022 Food Code and its Supplement. It is a model; enforceable rules are the food codes adopted by state, local, tribal and territorial agencies, which may use earlier editions.
     official_url: "https://www.fda.gov/food/retail-food-protection/fda-food-code"
     versions:
       - {label: First Food Code, date: "1993", change_summary: "FDA published the first Food Code model."}
-      - {label: 2017 edition, date: "2017", change_summary: "Previous full edition."}
-      - {label: 2022 edition, date: "2022", change_summary: "Tenth full edition."}
-      - {label: Supplement to the 2022 Food Code, date: "2024-11-04", change_summary: "Interim update to keep the 2022 edition current."}
+      - {label: 2017 edition, date: "2017", change_summary: "Earlier full edition."}
+      - {label: 2022 edition, date: "2022", change_summary: "Full edition, later updated by a Supplement."}
+      - {label: Supplement to the 2022 Food Code, date: "2024", change_summary: "Interim update to keep the 2022 edition current."}
+      - {label: 2026 edition, date: "2026-09-17", change_summary: "Latest full edition."}
     summary: The FDA Food Code is a model set of science-based food safety rules for restaurants, retail food stores and food service, adopted by most state and local health agencies.
     details:
       regulatory_category: Model public health code (retail food safety)
@@ -1327,4 +1336,4 @@ items:
       jurisdiction_note: A model published by FDA. Enforcement is by state, local, tribal and territorial health agencies under their own adopted codes, which may differ from the latest FDA edition.
     sources: [reg-fda-food-code, reg-fda-food-code-2022]
     related: ["RELATED_TO safety:food-safety-management", "RELATED_TO process:food-and-beverage-operations", "RELATED_TO system:commercial-refrigeration", "RELATED_TO safety:public-health-preparedness"]
-    last_verified: "2026-12-19"
+    last_verified: "2026-12-20"

@@ -409,7 +409,7 @@ items:
     title: Benchmarking, codes and performance standards
     body:
     - Benchmarking compares a building's energy performance with its own history or with similar buildings. Energy use intensity
-      (EUI) normalizes annual energy by floor area. EPA's ENERGY STAR Portfolio Manager is a widely used free tool that tracks
+      (EUI) normalizes annual energy by floor area. ENERGY STAR Portfolio Manager is a widely used free tool that tracks
       energy and water and, for eligible building types, calculates a 1–100 ENERGY STAR score comparing the building with
       similar buildings nationally after adjusting for factors such as climate and operating characteristics. A score of 75
       or higher can qualify a building for ENERGY STAR certification.
