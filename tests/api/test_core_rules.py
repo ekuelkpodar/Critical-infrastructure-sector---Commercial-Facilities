@@ -102,3 +102,18 @@ def test_rate_limit_key_trusts_only_the_proxy_nearest_the_api():
     # an untrusted peer cannot speak for anyone and is never treated as an internal render
     r = _request("198.51.100.7", {"x-forwarded-for": "10.0.0.1"})
     assert client_ip(r) == "198.51.100.7" and not is_internal_render(_request("198.51.100.7", {}))
+
+
+def test_in_flight_requests_stay_below_the_connection_pool():
+    # Sync endpoints keep their connection until the response is serialized in a second worker thread. If more requests
+    # run at once than the pool holds, every thread can wait for a connection held by a request waiting for a thread.
+    import inspect
+
+    from atlas_api.main import Guard, app
+    from sector_core.db import get_session
+    from sector_core.settings import get_settings
+
+    s = get_settings()
+    assert s.max_concurrent_requests < s.db_pool_size + s.db_max_overflow
+    assert any(mw.cls is Guard for mw in app.user_middleware)
+    assert inspect.isasyncgenfunction(get_session)

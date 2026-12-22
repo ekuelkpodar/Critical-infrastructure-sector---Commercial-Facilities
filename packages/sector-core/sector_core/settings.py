@@ -25,6 +25,11 @@ class Settings(BaseSettings):
     cookie_secure: bool = False
     cors_origins: str = "http://localhost:3000,http://127.0.0.1:3000"
     rate_limit_per_minute: int = 240
+    # Requests handled at once by one API process; the rest wait on the event loop. Must stay below the connection pool
+    # (db_pool_size + db_max_overflow) so every in-flight request can get a connection - see atlas_api.main.Guard.
+    max_concurrent_requests: int = 12
+    db_pool_size: int = 10
+    db_max_overflow: int = 20
     auth_rate_limit_per_minute: int = 10
     # Peers allowed to speak for a client (the Next.js web tier, a reverse proxy). Comma-separated IPs.
     trusted_proxies: str = "127.0.0.1,::1"

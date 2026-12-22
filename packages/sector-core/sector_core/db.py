@@ -1,7 +1,7 @@
 """Engine and session helpers."""
 from __future__ import annotations
 
-from collections.abc import Iterator
+from collections.abc import AsyncIterator, Iterator
 from contextlib import contextmanager
 
 from sqlalchemy import create_engine, event
@@ -27,9 +27,12 @@ def get_engine() -> Engine:
     global _engine, _factory
     if _engine is None:
         url = normalize_url(get_settings().database_url)
+        settings = get_settings()
         kwargs: dict = {"future": True}
         if url.startswith("sqlite"):
             kwargs["connect_args"] = {"check_same_thread": False}
+        if ":memory:" not in url:
+            kwargs.update(pool_size=settings.db_pool_size, max_overflow=settings.db_max_overflow)
         _engine = create_engine(url, **kwargs)
         if url.startswith("sqlite"):
             @event.listens_for(_engine, "connect")
@@ -70,8 +73,13 @@ def session_scope() -> Iterator[Session]:
         session.close()
 
 
-def get_session() -> Iterator[Session]:
-    """FastAPI dependency."""
+async def get_session() -> AsyncIterator[Session]:
+    """FastAPI dependency.
+
+    Async so that opening and closing the session needs no worker thread (a sync generator dependency's exit runs in the
+    threadpool). The session is still used by sync endpoints in their worker thread. Pool exhaustion under bursts is
+    prevented by the in-flight request cap in atlas_api.main.Guard.
+    """
     session = session_factory()()
     try:
         yield session
