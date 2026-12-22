@@ -103,7 +103,7 @@
     <p class="sub">A full-stack application — a FastAPI service over PostgreSQL or SQLite, and a Next.js front end — with 48 connected modules in 9 groups, real public statistics and original educational content. It is built for students, facility and property professionals, defenders, researchers and policymakers.</p>
     <ul class="facts">
       <li><b>8</b><span>CISA subsectors, each with a dashboard</span></li>
-      <li><b>43,261</b><span>dated observations from 6 public datasets</span></li>
+      <li><b>43,824</b><span>dated observations from 8 public datasets</span></li>
       <li><b>87</b><span>generic facility archetypes</span></li>
       <li><b>64</b><span>defensive controls (NIST CSF 2.0)</span></li>
       <li><b>32</b><span>courses, 185 quiz questions</span></li>
@@ -185,10 +185,12 @@
         <tr><td>U.S. Census Bureau — Construction spending (C30)</td><td>Monthly private construction by type (SAAR)</td><td class="num">1,820</td></tr>
         <tr><td>U.S. EIA — CBECS 2018</td><td>Commercial buildings, floorspace and energy by activity and division</td><td class="num">352</td></tr>
         <tr><td>U.S. Census Bureau — Statistics of U.S. Businesses</td><td>Firms (not establishments) by industry</td><td class="num">154</td></tr>
+        <tr><td>U.S. Bureau of Economic Analysis — GDP by industry</td><td>Annual value added for five commercial-facility industries, 1997 onward</td><td class="num">145</td></tr>
+        <tr><td>U.S. Census Bureau — Monthly Retail Trade (via FRED)</td><td>Monthly retail and food services sales, seasonally adjusted</td><td class="num">418</td></tr>
         <tr><td>OpenAlex</td><td>Research publications in commercial facilities themes</td><td>130 records</td></tr>
       </tbody>
     </table></div>
-    <p class="sub" style="margin:16px 0 0">Not yet loaded: BEA value added and FRED series (adapters written; need free API keys), BLS monthly employment (CES), and proprietary market data such as commercial real estate vacancy and hotel performance, which the Atlas never estimates.</p>
+    <p class="sub" style="margin:16px 0 0">Not yet loaded: BLS monthly employment (CES) and proprietary market data such as commercial real estate vacancy and hotel performance, which the Atlas never estimates.</p>
   </div>
 </section>
 
@@ -205,7 +207,7 @@ pnpm dev:web    <span class="c"># terminal 2 — web app on http://localhost:300
     <div class="tablewrap"><table>
       <thead><tr><th scope="col">Check</th><th scope="col">Result</th></tr></thead>
       <tbody>
-        <tr><td>API tests on SQLite and on PostgreSQL 16</td><td>129 passed on each</td></tr>
+        <tr><td>API tests on SQLite and on PostgreSQL 16</td><td>134 passed on each</td></tr>
         <tr><td>Front-end unit tests</td><td>15 passed</td></tr>
         <tr><td>End-to-end tests: every route, key flows, accessibility scan in both themes, mobile layout</td><td>114 passed</td></tr>
         <tr><td>Continuous integration on GitHub Actions</td><td>Workflow included; not yet run for this repository</td></tr>

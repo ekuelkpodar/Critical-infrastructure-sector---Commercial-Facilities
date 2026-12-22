@@ -78,6 +78,17 @@ def test_every_kpi_carries_full_provenance(client):
     assert d["not_available"] and all(n["reason"] for n in d["not_available"])
 
 
+def test_bea_and_fred_are_loaded_with_their_own_units_and_periods(client):
+    d = client.get(V + "/overview").json()
+    kpis = {k["id"]: k["observation"] for k in d["kpis"]}
+    assert kpis["bea-retail-va"]["period"].isdigit() and kpis["bea-retail-va"]["unit"] == "USD"
+    assert len(kpis["fred-retail-sales"]["period"]) == 7 and kpis["fred-retail-sales"]["dataset"]["slug"] == "fred-commercial"
+    labels = " ".join(n["label"] for n in d["not_available"])
+    assert "Value added" not in labels and "retail sales" not in labels.lower()
+    rows = client.get(V + "/observations", params={"metric": "bea-value-added", "region": "US", "limit": 1000}).json()["rows"]
+    assert {r["entity_key"] for r in rows} == {"bea:44RT", "bea:531", "bea:711AS", "bea:713", "bea:721"}
+
+
 def test_units_are_never_mixed_and_cbecs_is_not_called_the_sector(client):
     d = client.get(V + "/overview").json()
     units = {k["id"]: k["observation"]["unit"] for k in d["kpis"]}

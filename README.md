@@ -63,9 +63,11 @@ There are 9 navigation groups and 48 modules.
 - Census Statistics of U.S. Businesses;
 - EIA CBECS 2018;
 - Census construction spending (C30);
+- BEA GDP by industry (value added), from BEA's release workbook;
+- Census monthly retail and food services sales, via FRED's CSV download;
 - OpenAlex publications.
 
-**Not loaded:** BEA, FRED, BLS CES and proprietary market data. These are listed honestly in [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and shown in the app as "not available" rather than estimated.
+**Not loaded:** BLS CES and proprietary market data. These are listed honestly in [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md) and shown in the app as "not available" rather than estimated.
 
 No federal program counts commercial facilities. The Atlas therefore shows the NAICS industries mapped to each subsector through a versioned crosswalk, and labels them as such. See [METHODOLOGY.md](METHODOLOGY.md).
 
@@ -84,7 +86,7 @@ No configuration or API key is needed:
 - The default database is a SQLite file at `data/atlas.db`.
 - All data comes from snapshots committed under `data/seeds/`.
 
-To use PostgreSQL, an AI model for the assistant, or keys for the optional BEA / FRED / Census adapters, copy `.env.example` to `.env`.
+To use PostgreSQL, an AI model for the assistant, or keys for the optional BEA / FRED / Census adapters (BEA and FRED also work without keys), copy `.env.example` to `.env`.
 
 ```bash
 ATLAS_DATABASE_URL=postgresql://localhost/atlas uv run atlas migrate && uv run atlas seed
@@ -99,7 +101,7 @@ To get an administrator account, either:
 ## Tests
 
 ```bash
-pnpm test:api     # 129 pytest tests: rules, parsers, crosswalk, simulations, calculators, API, auth, privacy isolation
+pnpm test:api     # 134 pytest tests: rules, parsers, crosswalk, simulations, calculators, API, auth, privacy isolation
                   # SQLite by default; ATLAS_TEST_DATABASE_URL=postgresql+psycopg://... for PostgreSQL (needs an empty database)
 pnpm test:web     # 15 Vitest unit tests
 pnpm build && pnpm --filter @atlas/web exec next start   # then, with the API running:

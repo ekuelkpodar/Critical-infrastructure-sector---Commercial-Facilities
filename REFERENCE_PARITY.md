@@ -100,7 +100,7 @@ The reference has 49 tables. This repository has 51 tables and 5 views.
 | `tri` | ➖ removed; no facility-level source is used | ➖ |
 | `pubchem` | ➖ removed | ➖ |
 | `openalex` | kept, with commercial topic queries | ✅ snapshot committed |
-| — | `keyed`: BEA, FRED | 🟡 implemented; needs free API keys and not run, so listed as not available |
+| — | `keyed`: BEA, FRED | ✅ loaded from keyless official downloads; API paths used when keys are set |
 | `regions` | divisions and regions added | ✅ |
 
 ## Simulations

@@ -9,30 +9,30 @@ Each observation stores one value for one metric, entity, region and reporting p
 | Metric | Unit | Domain | Definition | Limitations | Observations loaded |
 |---|---|---|---|---|---|
 | **Commercial buildings (CBECS)** (`cbecs-buildings`) | buildings | building | Number of commercial buildings over 1,000 square feet (EIA CBECS). | The whole commercial building stock, not the CISA sector. Published in thousands. | 32 |
-| **Floorspace (CBECS)** (`cbecs-floorspace`) | square feet | building | Total floorspace of commercial buildings (EIA CBECS). | — | 32 |
-| **Mean floorspace per building (CBECS)** (`cbecs-mean-floorspace-per-building`) | square feet | building | Mean square feet per building (EIA CBECS). | — | 32 |
-| **Mean floorspace per worker (CBECS)** (`cbecs-mean-floorspace-per-worker`) | square feet | building | Mean square feet per worker (EIA CBECS). | — | 32 |
-| **Mean operating hours (CBECS)** (`cbecs-mean-operating-hours`) | hours per week | building | Mean weekly operating hours (EIA CBECS). | — | 32 |
+| **Floorspace (CBECS)** (`cbecs-floorspace`) | square feet | building | Total floorspace of commercial buildings (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Mean floorspace per building (CBECS)** (`cbecs-mean-floorspace-per-building`) | square feet | building | Mean square feet per building (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Mean floorspace per worker (CBECS)** (`cbecs-mean-floorspace-per-worker`) | square feet | building | Mean square feet per worker (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Mean operating hours (CBECS)** (`cbecs-mean-operating-hours`) | hours per week | building | Mean weekly operating hours (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
 | **Workers in buildings (CBECS)** (`cbecs-workers`) | workers | building | Number of workers in commercial buildings during the main shift (EIA CBECS). | Counts people working in buildings; not an employment statistic comparable with CBP or QCEW. | 32 |
-| **Private construction spending (C30)** (`construction-spending`) | USD | construction | Value of private construction put in place, seasonally adjusted annual rate, current dollars (Census C30). | — | 1,820 |
-| **Annual payroll (CBP)** (`annual-payroll`) | USD | economic | Total annual payroll of establishments, current dollars (County Business Patterns). | — | 4,070 |
-| **Average annual pay (QCEW)** (`qcew-avg-annual-pay`) | USD | economic | Total annual wages divided by annual average employment, current dollars. | — | 5,745 |
-| **Employer firms (SUSB)** (`susb-firms`) | firms | economic | Number of employer firms (Statistics of U.S. Businesses). A firm is a business organisation under common ownership or control. | — | 77 |
+| **Private construction spending (C30)** (`construction-spending`) | USD | construction | Value of private construction put in place, seasonally adjusted annual rate, current dollars (Census C30). | A monthly annualised rate, not the amount spent in that month; recent months are preliminary and revised. The 'Commercial' category includes farm buildings and warehouses. | 1,820 |
+| **Annual payroll (CBP)** (`annual-payroll`) | USD | economic | Total annual payroll of establishments, current dollars (County Business Patterns). | Current dollars, not adjusted for inflation; covers wages and salaries before deductions. | 4,070 |
+| **Average annual pay (QCEW)** (`qcew-avg-annual-pay`) | USD | economic | Total annual wages divided by annual average employment, current dollars. | Total wages divided by average employment; mixes full- and part-time jobs, so it is not an hourly wage or a full-time salary. | 5,745 |
+| **Employer firms (SUSB)** (`susb-firms`) | firms | economic | Number of employer firms (Statistics of U.S. Businesses). A firm is a business organisation under common ownership or control. | Counts firms (companies), not establishments or buildings. State counts do not add to the national total because a multi-state firm is counted in each state. | 77 |
 | **Establishments (CBP)** (`establishments`) | establishments | economic | Number of establishments with paid employees in the week of March 12 (County Business Patterns). An establishment is a single physical location where business is conducted. | Not buildings and not firms. A firm can operate many establishments. | 4,070 |
 | **Establishments (QCEW)** (`qcew-establishments`) | establishments | economic | Annual average number of establishments covered by unemployment insurance, private ownership. | A different program from CBP; never compared as one series. | 5,745 |
-| **Establishments (SUSB)** (`susb-establishments`) | establishments | economic | Number of establishments of employer firms (Statistics of U.S. Businesses). | — | 77 |
-| **Retail sales (FRED)** (`retail-sales`) | USD | economic | Monthly retail sales as republished by FRED. | — | none — shown as unavailable |
-| **Total annual wages (QCEW)** (`qcew-total-wages`) | USD | economic | Total wages paid during the year, private ownership, current dollars. | — | 5,745 |
-| **Value added (BEA)** (`bea-value-added`) | USD | economic | Gross output minus intermediate inputs, current dollars (BEA GDP by industry). | — | none — shown as unavailable |
-| **Employment (CBP)** (`employment`) | employees | employment | Paid employees in the pay period including March 12 (County Business Patterns). | — | 4,070 |
-| **Employment (CES, seasonally adjusted)** (`ces-employment`) | employees | employment | All employees on nonfarm payrolls, seasonally adjusted (Current Employment Statistics). | — | none — shown as unavailable |
-| **Employment (QCEW)** (`qcew-employment`) | employees | employment | Annual average monthly employment, private ownership. | — | 5,745 |
-| **Employment location quotient (QCEW)** (`qcew-employment-lq`) | ratio | employment | Industry's share of a state's private employment divided by its share of national private employment, as published by BLS. 1.0 means the same concentration as the nation. | — | 5,745 |
-| **District heat consumption (CBECS)** (`cbecs-energy-district-heat`) | trillion Btu | energy | District steam and hot water consumption, trillion Btu (EIA CBECS). | — | 32 |
-| **Electricity consumption, site (CBECS)** (`cbecs-energy-electricity-site`) | trillion Btu | energy | Site electricity consumption, trillion Btu (EIA CBECS). | — | 32 |
-| **Energy consumption, major fuels (CBECS)** (`cbecs-energy-major-fuels`) | trillion Btu | energy | Site consumption of electricity, natural gas, fuel oil and district heat, trillion Btu (EIA CBECS). | — | 32 |
-| **Fuel oil consumption (CBECS)** (`cbecs-energy-fuel-oil`) | trillion Btu | energy | Fuel oil consumption, trillion Btu (EIA CBECS). | — | 32 |
-| **Natural gas consumption (CBECS)** (`cbecs-energy-natural-gas`) | trillion Btu | energy | Natural gas consumption, trillion Btu (EIA CBECS). | — | 32 |
+| **Establishments (SUSB)** (`susb-establishments`) | establishments | economic | Number of establishments of employer firms (Statistics of U.S. Businesses). | Establishments of employer firms; uses the NAICS vintage of the SUSB year. | 77 |
+| **Retail and food services sales (MRTS via FRED)** (`retail-sales`) | USD | economic | Monthly retail and food services sales, seasonally adjusted (Census Monthly Retail Trade Survey, as republished by FRED). | Includes food services and nonstore retail; recent months are preliminary. | 418 |
+| **Total annual wages (QCEW)** (`qcew-total-wages`) | USD | economic | Total wages paid during the year, private ownership, current dollars. | Current dollars; includes bonuses and some deferred compensation; undisclosed cells stored as suppressed. | 5,745 |
+| **Value added (BEA)** (`bea-value-added`) | USD | economic | Gross output minus intermediate inputs, current dollars (BEA GDP by industry). | Current dollars; BEA industries are broader than the CISA subsectors; recent years are revised. | 145 |
+| **Employment (CBP)** (`employment`) | employees | employment | Paid employees in the pay period including March 12 (County Business Patterns). | Mid-March payroll count; excludes self-employed and most government. Seasonal industries (lodging, outdoor events) are understated or overstated depending on March activity. Not comparable with QCEW employment. | 4,070 |
+| **Employment (CES, seasonally adjusted)** (`ces-employment`) | employees | employment | All employees on nonfarm payrolls, seasonally adjusted (Current Employment Statistics). | Survey estimate revised for two months and benchmarked annually; national only. | none — shown as unavailable |
+| **Employment (QCEW)** (`qcew-employment`) | employees | employment | Annual average monthly employment, private ownership. | Average of 12 monthly counts of UI-covered jobs; differs from CBP by design. Undisclosed cells are stored as suppressed. | 5,745 |
+| **Employment location quotient (QCEW)** (`qcew-employment-lq`) | ratio | employment | Industry's share of a state's private employment divided by its share of national private employment, as published by BLS. 1.0 means the same concentration as the nation. | A relative concentration measure, not a size measure: a small state can have a high quotient with few jobs. | 5,745 |
+| **District heat consumption (CBECS)** (`cbecs-energy-district-heat`) | trillion Btu | energy | District steam and hot water consumption, trillion Btu (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Electricity consumption, site (CBECS)** (`cbecs-energy-electricity-site`) | trillion Btu | energy | Site electricity consumption, trillion Btu (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Energy consumption, major fuels (CBECS)** (`cbecs-energy-major-fuels`) | trillion Btu | energy | Site consumption of electricity, natural gas, fuel oil and district heat, trillion Btu (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. Major fuels only: electricity, natural gas, fuel oil and district heat. | 32 |
+| **Fuel oil consumption (CBECS)** (`cbecs-energy-fuel-oil`) | trillion Btu | energy | Fuel oil consumption, trillion Btu (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
+| **Natural gas consumption (CBECS)** (`cbecs-energy-natural-gas`) | trillion Btu | energy | Natural gas consumption, trillion Btu (EIA CBECS). | A sample estimate with sampling error; covers the whole commercial building stock (offices, schools, hospitals, warehouses), not the CISA sector. | 32 |
 
 ## Controlled vocabularies
 
@@ -46,7 +46,7 @@ Each observation stores one value for one metric, entity, region and reporting p
 
 ### `audit_logs`
 
-_6 rows after seeding._
+_23 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Sector- and industry-level relationships (cross-sector flows, value-chain links)
 
 ### `ingestion_jobs`
 
-_5 rows after seeding._
+_8 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -190,7 +190,7 @@ _16 rows after seeding._
 
 ### `simulation_runs`
 
-_10 rows after seeding._
+_28 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -827,7 +827,7 @@ _0 rows after seeding._
 
 ### `dataset_versions`
 
-An immutable snapshot of a dataset. New retrievals add versions; they never overwrite old ones. _6 rows after seeding._
+An immutable snapshot of a dataset. New retrievals add versions; they never overwrite old ones. _8 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -924,7 +924,7 @@ One multiple-choice question belonging to a course. _185 rows after seeding._
 
 ### `regulatory_versions`
 
-_127 rows after seeding._
+_136 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|
@@ -937,7 +937,7 @@ _127 rows after seeding._
 
 ### `statistical_observations`
 
-One number, with its own reporting period and provenance. A NULL value means *missing*, not zero. _43,261 rows after seeding._
+One number, with its own reporting period and provenance. A NULL value means *missing*, not zero. _43,824 rows after seeding._
 
 | Column | Type | Null | Key |
 |---|---|---|---|

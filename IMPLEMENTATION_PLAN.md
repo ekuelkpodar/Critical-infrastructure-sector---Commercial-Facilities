@@ -8,13 +8,13 @@ Legend: ✅ implemented and covered by automated tests that were run · 🟡 imp
 
 | Check | Result |
 |---|---|
-| `uv run pytest tests/api` on SQLite | 129 passed |
-| Same suite on a fresh PostgreSQL 16 database (`ATLAS_TEST_DATABASE_URL`) | 129 passed. An earlier run found a `quality_flag` column too narrow for PostgreSQL; it was widened to 200 characters |
+| `uv run pytest tests/api` on SQLite | 134 passed |
+| Same suite on a fresh PostgreSQL 16 database (`ATLAS_TEST_DATABASE_URL`) | 134 passed. An earlier run found a `quality_flag` column too narrow for PostgreSQL; it was widened to 200 characters |
 | `pnpm test:web` (Vitest) | 15 passed |
 | `pnpm build` (Next.js production build) | succeeds |
 | `pnpm test:e2e` against the production build (Playwright, system Chrome) | 114 passed, made up of: <br>• every navigation route plus 14 detail pages render with no errors; <br>• 10 user flows; <br>• axe WCAG 2.2 AA scan of 12 pages in light and dark themes, with no serious or critical violations; <br>• 11 mobile layout checks; <br>• the mobile navigation drawer |
 | `pnpm typecheck`, `uv run ruff check .` | clean |
-| `uv run atlas seed` on an empty database | 0 warnings (no dangling references); 43,261 observations; graph of 1,050 nodes and 8,548 edges |
+| `uv run atlas seed` on an empty database | 0 warnings (no dangling references); 43,824 observations; graph of 1,050 nodes and 8,548 edges |
 | Screenshots | 18 captured from the running production build (`scripts/capture-screenshots.mjs`) and reviewed |
 
 The first end-to-end runs found three real defects, all fixed and covered by tests:
@@ -62,7 +62,7 @@ The first end-to-end runs found three real defects, all fixed and covered by tes
 | SUSB firms (154), CBECS 2018 tables B1/C1 (352), C30 construction spending (1,820) | ✅ |
 | OpenAlex research snapshot (130 works) | ✅. Relevance is loose: the topic queries need tightening |
 | BLS CES (monthly employment) | ⛔ adapter written; the keyless BLS daily quota was exhausted during ingestion, so there is no snapshot. Shown as not available |
-| BEA GDP by industry, FRED series | ⛔ adapter (`keyed`) written; needs free keys `ATLAS_BEA_API_KEY` / `ATLAS_FRED_API_KEY`; not run. Shown as not available |
+| BEA GDP by industry (145 records: value added, 5 industries, 1997–2025) and FRED retail and food services sales (418 months, 1992–2026) | ✅ loaded 2026-12-22 from the keyless official downloads (BEA release workbook, FRED graph CSV); the API paths are used when `ATLAS_BEA_API_KEY` / `ATLAS_FRED_API_KEY` are set. Shown on the overview and Economic Intelligence pages |
 | Commercial real estate vacancy, rents, hotel performance (STR) | ⬜ proprietary; deliberately not loaded and never estimated |
 | Census divisions and regions; CBECS by division | ✅ |
 | `DATA_SOURCES.md` / `DATA_DICTIONARY.md` generated from the registry and schema | ✅ |
@@ -140,7 +140,7 @@ The first end-to-end runs found three real defects, all fixed and covered by tes
 | Cross-sector profiles | 15 | 15 |
 | Assessment domains / questions | 16 / 80 | 16 / 80 |
 | Sources | 30 | 157 |
-| Adapters | 6 | 8 source adapters (CBP, QCEW, BLS CES, CBECS, C30, SUSB, BEA/FRED keyed, OpenAlex). 5 have committed snapshots; CES, BEA and FRED are not run |
+| Adapters | 6 | 8 source adapters (CBP, QCEW, BLS CES, CBECS, C30, SUSB, BEA/FRED keyed, OpenAlex). 7 have committed snapshots; CES is not run |
 | Graph nodes / edges | 500 / 1,500 | 1,050 / 8,548 |
 
 `tests/api/test_public_api.py::test_minimum_content_counts` enforces these minimums.

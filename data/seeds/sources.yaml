@@ -23,10 +23,10 @@ sources:
   - {slug: bls-ces, name: Current Employment Statistics, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/ces/", license: U.S. Government work (public domain), access_method: api, notes: "BLS Public Data API v2 used without a registration key (limited daily queries, 10-year window)."}
   - {slug: bls-oews, name: Occupational Employment and Wage Statistics, publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/oes/", license: U.S. Government work (public domain), access_method: manual}
   - {slug: bls-soc, name: Standard Occupational Classification (2018), publisher: U.S. Bureau of Labor Statistics, url: "https://www.bls.gov/soc/", license: U.S. Government work (public domain), access_method: manual}
-  - {slug: bea-gdp-industry, name: GDP by Industry, publisher: U.S. Bureau of Economic Analysis, url: "https://www.bea.gov/data/gdp/gdp-industry", license: U.S. Government work (public domain), access_method: api_key_required, notes: "The BEA API requires a free UserID (ATLAS_BEA_API_KEY). Adapter written; not run in the authoring environment."}
+  - {slug: bea-gdp-industry, name: GDP by Industry, publisher: U.S. Bureau of Economic Analysis, url: "https://www.bea.gov/data/gdp/gdp-industry", license: U.S. Government work (public domain), access_method: bulk_download, notes: "Loaded from BEA's published GDP-by-industry release workbook (no key). The BEA API path is used instead when ATLAS_BEA_API_KEY is set."}
   - {slug: eia-cbecs, name: Commercial Buildings Energy Consumption Survey (CBECS), publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/consumption/commercial/", license: U.S. Government work (public domain), access_method: bulk_download, notes: "2018 CBECS detailed tables (xlsx). National, Census region and Census division estimates only - CBECS does not publish state estimates."}
   - {slug: eia, name: U.S. Energy Information Administration Open Data, publisher: U.S. Energy Information Administration, url: "https://www.eia.gov/opendata/", license: U.S. Government work (public domain), access_method: api_key_required}
-  - {slug: fred, name: Federal Reserve Economic Data (FRED), publisher: Federal Reserve Bank of St. Louis, url: "https://fred.stlouisfed.org/", license: "Series carry their own source terms", access_method: blocked, notes: "Requests to fred.stlouisfed.org were refused by the authoring environment's network policy on 2026-12-19; the API also needs a key. Adapter written, not run."}
+  - {slug: fred, name: Federal Reserve Economic Data (FRED), publisher: Federal Reserve Bank of St. Louis, url: "https://fred.stlouisfed.org/", license: "Series carry their own source terms", access_method: bulk_download, notes: "Loaded from FRED's graph CSV download (no key). The FRED API path is used instead when ATLAS_FRED_API_KEY is set."}
   - {slug: federal-reserve, name: Board of Governors of the Federal Reserve System, publisher: Federal Reserve Board, url: "https://www.federalreserve.gov/", license: U.S. Government work (public domain), access_method: manual}
   - {slug: fdic, name: Federal Deposit Insurance Corporation, publisher: FDIC, url: "https://www.fdic.gov/", license: U.S. Government work (public domain), access_method: manual}
   - {slug: bts, name: Bureau of Transportation Statistics, publisher: U.S. Department of Transportation, url: "https://www.bts.gov/", license: U.S. Government work (public domain), access_method: manual}
@@ -157,19 +157,19 @@ datasets:
     update_frequency: On demand
   - slug: bea-gdp-commercial
     source: bea-gdp-industry
-    name: BEA GDP by industry - value added (adapter ready; needs a key)
-    description: Value added for retail trade, real estate, accommodation and arts/entertainment industries.
-    methodology: BEA API GDPbyIndustry table 1.
-    limitations: Requires a free BEA API key; not loaded in this build.
-    coverage: United States, annual
+    name: BEA GDP by industry - value added
+    description: Annual value added, current dollars, for retail trade, real estate, accommodation, performing arts and spectator sports, and amusements, gambling and recreation.
+    methodology: Parsed from BEA's GDP-by-industry release workbook (table TVA105, millions of current dollars, converted to dollars); rows matched on BEA industry titles. With ATLAS_BEA_API_KEY set, the BEA API (GDPbyIndustry table 1) is used instead.
+    limitations: National only; BEA industries are broader than the CISA subsectors (real estate includes residential leasing; amusements include fitness and golf). Current dollars, not inflation-adjusted. Recent years are revised in later releases.
+    coverage: United States, annual from 1997
     update_frequency: Quarterly and annual
   - slug: fred-commercial
     source: fred
-    name: FRED series (adapter ready; needs a key, blocked here)
-    description: Selected retail sales series republished by FRED.
-    methodology: FRED API observations.
-    limitations: Requires an API key; the FRED host was refused by this environment's network policy. Not loaded.
-    coverage: United States, monthly
+    name: Monthly retail and food services sales (Census MRTS via FRED)
+    description: Census Bureau Monthly Retail Trade Survey sales for retail trade and food services (series MRTSSM44X72USS), as republished by FRED.
+    methodology: FRED graph CSV download; millions of dollars, seasonally adjusted, converted to dollars. With ATLAS_FRED_API_KEY set, the FRED API is used instead.
+    limitations: National only. Includes food services and nonstore retailers, so it is broader than retail facilities; recent months are preliminary and revised. Monthly level, not an annual rate.
+    coverage: United States, monthly from January 1992
     update_frequency: Monthly
 metrics:
   # CBP (establishments with paid employees)
@@ -202,5 +202,5 @@ metrics:
   # Construction
   - {slug: construction-spending, name: "Private construction spending (C30)", definition: "Value of private construction put in place, seasonally adjusted annual rate, current dollars (Census C30).", unit: USD, domain: construction, methodology: "Census C30 Value of Construction Put in Place, private, seasonally adjusted annual rate; millions converted to dollars.", limitations: "A monthly annualised rate, not the amount spent in that month; recent months are preliminary and revised. The 'Commercial' category includes farm buildings and warehouses."}
   # Key-gated (not loaded)
-  - {slug: bea-value-added, name: "Value added (BEA)", definition: "Gross output minus intermediate inputs, current dollars (BEA GDP by industry).", unit: USD, domain: economic, methodology: "BEA GDP by industry API (requires a key); not yet run.", limitations: "Not loaded."}
-  - {slug: retail-sales, name: "Retail sales (FRED)", definition: "Monthly retail sales as republished by FRED.", unit: USD, domain: economic, methodology: "FRED series (requires a key); not yet run.", limitations: "Not loaded."}
+  - {slug: bea-value-added, name: "Value added (BEA)", definition: "Gross output minus intermediate inputs, current dollars (BEA GDP by industry).", unit: USD, domain: economic, methodology: "BEA GDP-by-industry release workbook, table TVA105, millions of current dollars converted to dollars.", limitations: "Current dollars; BEA industries are broader than the CISA subsectors; recent years are revised."}
+  - {slug: retail-sales, name: "Retail and food services sales (MRTS via FRED)", definition: "Monthly retail and food services sales, seasonally adjusted (Census Monthly Retail Trade Survey, as republished by FRED).", unit: USD, domain: economic, methodology: "FRED graph CSV for series MRTSSM44X72USS, millions of dollars converted to dollars.", limitations: "Includes food services and nonstore retail; recent months are preliminary."}

@@ -18,7 +18,7 @@ This is the first version of the Commercial Facilities Intelligence Atlas, secto
   - EIA CBECS 2018;
   - Census C30 construction spending;
   - OpenAlex.
-- Adapters for BLS CES, BEA and FRED are written but have not been run.
+- BEA value added (release workbook) and Census monthly retail sales via FRED (graph CSV) are loaded without API keys; the BLS CES adapter is written but has not been run.
 
 **Content**
 
@@ -49,7 +49,7 @@ This is the first version of the Commercial Facilities Intelligence Atlas, secto
 
 **Tests, documentation and screenshots**
 
-- Tests: 129 API, 15 unit and 114 end-to-end, accessibility and mobile.
+- Tests: 134 API, 15 unit and 114 end-to-end, accessibility and mobile.
 - Documentation rewritten for the sector.
 - 18 real screenshots and a static project page.
 
@@ -67,6 +67,8 @@ These chemical-sector parts were removed:
 - the 3Dmol molecule viewer.
 
 ### Fixed during verification
+
+- **API stalls under load.** The API stalled under bursts of requests (the web tier's link prefetching): sync endpoints held a pooled connection while waiting for a second worker thread to serialize the response, so every thread could end up waiting for a connection held by a request waiting for a thread. The API now caps in-flight requests below the connection pool (`ATLAS_MAX_CONCURRENT_REQUESTS`, `ATLAS_DB_POOL_SIZE`, `ATLAS_DB_MAX_OVERFLOW`), closes sessions without a worker thread, and uses a plain ASGI middleware instead of `BaseHTTPMiddleware`.
 
 - **CBP footprint.** NAICS 2022 code 5161 was missing from every CBP year because the CBP files use NAICS 2017. The exact 5151 → 5161 carry-over is now applied, with a note on each value.
 - **IRR.** The calculation failed for cash flows with two sign changes. It now scans for the first bracketing interval before bisecting.

@@ -3,11 +3,12 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import type { ObservationRow } from "@atlas/types";
 import { Badge, Callout, Card, CardTitle, Loading, NotAvailableCard, formatValue, suppressionLabel } from "@atlas/ui";
-import { BarChart } from "@/components/charts";
+import { BarChart, LineChart } from "@/components/charts";
 import { PageHeader, crumbsFor } from "@/components/PageHeader";
 import { FootprintTrend, type ProgramTrend } from "@/components/intelligence/FootprintTrend";
 import { MEASURE, PROGRAM, ProvenanceLine, sourceLine, subsectorName } from "@/components/intelligence/shared";
 import { ApiError, api } from "@/lib/api";
+import { toSeries } from "@/lib/series";
 
 export const metadata: Metadata = { title: "Economic Intelligence", description: "Establishments, employment, payroll, firms and pay for the NAICS industries that approximate the Commercial Facilities subsectors, from County Business Patterns, QCEW and SUSB." };
 
@@ -19,6 +20,7 @@ async function footprint(program: string, measure: string, period?: string): Pro
   try { return await api<Footprint>(`/footprint?program=${program}&measure=${measure}&region=US${period ? `&period=${period}` : ""}`); }
   catch (e) { if (e instanceof ApiError && e.status === 404) return null; throw e; }
 }
+const BEA_KEYS = ["bea:531", "bea:44RT", "bea:721", "bea:711AS", "bea:713"];
 const SUSB_CODES = ["44-45", "531", "721", "711", "712", "713", "721110", "721120", "713210", "711211", "512131", "531120", "561920"];
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ measure?: string }> }) {
@@ -28,13 +30,19 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ m
   const [overview, metrics] = await Promise.all([api<any>("/overview"), api<{ metrics: any[] }>("/metrics")]);
   const periodsOf = (slug: string): string[] => metrics.metrics.find((m) => m.slug === slug)?.periods ?? [];
   const periods: Record<string, string[]> = { cbp: periodsOf("establishments"), qcew: periodsOf("qcew-establishments") };
-  const [cbpAll, qcewAll, susbFirms, susbEst, pay] = await Promise.all([
+  const [cbpAll, qcewAll, susbFirms, susbEst, pay, bea, sales] = await Promise.all([
     Promise.all(periods.cbp.map((p) => footprint("cbp", measure, p))),
     Promise.all(periods.qcew.map((p) => footprint("qcew", measure, p))),
     api<Obs>("/observations?metric=susb-firms&region=US&limit=500"),
     api<Obs>("/observations?metric=susb-establishments&region=US&limit=500"),
     api<Obs>(`/observations?metric=qcew-avg-annual-pay&region=US&limit=500`),
+    api<Obs>("/observations?metric=bea-value-added&region=US&limit=1000"),
+    api<Obs>("/observations?metric=retail-sales&region=US&limit=1000"),
   ]);
+  const beaSeries = toSeries(bea.rows, "entity_key", undefined, BEA_KEYS);
+  const beaLatest = Array.from(new Set(bea.rows.map((r) => r.period))).sort().at(-1);
+  const salesRows = sales.rows.filter((r) => r.period >= "2015-01");
+  const salesSeries = toSeries(salesRows, "entity_key", { "fred:MRTSSM44X72USS": "Retail and food services sales" });
   const series: Record<string, Footprint[]> = { cbp: cbpAll.filter(Boolean) as Footprint[], qcew: qcewAll.filter(Boolean) as Footprint[] };
   const latest = (["cbp", "qcew"] as const).map((pr) => series[pr].at(-1)).filter(Boolean) as Footprint[];
   const trend: ProgramTrend[] = (["cbp", "qcew"] as const).map((pr) => ({ program: pr, label: `${PROGRAM[pr].short} (${PROGRAM[pr].long})`, unit: M.unit, source: sourceLine(series[pr][0]?.provenance), points: series[pr].map((f) => ({ period: f.period, subsectors: f.subsectors })) }));
@@ -53,7 +61,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ m
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Economic Intelligence" crumbs={crumbsFor("/economy")} badges={<><Badge tone="accent">Public statistics</Badge><Badge>CBP · QCEW · SUSB</Badge><Badge>NAICS approximation of the subsectors</Badge></>}
+      <PageHeader title="Economic Intelligence" crumbs={crumbsFor("/economy")} badges={<><Badge tone="accent">Public statistics</Badge><Badge>CBP · QCEW · SUSB · BEA · MRTS</Badge><Badge>NAICS approximation of the subsectors</Badge></>}
         description="How large the industries behind each Commercial Facilities subsector are, measured by establishments, employment and payroll. Each footprint sums the NAICS codes the crosswalk counts for a subsector, from one statistical program at a time." />
 
       <Callout title="Read the units before comparing">
@@ -134,6 +142,22 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ m
         {payRows.some((r) => r.value === null) && <p className="mt-2 text-xs text-caution">No bar: {payRows.filter((r) => r.value === null).map((r) => r.entity_label).join(", ")} (withheld, not zero).</p>}
         <p className="mt-2 text-sm"><Link className="link" href="/atlas?metric=qcew-avg-annual-pay&entity=naics:44-45">Average annual pay by state in the Atlas</Link></p>
       </Card>
+
+      {beaSeries.length > 0 && (
+        <Card>
+          <CardTitle sub={`Annual value added (contribution to GDP), current dollars, 1997 to ${beaLatest}. United States. BEA industries are broader than the CISA subsectors: real estate includes residential leasing, and amusements include fitness centers and golf courses.`}>Value added by industry (BEA)</CardTitle>
+          <LineChart title="Value added by industry, current dollars" unit="USD" series={beaSeries} source={sourceLine(Object.values(bea.provenance)[0])} />
+          <p className="mt-2 text-xs text-muted">Value added is output minus intermediate inputs, not sales. Not adjusted for inflation; recent years are revised in later BEA releases.</p>
+        </Card>
+      )}
+
+      {salesSeries.length > 0 && (
+        <Card>
+          <CardTitle sub="Monthly sales of retail trade and food services, seasonally adjusted, current dollars (Census Monthly Retail Trade Survey, as republished by FRED). United States, since January 2015.">Monthly retail and food services sales</CardTitle>
+          <LineChart title="Retail and food services sales, monthly, seasonally adjusted" unit="USD" series={salesSeries} source={sourceLine(Object.values(sales.provenance)[0])} />
+          <p className="mt-2 text-xs text-muted">A monthly level, not an annual rate. Includes restaurants and nonstore retailers, so it is broader than retail facilities. The latest months are preliminary.</p>
+        </Card>
+      )}
 
       <section aria-labelledby="na" className="space-y-3">
         <h2 id="na" className="text-lg font-semibold">Not available in this build</h2>

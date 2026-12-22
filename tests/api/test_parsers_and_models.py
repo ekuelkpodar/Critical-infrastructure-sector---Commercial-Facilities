@@ -9,6 +9,7 @@ from atlas_ingestion.bls import SERIES, parse_bls
 from atlas_ingestion.cbecs import B1_COLS, parse_table
 from atlas_ingestion.cbp import parse_cbp
 from atlas_ingestion.construction import CATEGORIES, parse_c30
+from atlas_ingestion.keyed import BEA_RELEASE_TITLES, parse_bea_release, parse_fred_csv
 from atlas_ingestion.qcew import parse_qcew
 from atlas_ingestion.susb import parse_susb
 from atlas_simulation.models import MODELS, compare, parameter_schema, run_model, sensitivity
@@ -145,6 +146,42 @@ def test_bls_parser_ignores_unknown_series_and_missing_values():
 
 # ----------------------------------------------------------------------------- simulations
 DETERMINISTIC = {"retail-inventory"}
+
+
+def _bea_rows(**overrides):
+    head = [("Value Added by Industry",), ("[Millions of dollars]",), ("Annual data from 1997 to 2025",), ("Bureau of Economic Analysis",),
+            ("Data published September 30, 2026",), ("File created Sep 28 2026",), (None,), ("Line", None, None, "2024", "2025")]
+    body = [("1", "    Gross domestic product", None, 29380991, 30861292)]
+    for i, title in enumerate(BEA_RELEASE_TITLES, start=2):
+        body.append((str(i), f"      {title}", None, 100, overrides.get(title, 200)))
+    body.append(("99", "      Retail trade", None, 9, 9))  # a repeated title later in the sheet is ignored
+    return head + body
+
+
+def test_bea_release_parser_matches_titles_converts_millions_and_keeps_gaps_missing():
+    recs, published = parse_bea_release(_bea_rows(Accommodation="(D)"))
+    assert published == "Data published September 30, 2026"
+    assert len(recs) == 2 * len(BEA_RELEASE_TITLES)
+    by = {(r.entity_key, r.period): r for r in recs}
+    assert by[("bea:44RT", "2025")].value == 200e6 and by[("bea:44RT", "2024")].value == 100e6
+    gap = by[("bea:721", "2025")]
+    assert gap.value is None and gap.suppression_status == "not_available"
+    assert not any(r.entity_key == "bea:gdp" or "Gross domestic" in (r.entity_label or "") for r in recs)
+
+
+def test_bea_release_parser_fails_loudly_on_a_changed_layout():
+    rows = _bea_rows()
+    with pytest.raises(ValueError):
+        parse_bea_release([("Chain-Type Price Indexes for Value Added by Industry",), *rows[1:]])
+    with pytest.raises(ValueError):
+        parse_bea_release([r for r in rows if "Real estate" not in str(r[1:2])])
+
+
+def test_fred_csv_parser_reads_monthly_values_and_never_stores_dots_as_zero():
+    recs = parse_fred_csv("observation_date,MRTSSM44X72USS\n2026-09-01,746553\n2026-10-01,.\n", "MRTSSM44X72USS", "Retail")
+    assert [(r.period, r.value, r.suppression_status) for r in recs] == [("2026-09", 746553e6, "none"), ("2026-10", None, "not_available")]
+    with pytest.raises(ValueError):
+        parse_fred_csv("observation_date,OTHER\n2026-09-01,1\n", "MRTSSM44X72USS", "Retail")
 
 
 def test_ten_simulations_are_reproducible_and_labelled_synthetic():

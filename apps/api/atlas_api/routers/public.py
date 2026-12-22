@@ -153,10 +153,6 @@ def _kpi(db, regions, id_: str, label: str, metric: str, entity: str, *, dataset
 NOT_AVAILABLE = [
     {"label": "Number of commercial facilities by subsector", "source": "cisa-commercial-facilities",
      "reason": "No official census of CISA Commercial Facilities exists. The Atlas shows establishment counts for the crosswalked NAICS industries instead and labels them as such."},
-    {"label": "Value added (GDP) by industry", "source": "bea-gdp-industry",
-     "reason": "Adapter implemented (atlas ingest bea); needs a free BEA API key (ATLAS_BEA_API_KEY) and has not been run."},
-    {"label": "Monthly retail sales", "source": "fred",
-     "reason": "Adapter implemented (atlas ingest fred); needs a FRED API key, and the FRED host was not reachable from the build environment."},
     {"label": "Monthly payroll employment (CES)", "source": "bls-ces",
      "reason": "Adapter implemented (atlas ingest bls); the keyless BLS API daily limit was reached when the snapshot was built, so no CES snapshot is loaded."},
     {"label": "Commercial real estate vacancy, rents and transaction prices", "source": "applied-insight-editorial",
@@ -188,6 +184,11 @@ def overview(db: Db) -> dict:
         ("c30-commercial", "Private commercial construction spending (SAAR)", "construction-spending", "c30:commercial", dict(dataset="census-c30-commercial", group="Construction (C30)",
          note="Seasonally adjusted annual rate for the C30 'Commercial' category, which includes farm buildings and warehouses.")),
         ("c30-lodging", "Private lodging construction spending (SAAR)", "construction-spending", "c30:lodging", dict(dataset="census-c30-commercial", group="Construction (C30)")),
+        ("bea-retail-va", "Value added, retail trade", "bea-value-added", "bea:44RT", dict(dataset="bea-gdp-commercial", group="Value added (BEA)",
+         note="GDP by industry, current dollars. Value added is the industry's contribution to GDP, not its sales.")),
+        ("bea-accom-va", "Value added, accommodation", "bea-value-added", "bea:721", dict(dataset="bea-gdp-commercial", group="Value added (BEA)")),
+        ("fred-retail-sales", "Retail and food services sales, monthly (SA)", "retail-sales", "fred:MRTSSM44X72USS", dict(dataset="fred-commercial", group="Sales (Census MRTS via FRED)",
+         note="Monthly sales, seasonally adjusted, not an annual rate. Includes food services and nonstore retailers; recent months are preliminary.")),
     ]
     kpis = [k for k in (_kpi(db, regions, i, lbl, mt, e, **kw) for i, lbl, mt, e, kw in specs) if k]
     not_available = list(NOT_AVAILABLE)
